@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-11-30T02:26:27.340Z",
-  "total_datasets": 600,
-  "total_records": 755005,
+  "generated": "2026-11-30T02:26:36.571Z",
+  "total_datasets": 601,
+  "total_records": 755128,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "economy",
@@ -418,6 +418,32 @@
         "xlsx": {
           "name": "pt-br-escolas-de-samba_PT.xlsx",
           "size": 14722
+        }
+      }
+    },
+    {
+      "id": "pt-br-premio-jabuti-melhor-romance",
+      "name": "Prêmio Jabuti de melhor romance — vencedores",
+      "category": "culture",
+      "record_count": 123,
+      "columns": [
+        "year",
+        "place",
+        "author",
+        "title",
+        "publisher"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Prêmio_Jabuti_de_melhor_romance_literário",
+      "updated": "2026-11",
+      "size": 22205,
+      "files": {
+        "csv": {
+          "name": "pt-br-premio-jabuti-melhor-romance_PT.csv",
+          "size": 8813
+        },
+        "xlsx": {
+          "name": "pt-br-premio-jabuti-melhor-romance_PT.xlsx",
+          "size": 12480
         }
       }
     },

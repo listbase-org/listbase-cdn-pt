@@ -1,0 +1,912 @@
+{
+  "id": "pt-br-premio-jabuti-melhor-romance",
+  "name": "Prêmio Jabuti de melhor romance — vencedores",
+  "title": "Prêmio Jabuti de melhor romance — vencedores",
+  "description": "Vencedores do Prêmio Jabuti na categoria romance (romance literário) desde 1959, com autor, obra e editora; em alguns anos houve classificação em 1º, 2º e 3º lugar.",
+  "category": "culture",
+  "source": "https://pt.wikipedia.org/wiki/Prêmio_Jabuti_de_melhor_romance_literário",
+  "source_url": "https://pt.wikipedia.org/wiki/Prêmio_Jabuti_de_melhor_romance_literário",
+  "updated": "2026-11",
+  "record_count": 123,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "place",
+      "label": "Place",
+      "type": "string"
+    },
+    {
+      "key": "author",
+      "label": "Author",
+      "type": "string"
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "publisher",
+      "label": "Publisher",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1959,
+      "place": "",
+      "author": "Jorge Amado",
+      "title": "Gabriela, Cravo e Canela",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1960,
+      "place": "",
+      "author": "Marques Rebelo",
+      "title": "O Trapicheiro",
+      "publisher": "Livraria José Olympio Editora"
+    },
+    {
+      "year": 1961,
+      "place": "",
+      "author": "Maria de Lourdes Teixeira",
+      "title": "Rua Augusta",
+      "publisher": "Livraria Martins Editora"
+    },
+    {
+      "year": 1962,
+      "place": "",
+      "author": "Osório Alves de Castro",
+      "title": "Porto Calendário",
+      "publisher": "Símbolo"
+    },
+    {
+      "year": 1963,
+      "place": "",
+      "author": "Marques Rebelo",
+      "title": "A Mudança",
+      "publisher": "Livraria José Olympio Editora"
+    },
+    {
+      "year": 1964,
+      "place": "",
+      "author": "Francisco Marins",
+      "title": "Grotão do Café Amarelo",
+      "publisher": "Escrituras"
+    },
+    {
+      "year": 1965,
+      "place": "",
+      "author": "José Candido de Carvalho",
+      "title": "O Coronel e o Lobisomem",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1966,
+      "place": "",
+      "author": "Érico Veríssimo",
+      "title": "O Senhor Embaixador",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1967,
+      "place": "",
+      "author": "José Mauro de Vasconcelos",
+      "title": "Confissões do Frei Abóbora",
+      "publisher": "Melhoramentos"
+    },
+    {
+      "year": 1968,
+      "place": "",
+      "author": "Bernardo Elis",
+      "title": "O Tronco",
+      "publisher": "Livraria José Olympio Editora"
+    },
+    {
+      "year": 1969,
+      "place": "",
+      "author": "Ibiapaba Martins",
+      "title": "Noites do Relâmpago",
+      "publisher": "Senzala"
+    },
+    {
+      "year": 1970,
+      "place": "",
+      "author": "Maria de Lourdes Teixeira",
+      "title": "Pátio das Donzelas",
+      "publisher": "Livraria Martins Editora"
+    },
+    {
+      "year": 1971,
+      "place": "",
+      "author": "Lenita Miranda de Figueiredo",
+      "title": "O Sexo Começa às Sete",
+      "publisher": "Bestseller"
+    },
+    {
+      "year": 1972,
+      "place": "",
+      "author": "Luis Martins",
+      "title": "A Girafa de Vidro",
+      "publisher": "Livraria Martins Editora"
+    },
+    {
+      "year": 1973,
+      "place": "",
+      "author": "Rubens Teixeira Scavone",
+      "title": "Clube de Campo",
+      "publisher": "Record"
+    },
+    {
+      "year": 1974,
+      "place": "",
+      "author": "Lygia Fagundes Teles",
+      "title": "As Meninas",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1975,
+      "place": "",
+      "author": "Adonias Filho",
+      "title": "As Velhas",
+      "publisher": "Civilização Brasileira"
+    },
+    {
+      "year": 1976,
+      "place": "",
+      "author": "Ivan Ângelo",
+      "title": "A Festa",
+      "publisher": "Geração Editorial"
+    },
+    {
+      "year": 1977,
+      "place": "",
+      "author": "Herberto Sales",
+      "title": "O Fruto do Vosso Ventre",
+      "publisher": "Círculo do Livro"
+    },
+    {
+      "year": 1978,
+      "place": "",
+      "author": "Clarice Lispector",
+      "title": "A Hora da Estrela",
+      "publisher": "Rocco (editora)"
+    },
+    {
+      "year": 1979,
+      "place": "",
+      "author": "Mário Donato",
+      "title": "Partidas Dobradas",
+      "publisher": "Hucitec"
+    },
+    {
+      "year": 1980,
+      "place": "",
+      "author": "Fernando Sabino",
+      "title": "O Grande Mentecapto",
+      "publisher": "Record"
+    },
+    {
+      "year": 1981,
+      "place": "",
+      "author": "Dionélio Machado",
+      "title": "Endiabrados",
+      "publisher": "Ática"
+    },
+    {
+      "year": 1982,
+      "place": "",
+      "author": "Sylviano Santiago",
+      "title": "Em Liberdade",
+      "publisher": "Rocco (editora)"
+    },
+    {
+      "year": 1983,
+      "place": "",
+      "author": "José J. Veiga",
+      "title": "Aquele Mundo de Vasabarros",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1984,
+      "place": "",
+      "author": "Rubem Fonseca",
+      "title": "A Grande Arte",
+      "publisher": "Nova Fronteira"
+    },
+    {
+      "year": 1985,
+      "place": "",
+      "author": "João Ubaldo Ribeiro",
+      "title": "Viva o Povo Brasileiro",
+      "publisher": "Alfaguara"
+    },
+    {
+      "year": 1986,
+      "place": "",
+      "author": "Rubem Mauro Machado",
+      "title": "A Idade da Paixão",
+      "publisher": "Bertrand Brasil"
+    },
+    {
+      "year": 1987,
+      "place": "",
+      "author": "Maria Adelaide Amaral",
+      "title": "Luisa",
+      "publisher": "Globo Livros"
+    },
+    {
+      "year": 1988,
+      "place": "",
+      "author": "Emil Farhat",
+      "title": "Dinheiro na Estrada",
+      "publisher": "T.A. Queiroz Editor"
+    },
+    {
+      "year": 1989,
+      "place": "",
+      "author": "Maria Alice Barroso",
+      "title": "A Saga do Cavalo Indomado",
+      "publisher": "Expressão e Cultura"
+    },
+    {
+      "year": 1989,
+      "place": "",
+      "author": "Renato Modernell",
+      "title": "Sonata da Última Cidade",
+      "publisher": "A Girafa"
+    },
+    {
+      "year": 1990,
+      "place": "",
+      "author": "Milton Hatoum",
+      "title": "Relato de um Certo Oriente",
+      "publisher": "Companhia de Bolso"
+    },
+    {
+      "year": 1991,
+      "place": "",
+      "author": "Zulmira Ribeiro Tavares",
+      "title": "Joias de Família",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1992,
+      "place": "",
+      "author": "Chico Buarque de Hollanda",
+      "title": "Estorvo",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1993,
+      "place": "",
+      "author": "Rachel de Queiroz",
+      "title": "Memorial de Maria Moura",
+      "publisher": "Livraria José Olympio Editora"
+    },
+    {
+      "year": 1993,
+      "place": "",
+      "author": "João Silvério Trevisan",
+      "title": "O Livro do Avesso",
+      "publisher": "Ars Poetica"
+    },
+    {
+      "year": 1993,
+      "place": "",
+      "author": "José J. Veiga",
+      "title": "O Risonho Cavalo do Príncipe",
+      "publisher": "Bertrand"
+    },
+    {
+      "year": 1993,
+      "place": "",
+      "author": "Moacyr Scliar",
+      "title": "Sonhos Tropicais",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1993,
+      "place": "",
+      "author": "Silviano Santiago",
+      "title": "Uma História de Família",
+      "publisher": "Rocco (editora)"
+    },
+    {
+      "year": 1994,
+      "place": "",
+      "author": "Isaías Pessotti",
+      "title": "Aqueles Cães Malditos de Arquelau",
+      "publisher": "Editora 34"
+    },
+    {
+      "year": 1994,
+      "place": "",
+      "author": "João Gilberto Noll",
+      "title": "Harmada",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1994,
+      "place": "",
+      "author": "Otto Lara Resende",
+      "title": "O Braço Direito",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1995,
+      "place": "1º",
+      "author": "Jorge Amado",
+      "title": "A Descoberta da América pelos Turcos",
+      "publisher": "Record"
+    },
+    {
+      "year": 1995,
+      "place": "2º",
+      "author": "João Silvério Trevisan",
+      "title": "Ana em Veneza",
+      "publisher": "Editora Best Seller"
+    },
+    {
+      "year": 1995,
+      "place": "3º",
+      "author": "José Roberto Torero",
+      "title": "Galantes Memórias e Admiráveis Aventuras do Virtuoso Conselheiro Gomes, o Chalaça",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1996,
+      "place": "1º",
+      "author": "Ivan Ângelo",
+      "title": "Amor?",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1996,
+      "place": "2º",
+      "author": "Rodrigo Lacerda",
+      "title": "O Mistério do Leão Rampante",
+      "publisher": "Ateliê Editorial"
+    },
+    {
+      "year": 1996,
+      "place": "3º",
+      "author": "Carlos Heitor Cony",
+      "title": "Quase Memória",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1997,
+      "place": "",
+      "author": "João Gilberto Noll",
+      "title": "A Céu Aberto",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1997,
+      "place": "",
+      "author": "Fausto Wolff",
+      "title": "À Mão Esquerda",
+      "publisher": "Civilização Brasileira"
+    },
+    {
+      "year": 1997,
+      "place": "",
+      "author": "Flávio Moreira da Costa",
+      "title": "O Equilibrista do Arame Farpado",
+      "publisher": "Record"
+    },
+    {
+      "year": 1997,
+      "place": "",
+      "author": "Luiz Alfredo Garcia-Roza",
+      "title": "O Silêncio da Chuva",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1998,
+      "place": "1º",
+      "author": "Carlos Heitor Cony",
+      "title": "A Casa do Poeta Trágico",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1998,
+      "place": "2º",
+      "author": "Márcio Souza",
+      "title": "Lealdade",
+      "publisher": "Marco Zero"
+    },
+    {
+      "year": 1998,
+      "place": "3º",
+      "author": "Sérgio Sant'Anna",
+      "title": "Um Crime Delicado",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 1999,
+      "place": "1º",
+      "author": "Carlos Nascimento Silva",
+      "title": "Cabra-Cega",
+      "publisher": "Relume Dumará"
+    },
+    {
+      "year": 1999,
+      "place": "2º",
+      "author": "Sônia Coutinho",
+      "title": "Os Seios de Pandora",
+      "publisher": "Rocco"
+    },
+    {
+      "year": 1999,
+      "place": "3º",
+      "author": "Modesto Carone",
+      "title": "Resumo de Ana",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2000,
+      "place": "",
+      "author": "Moacyr Scliar",
+      "title": "A Mulher que escreveu a Bíblia",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2000,
+      "place": "",
+      "author": "Flávio Aguiar",
+      "title": "Anita",
+      "publisher": "Boitempo Editorial"
+    },
+    {
+      "year": 2000,
+      "place": "",
+      "author": "Carlos Heitor Cony",
+      "title": "Romance sem Palavras",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2001,
+      "place": "",
+      "author": "Milton Hatoum",
+      "title": "Dois Irmãos",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2001,
+      "place": "",
+      "author": "Patrícia Melo",
+      "title": "Inferno",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2001,
+      "place": "",
+      "author": "Domingos Pellegrini",
+      "title": "O Caso da Chácara Chão",
+      "publisher": "Record"
+    },
+    {
+      "year": 2002,
+      "place": "1º",
+      "author": "Rubens Figueiredo",
+      "title": "Barco a Seco",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2002,
+      "place": "",
+      "author": "Dionisio Jacob",
+      "title": "A Utopia Burocrática de Máximo Modesto",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2002,
+      "place": "",
+      "author": "Luís Giffoni",
+      "title": "Adágio para o Silêncio",
+      "publisher": "Pulsar"
+    },
+    {
+      "year": 2003,
+      "place": "1º",
+      "author": "Ana Miranda",
+      "title": "Dias e Dias",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2003,
+      "place": "",
+      "author": "Domingos Pellegrini",
+      "title": "No Coração das Perobas",
+      "publisher": "Record"
+    },
+    {
+      "year": 2003,
+      "place": "",
+      "author": "Bernardo Carvalho",
+      "title": "Nove Noites",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2004,
+      "place": "1º",
+      "author": "Bernardo Carvalho",
+      "title": "Mongólia",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2004,
+      "place": "2º",
+      "author": "Luiz Antônio de Assis Brasil",
+      "title": "A Margem Imóvel do Rio",
+      "publisher": "L&PM Editores"
+    },
+    {
+      "year": 2004,
+      "place": "3º",
+      "author": "Chico Buarque de Hollanda",
+      "title": "Budapeste",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2005,
+      "place": "1º",
+      "author": "Nélida Piñon",
+      "title": "Vozes do Deserto",
+      "publisher": "Record"
+    },
+    {
+      "year": 2005,
+      "place": "2º",
+      "author": "João Gilberto Noll",
+      "title": "Lorde",
+      "publisher": "Francis"
+    },
+    {
+      "year": 2005,
+      "place": "3º",
+      "author": "Cristóvão Tezza",
+      "title": "O Fotógrafo",
+      "publisher": "Rocco"
+    },
+    {
+      "year": 2006,
+      "place": "1º",
+      "author": "Milton Hatoum",
+      "title": "Cinzas do Norte",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2006,
+      "place": "2º",
+      "author": "Godofredo de Oliveira Neto",
+      "title": "Menino Oculto",
+      "publisher": "Record"
+    },
+    {
+      "year": 2006,
+      "place": "2º",
+      "author": "Domingos Pellegrini",
+      "title": "Meninos no Poder",
+      "publisher": "Record"
+    },
+    {
+      "year": 2006,
+      "place": "3º",
+      "author": "Edgard Telles Ribeiro",
+      "title": "Olho de Rei",
+      "publisher": "Record"
+    },
+    {
+      "year": 2007,
+      "place": "1º",
+      "author": "Carlos Nascimento Silva",
+      "title": "Desengano",
+      "publisher": "Agir"
+    },
+    {
+      "year": 2007,
+      "place": "2º",
+      "author": "Luiz Ruffato",
+      "title": "Vista Parcial da Noite",
+      "publisher": "Record"
+    },
+    {
+      "year": 2007,
+      "place": "3º",
+      "author": "Antônio Torres",
+      "title": "Pelo Fundo da Agulha",
+      "publisher": "Record"
+    },
+    {
+      "year": 2008,
+      "place": "1º",
+      "author": "Cristovão Tezza",
+      "title": "O Filho Eterno",
+      "publisher": "Record"
+    },
+    {
+      "year": 2008,
+      "place": "2º",
+      "author": "Bernardo Teixeira de Carvalho",
+      "title": "O Sol se Põe em São Paulo",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2008,
+      "place": "3º",
+      "author": "Beatriz Bracher",
+      "title": "Antonio",
+      "publisher": "Editora 34"
+    },
+    {
+      "year": 2009,
+      "place": "1º",
+      "author": "Moacyr Scliar",
+      "title": "Manual da Paixão Solitária",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2009,
+      "place": "2º",
+      "author": "Milton Hatoum",
+      "title": "Órfãos do Eldorado",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2009,
+      "place": "3º",
+      "author": "Daniel Galera",
+      "title": "Cordilheira",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2010,
+      "place": "1º",
+      "author": "Edney Silvestre",
+      "title": "Se Eu Fechar Os Olhos Agora",
+      "publisher": "Record"
+    },
+    {
+      "year": 2010,
+      "place": "2º",
+      "author": "Chico Buarque",
+      "title": "Leite Derramado",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2010,
+      "place": "3º",
+      "author": "Luis Fernando Veríssimo",
+      "title": "Os Espiões",
+      "publisher": "Objetiva"
+    },
+    {
+      "year": 2011,
+      "place": "1º",
+      "author": "José Castello",
+      "title": "Ribamar",
+      "publisher": "Bertrand Brasil"
+    },
+    {
+      "year": 2011,
+      "place": "2º",
+      "author": "Rubens Figueiredo",
+      "title": "Passageiro do Fim do Dia",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2011,
+      "place": "3º",
+      "author": "José Roberto Torero e Marcus Aurelius Pimenta",
+      "title": "O Evangelho de Barrabás",
+      "publisher": "Editora Objetiva"
+    },
+    {
+      "year": 2012,
+      "place": "1º",
+      "author": "Oscar Nakasato",
+      "title": "Nihonjin",
+      "publisher": "FGV Direito"
+    },
+    {
+      "year": 2012,
+      "place": "2º",
+      "author": "Edival Lourenço",
+      "title": "Naqueles morros, depois da chuva",
+      "publisher": "Editora Hedra"
+    },
+    {
+      "year": 2012,
+      "place": "3º",
+      "author": "Chico Lopes",
+      "title": "O estranho no corredor",
+      "publisher": "Editora 34"
+    },
+    {
+      "year": 2013,
+      "place": "1º",
+      "author": "Evandro Affonso Ferreira",
+      "title": "O Mendigo que Sabia de Cor os Adágios de Erasmo de Rotterdam",
+      "publisher": "Editora Record"
+    },
+    {
+      "year": 2013,
+      "place": "2º",
+      "author": "Victor Heringer",
+      "title": "Glória",
+      "publisher": "Editora 7Letras"
+    },
+    {
+      "year": 2013,
+      "place": "3º",
+      "author": "Daniel Galera",
+      "title": "Barba ensopada de sangue",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2014,
+      "place": "1º",
+      "author": "Bernardo Carvalho",
+      "title": "Reprodução",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2014,
+      "place": "2º",
+      "author": "Michel Laub",
+      "title": "A Maçã Envenenada",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2014,
+      "place": "3º",
+      "author": "Veronica Stigger",
+      "title": "Opisanie Świata",
+      "publisher": "Cosac Naify"
+    },
+    {
+      "year": 2015,
+      "place": "1º",
+      "author": "Maria Valéria Rezende",
+      "title": "Quarenta Dias",
+      "publisher": "Editora Objetiva"
+    },
+    {
+      "year": 2015,
+      "place": "2º",
+      "author": "João Anzanello Carrascoza",
+      "title": "Caderno de um Ausente",
+      "publisher": "Cosac Naify"
+    },
+    {
+      "year": 2015,
+      "place": "3º",
+      "author": "Evandro Affonso Ferreira",
+      "title": "Os Piores Dias de Minha Vida Foram Todos",
+      "publisher": "Editora Record"
+    },
+    {
+      "year": 2016,
+      "place": "1º",
+      "author": "Julián Fuks",
+      "title": "A Resistência",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2016,
+      "place": "2º",
+      "author": "Luis S. Krausz",
+      "title": "Bazar Paraná",
+      "publisher": "Benvirá"
+    },
+    {
+      "year": 2016,
+      "place": "3º",
+      "author": "Sheyla Smanioto",
+      "title": "Desesterro",
+      "publisher": "Record"
+    },
+    {
+      "year": 2017,
+      "place": "1º",
+      "author": "Silviano Santiago",
+      "title": "Machado",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2017,
+      "place": "2º",
+      "author": "Cristovão Tezza",
+      "title": "A Tradutora",
+      "publisher": "Record"
+    },
+    {
+      "year": 2017,
+      "place": "3º",
+      "author": "Maria Valéria Rezende",
+      "title": "Outros Cantos",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2018,
+      "place": "",
+      "author": "Carol Bensimon",
+      "title": "O clube dos jardineiros de fumaça",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2019,
+      "place": "",
+      "author": "Tiago Ferro",
+      "title": "O pai da menina morta",
+      "publisher": "Todavia"
+    },
+    {
+      "year": 2020,
+      "place": "",
+      "author": "Itamar Vieira Junior",
+      "title": "Torto arado",
+      "publisher": "Todavia"
+    },
+    {
+      "year": 2021,
+      "place": "",
+      "author": "Jeferson Tenório",
+      "title": "O avesso da pele",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2022,
+      "place": "",
+      "author": "Micheliny Verunschk",
+      "title": "O som do rugido da onça",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2023,
+      "place": "",
+      "author": "Ruy Castro",
+      "title": "Os perigos do Imperador",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2024,
+      "place": "",
+      "author": "Itamar Vieira Junior",
+      "title": "Salvar o Fogo",
+      "publisher": "Todavia"
+    },
+    {
+      "year": 2025,
+      "place": "",
+      "author": "Tony Bellotto",
+      "title": "Vento em Setembro",
+      "publisher": "Companhia das Letras"
+    },
+    {
+      "year": 2026,
+      "place": "",
+      "author": "Eliana Alves Cruz",
+      "title": "Meridiana",
+      "publisher": "Companhia das Letras"
+    }
+  ],
+  "meta": {
+    "title": "Prêmio Jabuti de melhor romance — vencedores - Free Download",
+    "description": "Vencedores do Prêmio Jabuti na categoria romance (romance literário) desde 1959, com autor, obra e editora; em alguns anos houve classificação em 1º, 2º e 3º lugar. Contains 123 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Prêmio Jabuti de melhor romance — vencedores | ListBase",
+    "seo_description": "Download Prêmio Jabuti de melhor romance — vencedores — 123 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 123 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Prêmio_Jabuti_de_melhor_romance_literário"
+    ]
+  }
+}
