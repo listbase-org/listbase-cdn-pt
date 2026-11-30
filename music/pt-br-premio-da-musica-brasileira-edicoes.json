@@ -1,0 +1,320 @@
+{
+  "id": "pt-br-premio-da-musica-brasileira-edicoes",
+  "name": "Prêmio da Música Brasileira — edições e homenageados",
+  "title": "Prêmio da Música Brasileira — edições e homenageados",
+  "description": "Edições do Prêmio da Música Brasileira (antes Prêmio Sharp, Prêmio TIM etc.) com data, local, cidade, artista homenageado e nome do prêmio em cada época.",
+  "category": "music",
+  "source": "https://pt.wikipedia.org/wiki/Prêmio_da_Música_Brasileira",
+  "source_url": "https://pt.wikipedia.org/wiki/Prêmio_da_Música_Brasileira",
+  "updated": "2026-11",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "string"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "venue",
+      "label": "Venue",
+      "type": "string"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "honoree",
+      "label": "Honoree",
+      "type": "string"
+    },
+    {
+      "key": "award_name",
+      "label": "Award Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edition": "1.ª",
+      "date": "31 de maio de 1988",
+      "venue": "Teatro do Hotel Nacional",
+      "city": "Rio de Janeiro",
+      "honoree": "Vinicius de Moraes",
+      "award_name": "Prêmio Sharp de Música Brasileira"
+    },
+    {
+      "edition": "2.ª",
+      "date": "25 de abril de 1989",
+      "venue": "Golden Room do Copacabana Palace",
+      "city": "Rio de Janeiro",
+      "honoree": "Dorival Caymmi",
+      "award_name": "Prêmio Sharp de Música Brasileira"
+    },
+    {
+      "edition": "3.ª",
+      "date": "15 de agosto de 1990",
+      "venue": "Teatro do Hotel Nacional",
+      "city": "Rio de Janeiro",
+      "honoree": "Maysa",
+      "award_name": "Prêmio Sharp de Música Brasileira"
+    },
+    {
+      "edition": "4.ª",
+      "date": "2 de julho de 1991",
+      "venue": "Teatro do Hotel Nacional",
+      "city": "Rio de Janeiro",
+      "honoree": "Elizeth Cardoso",
+      "award_name": "Prêmio Sharp de Música Brasileira"
+    },
+    {
+      "edition": "5.ª",
+      "date": "27 de maio de 1992",
+      "venue": "Teatro do Hotel Nacional",
+      "city": "Rio de Janeiro",
+      "honoree": "Luiz Gonzaga",
+      "award_name": "Prêmio Sharp de Música Brasileira"
+    },
+    {
+      "edition": "6.ª",
+      "date": "19 de maio de 1993",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Angela Maria e Cauby Peixoto",
+      "award_name": "Prêmio Sharp de Música Brasileira"
+    },
+    {
+      "edition": "7.ª",
+      "date": "5 de maio de 1994",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Gilberto Gil",
+      "award_name": "Prêmio Sharp de Música Brasileira"
+    },
+    {
+      "edition": "8.ª",
+      "date": "3 de maio de 1995",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Elis Regina",
+      "award_name": "Prêmio Sharp de Música Brasileira"
+    },
+    {
+      "edition": "9.ª",
+      "date": "7 de maio de 1996",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Milton Nascimento",
+      "award_name": "Prêmio Sharp de Música Brasileira"
+    },
+    {
+      "edition": "10.ª",
+      "date": "7 de maio de 1997",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Rita Lee",
+      "award_name": "Prêmio Sharp de Música Brasileira"
+    },
+    {
+      "edition": "11.ª",
+      "date": "13 de maio de 1998",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Jackson do Pandeiro",
+      "award_name": "Prêmio Sharp de Música Brasileira"
+    },
+    {
+      "edition": "12.ª",
+      "date": "Sem cerimônia",
+      "venue": "Sem cerimônia",
+      "city": "Sem cerimônia",
+      "honoree": "Maria Bethânia",
+      "award_name": "Prêmio Sharp de Música Brasileira"
+    },
+    {
+      "edition": "13.ª",
+      "date": "21 de agosto de 2002",
+      "venue": "Villa Riso",
+      "city": "Rio de Janeiro",
+      "honoree": "Gal Costa",
+      "award_name": "Prêmio Caras de Música Brasileira"
+    },
+    {
+      "edition": "14.ª",
+      "date": "23 de julho de 2003",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Ary Barroso",
+      "award_name": "Prêmio TIM de Música"
+    },
+    {
+      "edition": "15.ª",
+      "date": "7 de julho de 2004",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Lulu Santos",
+      "award_name": "Prêmio TIM de Música"
+    },
+    {
+      "edition": "16.ª",
+      "date": "1 de junho de 2005",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Baden Powell",
+      "award_name": "Prêmio TIM de Música"
+    },
+    {
+      "edition": "17.ª",
+      "date": "25 de julho de 2006",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Jair Rodrigues",
+      "award_name": "Prêmio TIM de Música"
+    },
+    {
+      "edition": "18.ª",
+      "date": "16 de maio de 2007",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Zé Keti",
+      "award_name": "Prêmio TIM de Música"
+    },
+    {
+      "edition": "19.ª",
+      "date": "28 de maio de 2008",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Dominguinhos",
+      "award_name": "Prêmio TIM de Música"
+    },
+    {
+      "edition": "20.ª",
+      "date": "1 de julho de 2009",
+      "venue": "Canecão",
+      "city": "Rio de Janeiro",
+      "honoree": "Clara Nunes",
+      "award_name": "Prêmio da Música Brasileira"
+    },
+    {
+      "edition": "21.ª",
+      "date": "11 de agosto de 2010",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Dona Ivone Lara",
+      "award_name": "Prêmio da Música Brasileira"
+    },
+    {
+      "edition": "22.ª",
+      "date": "6 de julho de 2011",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Noel Rosa",
+      "award_name": "Prêmio da Música Brasileira"
+    },
+    {
+      "edition": "23.ª",
+      "date": "13 de junho de 2012",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "João Bosco",
+      "award_name": "Prêmio da Música Brasileira"
+    },
+    {
+      "edition": "24.ª",
+      "date": "12 de junho de 2013",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Tom Jobim",
+      "award_name": "Prêmio da Música Brasileira"
+    },
+    {
+      "edition": "25.ª",
+      "date": "14 de maio de 2014",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "O Samba",
+      "award_name": "Prêmio da Música Brasileira"
+    },
+    {
+      "edition": "26.ª",
+      "date": "10 de junho de 2015",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Maria Bethânia",
+      "award_name": "Prêmio da Música Brasileira"
+    },
+    {
+      "edition": "27.ª",
+      "date": "22 de junho de 2016",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Gonzaguinha",
+      "award_name": "Prêmio da Música Brasileira"
+    },
+    {
+      "edition": "28.ª",
+      "date": "19 de julho de 2017",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Ney Matogrosso",
+      "award_name": "Prêmio da Música Brasileira"
+    },
+    {
+      "edition": "29.ª",
+      "date": "15 de agosto de 2018",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Luiz Melodia",
+      "award_name": "Prêmio da Música Brasileira"
+    },
+    {
+      "edition": "30.ª",
+      "date": "31 de maio de 2023",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Alcione",
+      "award_name": "Não realizado (2019–2022)"
+    },
+    {
+      "edition": "31.ª",
+      "date": "12 de junho de 2024",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Tim Maia",
+      "award_name": "Não realizado (2019–2022)"
+    },
+    {
+      "edition": "32.ª",
+      "date": "4 de junho de 2025",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Chitãozinho & Xororó",
+      "award_name": "Prêmio BTG Pactual da Música Brasileira"
+    },
+    {
+      "edition": "33.ª",
+      "date": "10 de junho de 2026",
+      "venue": "Theatro Municipal",
+      "city": "Rio de Janeiro",
+      "honoree": "Cazuza",
+      "award_name": "Prêmio BTG Pactual da Música Brasileira"
+    }
+  ],
+  "meta": {
+    "title": "Prêmio da Música Brasileira — edições e homenageados - Free Download",
+    "description": "Edições do Prêmio da Música Brasileira (antes Prêmio Sharp, Prêmio TIM etc.) com data, local, cidade, artista homenageado e nome do prêmio em cada época. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Prêmio da Música Brasileira — edições e homenageados | ListBase",
+    "seo_description": "Download Prêmio da Música Brasileira — edições e homenageados — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Prêmio_da_Música_Brasileira"
+    ]
+  }
+}
