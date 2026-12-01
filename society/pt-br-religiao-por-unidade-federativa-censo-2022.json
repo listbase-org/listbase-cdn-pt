@@ -1,0 +1,346 @@
+{
+  "id": "pt-br-religiao-por-unidade-federativa-censo-2022",
+  "name": "Religião por unidade federativa do Brasil (Censo 2022)",
+  "title": "Religião por unidade federativa do Brasil (Censo 2022)",
+  "description": "Distribuição percentual da população de cada unidade federativa do Brasil por religião no Censo de 2022: católicos, evangélicos/protestantes, espíritas, religiões afro-brasileiras, tradições indígenas, outras e sem religião. Fonte: Wikipédia em português (dados do IBGE).",
+  "category": "society",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_religião",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_religião",
+  "updated": "2026-12",
+  "record_count": 28,
+  "columns": [
+    {
+      "key": "unidade_federativa",
+      "label": "Unidade Federativa",
+      "type": "string"
+    },
+    {
+      "key": "catolicos_pct",
+      "label": "Catolicos Pct",
+      "type": "number"
+    },
+    {
+      "key": "evangelicos_protestantes_pct",
+      "label": "Evangelicos Protestantes Pct",
+      "type": "number"
+    },
+    {
+      "key": "espiritas_pct",
+      "label": "Espiritas Pct",
+      "type": "number"
+    },
+    {
+      "key": "afro_brasileiras_pct",
+      "label": "Afro Brasileiras Pct",
+      "type": "number"
+    },
+    {
+      "key": "tradicoes_indigenas_pct",
+      "label": "Tradicoes Indigenas Pct",
+      "type": "number"
+    },
+    {
+      "key": "outras_pct",
+      "label": "Outras Pct",
+      "type": "number"
+    },
+    {
+      "key": "sem_religiao_pct",
+      "label": "Sem Religiao Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "unidade_federativa": "Acre",
+      "catolicos_pct": 38.93,
+      "evangelicos_protestantes_pct": 44.38,
+      "espiritas_pct": 0.55,
+      "afro_brasileiras_pct": 0.24,
+      "tradicoes_indigenas_pct": 0.47,
+      "outras_pct": 4.09,
+      "sem_religiao_pct": 11.2
+    },
+    {
+      "unidade_federativa": "Alagoas",
+      "catolicos_pct": 64.16,
+      "evangelicos_protestantes_pct": 22.88,
+      "espiritas_pct": 0.65,
+      "afro_brasileiras_pct": 0.4,
+      "tradicoes_indigenas_pct": 0.11,
+      "outras_pct": 2.31,
+      "sem_religiao_pct": 9.31
+    },
+    {
+      "unidade_federativa": "Amapá",
+      "catolicos_pct": 51.04,
+      "evangelicos_protestantes_pct": 36.37,
+      "espiritas_pct": 0.51,
+      "afro_brasileiras_pct": 0.48,
+      "tradicoes_indigenas_pct": 0.16,
+      "outras_pct": 3.24,
+      "sem_religiao_pct": 7.63
+    },
+    {
+      "unidade_federativa": "Amazonas",
+      "catolicos_pct": 47.39,
+      "evangelicos_protestantes_pct": 39.37,
+      "espiritas_pct": 0.38,
+      "afro_brasileiras_pct": 0.33,
+      "tradicoes_indigenas_pct": 0.35,
+      "outras_pct": 4.57,
+      "sem_religiao_pct": 7.38
+    },
+    {
+      "unidade_federativa": "Bahia",
+      "catolicos_pct": 56.98,
+      "evangelicos_protestantes_pct": 23.35,
+      "espiritas_pct": 1,
+      "afro_brasileiras_pct": 1,
+      "tradicoes_indigenas_pct": 0.04,
+      "outras_pct": 4.51,
+      "sem_religiao_pct": 12.91
+    },
+    {
+      "unidade_federativa": "Ceará",
+      "catolicos_pct": 70.4,
+      "evangelicos_protestantes_pct": 20.75,
+      "espiritas_pct": 0.57,
+      "afro_brasileiras_pct": 0.37,
+      "tradicoes_indigenas_pct": 0.03,
+      "outras_pct": 2.48,
+      "sem_religiao_pct": 5.27
+    },
+    {
+      "unidade_federativa": "Distrito Federal",
+      "catolicos_pct": 49.74,
+      "evangelicos_protestantes_pct": 29.21,
+      "espiritas_pct": 3.27,
+      "afro_brasileiras_pct": 0.85,
+      "tradicoes_indigenas_pct": 0.17,
+      "outras_pct": 4.9,
+      "sem_religiao_pct": 11.27
+    },
+    {
+      "unidade_federativa": "Espírito Santo",
+      "catolicos_pct": 47.82,
+      "evangelicos_protestantes_pct": 35.4,
+      "espiritas_pct": 0.9,
+      "afro_brasileiras_pct": 0.42,
+      "tradicoes_indigenas_pct": 0.02,
+      "outras_pct": 3.74,
+      "sem_religiao_pct": 11.54
+    },
+    {
+      "unidade_federativa": "Goiás",
+      "catolicos_pct": 51.92,
+      "evangelicos_protestantes_pct": 32.57,
+      "espiritas_pct": 2.1,
+      "afro_brasileiras_pct": 0.52,
+      "tradicoes_indigenas_pct": 0.01,
+      "outras_pct": 4.35,
+      "sem_religiao_pct": 8.4
+    },
+    {
+      "unidade_federativa": "Maranhão",
+      "catolicos_pct": 64.36,
+      "evangelicos_protestantes_pct": 25.37,
+      "espiritas_pct": 0.19,
+      "afro_brasileiras_pct": 0.34,
+      "tradicoes_indigenas_pct": 0.13,
+      "outras_pct": 2.33,
+      "sem_religiao_pct": 7.1
+    },
+    {
+      "unidade_federativa": "Mato Grosso",
+      "catolicos_pct": 56.73,
+      "evangelicos_protestantes_pct": 29.99,
+      "espiritas_pct": 1.09,
+      "afro_brasileiras_pct": 0.42,
+      "tradicoes_indigenas_pct": 0.35,
+      "outras_pct": 3.17,
+      "sem_religiao_pct": 8.14
+    },
+    {
+      "unidade_federativa": "Mato Grosso do Sul",
+      "catolicos_pct": 51.9,
+      "evangelicos_protestantes_pct": 32.47,
+      "espiritas_pct": 1.68,
+      "afro_brasileiras_pct": 0.61,
+      "tradicoes_indigenas_pct": 0.09,
+      "outras_pct": 4.12,
+      "sem_religiao_pct": 8.96
+    },
+    {
+      "unidade_federativa": "Minas Gerais",
+      "catolicos_pct": 63.48,
+      "evangelicos_protestantes_pct": 24.78,
+      "espiritas_pct": 2.16,
+      "afro_brasileiras_pct": 0.49,
+      "tradicoes_indigenas_pct": 0.02,
+      "outras_pct": 3.23,
+      "sem_religiao_pct": 5.72
+    },
+    {
+      "unidade_federativa": "Paraná",
+      "catolicos_pct": 62.85,
+      "evangelicos_protestantes_pct": 26.06,
+      "espiritas_pct": 1.5,
+      "afro_brasileiras_pct": 0.59,
+      "tradicoes_indigenas_pct": 0.04,
+      "outras_pct": 3.2,
+      "sem_religiao_pct": 6.03
+    },
+    {
+      "unidade_federativa": "Paraíba",
+      "catolicos_pct": 68.96,
+      "evangelicos_protestantes_pct": 20.77,
+      "espiritas_pct": 0.64,
+      "afro_brasileiras_pct": 0.3,
+      "tradicoes_indigenas_pct": 0.05,
+      "outras_pct": 3.03,
+      "sem_religiao_pct": 6.15
+    },
+    {
+      "unidade_federativa": "Pará",
+      "catolicos_pct": 54.35,
+      "evangelicos_protestantes_pct": 35.27,
+      "espiritas_pct": 0.37,
+      "afro_brasileiras_pct": 0.32,
+      "tradicoes_indigenas_pct": 0.04,
+      "outras_pct": 2.45,
+      "sem_religiao_pct": 7.06
+    },
+    {
+      "unidade_federativa": "Pernambuco",
+      "catolicos_pct": 58.82,
+      "evangelicos_protestantes_pct": 25.18,
+      "espiritas_pct": 1.23,
+      "afro_brasileiras_pct": 0.46,
+      "tradicoes_indigenas_pct": 0.1,
+      "outras_pct": 3.65,
+      "sem_religiao_pct": 10.39
+    },
+    {
+      "unidade_federativa": "Piauí",
+      "catolicos_pct": 77.43,
+      "evangelicos_protestantes_pct": 15.56,
+      "espiritas_pct": 0.43,
+      "afro_brasileiras_pct": 0.1,
+      "tradicoes_indigenas_pct": 0,
+      "outras_pct": 1.82,
+      "sem_religiao_pct": 4.3
+    },
+    {
+      "unidade_federativa": "Rio Grande do Norte",
+      "catolicos_pct": 67.01,
+      "evangelicos_protestantes_pct": 21.4,
+      "espiritas_pct": 0.92,
+      "afro_brasileiras_pct": 0.29,
+      "tradicoes_indigenas_pct": 0.02,
+      "outras_pct": 2.84,
+      "sem_religiao_pct": 7.42
+    },
+    {
+      "unidade_federativa": "Rio Grande do Sul",
+      "catolicos_pct": 60.03,
+      "evangelicos_protestantes_pct": 21.35,
+      "espiritas_pct": 2.86,
+      "afro_brasileiras_pct": 3.19,
+      "tradicoes_indigenas_pct": 0.03,
+      "outras_pct": 3.04,
+      "sem_religiao_pct": 8.82
+    },
+    {
+      "unidade_federativa": "Rio de Janeiro",
+      "catolicos_pct": 38.92,
+      "evangelicos_protestantes_pct": 32,
+      "espiritas_pct": 3.53,
+      "afro_brasileiras_pct": 2.58,
+      "tradicoes_indigenas_pct": 0.02,
+      "outras_pct": 5.86,
+      "sem_religiao_pct": 16.89
+    },
+    {
+      "unidade_federativa": "Rondônia",
+      "catolicos_pct": 40.87,
+      "evangelicos_protestantes_pct": 41.8,
+      "espiritas_pct": 0.55,
+      "afro_brasileiras_pct": 0.28,
+      "tradicoes_indigenas_pct": 0.06,
+      "outras_pct": 3.92,
+      "sem_religiao_pct": 12.93
+    },
+    {
+      "unidade_federativa": "Roraima",
+      "catolicos_pct": 37.89,
+      "evangelicos_protestantes_pct": 34.35,
+      "espiritas_pct": 0.64,
+      "afro_brasileiras_pct": 0.3,
+      "tradicoes_indigenas_pct": 1.67,
+      "outras_pct": 7.7,
+      "sem_religiao_pct": 16.94
+    },
+    {
+      "unidade_federativa": "Santa Catarina",
+      "catolicos_pct": 64.29,
+      "evangelicos_protestantes_pct": 23.4,
+      "espiritas_pct": 1.62,
+      "afro_brasileiras_pct": 0.79,
+      "tradicoes_indigenas_pct": 0.03,
+      "outras_pct": 3.44,
+      "sem_religiao_pct": 6.32
+    },
+    {
+      "unidade_federativa": "Sergipe",
+      "catolicos_pct": 67.76,
+      "evangelicos_protestantes_pct": 18.27,
+      "espiritas_pct": 1.12,
+      "afro_brasileiras_pct": 0.77,
+      "tradicoes_indigenas_pct": 0.01,
+      "outras_pct": 2.8,
+      "sem_religiao_pct": 9.11
+    },
+    {
+      "unidade_federativa": "São Paulo",
+      "catolicos_pct": 52.24,
+      "evangelicos_protestantes_pct": 27.33,
+      "espiritas_pct": 2.9,
+      "afro_brasileiras_pct": 1.47,
+      "tradicoes_indigenas_pct": 0.03,
+      "outras_pct": 5.4,
+      "sem_religiao_pct": 10.46
+    },
+    {
+      "unidade_federativa": "Tocantins",
+      "catolicos_pct": 58.67,
+      "evangelicos_protestantes_pct": 23.4,
+      "espiritas_pct": 0.55,
+      "afro_brasileiras_pct": 0.14,
+      "tradicoes_indigenas_pct": 0.32,
+      "outras_pct": 2.73,
+      "sem_religiao_pct": 6.45
+    },
+    {
+      "unidade_federativa": "Brasil (total)",
+      "catolicos_pct": 56.75,
+      "evangelicos_protestantes_pct": 26.85,
+      "espiritas_pct": 1.84,
+      "afro_brasileiras_pct": 1.05,
+      "tradicoes_indigenas_pct": 0.06,
+      "outras_pct": 4.01,
+      "sem_religiao_pct": 9.26
+    }
+  ],
+  "meta": {
+    "title": "Religião por unidade federativa do Brasil (Censo 2022) - Free Download",
+    "description": "Distribuição percentual da população de cada unidade federativa do Brasil por religião no Censo de 2022: católicos, evangélicos/protestantes, espíritas, religiões afro-brasileiras, tradições indígenas, outras e sem religião. Fonte: Wikipédia em português (dados do IBGE). Contains 28 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Religião por unidade federativa do Brasil (Censo 2022) | ListBase",
+    "seo_description": "Download Religião por unidade federativa do Brasil (Censo 2022) — 28 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 28 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_religião"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-11-30T02:26:36.571Z",
-  "total_datasets": 601,
-  "total_records": 755128,
+  "generated": "2026-12-01T02:21:44.488Z",
+  "total_datasets": 602,
+  "total_records": 755156,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "sports",
@@ -16720,6 +16720,35 @@
         "xlsx": {
           "name": "pt-br-povos-indigenas_PT.xlsx",
           "size": 18232
+        }
+      }
+    },
+    {
+      "id": "pt-br-religiao-por-unidade-federativa-censo-2022",
+      "name": "Religião por unidade federativa do Brasil (Censo 2022)",
+      "category": "society",
+      "record_count": 28,
+      "columns": [
+        "unidade_federativa",
+        "catolicos_pct",
+        "evangelicos_protestantes_pct",
+        "espiritas_pct",
+        "afro_brasileiras_pct",
+        "tradicoes_indigenas_pct",
+        "outras_pct",
+        "sem_religiao_pct"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_religião",
+      "updated": "2026-12",
+      "size": 10745,
+      "files": {
+        "csv": {
+          "name": "pt-br-religiao-por-unidade-federativa-censo-2022_PT.csv",
+          "size": 1930
+        },
+        "xlsx": {
+          "name": "pt-br-religiao-por-unidade-federativa-censo-2022_PT.xlsx",
+          "size": 8419
         }
       }
     },
