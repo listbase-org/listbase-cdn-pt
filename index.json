@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-01T02:22:36.089Z",
-  "total_datasets": 604,
-  "total_records": 756650,
+  "generated": "2026-12-01T02:22:44.536Z",
+  "total_datasets": 605,
+  "total_records": 756678,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "entertainment",
@@ -834,6 +834,30 @@
         "xlsx": {
           "name": "pt-ministros-economia-portugal_PT.xlsx",
           "size": 10261
+        }
+      }
+    },
+    {
+      "id": "pt-br-anos-de-estudo-por-unidade-federativa-2024",
+      "name": "Média de anos de estudo por unidade federativa do Brasil (2024)",
+      "category": "education",
+      "record_count": 28,
+      "columns": [
+        "posicao",
+        "unidade_federativa",
+        "media_anos_de_estudo_2024"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_anos_de_escolaridade",
+      "updated": "2026-12",
+      "size": 5188,
+      "files": {
+        "csv": {
+          "name": "pt-br-anos-de-estudo-por-unidade-federativa-2024_PT.csv",
+          "size": 741
+        },
+        "xlsx": {
+          "name": "pt-br-anos-de-estudo-por-unidade-federativa-2024_PT.xlsx",
+          "size": 7436
         }
       }
     },

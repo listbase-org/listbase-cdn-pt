@@ -1,0 +1,181 @@
+{
+  "id": "pt-br-anos-de-estudo-por-unidade-federativa-2024",
+  "name": "Média de anos de estudo por unidade federativa do Brasil (2024)",
+  "title": "Média de anos de estudo por unidade federativa do Brasil (2024)",
+  "description": "Número médio de anos de estudo completos das pessoas de 15 anos ou mais em cada unidade federativa do Brasil, segundo a PNAD Contínua 2024 do IBGE. Fonte: Wikipédia em português.",
+  "category": "education",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_anos_de_escolaridade",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_anos_de_escolaridade",
+  "updated": "2026-12",
+  "record_count": 28,
+  "columns": [
+    {
+      "key": "posicao",
+      "label": "Posicao",
+      "type": "number"
+    },
+    {
+      "key": "unidade_federativa",
+      "label": "Unidade Federativa",
+      "type": "string"
+    },
+    {
+      "key": "media_anos_de_estudo_2024",
+      "label": "Media Anos De Estudo 2024",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "posicao": 1,
+      "unidade_federativa": "Distrito Federal",
+      "media_anos_de_estudo_2024": 12.1
+    },
+    {
+      "posicao": 2,
+      "unidade_federativa": "Rio de Janeiro",
+      "media_anos_de_estudo_2024": 11.2
+    },
+    {
+      "posicao": 3,
+      "unidade_federativa": "São Paulo",
+      "media_anos_de_estudo_2024": 11
+    },
+    {
+      "posicao": 4,
+      "unidade_federativa": "Roraima",
+      "media_anos_de_estudo_2024": 10.9
+    },
+    {
+      "posicao": 5,
+      "unidade_federativa": "Santa Catarina",
+      "media_anos_de_estudo_2024": 10.5
+    },
+    {
+      "posicao": 6,
+      "unidade_federativa": "Amapá",
+      "media_anos_de_estudo_2024": 10.5
+    },
+    {
+      "posicao": 7,
+      "unidade_federativa": "Rio Grande do Sul",
+      "media_anos_de_estudo_2024": 10.4
+    },
+    {
+      "posicao": 8,
+      "unidade_federativa": "Amazonas",
+      "media_anos_de_estudo_2024": 10.3
+    },
+    {
+      "posicao": 9,
+      "unidade_federativa": "Goiás",
+      "media_anos_de_estudo_2024": 10.3
+    },
+    {
+      "posicao": 10,
+      "unidade_federativa": "Mato Grosso",
+      "media_anos_de_estudo_2024": 10.3
+    },
+    {
+      "posicao": 11,
+      "unidade_federativa": "Mato Grosso do Sul",
+      "media_anos_de_estudo_2024": 10.3
+    },
+    {
+      "posicao": 12,
+      "unidade_federativa": "Espírito Santo",
+      "media_anos_de_estudo_2024": 10.2
+    },
+    {
+      "posicao": 13,
+      "unidade_federativa": "Paraná",
+      "media_anos_de_estudo_2024": 10
+    },
+    {
+      "posicao": 14,
+      "unidade_federativa": "Minas Gerais",
+      "media_anos_de_estudo_2024": 9.8
+    },
+    {
+      "posicao": 15,
+      "unidade_federativa": "Tocantins",
+      "media_anos_de_estudo_2024": 9.7
+    },
+    {
+      "posicao": 16,
+      "unidade_federativa": "Rio Grande do Norte",
+      "media_anos_de_estudo_2024": 9.3
+    },
+    {
+      "posicao": 17,
+      "unidade_federativa": "Pará",
+      "media_anos_de_estudo_2024": 9.3
+    },
+    {
+      "posicao": 18,
+      "unidade_federativa": "Rondônia",
+      "media_anos_de_estudo_2024": 9.2
+    },
+    {
+      "posicao": 19,
+      "unidade_federativa": "Pernambuco",
+      "media_anos_de_estudo_2024": 9.1
+    },
+    {
+      "posicao": 20,
+      "unidade_federativa": "Acre",
+      "media_anos_de_estudo_2024": 9.1
+    },
+    {
+      "posicao": 21,
+      "unidade_federativa": "Sergipe",
+      "media_anos_de_estudo_2024": 8.9
+    },
+    {
+      "posicao": 22,
+      "unidade_federativa": "Ceará",
+      "media_anos_de_estudo_2024": 8.8
+    },
+    {
+      "posicao": 23,
+      "unidade_federativa": "Bahia",
+      "media_anos_de_estudo_2024": 8.8
+    },
+    {
+      "posicao": 24,
+      "unidade_federativa": "Maranhão",
+      "media_anos_de_estudo_2024": 8.6
+    },
+    {
+      "posicao": 25,
+      "unidade_federativa": "Piauí",
+      "media_anos_de_estudo_2024": 8.6
+    },
+    {
+      "posicao": 26,
+      "unidade_federativa": "Paraíba",
+      "media_anos_de_estudo_2024": 8.5
+    },
+    {
+      "posicao": 27,
+      "unidade_federativa": "Alagoas",
+      "media_anos_de_estudo_2024": 8.5
+    },
+    {
+      "posicao": "",
+      "unidade_federativa": "Brasil (média nacional)",
+      "media_anos_de_estudo_2024": 10.1
+    }
+  ],
+  "meta": {
+    "title": "Média de anos de estudo por unidade federativa do Brasil (2024) - Free Download",
+    "description": "Número médio de anos de estudo completos das pessoas de 15 anos ou mais em cada unidade federativa do Brasil, segundo a PNAD Contínua 2024 do IBGE. Fonte: Wikipédia em português. Contains 28 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Média de anos de estudo por unidade federativa do Brasil (2024) | ListBase",
+    "seo_description": "Download Média de anos de estudo por unidade federativa do Brasil (2024) — 28 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 28 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_anos_de_escolaridade"
+    ]
+  }
+}
