@@ -1,0 +1,240 @@
+{
+  "id": "pt-br-acesso-a-rede-de-esgoto-por-unidade-federativa-2022",
+  "name": "Acesso à rede de esgoto por unidade federativa do Brasil (2022)",
+  "title": "Acesso à rede de esgoto por unidade federativa do Brasil (2022)",
+  "description": "Percentual de domicílios ligados à rede de esgoto (rede geral ou fossa séptica ligada à rede) e de moradores atendidos por esgotamento sanitário em cada unidade federativa do Brasil, segundo o Censo 2022 do IBGE. Fonte: Wikipédia em português.",
+  "category": "environment",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_acesso_à_rede_de_esgoto",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_acesso_à_rede_de_esgoto",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "posicao",
+      "label": "Posicao",
+      "type": "number"
+    },
+    {
+      "key": "unidade_federativa",
+      "label": "Unidade Federativa",
+      "type": "string"
+    },
+    {
+      "key": "regiao",
+      "label": "Regiao",
+      "type": "string"
+    },
+    {
+      "key": "domicilios_com_rede_de_esgoto_pct",
+      "label": "Domicilios Com Rede De Esgoto Pct",
+      "type": "number"
+    },
+    {
+      "key": "moradores_com_esgotamento_sanitario_pct",
+      "label": "Moradores Com Esgotamento Sanitario Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "posicao": 1,
+      "unidade_federativa": "São Paulo",
+      "regiao": "Sudeste",
+      "domicilios_com_rede_de_esgoto_pct": 93.6,
+      "moradores_com_esgotamento_sanitario_pct": 93.3
+    },
+    {
+      "posicao": 2,
+      "unidade_federativa": "Distrito Federal",
+      "regiao": "Centro-Oeste",
+      "domicilios_com_rede_de_esgoto_pct": 89.9,
+      "moradores_com_esgotamento_sanitario_pct": 89.2
+    },
+    {
+      "posicao": 3,
+      "unidade_federativa": "Rio de Janeiro",
+      "regiao": "Sudeste",
+      "domicilios_com_rede_de_esgoto_pct": 88.9,
+      "moradores_com_esgotamento_sanitario_pct": 88.3
+    },
+    {
+      "posicao": 4,
+      "unidade_federativa": "Minas Gerais",
+      "regiao": "Sudeste",
+      "domicilios_com_rede_de_esgoto_pct": 81.4,
+      "moradores_com_esgotamento_sanitario_pct": 81.2
+    },
+    {
+      "posicao": 5,
+      "unidade_federativa": "Espírito Santo",
+      "regiao": "Sudeste",
+      "domicilios_com_rede_de_esgoto_pct": 78.2,
+      "moradores_com_esgotamento_sanitario_pct": 76.8
+    },
+    {
+      "posicao": 6,
+      "unidade_federativa": "Paraná",
+      "regiao": "Sul",
+      "domicilios_com_rede_de_esgoto_pct": 73.7,
+      "moradores_com_esgotamento_sanitario_pct": 73.5
+    },
+    {
+      "posicao": 7,
+      "unidade_federativa": "Rio Grande do Sul",
+      "regiao": "Sul",
+      "domicilios_com_rede_de_esgoto_pct": 71,
+      "moradores_com_esgotamento_sanitario_pct": 70.4
+    },
+    {
+      "posicao": 8,
+      "unidade_federativa": "Pernambuco",
+      "regiao": "Nordeste",
+      "domicilios_com_rede_de_esgoto_pct": 65.1,
+      "moradores_com_esgotamento_sanitario_pct": 64.1
+    },
+    {
+      "posicao": 9,
+      "unidade_federativa": "Goiás",
+      "regiao": "Centro-Oeste",
+      "domicilios_com_rede_de_esgoto_pct": 61.7,
+      "moradores_com_esgotamento_sanitario_pct": 60.8
+    },
+    {
+      "posicao": 10,
+      "unidade_federativa": "Santa Catarina",
+      "regiao": "Sul",
+      "domicilios_com_rede_de_esgoto_pct": 61.4,
+      "moradores_com_esgotamento_sanitario_pct": 60.5
+    },
+    {
+      "posicao": 11,
+      "unidade_federativa": "Bahia",
+      "regiao": "Nordeste",
+      "domicilios_com_rede_de_esgoto_pct": 59.5,
+      "moradores_com_esgotamento_sanitario_pct": 57.8
+    },
+    {
+      "posicao": 12,
+      "unidade_federativa": "Mato Grosso do Sul",
+      "regiao": "Centro-Oeste",
+      "domicilios_com_rede_de_esgoto_pct": 57.2,
+      "moradores_com_esgotamento_sanitario_pct": 57.6
+    },
+    {
+      "posicao": 13,
+      "unidade_federativa": "Roraima",
+      "regiao": "Norte",
+      "domicilios_com_rede_de_esgoto_pct": 56,
+      "moradores_com_esgotamento_sanitario_pct": 56.1
+    },
+    {
+      "posicao": 14,
+      "unidade_federativa": "Ceará",
+      "regiao": "Nordeste",
+      "domicilios_com_rede_de_esgoto_pct": 52.8,
+      "moradores_com_esgotamento_sanitario_pct": 52.4
+    },
+    {
+      "posicao": 15,
+      "unidade_federativa": "Sergipe",
+      "regiao": "Nordeste",
+      "domicilios_com_rede_de_esgoto_pct": 51,
+      "moradores_com_esgotamento_sanitario_pct": 51.1
+    },
+    {
+      "posicao": 16,
+      "unidade_federativa": "Paraíba",
+      "regiao": "Nordeste",
+      "domicilios_com_rede_de_esgoto_pct": 49.9,
+      "moradores_com_esgotamento_sanitario_pct": 48.4
+    },
+    {
+      "posicao": 17,
+      "unidade_federativa": "Acre",
+      "regiao": "Norte",
+      "domicilios_com_rede_de_esgoto_pct": 47.7,
+      "moradores_com_esgotamento_sanitario_pct": 44.7
+    },
+    {
+      "posicao": 18,
+      "unidade_federativa": "Amazonas",
+      "regiao": "Norte",
+      "domicilios_com_rede_de_esgoto_pct": 47,
+      "moradores_com_esgotamento_sanitario_pct": 44.2
+    },
+    {
+      "posicao": 19,
+      "unidade_federativa": "Alagoas",
+      "regiao": "Nordeste",
+      "domicilios_com_rede_de_esgoto_pct": 40.6,
+      "moradores_com_esgotamento_sanitario_pct": 39.7
+    },
+    {
+      "posicao": 20,
+      "unidade_federativa": "Tocantins",
+      "regiao": "Norte",
+      "domicilios_com_rede_de_esgoto_pct": 39.8,
+      "moradores_com_esgotamento_sanitario_pct": 39.1
+    },
+    {
+      "posicao": 21,
+      "unidade_federativa": "Mato Grosso",
+      "regiao": "Centro-Oeste",
+      "domicilios_com_rede_de_esgoto_pct": 37.4,
+      "moradores_com_esgotamento_sanitario_pct": 37.2
+    },
+    {
+      "posicao": 22,
+      "unidade_federativa": "Rio Grande do Norte",
+      "regiao": "Nordeste",
+      "domicilios_com_rede_de_esgoto_pct": 35.8,
+      "moradores_com_esgotamento_sanitario_pct": 34.8
+    },
+    {
+      "posicao": 23,
+      "unidade_federativa": "Maranhão",
+      "regiao": "Nordeste",
+      "domicilios_com_rede_de_esgoto_pct": 26.8,
+      "moradores_com_esgotamento_sanitario_pct": 25.2
+    },
+    {
+      "posicao": 24,
+      "unidade_federativa": "Rondônia",
+      "regiao": "Norte",
+      "domicilios_com_rede_de_esgoto_pct": 23.5,
+      "moradores_com_esgotamento_sanitario_pct": 24.1
+    },
+    {
+      "posicao": 25,
+      "unidade_federativa": "Pará",
+      "regiao": "Norte",
+      "domicilios_com_rede_de_esgoto_pct": 21.7,
+      "moradores_com_esgotamento_sanitario_pct": 20.5
+    },
+    {
+      "posicao": 26,
+      "unidade_federativa": "Amapá",
+      "regiao": "Norte",
+      "domicilios_com_rede_de_esgoto_pct": 20.7,
+      "moradores_com_esgotamento_sanitario_pct": 20.6
+    },
+    {
+      "posicao": 27,
+      "unidade_federativa": "Piauí",
+      "regiao": "Nordeste",
+      "domicilios_com_rede_de_esgoto_pct": 18.1,
+      "moradores_com_esgotamento_sanitario_pct": 17.9
+    }
+  ],
+  "meta": {
+    "title": "Acesso à rede de esgoto por unidade federativa do Brasil (2022) - Free Download",
+    "description": "Percentual de domicílios ligados à rede de esgoto (rede geral ou fossa séptica ligada à rede) e de moradores atendidos por esgotamento sanitário em cada unidade federativa do Brasil, segundo o Censo 2022 do IBGE. Fonte: Wikipédia em português. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Acesso à rede de esgoto por unidade federativa do Brasil (2022) | ListBase",
+    "seo_description": "Download Acesso à rede de esgoto por unidade federativa do Brasil (2022) — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_acesso_à_rede_de_esgoto"
+    ]
+  }
+}

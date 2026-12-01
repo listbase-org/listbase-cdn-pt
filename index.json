@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-01T02:21:54.142Z",
-  "total_datasets": 603,
-  "total_records": 756623,
+  "generated": "2026-12-01T02:22:36.089Z",
+  "total_datasets": 604,
+  "total_records": 756650,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "finance",
@@ -2062,6 +2062,32 @@
         "xlsx": {
           "name": "pt-barragens-de-portugal_PT.xlsx",
           "size": 12627
+        }
+      }
+    },
+    {
+      "id": "pt-br-acesso-a-rede-de-esgoto-por-unidade-federativa-2022",
+      "name": "Acesso à rede de esgoto por unidade federativa do Brasil (2022)",
+      "category": "environment",
+      "record_count": 27,
+      "columns": [
+        "posicao",
+        "unidade_federativa",
+        "regiao",
+        "domicilios_com_rede_de_esgoto_pct",
+        "moradores_com_esgotamento_sanitario_pct"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_acesso_à_rede_de_esgoto",
+      "updated": "2026-12",
+      "size": 7908,
+      "files": {
+        "csv": {
+          "name": "pt-br-acesso-a-rede-de-esgoto-por-unidade-federativa-2022_PT.csv",
+          "size": 1235
+        },
+        "xlsx": {
+          "name": "pt-br-acesso-a-rede-de-esgoto-por-unidade-federativa-2022_PT.xlsx",
+          "size": 7752
         }
       }
     },
