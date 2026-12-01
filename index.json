@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-01T02:21:44.488Z",
-  "total_datasets": 602,
-  "total_records": 755156,
+  "generated": "2026-12-01T02:21:54.142Z",
+  "total_datasets": 603,
+  "total_records": 756623,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "law",
@@ -4706,6 +4706,30 @@
         "xlsx": {
           "name": "pt-frequencia-letras-portugues_PT.xlsx",
           "size": 7133
+        }
+      }
+    },
+    {
+      "id": "pt-gentilicos-de-localidades-portuguesas",
+      "name": "Gentílicos de localidades de Portugal",
+      "category": "language",
+      "record_count": 1467,
+      "columns": [
+        "localidade",
+        "gentilico",
+        "observacoes"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_gentílicos_de_Portugal",
+      "updated": "2026-12",
+      "size": 157551,
+      "files": {
+        "csv": {
+          "name": "pt-gentilicos-de-localidades-portuguesas_PT.csv",
+          "size": 45880
+        },
+        "xlsx": {
+          "name": "pt-gentilicos-de-localidades-portuguesas_PT.xlsx",
+          "size": 43462
         }
       }
     },

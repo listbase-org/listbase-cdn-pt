@@ -1,0 +1,7376 @@
+{
+  "id": "pt-gentilicos-de-localidades-portuguesas",
+  "name": "Gentílicos de localidades de Portugal",
+  "title": "Gentílicos de localidades de Portugal",
+  "description": "Gentílicos (nomes dos habitantes) de cidades, vilas, freguesias e outras localidades de Portugal, com observações sobre variantes quando existem. Fonte: Wikipédia em português.",
+  "category": "language",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_gentílicos_de_Portugal",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_gentílicos_de_Portugal",
+  "updated": "2026-12",
+  "record_count": 1467,
+  "columns": [
+    {
+      "key": "localidade",
+      "label": "Localidade",
+      "type": "string"
+    },
+    {
+      "key": "gentilico",
+      "label": "Gentilico",
+      "type": "string"
+    },
+    {
+      "key": "observacoes",
+      "label": "Observacoes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "localidade": "Abaças",
+      "gentilico": "abacense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Abade de Neiva",
+      "gentilico": "abadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Abade de Vermoim",
+      "gentilico": "abadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Abadim",
+      "gentilico": "abadinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Abambres",
+      "gentilico": "abambresense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Abela",
+      "gentilico": "abelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Abitureiras",
+      "gentilico": "abitureirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Abiul",
+      "gentilico": "abiulense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aboim",
+      "gentilico": "aboinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Abragão",
+      "gentilico": "abragonense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Abrantes",
+      "gentilico": "abrantino",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Abreiro",
+      "gentilico": "abreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Abrunheira",
+      "gentilico": "abrunheirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Abrunhosa",
+      "gentilico": "abrunhosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Açores",
+      "gentilico": "açoriano",
+      "observacoes": "açorense, açorenho"
+    },
+    {
+      "localidade": "A da Gorda",
+      "gentilico": "dagordense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "A das Lebres",
+      "gentilico": "lebrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Adorigo",
+      "gentilico": "adoriense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "A dos Loucos",
+      "gentilico": "adoslouquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Afife",
+      "gentilico": "afifense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Afonsoeiro",
+      "gentilico": "afonsoeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Agilde",
+      "gentilico": "agildense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Agrobom",
+      "gentilico": "agroboense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Água de Pau",
+      "gentilico": "pauense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aguada",
+      "gentilico": "aguadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Agualva",
+      "gentilico": "agualvense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aguçadoura",
+      "gentilico": "aguçadourense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Águeda",
+      "gentilico": "aguedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aguiar da Beira",
+      "gentilico": "aguiarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aguim",
+      "gentilico": "aguinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Airão",
+      "gentilico": "aironense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aires",
+      "gentilico": "airense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Airó",
+      "gentilico": "airoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ajuda",
+      "gentilico": "ajudense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alandroal",
+      "gentilico": "alandroalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Albarraque",
+      "gentilico": "albarraquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Albergaria-a-Velha",
+      "gentilico": "albergariense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Albernoa",
+      "gentilico": "albernoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Albufeira",
+      "gentilico": "albufeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alburitel",
+      "gentilico": "alburitelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alcácer do Sal",
+      "gentilico": "salaciense",
+      "observacoes": "alcacerense, alcacerano, salaciano"
+    },
+    {
+      "localidade": "Alcáçovas",
+      "gentilico": "alcaçovense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alcains",
+      "gentilico": "alcainense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alcanede",
+      "gentilico": "alcanedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alcanena",
+      "gentilico": "alcanense",
+      "observacoes": "alcanenense"
+    },
+    {
+      "localidade": "Alcântara",
+      "gentilico": "alcantarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alcantarilha",
+      "gentilico": "alcantarilhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alcaria",
+      "gentilico": "alcariense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alcobaça",
+      "gentilico": "alcobacense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alcobertas",
+      "gentilico": "alcobertense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alcochete",
+      "gentilico": "alcochetano",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alcoentre",
+      "gentilico": "alcoentrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alcofra",
+      "gentilico": "alcofrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alcongosta",
+      "gentilico": "alcongostense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alcórrego",
+      "gentilico": "alcorreguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alcoutim",
+      "gentilico": "alcoutenejo",
+      "observacoes": "alcoutinense, alcoutenense"
+    },
+    {
+      "localidade": "Aldeia da Mata",
+      "gentilico": "matense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aldeia das Dez",
+      "gentilico": "aldeense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aldeia do Carrasco",
+      "gentilico": "carrasquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aldeia dos Fernandes",
+      "gentilico": "fernandense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aldeia Galega",
+      "gentilico": "aldegalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aldeia Grande",
+      "gentilico": "aldeia-grandense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aldeia Nova de São Bento",
+      "gentilico": "aldenovense",
+      "observacoes": "aldeanovense"
+    },
+    {
+      "localidade": "Aldeias",
+      "gentilico": "aldeense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aldeias de Montoito",
+      "gentilico": "aldeense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aldreu",
+      "gentilico": "aldreense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alegrete",
+      "gentilico": "alegretense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alenquer",
+      "gentilico": "alenquerense",
+      "observacoes": "alencarense"
+    },
+    {
+      "localidade": "Alentejo",
+      "gentilico": "alentejano",
+      "observacoes": "alentejense"
+    },
+    {
+      "localidade": "Alfândega da Fé",
+      "gentilico": "alfandeguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alfarelos",
+      "gentilico": "alfarelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alfeizerão",
+      "gentilico": "alfeizerense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alfena",
+      "gentilico": "alfenense",
+      "observacoes": "penteeiro, queimadelense"
+    },
+    {
+      "localidade": "Alferce",
+      "gentilico": "alfercenho",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Algarve",
+      "gentilico": "algarvio",
+      "observacoes": "algarvense, algarvéu"
+    },
+    {
+      "localidade": "Algodres",
+      "gentilico": "algodrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alhadas",
+      "gentilico": "alhadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alhandra",
+      "gentilico": "alhandrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alhos Vedros",
+      "gentilico": "alhosvedrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alijó",
+      "gentilico": "alijoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aljezur",
+      "gentilico": "aljezurense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aljubarrota",
+      "gentilico": "aljubarrotense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aljustrel",
+      "gentilico": "aljustrelense",
+      "observacoes": "vispascense"
+    },
+    {
+      "localidade": "Almaceda",
+      "gentilico": "almacedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Almada",
+      "gentilico": "almadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Almagreira",
+      "gentilico": "almagreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Almancil",
+      "gentilico": "almancilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Almargem do Bispo",
+      "gentilico": "almargense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Almeida",
+      "gentilico": "almeidense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Almeirim",
+      "gentilico": "almeirinense",
+      "observacoes": "almeirense"
+    },
+    {
+      "localidade": "Almendra",
+      "gentilico": "almendrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Almodôvar",
+      "gentilico": "almodovarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Almofala",
+      "gentilico": "almofalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Almornos",
+      "gentilico": "almornense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Almoster",
+      "gentilico": "mosteirense",
+      "observacoes": "almosterense"
+    },
+    {
+      "localidade": "Alpalhão",
+      "gentilico": "alpalhoense",
+      "observacoes": "alpalhense"
+    },
+    {
+      "localidade": "Alpendurada",
+      "gentilico": "alpenduradense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alpiarça",
+      "gentilico": "alpiarcense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alqueidão",
+      "gentilico": "alqueidoense",
+      "observacoes": "alqueidanense, alqueidoeiro"
+    },
+    {
+      "localidade": "Altares",
+      "gentilico": "altarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alte",
+      "gentilico": "altense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alter do Chão",
+      "gentilico": "alterense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Altura",
+      "gentilico": "alturense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alturas do Barroso",
+      "gentilico": "barrosão",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alvaiázere",
+      "gentilico": "alvaiazerense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alvalade",
+      "gentilico": "alvaladense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alvares",
+      "gentilico": "alvarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alvega",
+      "gentilico": "alveguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alverca da Beira",
+      "gentilico": "alvercense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alverca do Ribatejo",
+      "gentilico": "alverquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alvide",
+      "gentilico": "alvidense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alvite",
+      "gentilico": "alvitense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alvito",
+      "gentilico": "alvitense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alvoco da Serra",
+      "gentilico": "alvocense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alvor",
+      "gentilico": "alvorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Alvorge",
+      "gentilico": "alvorgense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Amadora",
+      "gentilico": "amadorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Amarante",
+      "gentilico": "amarantino",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Amareleja",
+      "gentilico": "amarelense",
+      "observacoes": "amarelejense"
+    },
+    {
+      "localidade": "Amares",
+      "gentilico": "amarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ameal",
+      "gentilico": "amealense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ameixial",
+      "gentilico": "ameixialense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ameixoeira",
+      "gentilico": "ameixoeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Amêndoa",
+      "gentilico": "amendoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Amiais de Baixo",
+      "gentilico": "amiense",
+      "observacoes": "amialeiro"
+    },
+    {
+      "localidade": "Amiais de Cima",
+      "gentilico": "amiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Amieira",
+      "gentilico": "amieirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Amieira do Tejo",
+      "gentilico": "amiense [ carece de fontes ]?",
+      "observacoes": "ameirense"
+    },
+    {
+      "localidade": "Amieirinha",
+      "gentilico": "amieirinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Amonde",
+      "gentilico": "amondense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Amor",
+      "gentilico": "amorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Amora",
+      "gentilico": "amorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Amoreira da Gândara",
+      "gentilico": "amoreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Amorim",
+      "gentilico": "amorinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Anadia",
+      "gentilico": "anadiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ançã",
+      "gentilico": "ançanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Anceriz",
+      "gentilico": "ancerizense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Âncora",
+      "gentilico": "ancorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Angeja",
+      "gentilico": "angejense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Angra do Heroísmo",
+      "gentilico": "angrense",
+      "observacoes": "agrense"
+    },
+    {
+      "localidade": "Angueira",
+      "gentilico": "angueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Anobra",
+      "gentilico": "anobrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ansião",
+      "gentilico": "ansianense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Anta",
+      "gentilico": "antense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Antime",
+      "gentilico": "antimense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Apelação",
+      "gentilico": "apelaçonense",
+      "observacoes": "apelaconense, apelacense"
+    },
+    {
+      "localidade": "Apúlia",
+      "gentilico": "apuliense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arada",
+      "gentilico": "aradense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arazede",
+      "gentilico": "arazedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arcos",
+      "gentilico": "arcoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arcos de Valdevez",
+      "gentilico": "arcuense",
+      "observacoes": "arcoense, arquense"
+    },
+    {
+      "localidade": "Arcozelo",
+      "gentilico": "arcozelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arega",
+      "gentilico": "areguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Areias",
+      "gentilico": "arenense",
+      "observacoes": "areiense"
+    },
+    {
+      "localidade": "Arelho",
+      "gentilico": "arelhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arentim",
+      "gentilico": "arentinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Areosa",
+      "gentilico": "areosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arez",
+      "gentilico": "arenense [ carece de fontes ]?",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arganil",
+      "gentilico": "arganilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Árgea",
+      "gentilico": "argense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Argivai",
+      "gentilico": "argivaiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Argoncilhe",
+      "gentilico": "argocilhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Argozelo",
+      "gentilico": "argozelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Armação de Pêra",
+      "gentilico": "armacenense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Armamar",
+      "gentilico": "armamarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Armil",
+      "gentilico": "armilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arneiro das Milhariças",
+      "gentilico": "arneirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arões",
+      "gentilico": "aronense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arouca",
+      "gentilico": "arouquense",
+      "observacoes": "arouquês"
+    },
+    {
+      "localidade": "Arraiolos",
+      "gentilico": "arraiolense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arranhó",
+      "gentilico": "arranhoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arreigada",
+      "gentilico": "arreigadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arrentela",
+      "gentilico": "arrentelense",
+      "observacoes": "arrentelesense"
+    },
+    {
+      "localidade": "Arrifana",
+      "gentilico": "arrifanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arrifes",
+      "gentilico": "arrifense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arrimal",
+      "gentilico": "arrimalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arripiado",
+      "gentilico": "arrepiadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arronches",
+      "gentilico": "arronchense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arroteias",
+      "gentilico": "arroteense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Arruda dos Vinhos",
+      "gentilico": "arrudense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Árvore",
+      "gentilico": "arvorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Assafora",
+      "gentilico": "assaforense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Asseiceira",
+      "gentilico": "asseiceirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Assumar",
+      "gentilico": "assumarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Atalaia",
+      "gentilico": "atalaiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Atouguia",
+      "gentilico": "atouguiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Atouguia da Baleia",
+      "gentilico": "atouguiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Avanca",
+      "gentilico": "avancanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aveiras de Cima",
+      "gentilico": "cima-aveirense",
+      "observacoes": "aveirense"
+    },
+    {
+      "localidade": "Aveiro",
+      "gentilico": "aveirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Avelar",
+      "gentilico": "avelarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Avelãs da Ribeira",
+      "gentilico": "avelanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aveloso",
+      "gentilico": "avelosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Aves",
+      "gentilico": "avense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Avessadas",
+      "gentilico": "avessadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Avintes",
+      "gentilico": "avintense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Avis",
+      "gentilico": "avisense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Avô",
+      "gentilico": "avoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Avões",
+      "gentilico": "avoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Azambuja",
+      "gentilico": "azambujense",
+      "observacoes": "azambujino"
+    },
+    {
+      "localidade": "Azaruja",
+      "gentilico": "azarujense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Azeitão",
+      "gentilico": "azeitonense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Azinhaga",
+      "gentilico": "azinhaguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Azueira",
+      "gentilico": "azueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Azurara",
+      "gentilico": "azurarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bagunte",
+      "gentilico": "baguntense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Baião",
+      "gentilico": "baionense",
+      "observacoes": "baionês, baianense"
+    },
+    {
+      "localidade": "Bairrada",
+      "gentilico": "bairradino",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bairradas",
+      "gentilico": "bairradense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bairro",
+      "gentilico": "bairrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Baixa da Banheira",
+      "gentilico": "banheirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bajouca",
+      "gentilico": "bajouquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Balasar",
+      "gentilico": "balasarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Baleal",
+      "gentilico": "balealense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Balsa",
+      "gentilico": "balsense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Baltar",
+      "gentilico": "baltarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Balugães",
+      "gentilico": "baluganense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Baraçal",
+      "gentilico": "baraçalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Barbeita",
+      "gentilico": "barbeitense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Barcarena",
+      "gentilico": "barcarenense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Barcelos",
+      "gentilico": "barcelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Barcouço",
+      "gentilico": "barcoucense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Barqueiros",
+      "gentilico": "barqueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Barrancos",
+      "gentilico": "barranquense",
+      "observacoes": "barranquenho, arraiano"
+    },
+    {
+      "localidade": "Barranha",
+      "gentilico": "barranhinha",
+      "observacoes": "barranhense"
+    },
+    {
+      "localidade": "Barreiro",
+      "gentilico": "barreirense",
+      "observacoes": "camarro"
+    },
+    {
+      "localidade": "Barril de Alva",
+      "gentilico": "barrilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bárrio",
+      "gentilico": "barriense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Barrô",
+      "gentilico": "barroense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Barrosa",
+      "gentilico": "barrosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Barroselas",
+      "gentilico": "barroselense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Barroso",
+      "gentilico": "barrosinho",
+      "observacoes": "barrosão"
+    },
+    {
+      "localidade": "Batalha",
+      "gentilico": "batalhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Beira",
+      "gentilico": "beirão",
+      "observacoes": "beirense"
+    },
+    {
+      "localidade": "Beira Alta",
+      "gentilico": "alto-beirão",
+      "observacoes": "beiraltino"
+    },
+    {
+      "localidade": "Beira Baixa",
+      "gentilico": "baixo-beirão",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Beja",
+      "gentilico": "bejense",
+      "observacoes": "pacense, julianense"
+    },
+    {
+      "localidade": "Belém",
+      "gentilico": "belenense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Belinho",
+      "gentilico": "belinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Belmonte",
+      "gentilico": "belmontense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Belver",
+      "gentilico": "belverense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bemposta",
+      "gentilico": "bempostense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Benafim",
+      "gentilico": "benafinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Benavente",
+      "gentilico": "benaventense",
+      "observacoes": "benaventino, benaventano"
+    },
+    {
+      "localidade": "Benavila",
+      "gentilico": "benavilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bencatel",
+      "gentilico": "bencatelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bendada",
+      "gentilico": "bendadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Benedita",
+      "gentilico": "beneditense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Benfeita",
+      "gentilico": "benfeitense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Benfica do Ribatejo",
+      "gentilico": "benfiquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Beringel",
+      "gentilico": "beringelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Berlengas",
+      "gentilico": "berlengueiro",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Beselga",
+      "gentilico": "beselguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bidoeira de Cima",
+      "gentilico": "bidoeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bilhó",
+      "gentilico": "bilhoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Biscainho",
+      "gentilico": "biscainhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Biscoitos",
+      "gentilico": "biscoitense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bismula",
+      "gentilico": "bismulense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bobadela",
+      "gentilico": "bobadelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bodiosa",
+      "gentilico": "bodiosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Boelhe",
+      "gentilico": "boelhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bogas de Cima",
+      "gentilico": "boguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Boidobra",
+      "gentilico": "boidobrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Boivães",
+      "gentilico": "boivanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Boliqueime",
+      "gentilico": "boliqueimense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bombarral",
+      "gentilico": "bombarralense",
+      "observacoes": "bombarrelense"
+    },
+    {
+      "localidade": "Bonfim",
+      "gentilico": "bonfinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Borba",
+      "gentilico": "borbense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bordeira",
+      "gentilico": "bordeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Boticas",
+      "gentilico": "botiquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bouro",
+      "gentilico": "bourense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Braga",
+      "gentilico": "bracarense",
+      "observacoes": "brácaro, braguês, bracaraugustano"
+    },
+    {
+      "localidade": "Bragado",
+      "gentilico": "bragadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bragança",
+      "gentilico": "bragantino",
+      "observacoes": "bragançano, braganção, brigantino, bragancês"
+    },
+    {
+      "localidade": "Brandoa",
+      "gentilico": "brandoeiro",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Brasfemes",
+      "gentilico": "brasfemense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Brenha",
+      "gentilico": "brenhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Brinches",
+      "gentilico": "brinchense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Brotas",
+      "gentilico": "brotense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Brufe",
+      "gentilico": "brufense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bucelas",
+      "gentilico": "bucelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bugalhos",
+      "gentilico": "bugalhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Bunheiro",
+      "gentilico": "bunheirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Burgães",
+      "gentilico": "burganense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Burgo",
+      "gentilico": "burguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Benfica",
+      "gentilico": "benfiquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cabanas",
+      "gentilico": "cabanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cabeça",
+      "gentilico": "cabecense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cabeção",
+      "gentilico": "cabeçanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cabeceiras de Basto",
+      "gentilico": "cabeceirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cabeço de Vide",
+      "gentilico": "vidense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cabeçudos",
+      "gentilico": "cabeçudense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cabouco",
+      "gentilico": "cabouquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cabreiros",
+      "gentilico": "cabreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cabril",
+      "gentilico": "cabrilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cacela",
+      "gentilico": "cacelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cacém",
+      "gentilico": "cacenense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cachoeiras",
+      "gentilico": "cachoeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cacia",
+      "gentilico": "caciense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cacilhas",
+      "gentilico": "cacilhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cadafaz",
+      "gentilico": "cadafazense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cadaval",
+      "gentilico": "cadavalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cadoiço",
+      "gentilico": "cadoicense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Caia",
+      "gentilico": "caiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Caires",
+      "gentilico": "cairense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Caldas da Rainha",
+      "gentilico": "caldense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Caldas das Taipas",
+      "gentilico": "taipense",
+      "observacoes": "caldelense"
+    },
+    {
+      "localidade": "Calendário",
+      "gentilico": "calendarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Calhandriz",
+      "gentilico": "calhandricense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Calheta (Açores)",
+      "gentilico": "calhetense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Calheta (Madeira)",
+      "gentilico": "calhetense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Calvão (Vagos)",
+      "gentilico": "calvoense",
+      "observacoes": "calvoeiro"
+    },
+    {
+      "localidade": "Camacha",
+      "gentilico": "camachense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Câmara de Lobos",
+      "gentilico": "câmara-lobense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Camarate",
+      "gentilico": "camaratense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cambas",
+      "gentilico": "cambense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cambedo",
+      "gentilico": "cambedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cambeses",
+      "gentilico": "cambesense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cambra",
+      "gentilico": "cambrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Caminha",
+      "gentilico": "caminhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Campanhã",
+      "gentilico": "campanhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Campelos",
+      "gentilico": "campelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Campinho",
+      "gentilico": "campinense",
+      "observacoes": "campinhense"
+    },
+    {
+      "localidade": "Campo",
+      "gentilico": "campense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Campo de Besteiros",
+      "gentilico": "besteirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Campo Maior",
+      "gentilico": "campomaiorense",
+      "observacoes": "campo-maiorense"
+    },
+    {
+      "localidade": "Canas de Senhorim",
+      "gentilico": "canense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Candal",
+      "gentilico": "candalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Candemil",
+      "gentilico": "candemilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Candosa",
+      "gentilico": "candosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Caneças",
+      "gentilico": "canecense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Canelas",
+      "gentilico": "canelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Canhas",
+      "gentilico": "canheiro",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Caniço",
+      "gentilico": "canicense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Canidelo",
+      "gentilico": "canidelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cano",
+      "gentilico": "canense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cantanhede",
+      "gentilico": "cantanhedense",
+      "observacoes": "cantanhadense"
+    },
+    {
+      "localidade": "Cantar-Galo",
+      "gentilico": "galense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Caparica",
+      "gentilico": "capariquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Caparide",
+      "gentilico": "caparidense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Capelas",
+      "gentilico": "capelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Caramulo",
+      "gentilico": "caramulano",
+      "observacoes": "caramulense"
+    },
+    {
+      "localidade": "Caranguejeira",
+      "gentilico": "caranguejeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carapeços",
+      "gentilico": "carapecense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carapinheira",
+      "gentilico": "carapinheirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carapito",
+      "gentilico": "carapitense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carção",
+      "gentilico": "carçonense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carcavelos",
+      "gentilico": "carcavelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cardielos",
+      "gentilico": "cardielense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cardigos",
+      "gentilico": "cardiguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cardosas",
+      "gentilico": "cardosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Caria",
+      "gentilico": "cariense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carnaxide",
+      "gentilico": "carnaxidense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carnide",
+      "gentilico": "carnidense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carrapateira",
+      "gentilico": "carrapateirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carrazeda de Ansiães",
+      "gentilico": "carrazedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carreço",
+      "gentilico": "carrecense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carregado",
+      "gentilico": "carregadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carregal do Sal",
+      "gentilico": "carregalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carregosa",
+      "gentilico": "carregosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carregueira",
+      "gentilico": "carregueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carreira",
+      "gentilico": "carreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cartaxo",
+      "gentilico": "cartaxense",
+      "observacoes": "cartaxeiro"
+    },
+    {
+      "localidade": "Carvalhal Redondo",
+      "gentilico": "carvalhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carvalhos",
+      "gentilico": "carvalhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carvalhosa",
+      "gentilico": "carvalhosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carvide",
+      "gentilico": "carvidense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Carvoeiro",
+      "gentilico": "carvoeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casais da Amendoeira",
+      "gentilico": "amendoeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casais das Boiças",
+      "gentilico": "boicense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casais de Além",
+      "gentilico": "alencalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casais Robustos",
+      "gentilico": "robustense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casal da Pinheira",
+      "gentilico": "pinheirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casal da Serra",
+      "gentilico": "casalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casal das Figueiras",
+      "gentilico": "figueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casal de Álvaro",
+      "gentilico": "alvarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casal de Ermio",
+      "gentilico": "ermiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casal de Relvas",
+      "gentilico": "relvense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casal dos Bernardos",
+      "gentilico": "bernardense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casal Ventoso",
+      "gentilico": "casalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casalinhos de Alfaiata",
+      "gentilico": "casalinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casas Novas de Mares",
+      "gentilico": "casanovense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Casével",
+      "gentilico": "casevelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cascais",
+      "gentilico": "cascaense",
+      "observacoes": "cascarejo, cascalhense, cascalense, cascalejo"
+    },
+    {
+      "localidade": "Casegas",
+      "gentilico": "caseguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Castanheira de Pera",
+      "gentilico": "perense",
+      "observacoes": "castanheirense"
+    },
+    {
+      "localidade": "Castanheira do Vouga",
+      "gentilico": "castanheirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Castedo",
+      "gentilico": "castedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Castelejo",
+      "gentilico": "castelejense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Castelo",
+      "gentilico": "castelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Castelo Branco",
+      "gentilico": "albicastrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Castelo da Maia",
+      "gentilico": "castelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Castelo de Paiva",
+      "gentilico": "paivense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Castelo de Vide",
+      "gentilico": "castelo-vidense",
+      "observacoes": "vidense, viticastrense"
+    },
+    {
+      "localidade": "Castelo do Neiva",
+      "gentilico": "castelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Castro Laboreiro",
+      "gentilico": "castrejo",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Castro Marim",
+      "gentilico": "castro-marinense",
+      "observacoes": "castromarinense"
+    },
+    {
+      "localidade": "Castro Verde",
+      "gentilico": "castrense",
+      "observacoes": "castro-verdiano, castro-verdense"
+    },
+    {
+      "localidade": "Cativelos",
+      "gentilico": "cativelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Catujal",
+      "gentilico": "catujalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Caveira",
+      "gentilico": "caveirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Caxarias",
+      "gentilico": "caxariense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Caxias",
+      "gentilico": "caxiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cebolais de Cima",
+      "gentilico": "cebolense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cedofeita",
+      "gentilico": "cedofeitense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cedovim",
+      "gentilico": "cedovinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cedrim",
+      "gentilico": "cedrinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cedros",
+      "gentilico": "cedrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cela",
+      "gentilico": "celense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Celavisa",
+      "gentilico": "celavisense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Celorico da Beira",
+      "gentilico": "celoricense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Celorico de Basto",
+      "gentilico": "celoricense",
+      "observacoes": "celoriquense"
+    },
+    {
+      "localidade": "Cepães",
+      "gentilico": "cepanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cepelos",
+      "gentilico": "cepelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cepos",
+      "gentilico": "cepense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cercal",
+      "gentilico": "cercalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cerdal",
+      "gentilico": "cerdalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cernache",
+      "gentilico": "cernachense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cernadelo",
+      "gentilico": "cernadelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cerva",
+      "gentilico": "cervense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cesar",
+      "gentilico": "cesarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cete",
+      "gentilico": "cetense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Chafé",
+      "gentilico": "chafense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Chainça",
+      "gentilico": "chaincense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Chamusca",
+      "gentilico": "chamusquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Chancelaria",
+      "gentilico": "chancense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Charneca de Caparica",
+      "gentilico": "charnequense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Chaves",
+      "gentilico": "flaviense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Chelas",
+      "gentilico": "chelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cheleiros",
+      "gentilico": "cheleirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Chorense",
+      "gentilico": "chorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ciborro",
+      "gentilico": "ciborrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cicouro",
+      "gentilico": "cicourense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cinfães",
+      "gentilico": "cinfanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Coentral",
+      "gentilico": "coentralense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cogula",
+      "gentilico": "cogulense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Coimbra",
+      "gentilico": "conimbricense",
+      "observacoes": "coimbrão, conimbrigense, colimbriense, coimbrense, conimbrense"
+    },
+    {
+      "localidade": "Coina",
+      "gentilico": "coinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Coja",
+      "gentilico": "cojense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Colares",
+      "gentilico": "colarense",
+      "observacoes": "colarejo"
+    },
+    {
+      "localidade": "Colos",
+      "gentilico": "colense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Condeixa-a-Nova",
+      "gentilico": "condeixense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Conímbriga",
+      "gentilico": "conimbrigense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Constância",
+      "gentilico": "constanciense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Constantim",
+      "gentilico": "constantinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Corgas",
+      "gentilico": "corguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Coronado",
+      "gentilico": "coronadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cortegaça",
+      "gentilico": "cortegacense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cortes",
+      "gentilico": "cortesense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cortes do Meio",
+      "gentilico": "cortense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cortiçal",
+      "gentilico": "cortisalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Coruche",
+      "gentilico": "coruchense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Corval",
+      "gentilico": "corvalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Corvo",
+      "gentilico": "corvense",
+      "observacoes": "corvino"
+    },
+    {
+      "localidade": "Costa de Caparica",
+      "gentilico": "capariquense",
+      "observacoes": "caparicano"
+    },
+    {
+      "localidade": "Coucieiro",
+      "gentilico": "coucieirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Couço",
+      "gentilico": "coucense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Coura",
+      "gentilico": "courense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Couto",
+      "gentilico": "coutoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Couto de Cima",
+      "gentilico": "coutoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cova",
+      "gentilico": "covense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cova da Piedade",
+      "gentilico": "piedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Covelas",
+      "gentilico": "covelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Covelo",
+      "gentilico": "covelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Covilhã",
+      "gentilico": "covilhanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Crato",
+      "gentilico": "cratense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Creixomil",
+      "gentilico": "creixomilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Crestuma",
+      "gentilico": "crestumense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cristelo",
+      "gentilico": "cristelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Crucifixo",
+      "gentilico": "crucifixense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cruz Quebrada",
+      "gentilico": "cruz-quebradense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cuba",
+      "gentilico": "cubense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cucujães",
+      "gentilico": "cucujanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Cumieira",
+      "gentilico": "cumieirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Curia",
+      "gentilico": "curiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Curvaceiras",
+      "gentilico": "curvaceirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Curvos",
+      "gentilico": "curvense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Custóias",
+      "gentilico": "custoiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Dafundo",
+      "gentilico": "dafundense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Damaia",
+      "gentilico": "damaiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Darque",
+      "gentilico": "darquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Degolados",
+      "gentilico": "degoladense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Degracias",
+      "gentilico": "degraciense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Delães",
+      "gentilico": "delaense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Donim",
+      "gentilico": "doniense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Dornelas do Zêzere",
+      "gentilico": "dornelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Douro",
+      "gentilico": "duriense",
+      "observacoes": "douriense"
+    },
+    {
+      "localidade": "Dume",
+      "gentilico": "dumiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Egitânia",
+      "gentilico": "egitaniense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Eira da Pedra",
+      "gentilico": "eirapedrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Eiras",
+      "gentilico": "eirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Eirol",
+      "gentilico": "eirolense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Eixo",
+      "gentilico": "eixense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Elvas",
+      "gentilico": "elvense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Encarnação",
+      "gentilico": "encarnacense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Entradas",
+      "gentilico": "entradense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Entre Douro e Minho",
+      "gentilico": "interamnense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Entroncamento",
+      "gentilico": "entroncamentense",
+      "observacoes": "fenómeno [ carece de fontes ]?, entronquense"
+    },
+    {
+      "localidade": "Enxara do Bispo",
+      "gentilico": "enxarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Erada",
+      "gentilico": "eradense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ereira",
+      "gentilico": "ereirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ericeira",
+      "gentilico": "ericeirense",
+      "observacoes": "jagoz"
+    },
+    {
+      "localidade": "Ermegeira",
+      "gentilico": "ermegeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ermesinde",
+      "gentilico": "ermesindense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ermidas-Sado",
+      "gentilico": "ermidense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Erra",
+      "gentilico": "errense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ervedal",
+      "gentilico": "ervedalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ervedosa",
+      "gentilico": "ervedosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ervidel",
+      "gentilico": "ervidelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Escada dos Guindais",
+      "gentilico": "guindalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Escálabis",
+      "gentilico": "escalabitano",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Escalos de Baixo",
+      "gentilico": "escalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Esgueira",
+      "gentilico": "esgueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Esmeriz",
+      "gentilico": "esmerizense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Esmoriz",
+      "gentilico": "esmorizense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Esperança",
+      "gentilico": "esperancense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Espiche",
+      "gentilico": "espichense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Espinheiro",
+      "gentilico": "espinheirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Espinho",
+      "gentilico": "espinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Esposende",
+      "gentilico": "esposendense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Estarreja",
+      "gentilico": "estarrejense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Estela",
+      "gentilico": "estelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Estoi",
+      "gentilico": "estoiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Estômbar",
+      "gentilico": "estombarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Estorãos",
+      "gentilico": "asturanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Estoril",
+      "gentilico": "estorilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Estreito de Câmara de Lobos",
+      "gentilico": "estreitense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Estremadura",
+      "gentilico": "estremenho",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Estremoz",
+      "gentilico": "estremocense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Évora",
+      "gentilico": "eborense",
+      "observacoes": "evorense"
+    },
+    {
+      "localidade": "Evoramonte",
+      "gentilico": "evoramontense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Facha",
+      "gentilico": "fachense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fafe",
+      "gentilico": "fafense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Faia",
+      "gentilico": "faiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Faial",
+      "gentilico": "faialense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Failde",
+      "gentilico": "faildense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fajã de Baixo",
+      "gentilico": "fajanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fajã de Cima",
+      "gentilico": "fajanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fajã Grande",
+      "gentilico": "fajã-grandense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fajarda",
+      "gentilico": "fajardense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Famalicão",
+      "gentilico": "famalicense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fânzeres",
+      "gentilico": "fanzerense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fão",
+      "gentilico": "fãozense",
+      "observacoes": "fanzeiro, fangueiro"
+    },
+    {
+      "localidade": "Faro",
+      "gentilico": "farense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Faro do Alentejo",
+      "gentilico": "fareiro",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fataunços",
+      "gentilico": "fatauncense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fatela",
+      "gentilico": "fatelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fátima",
+      "gentilico": "fatimense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Favaios",
+      "gentilico": "favaiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fazendas de Almeirim",
+      "gentilico": "fazendense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Feitosa",
+      "gentilico": "feitosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Felgar",
+      "gentilico": "felgarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Felgueiras",
+      "gentilico": "felgueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Felgueiras (Resende)",
+      "gentilico": "felgueirense",
+      "observacoes": "filicense"
+    },
+    {
+      "localidade": "Fermentelos",
+      "gentilico": "fermentelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fermil de Basto",
+      "gentilico": "fermilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ferradosa",
+      "gentilico": "ferradosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ferragudo",
+      "gentilico": "ferragudense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ferreira do Alentejo",
+      "gentilico": "ferreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ferreira do Zêzere",
+      "gentilico": "ferreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ferreiros",
+      "gentilico": "ferreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Feteira",
+      "gentilico": "feteirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fiães",
+      "gentilico": "fianense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Figueira da Foz",
+      "gentilico": "figueirense",
+      "observacoes": "figueiroense"
+    },
+    {
+      "localidade": "Figueira de Castelo Rodrigo",
+      "gentilico": "figueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Figueiró dos Vinhos",
+      "gentilico": "figueiroense",
+      "observacoes": "figueirense"
+    },
+    {
+      "localidade": "Fiolhoso",
+      "gentilico": "fiolhosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Flamengos",
+      "gentilico": "flamenguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Flores",
+      "gentilico": "florense",
+      "observacoes": "florentino"
+    },
+    {
+      "localidade": "Fogueira",
+      "gentilico": "fogueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fogueteiro",
+      "gentilico": "fogueteirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Foios",
+      "gentilico": "foiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Folques",
+      "gentilico": "folquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fontão",
+      "gentilico": "fontanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fonte Longa",
+      "gentilico": "fonte longuense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fonte Santa",
+      "gentilico": "fonte santense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fontelo",
+      "gentilico": "fontelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fontes",
+      "gentilico": "fontense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fontoura",
+      "gentilico": "fontourense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Forjães",
+      "gentilico": "forjanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fornelo",
+      "gentilico": "fornelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fornelos",
+      "gentilico": "fornelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fornos",
+      "gentilico": "fornense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fornos de Algodres",
+      "gentilico": "algodrense",
+      "observacoes": "fornense"
+    },
+    {
+      "localidade": "Foros do Arrão",
+      "gentilico": "forense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fortios",
+      "gentilico": "fortiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Foz do Arelho",
+      "gentilico": "fozense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Foz do Sousa",
+      "gentilico": "sousense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fagilde",
+      "gentilico": "fagildense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fratel",
+      "gentilico": "fratelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Frazoeira",
+      "gentilico": "frazoeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Freamunde",
+      "gentilico": "freamundense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Freineda",
+      "gentilico": "freinedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Freixedas",
+      "gentilico": "freixedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Freixieiro de Soutelo",
+      "gentilico": "soutelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Freixo de Espada à Cinta",
+      "gentilico": "freixiense",
+      "observacoes": "freixenista, freixonista, freixonita, frexenista"
+    },
+    {
+      "localidade": "Frielas",
+      "gentilico": "frieleiro",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Friestas",
+      "gentilico": "friestense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fronteira",
+      "gentilico": "fronteirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Funchal",
+      "gentilico": "funchalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fundão",
+      "gentilico": "fundanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Furnas",
+      "gentilico": "furnense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Fuzeta",
+      "gentilico": "fuzetense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gaeiras",
+      "gentilico": "gaeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gafanha da Nazaré",
+      "gentilico": "gafanhonazareno",
+      "observacoes": "gafanhense"
+    },
+    {
+      "localidade": "Gafanha da Vagueira",
+      "gentilico": "gafanhovaguense",
+      "observacoes": "gafanhense"
+    },
+    {
+      "localidade": "Gáfete",
+      "gentilico": "gafetense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gaio-Rosário",
+      "gentilico": "gaiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Galafura",
+      "gentilico": "galafurense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Galvã",
+      "gentilico": "galvanito",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Galveias",
+      "gentilico": "galveense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gândara",
+      "gentilico": "gandarês",
+      "observacoes": "gandarense"
+    },
+    {
+      "localidade": "Gândaras",
+      "gentilico": "gandarinho",
+      "observacoes": "panateiro"
+    },
+    {
+      "localidade": "Gandarela",
+      "gentilico": "gandarelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gandra",
+      "gentilico": "gandrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ganfei",
+      "gentilico": "ganfeiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Garcia",
+      "gentilico": "garciense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Garfe",
+      "gentilico": "garfense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Garvão",
+      "gentilico": "garvanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gatões",
+      "gentilico": "gatoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gaula",
+      "gentilico": "gaulês",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gave",
+      "gentilico": "gavense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gavião",
+      "gentilico": "gavionense",
+      "observacoes": "gaviense"
+    },
+    {
+      "localidade": "Gebelim",
+      "gentilico": "gebelinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gemunde",
+      "gentilico": "gemundense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gerês",
+      "gentilico": "geresiano",
+      "observacoes": "geresão, geresino, geresano"
+    },
+    {
+      "localidade": "Gesteira",
+      "gentilico": "gesteirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Giela",
+      "gentilico": "gielense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gimonde",
+      "gentilico": "gimondense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Góis",
+      "gentilico": "goiense",
+      "observacoes": "goisiano, goiano, gosiano"
+    },
+    {
+      "localidade": "Golegã",
+      "gentilico": "goleganense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Golpilheira",
+      "gentilico": "golpilheirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gonçalo",
+      "gentilico": "gonçalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gonçalvinhos",
+      "gentilico": "gonçalvinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gondar",
+      "gentilico": "gondarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gondarém",
+      "gentilico": "gondarenense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gondim",
+      "gentilico": "gondinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gondomar",
+      "gentilico": "gondomarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gondoriz",
+      "gentilico": "gondorizense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gondruzeira",
+      "gentilico": "gondruzeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gouveia",
+      "gentilico": "gouveense",
+      "observacoes": "gouveiense"
+    },
+    {
+      "localidade": "Graciosa",
+      "gentilico": "graciosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gradil",
+      "gentilico": "gradilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gralheira",
+      "gentilico": "gralheirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Grândola",
+      "gentilico": "grandolense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Granho",
+      "gentilico": "granhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Granja",
+      "gentilico": "granjense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Granja do Ulmeiro",
+      "gentilico": "ulmeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Grijó",
+      "gentilico": "grijoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Grilo",
+      "gentilico": "grileense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Guadalupe",
+      "gentilico": "guadalupense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Guadramil",
+      "gentilico": "guadramilês",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Gualtar",
+      "gentilico": "gualtarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Guarda",
+      "gentilico": "guardense",
+      "observacoes": "egitaniense"
+    },
+    {
+      "localidade": "Gueifães",
+      "gentilico": "gueifanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Guetim",
+      "gentilico": "guetinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Guia",
+      "gentilico": "guiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Guidões",
+      "gentilico": "guidonense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Guifões",
+      "gentilico": "guifonense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Guilhufe",
+      "gentilico": "guilhufense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Guimarães",
+      "gentilico": "vimaranense",
+      "observacoes": "guimaranense, vimarense"
+    },
+    {
+      "localidade": "Gulpilhares",
+      "gentilico": "gulpilharense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Horta",
+      "gentilico": "hortense",
+      "observacoes": "faialense"
+    },
+    {
+      "localidade": "Idanha-a-Nova",
+      "gentilico": "idanhense ou alarde",
+      "observacoes": "egitanense, egitaniense, egitaneense"
+    },
+    {
+      "localidade": "Idanha-a-Velha",
+      "gentilico": "egitaniense",
+      "observacoes": "egitano, egitanês"
+    },
+    {
+      "localidade": "Ifanes",
+      "gentilico": "ifanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Igeditânia",
+      "gentilico": "igeditano",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Igreja Nova do Sobral",
+      "gentilico": "igrejanovense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Igrejinha",
+      "gentilico": "igrejinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ilha",
+      "gentilico": "ilhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ilha da Culatra",
+      "gentilico": "culatrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ílhavo",
+      "gentilico": "ilhavense",
+      "observacoes": "ílhavo"
+    },
+    {
+      "localidade": "Izeda",
+      "gentilico": "izedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Janeiro de Baixo",
+      "gentilico": "janeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Joane",
+      "gentilico": "joanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Jovim",
+      "gentilico": "jovinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Juncal",
+      "gentilico": "juncalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Junqueira",
+      "gentilico": "junqueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Labruge",
+      "gentilico": "labrugense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Labruja",
+      "gentilico": "labrujense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lacóbriga",
+      "gentilico": "lacobrigense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ladoeiro",
+      "gentilico": "ladoeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lafões",
+      "gentilico": "lafonense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lagares",
+      "gentilico": "lagarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lagares da Beira",
+      "gentilico": "lagarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lage",
+      "gentilico": "lagense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lages",
+      "gentilico": "lagense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lago",
+      "gentilico": "lagoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lagoa",
+      "gentilico": "lagoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lagos",
+      "gentilico": "lacobrigense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lajeosa",
+      "gentilico": "lajeosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lajeosa do Mondego",
+      "gentilico": "lajeosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lajes",
+      "gentilico": "lajense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lajes das Flores",
+      "gentilico": "lajense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lalim",
+      "gentilico": "lalinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lama",
+      "gentilico": "lamense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lamarosa",
+      "gentilico": "lamarosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lamego",
+      "gentilico": "lamecense",
+      "observacoes": "lameguense"
+    },
+    {
+      "localidade": "Lameiras",
+      "gentilico": "lameirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lamosa",
+      "gentilico": "lamosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Landal",
+      "gentilico": "landalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Landeira",
+      "gentilico": "landeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Landim",
+      "gentilico": "landinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lanhelas",
+      "gentilico": "lanhelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lanhoso",
+      "gentilico": "lanhosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lapa",
+      "gentilico": "lapense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lardosa",
+      "gentilico": "lardosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Larinho",
+      "gentilico": "larinhato",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lavacolhos",
+      "gentilico": "lavacolhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lavra",
+      "gentilico": "lavrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lavradio",
+      "gentilico": "lavradiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Leça da Palmeira",
+      "gentilico": "leceiro",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Leça do Balio",
+      "gentilico": "baliense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Leiria",
+      "gentilico": "leiriense",
+      "observacoes": "coliponense"
+    },
+    {
+      "localidade": "Leixões",
+      "gentilico": "leixonense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lijó",
+      "gentilico": "lijoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Leomil",
+      "gentilico": "leomilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lever",
+      "gentilico": "leverense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ligares",
+      "gentilico": "ligarês",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Linhares",
+      "gentilico": "linharense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lisboa",
+      "gentilico": "lisboeta",
+      "observacoes": "lisbonense, lisboano, olisiponense, ulissiponense, olissiponense, ulissibonense, ulixibonense, alfacinha, lisboês, lisbonino"
+    },
+    {
+      "localidade": "Lixa",
+      "gentilico": "lixense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lobão",
+      "gentilico": "lobanense",
+      "observacoes": "lobonense"
+    },
+    {
+      "localidade": "Lobão da Beira",
+      "gentilico": "lobanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lobelhe do Mato",
+      "gentilico": "lobelhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lomar",
+      "gentilico": "lomarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lomba",
+      "gentilico": "lombense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Longomel",
+      "gentilico": "longomelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Longroiva",
+      "gentilico": "longroivense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lordelo",
+      "gentilico": "lordelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lordosa",
+      "gentilico": "lordosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Loriga",
+      "gentilico": "loriguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lorvão",
+      "gentilico": "lorvanense",
+      "observacoes": "laurbanense"
+    },
+    {
+      "localidade": "Loulé",
+      "gentilico": "louletano",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Loureira",
+      "gentilico": "loureirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Loureiro",
+      "gentilico": "loureirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Loures",
+      "gentilico": "lourense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Louriçal",
+      "gentilico": "louriçalense",
+      "observacoes": "louriçanense"
+    },
+    {
+      "localidade": "Louriceira",
+      "gentilico": "louriceirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lourinhã",
+      "gentilico": "lourinhanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lourosa",
+      "gentilico": "lourosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lousa",
+      "gentilico": "lousense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lousã",
+      "gentilico": "lousanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lousada",
+      "gentilico": "lousadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lusitânia",
+      "gentilico": "lusitano",
+      "observacoes": "luso"
+    },
+    {
+      "localidade": "Luso",
+      "gentilico": "lusense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Lustosa",
+      "gentilico": "lustosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Luz",
+      "gentilico": "luzense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Luzio",
+      "gentilico": "luziense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mação",
+      "gentilico": "maçaense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Macedo de Cavaleiros",
+      "gentilico": "macedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Maceira",
+      "gentilico": "maceirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Machede",
+      "gentilico": "machedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Machico",
+      "gentilico": "machiquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Macieira de Alcoba",
+      "gentilico": "macieirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Macinhata do Vouga",
+      "gentilico": "macinhatense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Maçoida",
+      "gentilico": "maçoidense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Madail",
+      "gentilico": "madailense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Madalena",
+      "gentilico": "madalense",
+      "observacoes": "madalenense"
+    },
+    {
+      "localidade": "Madeira",
+      "gentilico": "madeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Madeirã",
+      "gentilico": "madeiranense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mafra",
+      "gentilico": "mafrense, saloio, mafarrico (pejorativo)",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Maia",
+      "gentilico": "maiato",
+      "observacoes": "maiano"
+    },
+    {
+      "localidade": "Maiorca",
+      "gentilico": "maiorquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Maiorga",
+      "gentilico": "maiorguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Malaqueijo",
+      "gentilico": "malaqueijense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Malcata",
+      "gentilico": "malcatense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Malhada Sorda",
+      "gentilico": "malhadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Malhou",
+      "gentilico": "malhouense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Malpica do Tejo",
+      "gentilico": "malpiqueiro",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Malpique",
+      "gentilico": "malpiquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Malveira",
+      "gentilico": "malveirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mancelos",
+      "gentilico": "mancelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mangualde",
+      "gentilico": "mangualdense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Manigoto",
+      "gentilico": "manigotense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mansores",
+      "gentilico": "mansorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Manteigas",
+      "gentilico": "manteiguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Maranhão",
+      "gentilico": "maranhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Marão",
+      "gentilico": "maronês",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Marco de Canaveses",
+      "gentilico": "marcoense",
+      "observacoes": "marcuense, marquense"
+    },
+    {
+      "localidade": "Marinha Grande",
+      "gentilico": "marinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Marmeleira",
+      "gentilico": "marmeleirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Marmeleiro",
+      "gentilico": "marmeleirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Marmelete",
+      "gentilico": "marmeletense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Marrazes",
+      "gentilico": "marrazense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Marteleira",
+      "gentilico": "marteleirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Martim",
+      "gentilico": "martinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Martim Longo",
+      "gentilico": "martinlonguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Martingança",
+      "gentilico": "martingancense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Marvão",
+      "gentilico": "marvanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Marvila",
+      "gentilico": "marvilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Massamá",
+      "gentilico": "massamense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mata de Lobos",
+      "gentilico": "matense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mata Mourisca",
+      "gentilico": "matamourisquense",
+      "observacoes": "mourisquense"
+    },
+    {
+      "localidade": "Matela",
+      "gentilico": "matelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Matosinhos",
+      "gentilico": "matosinhense",
+      "observacoes": "matosinheiro"
+    },
+    {
+      "localidade": "Maureles",
+      "gentilico": "maurelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Maxial",
+      "gentilico": "maxialense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Maximinos",
+      "gentilico": "maximinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mazedo",
+      "gentilico": "mazedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Meadela",
+      "gentilico": "meadelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mealhada",
+      "gentilico": "mealhadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mêda",
+      "gentilico": "medense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Medelim",
+      "gentilico": "medelinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Medrões",
+      "gentilico": "medroense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Meia Via",
+      "gentilico": "meiaviense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Melgaço",
+      "gentilico": "melgacense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Melides",
+      "gentilico": "melidense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Melres",
+      "gentilico": "melrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Memória",
+      "gentilico": "memoriense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Merelim",
+      "gentilico": "merelinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mértola",
+      "gentilico": "mertolense",
+      "observacoes": "mertolengo, mertolino"
+    },
+    {
+      "localidade": "Merufe",
+      "gentilico": "merufense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Meruge",
+      "gentilico": "merugense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mesão Frio",
+      "gentilico": "mesão-friense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Messejana",
+      "gentilico": "messejanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mexilhoeira Grande",
+      "gentilico": "mexilhoeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Milagres",
+      "gentilico": "milagrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Milharado",
+      "gentilico": "milharadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Milheirós",
+      "gentilico": "milheiroense",
+      "observacoes": "milheiroeiro"
+    },
+    {
+      "localidade": "Milheirós de Poiares",
+      "gentilico": "milheiroense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Minde",
+      "gentilico": "mindense",
+      "observacoes": "minderico"
+    },
+    {
+      "localidade": "Mindelo",
+      "gentilico": "mindelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Minho",
+      "gentilico": "minhoto",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mira",
+      "gentilico": "mirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Miranda do Corvo",
+      "gentilico": "mirandense",
+      "observacoes": "corvense"
+    },
+    {
+      "localidade": "Miranda do Douro",
+      "gentilico": "mirandês",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mirandela",
+      "gentilico": "mirandelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Miuzela",
+      "gentilico": "miuzelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Moçarria",
+      "gentilico": "moçarriense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Modelos",
+      "gentilico": "modelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Modivas",
+      "gentilico": "modivense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mogadouro",
+      "gentilico": "mogadourense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mogofores",
+      "gentilico": "mogoforense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Moimenta",
+      "gentilico": "moimentense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Moita",
+      "gentilico": "moitense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Moldes",
+      "gentilico": "moldense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Moledo",
+      "gentilico": "moledense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mombeja",
+      "gentilico": "mombejense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Monção",
+      "gentilico": "monçanense",
+      "observacoes": "raiano"
+    },
+    {
+      "localidade": "Moncarapacho",
+      "gentilico": "moncarapachense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Monchique",
+      "gentilico": "monchiquense",
+      "observacoes": "monchiqueiro"
+    },
+    {
+      "localidade": "Mondim de Basto",
+      "gentilico": "mondinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Monforte",
+      "gentilico": "montense",
+      "observacoes": "monfortino, montefortense, montino, monfortense"
+    },
+    {
+      "localidade": "Monsanto",
+      "gentilico": "monsantense",
+      "observacoes": "monsantino"
+    },
+    {
+      "localidade": "Monsaraz",
+      "gentilico": "montesarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Montalegre",
+      "gentilico": "montalegrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Montalvo",
+      "gentilico": "montalvense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Montalvão",
+      "gentilico": "montalvanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Montargil",
+      "gentilico": "montargilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Montaria",
+      "gentilico": "montariense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Monte do Trigo",
+      "gentilico": "montigrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Monte Real",
+      "gentilico": "monte-realense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Montelavar",
+      "gentilico": "montelavarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Montemor-o-Novo",
+      "gentilico": "montemorense",
+      "observacoes": "montemor-novense"
+    },
+    {
+      "localidade": "Montemor-o-Velho",
+      "gentilico": "montemorense",
+      "observacoes": "montemaiorense"
+    },
+    {
+      "localidade": "Montenegro",
+      "gentilico": "montenegrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Monte Gordo",
+      "gentilico": "monte gordino",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Monte",
+      "gentilico": "montense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Montijo",
+      "gentilico": "montijense",
+      "observacoes": "aldeano, aldegalense"
+    },
+    {
+      "localidade": "Montoito",
+      "gentilico": "montoitense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mora",
+      "gentilico": "morense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Moreira de Cónegos",
+      "gentilico": "moreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mortágua",
+      "gentilico": "mortaguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Moscavide",
+      "gentilico": "moscavidense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mosteiro",
+      "gentilico": "mosteirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mosteiros",
+      "gentilico": "mosteirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Moura",
+      "gentilico": "mourense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mourão",
+      "gentilico": "mouranense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mouriscas",
+      "gentilico": "mourisquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mouronho",
+      "gentilico": "mouronhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mozelos",
+      "gentilico": "mozelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Mucifal",
+      "gentilico": "mucifalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Murça",
+      "gentilico": "murcense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Murtal",
+      "gentilico": "murtalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Murteira",
+      "gentilico": "murteirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Murtosa",
+      "gentilico": "murtoense",
+      "observacoes": "murtosense, murtoseiro"
+    },
+    {
+      "localidade": "Muxagata",
+      "gentilico": "muxagatense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Murça",
+      "gentilico": "murcense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Nabância",
+      "gentilico": "nabantino",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Nabão",
+      "gentilico": "nabantino",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Nadadouro",
+      "gentilico": "nadadoreiro",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Nandufe",
+      "gentilico": "nandufense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Nave Redonda",
+      "gentilico": "nave-redondense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Nazaré",
+      "gentilico": "nazarense",
+      "observacoes": "nazareno"
+    },
+    {
+      "localidade": "Nelas",
+      "gentilico": "nelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Nespereira",
+      "gentilico": "nespereirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Nine",
+      "gentilico": "ninense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Nisa",
+      "gentilico": "nisense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Nogueira",
+      "gentilico": "nogueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Nordeste",
+      "gentilico": "nordestense",
+      "observacoes": "nordestino"
+    },
+    {
+      "localidade": "Norte Grande",
+      "gentilico": "nortense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Nossa Senhora do Refúgio",
+      "gentilico": "refugiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Novelas",
+      "gentilico": "novelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Nogueira da Regedoura",
+      "gentilico": "nogueirense",
+      "observacoes": "rachão"
+    },
+    {
+      "localidade": "Óbidos",
+      "gentilico": "obidense",
+      "observacoes": "olidense"
+    },
+    {
+      "localidade": "Odeceixe",
+      "gentilico": "odeceixense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Odemira",
+      "gentilico": "odemirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Odiáxere",
+      "gentilico": "odiaxerense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Odivelas",
+      "gentilico": "odivelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Oeiras",
+      "gentilico": "oeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Oledo",
+      "gentilico": "oledense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Oleiros",
+      "gentilico": "oleirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Olhalvo",
+      "gentilico": "olhalvense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Olhão",
+      "gentilico": "olhanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Olho Marinho",
+      "gentilico": "olhomarinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Olho Polido",
+      "gentilico": "polidense [ carece de fontes ]?",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Olivais",
+      "gentilico": "olivalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Oliveira de Azeméis",
+      "gentilico": "oliveirense",
+      "observacoes": "olivense"
+    },
+    {
+      "localidade": "Oliveira de Frades",
+      "gentilico": "oliveirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Oliveira do Bairro",
+      "gentilico": "oliveirense",
+      "observacoes": "bairradino"
+    },
+    {
+      "localidade": "Oliveira do Hospital",
+      "gentilico": "oliveirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Oliveirinha",
+      "gentilico": "oliveirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Olivença",
+      "gentilico": "oliventino",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Oriola",
+      "gentilico": "oriolense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ortigosa",
+      "gentilico": "ortigosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Orvalho",
+      "gentilico": "orvalhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ossela",
+      "gentilico": "osselense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ota",
+      "gentilico": "otense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ouca",
+      "gentilico": "ouquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ouguela",
+      "gentilico": "ouguelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ourém",
+      "gentilico": "oureense",
+      "observacoes": "ouriense, oureano, ourenense"
+    },
+    {
+      "localidade": "Ourique",
+      "gentilico": "ouriquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ourondo",
+      "gentilico": "ourondense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Outeiro da Cabeça",
+      "gentilico": "outeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ovar",
+      "gentilico": "ovarense",
+      "observacoes": "vareiro, varino, ovarino"
+    },
+    {
+      "localidade": "Ovil",
+      "gentilico": "ovilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Paço de Arcos",
+      "gentilico": "paço-arquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Paços de Brandão",
+      "gentilico": "brandoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Paços de Ferreira",
+      "gentilico": "pacense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Paços de Vilharigues",
+      "gentilico": "pacense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Paderne",
+      "gentilico": "padernense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Padornelo",
+      "gentilico": "padornelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Padornelos",
+      "gentilico": "padornelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Padrão da Légua",
+      "gentilico": "padroense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Padreiro",
+      "gentilico": "padreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Padronelo",
+      "gentilico": "padronelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Paialvo",
+      "gentilico": "paialvense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Paião",
+      "gentilico": "paionense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Palhaça",
+      "gentilico": "palhacense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Palma",
+      "gentilico": "palmense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Palma de Baixo",
+      "gentilico": "palmense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Palme",
+      "gentilico": "palmense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Palmeira",
+      "gentilico": "palmeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Palmela",
+      "gentilico": "palmelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pampilhosa da Serra",
+      "gentilico": "pampilhosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Panoias",
+      "gentilico": "panoiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Papízios",
+      "gentilico": "papiziense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Parada de Gonta",
+      "gentilico": "paradense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Paramos",
+      "gentilico": "paramense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Paranhos",
+      "gentilico": "paranhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Parceiros",
+      "gentilico": "parceirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Parchal",
+      "gentilico": "parchalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pardelhas",
+      "gentilico": "pardelhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pardilhó",
+      "gentilico": "pardilhoeiro",
+      "observacoes": "pardilhoense"
+    },
+    {
+      "localidade": "Parede",
+      "gentilico": "paredense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Paredes",
+      "gentilico": "paredense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Paredes de Coura",
+      "gentilico": "courense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Parragil",
+      "gentilico": "parragilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Passos de Silgueiros",
+      "gentilico": "passilgueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pataias",
+      "gentilico": "pataiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Paul",
+      "gentilico": "paulense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Paul do Mar",
+      "gentilico": "pauleiro",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pavia",
+      "gentilico": "paviense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pederneira",
+      "gentilico": "pederneirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pedorido",
+      "gentilico": "pedoridense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pedrógão Grande",
+      "gentilico": "pedroguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pedrouços",
+      "gentilico": "pedroucense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pedrulha",
+      "gentilico": "pedrulhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Penacova",
+      "gentilico": "penacovense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Penafiel",
+      "gentilico": "penafidelense",
+      "observacoes": "penafielense, albardeiro"
+    },
+    {
+      "localidade": "Penalva do Castelo",
+      "gentilico": "penalvense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Penamacor",
+      "gentilico": "penamacorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Penaverde",
+      "gentilico": "penaverdense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pendilhe",
+      "gentilico": "pendilhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Penamaior",
+      "gentilico": "penamaiorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Penedo",
+      "gentilico": "penedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Penedono",
+      "gentilico": "penedonense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Penela",
+      "gentilico": "penelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Peniche",
+      "gentilico": "penicheiro",
+      "observacoes": "penichense"
+    },
+    {
+      "localidade": "Penude",
+      "gentilico": "penudense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pêra",
+      "gentilico": "perense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Perafita",
+      "gentilico": "perafitense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pereiro",
+      "gentilico": "pereirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pernes",
+      "gentilico": "pernense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pêro Viseu",
+      "gentilico": "perovisense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Perosinho",
+      "gentilico": "perosinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Perre",
+      "gentilico": "perrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Peso",
+      "gentilico": "pesense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Peso da Régua",
+      "gentilico": "reguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pessegueiro do Vouga",
+      "gentilico": "pessegueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pias",
+      "gentilico": "piense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pico",
+      "gentilico": "picoense",
+      "observacoes": "picuense, picaroto, piquense"
+    },
+    {
+      "localidade": "Pigeiros",
+      "gentilico": "pigeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pindelo",
+      "gentilico": "pindelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pinela",
+      "gentilico": "pinelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pinhal",
+      "gentilico": "pinhalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pinhal Novo",
+      "gentilico": "pinhalnovense",
+      "observacoes": "pinhal-novense"
+    },
+    {
+      "localidade": "Pinhão",
+      "gentilico": "pinhoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pinheiro da Bemposta",
+      "gentilico": "pinheirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pinhel",
+      "gentilico": "pinhelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pisões",
+      "gentilico": "pisoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pó",
+      "gentilico": "poense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pocariça",
+      "gentilico": "pocaricense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Poiares",
+      "gentilico": "poiarense",
+      "observacoes": "poiarês"
+    },
+    {
+      "localidade": "Polima",
+      "gentilico": "polimense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Polvoreira",
+      "gentilico": "polvoreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pomares",
+      "gentilico": "pomarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pombal",
+      "gentilico": "pombalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ponta Delgada",
+      "gentilico": "ponta-delgadense",
+      "observacoes": "pontadelgadense"
+    },
+    {
+      "localidade": "Ponta do Sol",
+      "gentilico": "ponta-solense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ponte da Barca",
+      "gentilico": "barquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ponte de Lima",
+      "gentilico": "limiano",
+      "observacoes": "limarense, ponte-limense, limiense"
+    },
+    {
+      "localidade": "Ponte de Sor",
+      "gentilico": "ponte-sorense",
+      "observacoes": "sorense, pontessorense"
+    },
+    {
+      "localidade": "Ponte do Abade",
+      "gentilico": "abadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ponte do Rol",
+      "gentilico": "ponterrolense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pontes",
+      "gentilico": "pontense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pontével",
+      "gentilico": "pontevelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pontinha",
+      "gentilico": "pontinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Portalegre",
+      "gentilico": "portalegrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Portel",
+      "gentilico": "portelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Portela",
+      "gentilico": "portelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Portimão",
+      "gentilico": "portimonense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Porto",
+      "gentilico": "portuense",
+      "observacoes": "portense, tripeiro"
+    },
+    {
+      "localidade": "Porto Covo",
+      "gentilico": "porto-covense",
+      "observacoes": "portocovense"
+    },
+    {
+      "localidade": "Porto de Mós",
+      "gentilico": "portomosense",
+      "observacoes": "porto-mosense"
+    },
+    {
+      "localidade": "Porto de Muge",
+      "gentilico": "porto-mugense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Porto Moniz",
+      "gentilico": "porto-monizense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Porto Salvo",
+      "gentilico": "porto-salvense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Porto Santo",
+      "gentilico": "porto-santense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Portucale",
+      "gentilico": "portucalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Portuzelo",
+      "gentilico": "portuzelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Posto Santo",
+      "gentilico": "posto-santense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pousada de Saramagos",
+      "gentilico": "pousadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pousade",
+      "gentilico": "pousadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pousos",
+      "gentilico": "pousense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Póvoa de Lanhoso",
+      "gentilico": "lanhosense",
+      "observacoes": "povoense"
+    },
+    {
+      "localidade": "Póvoa de Santa Iria",
+      "gentilico": "povoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Póvoa de Varzim",
+      "gentilico": "poveiro",
+      "observacoes": "varzinense, povoense, varzinista, varzino"
+    },
+    {
+      "localidade": "Povoação",
+      "gentilico": "povoacense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pracana da Ribeira",
+      "gentilico": "pracanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Prado",
+      "gentilico": "pradense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pragal",
+      "gentilico": "pragalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Praia",
+      "gentilico": "praiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Praia da Vitória",
+      "gentilico": "praiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Prainha",
+      "gentilico": "prainhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Prior Velho",
+      "gentilico": "priorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Proença-a-Nova",
+      "gentilico": "proencense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Proença-a-Velha",
+      "gentilico": "proencense",
+      "observacoes": "proençano, proençal"
+    },
+    {
+      "localidade": "Prozelo",
+      "gentilico": "prozelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Pousadela",
+      "gentilico": "pousadelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Quarteira",
+      "gentilico": "quarteirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Queimadela",
+      "gentilico": "queimadelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Queiriga",
+      "gentilico": "queiriguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Queiriz",
+      "gentilico": "queirizense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Quiaios",
+      "gentilico": "quiaiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Quinta do Anjo",
+      "gentilico": "quintajense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Quinta do Conde",
+      "gentilico": "quinta-condense",
+      "observacoes": "quintacondense"
+    },
+    {
+      "localidade": "Quintela",
+      "gentilico": "quintelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rabaçal",
+      "gentilico": "rabaçalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Raia",
+      "gentilico": "raiano",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Raimonda",
+      "gentilico": "raimondense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ramalde",
+      "gentilico": "ramaldense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ramalhal",
+      "gentilico": "ramalhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ranhados",
+      "gentilico": "ranhadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Raposa",
+      "gentilico": "raposense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rates",
+      "gentilico": "ratense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ratoeira",
+      "gentilico": "ratoeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Real",
+      "gentilico": "realense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Reboleira",
+      "gentilico": "reboleirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rebordelo",
+      "gentilico": "rebordelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rebordões",
+      "gentilico": "rebordoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rebordosa",
+      "gentilico": "rebordosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Recarei",
+      "gentilico": "recaredense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Redinha",
+      "gentilico": "redinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Redondo",
+      "gentilico": "redondense",
+      "observacoes": "redondeiro"
+    },
+    {
+      "localidade": "Refoios do Lima",
+      "gentilico": "refoiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Refúgio",
+      "gentilico": "refugiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Reguengo da Parada",
+      "gentilico": "paradense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Reguengos de Monsaraz",
+      "gentilico": "reguenguense",
+      "observacoes": "monsarense"
+    },
+    {
+      "localidade": "Reigada",
+      "gentilico": "reigadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Relva",
+      "gentilico": "relvense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Remelhe",
+      "gentilico": "remelhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Repeses",
+      "gentilico": "repesense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Requeixo",
+      "gentilico": "requeixense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Requião",
+      "gentilico": "requianense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Reriz",
+      "gentilico": "rerizense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Resende",
+      "gentilico": "resendense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Retaxo",
+      "gentilico": "retaxense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Reveles",
+      "gentilico": "revelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Riachos",
+      "gentilico": "riachense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Riba de Âncora",
+      "gentilico": "ancorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ribas de Cima",
+      "gentilico": "ribadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ribatejo",
+      "gentilico": "ribatejano",
+      "observacoes": "ribatejense"
+    },
+    {
+      "localidade": "Ribeira Brava",
+      "gentilico": "ribeira-bravense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ribeira de Frades",
+      "gentilico": "ribeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ribeira de Fráguas",
+      "gentilico": "ribeiradiense [ carece de fontes ]?",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ribeira de Pena",
+      "gentilico": "ribeirapenense",
+      "observacoes": "ribeira-penense"
+    },
+    {
+      "localidade": "Ribeira Grande",
+      "gentilico": "ribeiragrandense",
+      "observacoes": "ribeira-grandense"
+    },
+    {
+      "localidade": "Ribeiradio",
+      "gentilico": "ribeiradiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ribeirinha",
+      "gentilico": "ribeirinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rio de Moinhos",
+      "gentilico": "riomoinhense",
+      "observacoes": "riodemoinhense"
+    },
+    {
+      "localidade": "Rio Maior",
+      "gentilico": "rio-maiorense",
+      "observacoes": "riomaiorense"
+    },
+    {
+      "localidade": "Rio Mau",
+      "gentilico": "rio-mauense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rio Meão",
+      "gentilico": "meanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rio Tinto",
+      "gentilico": "riotintense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rio Torto",
+      "gentilico": "riotortense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rio Vide",
+      "gentilico": "riovidense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Riodades",
+      "gentilico": "riodadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rogil",
+      "gentilico": "rogilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Romariz",
+      "gentilico": "romarizense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Romeira",
+      "gentilico": "romeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ronfe",
+      "gentilico": "ronfense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rosais",
+      "gentilico": "rosalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rosário",
+      "gentilico": "rosairense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rosmaninhal",
+      "gentilico": "rosmaninhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rossas",
+      "gentilico": "rossense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rossio ao Sul do Tejo",
+      "gentilico": "rossiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Rua dos Fanqueiros",
+      "gentilico": "fanqueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ruivães",
+      "gentilico": "ruivanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Saboia",
+      "gentilico": "saboiano",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sabrosa",
+      "gentilico": "sabrosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sabugal",
+      "gentilico": "sabugalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sabugo",
+      "gentilico": "sabugense",
+      "observacoes": "sabuguense"
+    },
+    {
+      "localidade": "Sabugosa",
+      "gentilico": "sabugosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sacavém",
+      "gentilico": "sacavenense",
+      "observacoes": "sacaveno"
+    },
+    {
+      "localidade": "Sado",
+      "gentilico": "sadino",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Safara",
+      "gentilico": "safarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Salácia",
+      "gentilico": "salaciense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Salamonde",
+      "gentilico": "salamondense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Salgueiro do Campo",
+      "gentilico": "salgueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Salselas",
+      "gentilico": "salsense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Salvada",
+      "gentilico": "salvadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Salvador do Monte",
+      "gentilico": "salvadorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Salvaterra de Magos",
+      "gentilico": "salvaterrense",
+      "observacoes": "salvatorriano, salvaterriano"
+    },
+    {
+      "localidade": "Samora Correia",
+      "gentilico": "samorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Samouco",
+      "gentilico": "samouquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sancheira Grande",
+      "gentilico": "sancheirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sande",
+      "gentilico": "sandenense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sandim",
+      "gentilico": "sandinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sandoeira",
+      "gentilico": "sandoeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sangalhos",
+      "gentilico": "sangalhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sanguedo",
+      "gentilico": "sanguedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sanfins do Douro",
+      "gentilico": "sanfinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sanhoane",
+      "gentilico": "sanhoanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Bárbara",
+      "gentilico": "barbarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Bárbara de Nexe",
+      "gentilico": "nexense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Catarina",
+      "gentilico": "catarinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Clara",
+      "gentilico": "santaclarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Clara de Louredo",
+      "gentilico": "louredense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Clara-a-Velha",
+      "gentilico": "santaclarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Comba Dão",
+      "gentilico": "santacombense",
+      "observacoes": "santacombadense, santa-combense, santa-columbeense"
+    },
+    {
+      "localidade": "Santa Cruz",
+      "gentilico": "santacruzense",
+      "observacoes": "santa-cruzense"
+    },
+    {
+      "localidade": "Santa Cruz da Trapa",
+      "gentilico": "santacruzense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Eulália",
+      "gentilico": "eulalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Iria da Ribeira de Santarém",
+      "gentilico": "ribeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Iria de Azoia",
+      "gentilico": "santa iriense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Lucrécia de Algeriz",
+      "gentilico": "lucreciense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Luzia",
+      "gentilico": "santaluziense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Maria (Açores)",
+      "gentilico": "mariense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Maria da Feira",
+      "gentilico": "feirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Maria de Belém",
+      "gentilico": "belenense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Maria dos Olivais",
+      "gentilico": "olivalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Marinha do Zêzere",
+      "gentilico": "zezerense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santa Marta de Penaguião",
+      "gentilico": "penaguiense",
+      "observacoes": "penaguiota"
+    },
+    {
+      "localidade": "Santa Marta de Portuzelo",
+      "gentilico": "santamartense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santana",
+      "gentilico": "santanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santana da Serra",
+      "gentilico": "santanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santar",
+      "gentilico": "santarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santarém",
+      "gentilico": "escalabitano",
+      "observacoes": "santarense, santareno"
+    },
+    {
+      "localidade": "Santiago do Bougado",
+      "gentilico": "bougadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santiago do Cacém",
+      "gentilico": "santiaguense",
+      "observacoes": "santiguense"
+    },
+    {
+      "localidade": "Santiago do Escoural",
+      "gentilico": "escouralense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santo Aleixo",
+      "gentilico": "santo-aleixense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santo Amaro",
+      "gentilico": "amarense",
+      "observacoes": "santo amarense"
+    },
+    {
+      "localidade": "Santo André",
+      "gentilico": "andreense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santo António",
+      "gentilico": "antoniano",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santo António da Charneca",
+      "gentilico": "santoantoniense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santo António das Areias",
+      "gentilico": "arenense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santo Espírito",
+      "gentilico": "espirituense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santo Estêvão",
+      "gentilico": "estevense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santo Tirso",
+      "gentilico": "tirsense",
+      "observacoes": "são-tirsense"
+    },
+    {
+      "localidade": "Santos Evos",
+      "gentilico": "evense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Santulhão",
+      "gentilico": "santulhanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Bartolomeu de Messines",
+      "gentilico": "messinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Bento",
+      "gentilico": "são-bentense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Bento do Cortiço",
+      "gentilico": "corticense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Brás",
+      "gentilico": "são-brasense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Brás de Alportel",
+      "gentilico": "alportelense",
+      "observacoes": "alportense, sambrazense, sambrasense, são-brasense"
+    },
+    {
+      "localidade": "São Caetano",
+      "gentilico": "caetanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Cristóvão",
+      "gentilico": "são cristovense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Gião",
+      "gentilico": "sangianense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São João da Madeira",
+      "gentilico": "sanjoanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São João da Pesqueira",
+      "gentilico": "pesqueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São João da Talha",
+      "gentilico": "são-joanense",
+      "observacoes": "sanjoanense"
+    },
+    {
+      "localidade": "São João das Caldas de Vizela",
+      "gentilico": "vizelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São João de Tarouca",
+      "gentilico": "tarouquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São João do Souto",
+      "gentilico": "soutense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Jorge",
+      "gentilico": "jorgense",
+      "observacoes": "são-jorgense"
+    },
+    {
+      "localidade": "São Luís",
+      "gentilico": "são-luisense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Mamede de Infesta",
+      "gentilico": "mamedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Marcos",
+      "gentilico": "são-marquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Marcos da Serra",
+      "gentilico": "serrano",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Martinho de Angueira",
+      "gentilico": "martinhense",
+      "observacoes": "são-martinhense"
+    },
+    {
+      "localidade": "São Martinho do Bougado",
+      "gentilico": "bougadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Martinho do Campo",
+      "gentilico": "campense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Miguel",
+      "gentilico": "micaelense",
+      "observacoes": "corisco"
+    },
+    {
+      "localidade": "São Miguel de Alcainça",
+      "gentilico": "alcaincense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Miguel de Machede",
+      "gentilico": "micaelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Miguel de Odrinhas",
+      "gentilico": "odrinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Miguel de Poiares",
+      "gentilico": "poiarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Paio",
+      "gentilico": "sampaiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Paio de Gramaços",
+      "gentilico": "sampaiense",
+      "observacoes": "sampaense"
+    },
+    {
+      "localidade": "São Paio de Oleiros",
+      "gentilico": "oleirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Pedro",
+      "gentilico": "são-pedrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Pedro Cova Gala",
+      "gentilico": "covense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Pedro da Cova",
+      "gentilico": "pedroense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Pedro da Gafanhoeira",
+      "gentilico": "são-pedrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Pedro da Torre",
+      "gentilico": "torreense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Pedro de Loureiro",
+      "gentilico": "luriense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Pedro do Esteval",
+      "gentilico": "estevalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Pedro do Sul",
+      "gentilico": "são-pedrense",
+      "observacoes": "sampedrense"
+    },
+    {
+      "localidade": "São Romão do Coronado",
+      "gentilico": "são-romanense",
+      "observacoes": "romanense"
+    },
+    {
+      "localidade": "São Roque",
+      "gentilico": "são-roquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Sebastião da Feira",
+      "gentilico": "feirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Sebastião da Giesteira",
+      "gentilico": "giesteirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Simão de Litém",
+      "gentilico": "simonense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Teotónio",
+      "gentilico": "teotoniense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Tiago da Carreira",
+      "gentilico": "santiaguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Tomé do Castelo",
+      "gentilico": "são-tomense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Torcato",
+      "gentilico": "torcatense",
+      "observacoes": "sãotorcatense"
+    },
+    {
+      "localidade": "São Vicente",
+      "gentilico": "são-vicentense",
+      "observacoes": "são-vicentino"
+    },
+    {
+      "localidade": "São Vicente da Beira",
+      "gentilico": "vicentino",
+      "observacoes": ""
+    },
+    {
+      "localidade": "São Vicente de Aljubarrota",
+      "gentilico": "aljubarrotense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sardoal",
+      "gentilico": "sardoalense",
+      "observacoes": "sardoense"
+    },
+    {
+      "localidade": "Sarilhos Grandes",
+      "gentilico": "sarilhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sarnadas de Ródão",
+      "gentilico": "sarnadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sarzedas",
+      "gentilico": "sarzedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sarzedo",
+      "gentilico": "sarzedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sassoeiros",
+      "gentilico": "sassoeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sátão",
+      "gentilico": "satense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sebal",
+      "gentilico": "sebalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Seia",
+      "gentilico": "senense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Seixal",
+      "gentilico": "seixalense",
+      "observacoes": "seixaleiro"
+    },
+    {
+      "localidade": "Seixezelo",
+      "gentilico": "seixezelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sendim",
+      "gentilico": "sendinense",
+      "observacoes": "sendinês"
+    },
+    {
+      "localidade": "Senhora da Hora",
+      "gentilico": "senhorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sequeira",
+      "gentilico": "sequeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sermonde",
+      "gentilico": "sermondense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sernadelo",
+      "gentilico": "sernadelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sernancelhe",
+      "gentilico": "sernancelhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Seroa",
+      "gentilico": "seroense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Serpa",
+      "gentilico": "serpense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Serpins",
+      "gentilico": "serpinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Serreta",
+      "gentilico": "serretense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sertã",
+      "gentilico": "sertanense",
+      "observacoes": "sertaginense, sertagenense"
+    },
+    {
+      "localidade": "Sesimbra",
+      "gentilico": "sesimbrense",
+      "observacoes": "sesimbrão"
+    },
+    {
+      "localidade": "Setúbal",
+      "gentilico": "setubalense",
+      "observacoes": "sadino, tubalense"
+    },
+    {
+      "localidade": "Sever do Vouga",
+      "gentilico": "severense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sezures",
+      "gentilico": "sezurense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Silvares",
+      "gentilico": "silvarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Silveira",
+      "gentilico": "silveirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Silveiras",
+      "gentilico": "silveirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Silves",
+      "gentilico": "silvense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sinde",
+      "gentilico": "sindense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sines",
+      "gentilico": "sineense",
+      "observacoes": "siniense"
+    },
+    {
+      "localidade": "Sintra",
+      "gentilico": "sintrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Soalhães",
+      "gentilico": "soalhanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sobral",
+      "gentilico": "sobralense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sobral de Monte Agraço",
+      "gentilico": "sobralense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sobreira",
+      "gentilico": "sobreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sobrosa",
+      "gentilico": "sobrosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Soure",
+      "gentilico": "sourense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sousel",
+      "gentilico": "souselense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sousela",
+      "gentilico": "souselense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Souselas",
+      "gentilico": "souselense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Souselo",
+      "gentilico": "souselense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Soutelinho da Raia",
+      "gentilico": "soutelinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Soutelo",
+      "gentilico": "soutelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Soutelo do Douro",
+      "gentilico": "soutelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Sosa",
+      "gentilico": "sosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Soza",
+      "gentilico": "sozense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Taboeira",
+      "gentilico": "taboeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tabua",
+      "gentilico": "tabueiro",
+      "observacoes": "tabuense"
+    },
+    {
+      "localidade": "Tábua",
+      "gentilico": "tabuense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tabuaço",
+      "gentilico": "tabuacense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tabuadelo",
+      "gentilico": "tabuadelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tadim",
+      "gentilico": "tadinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Talhadas",
+      "gentilico": "talhadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tangil",
+      "gentilico": "tangilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Taíde",
+      "gentilico": "taidense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tarouca",
+      "gentilico": "tarouquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tavarede",
+      "gentilico": "tavaredense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Taveiro",
+      "gentilico": "taveirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tavira",
+      "gentilico": "tavirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Távora",
+      "gentilico": "tavorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Teixeira",
+      "gentilico": "teixeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Teixoso",
+      "gentilico": "teixosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Telhado",
+      "gentilico": "telhadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Telhal",
+      "gentilico": "telhalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Terceira",
+      "gentilico": "terceirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Terena",
+      "gentilico": "terenense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Terras de Bouro",
+      "gentilico": "bourense",
+      "observacoes": "terrabourense"
+    },
+    {
+      "localidade": "Terroso",
+      "gentilico": "terrosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Terrugem",
+      "gentilico": "terrugense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tinalhas",
+      "gentilico": "tinalhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tires",
+      "gentilico": "tirense",
+      "observacoes": "tirano"
+    },
+    {
+      "localidade": "Tocha",
+      "gentilico": "tochense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tolosa",
+      "gentilico": "tolosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tomar",
+      "gentilico": "nabantino",
+      "observacoes": "tomarense"
+    },
+    {
+      "localidade": "Tondela",
+      "gentilico": "tondelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Topo",
+      "gentilico": "topense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tor",
+      "gentilico": "torense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Torrão",
+      "gentilico": "torrense",
+      "observacoes": "torranense"
+    },
+    {
+      "localidade": "Torre de Moncorvo",
+      "gentilico": "moncorvense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Torredeita",
+      "gentilico": "torredeitense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Torreira",
+      "gentilico": "torreirense",
+      "observacoes": "torreco"
+    },
+    {
+      "localidade": "Torres Novas",
+      "gentilico": "torrejano",
+      "observacoes": "torrejão, torriense"
+    },
+    {
+      "localidade": "Torres Vedras",
+      "gentilico": "torrense",
+      "observacoes": "torreense, torriense, torriano, torresão"
+    },
+    {
+      "localidade": "Torrozelo, Torroselo",
+      "gentilico": "torroselense",
+      "observacoes": "torrozelense"
+    },
+    {
+      "localidade": "Tortosendo",
+      "gentilico": "tortosendense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Touguinhó",
+      "gentilico": "touguinhoense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tourém",
+      "gentilico": "tourense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tourigo",
+      "gentilico": "touriguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Touro",
+      "gentilico": "tourense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Trafaria",
+      "gentilico": "trafariense",
+      "observacoes": "trafarense"
+    },
+    {
+      "localidade": "Tramaga",
+      "gentilico": "tramaguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tramagal",
+      "gentilico": "tramagalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Trancoso",
+      "gentilico": "trancosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Trandeiras",
+      "gentilico": "trandeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Trás-os-Montes",
+      "gentilico": "trasmontano",
+      "observacoes": "transmontano"
+    },
+    {
+      "localidade": "Travancinha",
+      "gentilico": "travancinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Travassos",
+      "gentilico": "travassense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Treixedo",
+      "gentilico": "treixedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Trofa",
+      "gentilico": "trofense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Troviscal",
+      "gentilico": "troviscalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Tunes",
+      "gentilico": "tunense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Turcifal",
+      "gentilico": "turcifalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Turiz",
+      "gentilico": "turizense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Turquel",
+      "gentilico": "turquelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ucha",
+      "gentilico": "uchense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ul",
+      "gentilico": "ulense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Ulme",
+      "gentilico": "ulmense",
+      "observacoes": "pinéu"
+    },
+    {
+      "localidade": "Unhos",
+      "gentilico": "unhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Urgezes",
+      "gentilico": "colgesense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Urqueira",
+      "gentilico": "urqueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Urzelina",
+      "gentilico": "urzelinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Usseira",
+      "gentilico": "usseirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vagos",
+      "gentilico": "vaguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vaiamonte",
+      "gentilico": "vaiamontense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vairão",
+      "gentilico": "vaironense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Valada",
+      "gentilico": "valadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Valadares",
+      "gentilico": "valadarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Valado dos Frades",
+      "gentilico": "valadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Valbom",
+      "gentilico": "valboense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Valdujo",
+      "gentilico": "valdujense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vale Covo",
+      "gentilico": "valcovense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vale da Mula",
+      "gentilico": "mulense",
+      "observacoes": "valemulense"
+    },
+    {
+      "localidade": "Vale da Pedra",
+      "gentilico": "valepedrense",
+      "observacoes": "vale-pedrense"
+    },
+    {
+      "localidade": "Vale de Cambra",
+      "gentilico": "valecambrense",
+      "observacoes": "cambrense, vale-cambrense"
+    },
+    {
+      "localidade": "Vale de Cavalos",
+      "gentilico": "valcavalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vale de Figueira",
+      "gentilico": "vale-figueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vale de Milhaços",
+      "gentilico": "milhacense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vale de Vargo",
+      "gentilico": "valvarguense",
+      "observacoes": "valvargueiro"
+    },
+    {
+      "localidade": "Vale do Arco",
+      "gentilico": "valdoarquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vale de Pereiras",
+      "gentilico": "vale-pereirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vale do Sousa",
+      "gentilico": "vale-sousense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vale Grande",
+      "gentilico": "valgrandense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Válega",
+      "gentilico": "valeguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Valença",
+      "gentilico": "valenciano",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Valezim",
+      "gentilico": "valezinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Valmaior",
+      "gentilico": "valmaiorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Valongo",
+      "gentilico": "valonguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Valpaços",
+      "gentilico": "valpacense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Valpedre",
+      "gentilico": "valpedrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Valverde",
+      "gentilico": "valverdense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vaqueiros",
+      "gentilico": "vaqueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Varejão",
+      "gentilico": "varejense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Várzea dos Cavaleiros",
+      "gentilico": "varzeense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vassal",
+      "gentilico": "vassalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vau",
+      "gentilico": "vauense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Veiros",
+      "gentilico": "veirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Velas",
+      "gentilico": "velense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Venade",
+      "gentilico": "venadense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vendas Novas",
+      "gentilico": "vendasnovense",
+      "observacoes": "vendeano"
+    },
+    {
+      "localidade": "Vendinha",
+      "gentilico": "vendinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vera Cruz",
+      "gentilico": "veracruzense",
+      "observacoes": "vera cruzense"
+    },
+    {
+      "localidade": "Verdelhos",
+      "gentilico": "verdelhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Verdoejo",
+      "gentilico": "verdoejense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vermoil",
+      "gentilico": "vermoilense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Verride",
+      "gentilico": "verridense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vestiaria",
+      "gentilico": "vestiariense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Viana do Alentejo",
+      "gentilico": "vianense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Viana do Castelo",
+      "gentilico": "vianense",
+      "observacoes": "vianês"
+    },
+    {
+      "localidade": "Viatodos",
+      "gentilico": "viatodense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vidago",
+      "gentilico": "vidaguense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vidigal de Baixo",
+      "gentilico": "vidigalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vidigueira",
+      "gentilico": "vidigueirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vieira de Leiria",
+      "gentilico": "vieirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vieira do Minho",
+      "gentilico": "vieirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Alva",
+      "gentilico": "vilalvense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Boa",
+      "gentilico": "vilaboense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Boim",
+      "gentilico": "vilaboinense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Caiz",
+      "gentilico": "vilacaense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Chã de Ourique",
+      "gentilico": "ouriquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Cova",
+      "gentilico": "vilacovense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila da Ponte",
+      "gentilico": "vila-pontense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila de Frades",
+      "gentilico": "vilafradense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila de Punhe",
+      "gentilico": "vila-punhense",
+      "observacoes": "vilapunhense"
+    },
+    {
+      "localidade": "Vila de São Sebastião",
+      "gentilico": "sebastianense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila do Carvalho",
+      "gentilico": "carvalhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila do Conde",
+      "gentilico": "vila-condense",
+      "observacoes": "vilacondense"
+    },
+    {
+      "localidade": "Vila Flor",
+      "gentilico": "vilaflorense",
+      "observacoes": "vila-florense, vila florense"
+    },
+    {
+      "localidade": "Vila Franca da Beira",
+      "gentilico": "vilafranquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Franca de Xira",
+      "gentilico": "vila-franquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Franca do Campo",
+      "gentilico": "vila-franquense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Maior",
+      "gentilico": "vilamaiorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Moreira",
+      "gentilico": "moreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Mou",
+      "gentilico": "vilamouense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Nogueira de Azeitão",
+      "gentilico": "azeitonense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Nova",
+      "gentilico": "vilanovense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Nova da Barquinha",
+      "gentilico": "barquinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Nova da Telha",
+      "gentilico": "vilanovense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Nova de Cacela",
+      "gentilico": "cacelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Nova de Cerveira",
+      "gentilico": "cerveirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Nova de Famalicão",
+      "gentilico": "famalicense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Nova de Foz Côa",
+      "gentilico": "foz-coense",
+      "observacoes": "fozcoense"
+    },
+    {
+      "localidade": "Vila Nova de Gaia",
+      "gentilico": "gaiense",
+      "observacoes": "vila-novense"
+    },
+    {
+      "localidade": "Vila Nova de Milfontes",
+      "gentilico": "milfontense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Nova de Paiva",
+      "gentilico": "paivense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Nova de Poiares",
+      "gentilico": "poiarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Nova do Campo",
+      "gentilico": "campense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Pouca de Aguiar",
+      "gentilico": "aguiarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Praia de Âncora",
+      "gentilico": "ancorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Praia da Vitória",
+      "gentilico": "praiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Real",
+      "gentilico": "vila-realense",
+      "observacoes": "vilarrealense, vilarealense"
+    },
+    {
+      "localidade": "Vila Real de Santo António",
+      "gentilico": "vila-realense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vilarelho da Raia",
+      "gentilico": "vilarraiense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Velha de Ródão",
+      "gentilico": "rodense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Verde",
+      "gentilico": "vilaverdense",
+      "observacoes": "vila-verdense"
+    },
+    {
+      "localidade": "Vila Verde de Ficalho",
+      "gentilico": "ficalhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Viçosa",
+      "gentilico": "calipolense",
+      "observacoes": "calipolitano, vila-viçosense, vilaçosano, vilaçosense"
+    },
+    {
+      "localidade": "Vila de Rei",
+      "gentilico": "vilarregense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vila Meã",
+      "gentilico": "vilameanense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vilar",
+      "gentilico": "vilarense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vilar Chão",
+      "gentilico": "vilarchão [ carece de fontes ]?",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vilar de Mouros",
+      "gentilico": "vilarmourense",
+      "observacoes": "vilamourense"
+    },
+    {
+      "localidade": "Vilar Formoso",
+      "gentilico": "vilar-formosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vilar Maior",
+      "gentilico": "vilarmaiorense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vilarinho",
+      "gentilico": "vilarinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vildemoinhos",
+      "gentilico": "vildemoinhense",
+      "observacoes": "trambelo"
+    },
+    {
+      "localidade": "Vilela",
+      "gentilico": "vilelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vimieiro",
+      "gentilico": "vimieirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vimioso",
+      "gentilico": "vimiosense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vinha das Pedras",
+      "gentilico": "vinhense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vinhais",
+      "gentilico": "vinhaense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vinhal",
+      "gentilico": "vinhalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Viseu",
+      "gentilico": "viseense",
+      "observacoes": "visiense"
+    },
+    {
+      "localidade": "Vizela",
+      "gentilico": "vizelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vodra",
+      "gentilico": "vodrense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Vouzela",
+      "gentilico": "vouzelense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Zambujal",
+      "gentilico": "zambujalense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Zambujeira do Mar",
+      "gentilico": "zambujeirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Zebreira",
+      "gentilico": "zebreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Zebreiros",
+      "gentilico": "zebreirense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Zedes",
+      "gentilico": "zedense",
+      "observacoes": ""
+    },
+    {
+      "localidade": "Zibreira",
+      "gentilico": "zibreirense",
+      "observacoes": ""
+    }
+  ],
+  "meta": {
+    "title": "Gentílicos de localidades de Portugal - Free Download",
+    "description": "Gentílicos (nomes dos habitantes) de cidades, vilas, freguesias e outras localidades de Portugal, com observações sobre variantes quando existem. Fonte: Wikipédia em português. Contains 1467 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Gentílicos de localidades de Portugal | ListBase",
+    "seo_description": "Download Gentílicos de localidades de Portugal — 1467 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 1467 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_gentílicos_de_Portugal"
+    ]
+  }
+}
