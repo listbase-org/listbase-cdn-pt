@@ -1,0 +1,176 @@
+{
+  "id": "pt-br-estados-emissoes-co2-2021",
+  "name": "Unidades federativas do Brasil por emissões de CO₂ (2021)",
+  "title": "Unidades federativas do Brasil por emissões de CO₂ (2021)",
+  "description": "Emissões de dióxido de carbono (toneladas de CO₂) por unidade federativa do Brasil em 2021, ordenadas da maior para a menor. Fonte: Wikipédia em português.",
+  "category": "environment",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_emissões_de_dióxido_de_carbono",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_emissões_de_dióxido_de_carbono",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "posicao",
+      "label": "Posicao",
+      "type": "number"
+    },
+    {
+      "key": "unidade_federativa",
+      "label": "Unidade Federativa",
+      "type": "string"
+    },
+    {
+      "key": "emissoes_co2_toneladas_2021",
+      "label": "Emissoes Co2 Toneladas 2021",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "posicao": 1,
+      "unidade_federativa": "Pará",
+      "emissoes_co2_toneladas_2021": 447927368
+    },
+    {
+      "posicao": 2,
+      "unidade_federativa": "Mato Grosso",
+      "emissoes_co2_toneladas_2021": 269374502
+    },
+    {
+      "posicao": 3,
+      "unidade_federativa": "Minas Gerais",
+      "emissoes_co2_toneladas_2021": 168233652
+    },
+    {
+      "posicao": 4,
+      "unidade_federativa": "São Paulo",
+      "emissoes_co2_toneladas_2021": 156729714
+    },
+    {
+      "posicao": 5,
+      "unidade_federativa": "Amazonas",
+      "emissoes_co2_toneladas_2021": 138845370
+    },
+    {
+      "posicao": 6,
+      "unidade_federativa": "Rondônia",
+      "emissoes_co2_toneladas_2021": 137889790
+    },
+    {
+      "posicao": 7,
+      "unidade_federativa": "Maranhão",
+      "emissoes_co2_toneladas_2021": 117153449
+    },
+    {
+      "posicao": 8,
+      "unidade_federativa": "Rio Grande do Sul",
+      "emissoes_co2_toneladas_2021": 107764638
+    },
+    {
+      "posicao": 9,
+      "unidade_federativa": "Goiás",
+      "emissoes_co2_toneladas_2021": 92896270
+    },
+    {
+      "posicao": 10,
+      "unidade_federativa": "Paraná",
+      "emissoes_co2_toneladas_2021": 86285774
+    },
+    {
+      "posicao": 11,
+      "unidade_federativa": "Mato Grosso do Sul",
+      "emissoes_co2_toneladas_2021": 81499353
+    },
+    {
+      "posicao": 12,
+      "unidade_federativa": "Bahia",
+      "emissoes_co2_toneladas_2021": 81201147
+    },
+    {
+      "posicao": 13,
+      "unidade_federativa": "Rio de Janeiro",
+      "emissoes_co2_toneladas_2021": 73160127
+    },
+    {
+      "posicao": 14,
+      "unidade_federativa": "Roraima",
+      "emissoes_co2_toneladas_2021": 61577269
+    },
+    {
+      "posicao": 15,
+      "unidade_federativa": "Santa Catarina",
+      "emissoes_co2_toneladas_2021": 59090559
+    },
+    {
+      "posicao": 16,
+      "unidade_federativa": "Tocantins",
+      "emissoes_co2_toneladas_2021": 56648512
+    },
+    {
+      "posicao": 17,
+      "unidade_federativa": "Acre",
+      "emissoes_co2_toneladas_2021": 43995706
+    },
+    {
+      "posicao": 18,
+      "unidade_federativa": "Espírito Santo",
+      "emissoes_co2_toneladas_2021": 33371682
+    },
+    {
+      "posicao": 19,
+      "unidade_federativa": "Ceará",
+      "emissoes_co2_toneladas_2021": 28024417
+    },
+    {
+      "posicao": 20,
+      "unidade_federativa": "Pernambuco",
+      "emissoes_co2_toneladas_2021": 25429878
+    },
+    {
+      "posicao": 21,
+      "unidade_federativa": "Piauí",
+      "emissoes_co2_toneladas_2021": 15560077
+    },
+    {
+      "posicao": 22,
+      "unidade_federativa": "Paraíba",
+      "emissoes_co2_toneladas_2021": 12873873
+    },
+    {
+      "posicao": 23,
+      "unidade_federativa": "Sergipe",
+      "emissoes_co2_toneladas_2021": 10637112
+    },
+    {
+      "posicao": 24,
+      "unidade_federativa": "Rio Grande do Norte",
+      "emissoes_co2_toneladas_2021": 9970669
+    },
+    {
+      "posicao": 25,
+      "unidade_federativa": "Alagoas",
+      "emissoes_co2_toneladas_2021": 9063323
+    },
+    {
+      "posicao": 26,
+      "unidade_federativa": "Distrito Federal",
+      "emissoes_co2_toneladas_2021": 7288642
+    },
+    {
+      "posicao": 27,
+      "unidade_federativa": "Amapá",
+      "emissoes_co2_toneladas_2021": 4555255
+    }
+  ],
+  "meta": {
+    "title": "Unidades federativas do Brasil por emissões de CO₂ (2021) - Free Download",
+    "description": "Emissões de dióxido de carbono (toneladas de CO₂) por unidade federativa do Brasil em 2021, ordenadas da maior para a menor. Fonte: Wikipédia em português. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Unidades federativas do Brasil por emissões de CO₂ (2021) | ListBase",
+    "seo_description": "Download Unidades federativas do Brasil por emissões de CO₂ (2021) — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_emissões_de_dióxido_de_carbono"
+    ]
+  }
+}

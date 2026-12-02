@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-01T02:22:44.536Z",
-  "total_datasets": 605,
-  "total_records": 756678,
+  "generated": "2026-12-02T02:32:02.508Z",
+  "total_datasets": 606,
+  "total_records": 756705,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "finance",
@@ -2112,6 +2112,30 @@
         "xlsx": {
           "name": "pt-br-acesso-a-rede-de-esgoto-por-unidade-federativa-2022_PT.xlsx",
           "size": 7752
+        }
+      }
+    },
+    {
+      "id": "pt-br-estados-emissoes-co2-2021",
+      "name": "Unidades federativas do Brasil por emissões de CO₂ (2021)",
+      "category": "environment",
+      "record_count": 27,
+      "columns": [
+        "posicao",
+        "unidade_federativa",
+        "emissoes_co2_toneladas_2021"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_unidades_federativas_do_Brasil_por_emissões_de_dióxido_de_carbono",
+      "updated": "2026-12",
+      "size": 5203,
+      "files": {
+        "csv": {
+          "name": "pt-br-estados-emissoes-co2-2021_PT.csv",
+          "size": 836
+        },
+        "xlsx": {
+          "name": "pt-br-estados-emissoes-co2-2021_PT.xlsx",
+          "size": 7516
         }
       }
     },
