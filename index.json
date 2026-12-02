@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-02T02:32:02.508Z",
-  "total_datasets": 606,
-  "total_records": 756705,
+  "generated": "2026-12-02T02:32:12.136Z",
+  "total_datasets": 607,
+  "total_records": 762275,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -688,6 +688,32 @@
         "xlsx": {
           "name": "pt-br-maiores-empresas-forbes_PT.xlsx",
           "size": 8213
+        }
+      }
+    },
+    {
+      "id": "pt-br-municipios-por-pib-2023",
+      "name": "Municípios do Brasil por PIB (2023)",
+      "category": "economy",
+      "record_count": 5570,
+      "columns": [
+        "posicao",
+        "codigo_ibge",
+        "municipio",
+        "unidade_federativa",
+        "pib_mil_reais_2023"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_municípios_do_Brasil_por_PIB",
+      "updated": "2026-12",
+      "size": 1021669,
+      "files": {
+        "csv": {
+          "name": "pt-br-municipios-por-pib-2023_PT.csv",
+          "size": 317980
+        },
+        "xlsx": {
+          "name": "pt-br-municipios-por-pib-2023_PT.xlsx",
+          "size": 241981
         }
       }
     },
