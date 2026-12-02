@@ -1,0 +1,130 @@
+{
+  "id": "pt-premio-leya-vencedores",
+  "name": "Vencedores do Prémio LeYa",
+  "title": "Vencedores do Prémio LeYa",
+  "description": "Romances vencedores do Prémio LeYa, prémio literário para romances inéditos em língua portuguesa, desde 2008, com ano, obra, autor e país. Fonte: Wikipédia em português.",
+  "category": "culture",
+  "source": "https://pt.wikipedia.org/wiki/Prémio_LeYa",
+  "source_url": "https://pt.wikipedia.org/wiki/Prémio_LeYa",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "ano",
+      "label": "Ano",
+      "type": "number"
+    },
+    {
+      "key": "obra",
+      "label": "Obra",
+      "type": "string"
+    },
+    {
+      "key": "autor",
+      "label": "Autor",
+      "type": "string"
+    },
+    {
+      "key": "pais",
+      "label": "Pais",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ano": 2008,
+      "obra": "O Rastro do Jaguar",
+      "autor": "Murilo Carvalho",
+      "pais": "Brasil"
+    },
+    {
+      "ano": 2009,
+      "obra": "O Olho de Hertzog",
+      "autor": "João Paulo Borges Coelho",
+      "pais": "Moçambique"
+    },
+    {
+      "ano": 2011,
+      "obra": "O Teu Rosto Será o Último",
+      "autor": "João Ricardo Pedro",
+      "pais": "Portugal"
+    },
+    {
+      "ano": 2012,
+      "obra": "Debaixo de Algum Céu",
+      "autor": "Nuno Camarneiro",
+      "pais": "Portugal"
+    },
+    {
+      "ano": 2013,
+      "obra": "Uma Outra Voz",
+      "autor": "Gabriela Ruivo Trindade",
+      "pais": "Portugal"
+    },
+    {
+      "ano": 2014,
+      "obra": "O Meu Irmão",
+      "autor": "Afonso Reis Cabral",
+      "pais": "Portugal"
+    },
+    {
+      "ano": 2015,
+      "obra": "O Coro dos Defuntos",
+      "autor": "António Tavares",
+      "pais": "Portugal"
+    },
+    {
+      "ano": 2017,
+      "obra": "Os Loucos da Rua Mazur",
+      "autor": "João Pinto Coelho",
+      "pais": "Portugal"
+    },
+    {
+      "ano": 2018,
+      "obra": "Torto Arado",
+      "autor": "Itamar Vieira Junior",
+      "pais": "Brasil"
+    },
+    {
+      "ano": 2021,
+      "obra": "As Pessoas Invisíveis",
+      "autor": "José Carlos Barros",
+      "pais": "Portugal"
+    },
+    {
+      "ano": 2022,
+      "obra": "A Arte de Driblar Destinos",
+      "autor": "Celso José da Costa",
+      "pais": "Brasil"
+    },
+    {
+      "ano": 2023,
+      "obra": "Não Há Pássaros Aqui",
+      "autor": "Victor Vidal",
+      "pais": "Brasil"
+    },
+    {
+      "ano": 2024,
+      "obra": "Pés de Barro",
+      "autor": "Nuno Duarte",
+      "pais": "Portugal"
+    },
+    {
+      "ano": 2025,
+      "obra": "A Sombra das Árvores no Inverno",
+      "autor": "Carla Pais",
+      "pais": "Portugal"
+    }
+  ],
+  "meta": {
+    "title": "Vencedores do Prémio LeYa - Free Download",
+    "description": "Romances vencedores do Prémio LeYa, prémio literário para romances inéditos em língua portuguesa, desde 2008, com ano, obra, autor e país. Fonte: Wikipédia em português. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Vencedores do Prémio LeYa | ListBase",
+    "seo_description": "Download Vencedores do Prémio LeYa — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Prémio_LeYa"
+    ]
+  }
+}

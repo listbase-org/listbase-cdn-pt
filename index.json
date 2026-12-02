@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-02T02:32:12.136Z",
-  "total_datasets": 607,
-  "total_records": 762275,
+  "generated": "2026-12-02T02:32:21.275Z",
+  "total_datasets": 608,
+  "total_records": 762289,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "economy",
@@ -559,6 +559,31 @@
         "xlsx": {
           "name": "pt-premio-camoes_PT.xlsx",
           "size": 8810
+        }
+      }
+    },
+    {
+      "id": "pt-premio-leya-vencedores",
+      "name": "Vencedores do Prémio LeYa",
+      "category": "culture",
+      "record_count": 14,
+      "columns": [
+        "ano",
+        "obra",
+        "autor",
+        "pais"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Prémio_LeYa",
+      "updated": "2026-12",
+      "size": 3407,
+      "files": {
+        "csv": {
+          "name": "pt-premio-leya-vencedores_PT.csv",
+          "size": 878
+        },
+        "xlsx": {
+          "name": "pt-premio-leya-vencedores_PT.xlsx",
+          "size": 7404
         }
       }
     },
