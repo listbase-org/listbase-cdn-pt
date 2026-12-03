@@ -1,0 +1,625 @@
+{
+  "id": "pt-cronologia-descobrimentos-portugueses",
+  "name": "Cronologia dos Descobrimentos Portugueses",
+  "title": "Cronologia dos Descobrimentos Portugueses",
+  "description": "Cronologia das viagens, descobertas e explorações portuguesas entre os séculos XIV e XVII (de Ceuta e da Madeira ao Brasil, à Índia, ao Japão e ao Tibete), com data, descrição, oceano ou mar, região e rei de Portugal. Fonte: Wikipédia em português.",
+  "category": "history",
+  "source": "https://pt.wikipedia.org/wiki/Cronologia_dos_descobrimentos_portugueses",
+  "source_url": "https://pt.wikipedia.org/wiki/Cronologia_dos_descobrimentos_portugueses",
+  "updated": "2026-12",
+  "record_count": 82,
+  "columns": [
+    {
+      "key": "data",
+      "label": "Data",
+      "type": "number"
+    },
+    {
+      "key": "descobrimento",
+      "label": "Descobrimento",
+      "type": "string"
+    },
+    {
+      "key": "oceano_mar",
+      "label": "Oceano Mar",
+      "type": "string"
+    },
+    {
+      "key": "continente_arquipelago",
+      "label": "Continente Arquipelago",
+      "type": "string"
+    },
+    {
+      "key": "rei",
+      "label": "Rei",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "data": "1336",
+      "descobrimento": "Provável primeira expedição às ilhas Canárias, a que se seguiram expedições adicionais em 1340 e 1341, embora tal seja disputada.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "Canárias",
+      "rei": "Afonso IV (1325-1357)"
+    },
+    {
+      "data": "1415",
+      "descobrimento": "Tropas portuguesas sob o comando de João I de Portugal conquistam Ceuta. Este acontecimento é geralmente referido como o início da expansão ou descobrimentos Portugueses.",
+      "oceano_mar": "",
+      "continente_arquipelago": "África do Norte",
+      "rei": "João I (1385-1433)"
+    },
+    {
+      "data": "1419",
+      "descobrimento": "João Gonçalves Zarco e Tristão Vaz Teixeira descobrem a Ilha de Porto Santo, na Madeira.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "Arquipélago da Madeira",
+      "rei": "João I (1385-1433)"
+    },
+    {
+      "data": "1420",
+      "descobrimento": "Os mesmos navegadores, com Bartolomeu Perestrelo, descobrem a Ilha da Madeira, que foi de imediato colonizada.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "Arquipélago da Madeira",
+      "rei": "João I (1385-1433)"
+    },
+    {
+      "data": "1422",
+      "descobrimento": "Após sucessivas viagens, o cabo Não, considerado o limite navegável a sul por árabes e europeus, é ultrapassado, alcançando-se o Bojador.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África",
+      "rei": "João I (1385-1433)"
+    },
+    {
+      "data": "1427",
+      "descobrimento": "Diogo de Silves descobre (ou redescobre) as ilhas açorianas ocidentais e centrais, que seriam colonizadas em 1431 por Gonçalo Velho Cabral.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "Arquipélago dos Açores",
+      "rei": "João I (1385-1433)"
+    },
+    {
+      "data": "1434",
+      "descobrimento": "Gil Eanes dobra o Cabo Bojador, dissipando o terror que este promontório inspirava.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África (Saara Ocidental)",
+      "rei": "Duarte I (1433-38)"
+    },
+    {
+      "data": "1435 -1435",
+      "descobrimento": "Gil Eanes e Afonso Gonçalves Baldaia descobrem Angra de Ruivos e este último chegou ao Rio de Ouro, no Saara Ocidental.",
+      "oceano_mar": "",
+      "continente_arquipelago": "África (Saara ocidental)",
+      "rei": "Duarte I (1433-38)"
+    },
+    {
+      "data": "1441",
+      "descobrimento": "Nuno Tristão chega ao Cabo Branco com Gonçalo Afonso.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África (Mauritânia)",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1443",
+      "descobrimento": "Nuno Tristão entrou no golfo de Arguim.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África (Mauritânia)",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1443",
+      "descobrimento": "O regente D. Pedro decreta o monopólio da navegação na costa oeste Africana, reconhecido pela bula Rex regum, que atribui ao irmão Infante D. Henrique \"o Navegador\".",
+      "oceano_mar": "",
+      "continente_arquipelago": "",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1444",
+      "descobrimento": "Dinis Dias descobriu o cabo Cabo Verde (Dakar) e a Ilha de Palma (Goreia).",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África (Senegal)",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1445",
+      "descobrimento": "Álvaro Fernandes passou além do Cabo Verde (cabo), Goreia e chegou ao \"Cabo dos Mastros\" (Cabo Roxo? provavelmente entre o Cabo Verde e o rio Gâmbia).",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África (Senegal, Gâmbia)",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1446",
+      "descobrimento": "Álvaro Fernandes chegou ao norte da Guiné-Bissau.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África (Guiné-Bissau)",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1452",
+      "descobrimento": "Diogo de Teive descobriu as ilhas Flores e Corvo nos Açores.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "Arquipélago dos Açores",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1455",
+      "descobrimento": "Bula Romanus Pontifex do Papa Nicolau V confirma as explorações portuguesas e declara que todas as terras e mares a sul do Cabo Bojador e do Cabo Não são pertença dos reis de Portugal.",
+      "oceano_mar": "",
+      "continente_arquipelago": "",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1455",
+      "descobrimento": "Alvise Cadamosto explora do rio Gâmbia ao rio Geba (Guiné-Bissau) e o arquipélago dos Bijagós. Na foz do Gâmbia, ao notar o quase desaparecimento da Estrela Polar no horizonte, esboçou a primeira representação da constelação Cruzeiro do Sul.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África (Gâmbia, Guiné-Bissau)",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1456–1460",
+      "descobrimento": "Viagens de Alvise Cadamosto, Diogo Gomes e António da Noli descobriram as primeiras ilhas do arquipélago de Cabo Verde (Boavista, Santiago, Maio e Sal).",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "Arquipélago de Cabo Verde",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1459",
+      "descobrimento": "Afonso V encomenda o mapa-múndi que reúne o conhecimento geográfico da época aos venezianos Fra Mauro e Andrea Bianco.",
+      "oceano_mar": "",
+      "continente_arquipelago": "",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1460",
+      "descobrimento": "Morte do Infante D. Henrique. A sua exploração sistemática do Atlântico alcançou em vida os 8º N na costa africana, com a chegada de Pêro de Sintra à que chama Serra Leoa, e os 40º O no oceano Atlântico (Mar dos Sargaços).",
+      "oceano_mar": "",
+      "continente_arquipelago": "",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1461",
+      "descobrimento": "Diogo Gomes e Antonio da Noli descobrem mais ilhas de Cabo Verde.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "Arquipélago de Cabo Verde",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1462",
+      "descobrimento": "Diogo Afonso descobre as cinco ilhas mais ocidentais do arquipélago de Cabo Verde (Brava, São Nicolau, São Vicente, Santo Antão e os ilhéus Branco e Raso).",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "Arquipélago de Cabo Verde",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1469",
+      "descobrimento": "Contrato de Fernão Gomes para a exploração da costa da Guiné a sul da Serra Leoa e comércio de Pimenta-da-Guiné que duraria até 1475.",
+      "oceano_mar": "",
+      "continente_arquipelago": "",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1471",
+      "descobrimento": "João de Santarém e Pêro Escobar encontram a costa da Mina, chegam região do Cabo Três Pontos (Gana) e ao delta do Níger.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África (Gana, Nigéria)",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1472",
+      "descobrimento": "Rui de Sequeira chega a Benim nomeando a área Lagoa de Lagos (actual Lagos (Nigéria)).",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África (Benim, Nigéria)",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1472–1473",
+      "descobrimento": "Fernão Pó explora o rio Vuri que nomeia \"rio dos Camarões \" e as ilhas Formosa (Bioko) e Ano Bom.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África (Golfo da Guiné)",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1472–1474",
+      "descobrimento": "João Vaz Corte-Real e Álvaro Martins Homem poderão ter atingido a Terra Nova. Descoberta não comprovada.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "América do Norte (Canadá)",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1473",
+      "descobrimento": "Lopo Gonçalves descobre o Cabo Lopez, na boca do rio Ogoué e é creditado como o primeiro a cruzar a linha do equador. e chegar ao Hemisfério Sul",
+      "oceano_mar": "Atlântico Sul",
+      "continente_arquipelago": "África (Gabão)",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1475",
+      "descobrimento": "Antes do contrato de Fernão Gomes terminar, Rui de Sequeira e Lopo Gonçalves chegam ao cabo de Santa Catarina, 2º latitude Sul.",
+      "oceano_mar": "Atlântico Sul",
+      "continente_arquipelago": "África (Gabão)",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1474",
+      "descobrimento": "Afonso V consulta o geógrafo Toscanelli, que aconselha a navegação para oeste, para chegar à Índia.",
+      "oceano_mar": "",
+      "continente_arquipelago": "",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1479",
+      "descobrimento": "O Tratado das Alcáçovas estabelece o controlo português dos Açores, Guiné, Elmina, Madeira e Cabo Verde e o controlo castelhano das ilhas Canárias.",
+      "oceano_mar": "",
+      "continente_arquipelago": "",
+      "rei": "Afonso V (1438-81)"
+    },
+    {
+      "data": "1482–1484",
+      "descobrimento": "Diogo Cão chegou ao estuário do rio Congo onde deixou um Padrão de pedra, substituindo as habituais cruzes de madeira; subiu 150Km a montante do rio até às cataratas de Yellala.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África (Angola)",
+      "rei": "João II (1481-95)"
+    },
+    {
+      "data": "1484–1486",
+      "descobrimento": "Afonso de Paiva, Duarte Pacheco Pereira e José Vizinho contactam o Reino de Benim onde a presença de pimenta indicia a proximidade da Índia.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África (Nigéria)",
+      "rei": "João II (1481-95)"
+    },
+    {
+      "data": "1485–1486",
+      "descobrimento": "Segunda viagem de Diogo Cão leva Martin Behaim como cosmógrafo, passa o Cabo Padrão (Cabo Cross) e terá chegado a Walvis Bay, na Namíbia.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África (Namíbia)",
+      "rei": "João II (1481-95)"
+    },
+    {
+      "data": "1487",
+      "descobrimento": "Gonçalo Eanes e Pêro de Évora sobem o rio Senegal numa expedição ao interior africano até Tucurol e Timbuctu.",
+      "oceano_mar": "",
+      "continente_arquipelago": "África (Mauritânia, Senegal)",
+      "rei": "João II (1481-95)"
+    },
+    {
+      "data": "1487",
+      "descobrimento": "Afonso de Paiva e Pêro da Covilhã partiram de Lisboa, viajando por terra em busca do reino do Preste João, na Etiópia.",
+      "oceano_mar": "",
+      "continente_arquipelago": "África (Etiópia)",
+      "rei": "João II (1481-95)"
+    },
+    {
+      "data": "1487–1488",
+      "descobrimento": "Bartolomeu Dias dobra o Cabo das Tormentas, futuro Cabo da Boa Esperança, coroando 50 anos de esforço e numerosas expedições, entrando pela primeira vez no Oceano Índico. Afonso de Paiva e Pêro da Covilhã chegam a Adem.",
+      "oceano_mar": "Atlântico/Índico",
+      "continente_arquipelago": "",
+      "rei": "João II (1481-95)"
+    },
+    {
+      "data": "1489–1492",
+      "descobrimento": "Foram feitas várias expedições ao Atlântico Sul para mapear os ventos.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "",
+      "rei": "João II (1481-95)"
+    },
+    {
+      "data": "1494",
+      "descobrimento": "Assinado o Tratado de Tordesilhas \"dividindo\" o mundo por descobrir entre Portugal e o recém-formado Reino da Espanha, na sequência da contestação de D. João II às pretensões espanholas após a viagem de Cristóvão Colombo.",
+      "oceano_mar": "",
+      "continente_arquipelago": "",
+      "rei": "João II (1481-95)"
+    },
+    {
+      "data": "1495 ou 1500",
+      "descobrimento": "Viagem de João Fernandes Lavrador e Pêro de Barcelos à Gronelândia (Terra do Bacalhau). Nesta viagem avistaram a terra que nomearam Labrador (lavrador).",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "América do Norte (Gronelândia)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1497–1499",
+      "descobrimento": "Vasco da Gama comandou a primeira frota a contornar África e chegar a Calecute na Índia, e regressou.",
+      "oceano_mar": "Índico",
+      "continente_arquipelago": "Ásia (Índia)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1498",
+      "descobrimento": "Duarte Pacheco Pereira terá explorado o Atlântico Sul (e terá alcançado a foz do rio Amazonas e a ilha do Marajó no que terá sido uma expedição secreta – não existem provas)",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "América do Sul",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1500–1501",
+      "descobrimento": "A segunda frota para a Índia comandada por Pedro Álvares Cabral atinge o Brasil, aportando em Porto Seguro.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "América do Sul (Brasil)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1500–1501",
+      "descobrimento": "Gaspar Corte Real e Miguel Corte Real atingiram a Terra Nova, que nomeou Terras de Corte Real (Canadá).",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "América do Norte (Canadá)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1500",
+      "descobrimento": "A 10 de Agosto Diogo Dias, navegador da frota de Pedro Álvares Cabral na segunda armada à Índia, descobriu uma ilha a que deu o nome de São Lourenço, mais tarde designada Madagáscar.",
+      "oceano_mar": "Índico",
+      "continente_arquipelago": "África Oriental (Madagáscar)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1502",
+      "descobrimento": "Vasco da Gama vindo da Índia avistou as então chamadas Ilhas do Almirante (Seychelles).",
+      "oceano_mar": "Índico",
+      "continente_arquipelago": "África Oriental",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1502",
+      "descobrimento": "Miguel Corte-Real partiu para a Nova Inglaterra em busca do seu irmão Gaspar. João da Nova descobriu a Ilha de Ascensão. Fernão de Noronha descobriu as ilhas que mantêm o seu nome, Fernando Noronha, em Pernambuco.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1503",
+      "descobrimento": "De regresso do Oriente Estêvão da Gama descobriu a Ilha de Santa Helena.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1503",
+      "descobrimento": "A caminho da Índia António de Saldanha foi o primeiro europeu a ancorar na Baía de Saldanha e a ascender à Montanha da Mesa, que nomeou, na atual África do Sul.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África do Sul",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1505",
+      "descobrimento": "Gonçalo Álvares, da frota do primeiro vice-rei, ruma a sul, onde \"a água e até o vinho gelavam\" descobrindo a Ilha de Gonçalo Álvares (Gough Island).",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1505–1506",
+      "descobrimento": "Lourenço de Almeida é enviado às Maldivas e chegou ao que chamou Ceilão (Sri Lanka), a \"Taprobana\" dos registos clássicos gregos.",
+      "oceano_mar": "Índico",
+      "continente_arquipelago": "Ásia",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1506",
+      "descobrimento": "Tristão da Cunha descobriu a Ilha de Tristão da Cunha no Atlântico Sul. Navegadores portugueses aportaram em Madagáscar.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "África do Sul",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1507–1512",
+      "descobrimento": "Os portugueses foram os primeiros europeus a aportar nas Ilhas Mascarenhas, no Índico, nomeadas em homenagem a Pedro Mascarenhas",
+      "oceano_mar": "Índico",
+      "continente_arquipelago": "Ilhas Mascarenhas",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1509",
+      "descobrimento": "Diogo Lopes de Sequeira atravessou o golfo de Bengala e chegou a Sumatra e Malaca (Malásia), com ele viajava Fernão de Magalhães, que viria a iniciar a primeira viagem de circum-navegação ao globo, a serviço de Espanha em 1519-22.",
+      "oceano_mar": "Índico",
+      "continente_arquipelago": "Ásia (Sudeste Asiático)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1511",
+      "descobrimento": "Duarte Fernandes foi o primeiro europeu a chegar ao Reino do Sião (Tailândia), enviado por Afonso de Albuquerque durante a conquista de Malaca.",
+      "oceano_mar": "Índico",
+      "continente_arquipelago": "Ásia (Tailândia)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1511",
+      "descobrimento": "Rui Nunes da Cunha foi o primeiro europeu a chegar a Pegu (Birmânia, Myanmar), enviado por Albuquerque.",
+      "oceano_mar": "Índico",
+      "continente_arquipelago": "Ásia (Birmânia)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1511",
+      "descobrimento": "António de Abreu, Francisco Serrão e Simão Afonso Bisagudo são enviados por Albuquerque em busca das \"ilhas das especiarias\". Serrão naufraga em Ternate nas Molucas (Indonésia).",
+      "oceano_mar": "Índico",
+      "continente_arquipelago": "Ásia (Sudeste asiático)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1512",
+      "descobrimento": "António de Abreu chegou à ilha de Timor e às ilhas Banda, Ambão e Seram.",
+      "oceano_mar": "Índico",
+      "continente_arquipelago": "Ásia (Sudeste asiático)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1512",
+      "descobrimento": "Pedro Mascarenhas descobriu a ilha Diego Garcia. Chegou também à ilha Maurícia, que poderia já ser conhecida em expedições anteriores de Diogo Dias e Afonso de Albuquerque.",
+      "oceano_mar": "Índico",
+      "continente_arquipelago": "Ilhas Mascarenhas",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1512–1514",
+      "descobrimento": "João de Lisboa e Estêvão Fróis exploram o estuário do Rio da Prata e provavelmente o Golfo de San Matías a 42° Sul na Argentina. Cristóvão de Haro, financiador da expedição, testemunha a viagem e as notícias que Lisboa e Fróis recolheram do Rei Branco (o imperador Inca), assim como o machado de prata obtido junto dos nativos e que ofereceram ao rei D. Manuel I.",
+      "oceano_mar": "Atlântico",
+      "continente_arquipelago": "América do Sul (Uruguai/Argentina)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1513",
+      "descobrimento": "Afonso de Albuquerque atravessa o estreito de Babelmândebe no Mar Vermelho liderando a primeira frota europeia a navegar nessas águas.",
+      "oceano_mar": "Mar Vermelho",
+      "continente_arquipelago": "África/Ásia",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1513",
+      "descobrimento": "Jorge Álvares partindo de Malaca é o primeiro europeu a aportar no sul da China, na Ilha de Lintin, no estuário do Rio das Pérolas.",
+      "oceano_mar": "Índico/Pacífico",
+      "continente_arquipelago": "Ásia (China)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1516",
+      "descobrimento": "Portugueses aportam em Da Nang, no Reino de Champa que nomeiam Cochinchina, (actual Vietname).",
+      "oceano_mar": "Índico",
+      "continente_arquipelago": "Ásia (Indochina)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1516–1517",
+      "descobrimento": "Rafael Perestrelo comandou o primeiro navio comercial a aportar na China continental, em Cantão. Fernão Pires de Andrade e Tomé Pires foram enviados de D. Manuel I para estabelecer relações oficiais entre o Império Português e a Dinastia Ming, no reinado do imperador Zhengde.",
+      "oceano_mar": "Índico/Pacífico",
+      "continente_arquipelago": "Ásia (China)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1520",
+      "descobrimento": "Francisco Álvares e uma embaixada portuguesa chegam à Etiópia onde encontram Pêro da Covilhã.",
+      "oceano_mar": "Índico",
+      "continente_arquipelago": "África",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1520",
+      "descobrimento": "(Diogo Pacheco terá visitado Kimberley, na Austrália em busca da \"Ilha do Ouro\" a sul e a sudeste de Sumatra, Java e Sunda, informado por Malaios e Sumatreses, presentes na sua tripulação. – descoberta não reconhecida oficialmente)",
+      "oceano_mar": "Índico/Pacífico",
+      "continente_arquipelago": "(Sudeste asiático/Oceania)",
+      "rei": "Manuel I (1495-1521)"
+    },
+    {
+      "data": "1522",
+      "descobrimento": "(Cristóvão de Mendonça terá descoberto a Austrália e Nova Zelândia, partindo de Belém em 1521. [ carece de fontes ]? – descoberta não reconhecida oficialmente)",
+      "oceano_mar": "Índico/Pacífico",
+      "continente_arquipelago": "(Oceania)",
+      "rei": "João III (1521-57)"
+    },
+    {
+      "data": "1525",
+      "descobrimento": "Gomes de Sequeira e Diogo da Rocha foram enviados pelo governador Jorge de Meneses, à descoberta de territórios a norte das Molucas, foram os primeiros europeus a chegar às Ilhas Carolinas, a nordeste da Nova Guiné, que então nomearam \"Ilhas de Sequeira\". (A Austrália teria sido descoberta por Cristóvão de Mendonça e Gomes de Sequeira em 1525 – descoberta não reconhecida oficialmente)",
+      "oceano_mar": "Pacífico",
+      "continente_arquipelago": "Ilhas Carolinas",
+      "rei": "João III (1521-57)"
+    },
+    {
+      "data": "1525",
+      "descobrimento": "Aleixo Garcia explora o Rio da Prata a serviço de Espanha, como membro da expedição de Juan Díaz de Solís e, mais tarde, liderando uma expedição privada de Europeus e indios Guarani, explora o Paraguai e a Bolívia. Aleixo Garcia foi o primeiro europeu a atravessar o Chaco e a conseguir penetrar nas defesas exteriores do Império Inca, já nas colinas dos Andes e na região de Sucre, na atual Bolívia. Aleixo Garcia foi o primeiro europeu a fazê-lo, realizando a façanha oito anos antes de Francisco Pizarro.",
+      "oceano_mar": "América do Sul",
+      "continente_arquipelago": "Brasil/Paraguai/Bolívia",
+      "rei": "João III (1521-57)"
+    },
+    {
+      "data": "1526",
+      "descobrimento": "Jorge de Meneses aportou na ilha Waigeo na Papua Ocidental (Nova Guiné)",
+      "oceano_mar": "Pacífico",
+      "continente_arquipelago": "Oceania (Melanésia)",
+      "rei": "João III (1521-57)"
+    },
+    {
+      "data": "1528",
+      "descobrimento": "Diogo Rodrigues explorou o arquipélago das Mascarenhas, que nomeou em homenagem ao seu companheiro Pedro de Mascarenhas, que compreende a Reunião, Maurícia e Rodrigues.",
+      "oceano_mar": "Índico",
+      "continente_arquipelago": "Ilhas Mascarenhas",
+      "rei": "João III (1521-57)"
+    },
+    {
+      "data": "1529",
+      "descobrimento": "É assinado o Tratado de Saragoça, que estabelece o antimeridiano de Tordesilhas, limite leste das explorações portuguesas e espanholas, para solucionar a chamada \"Questão das Molucas \".",
+      "oceano_mar": "",
+      "continente_arquipelago": "",
+      "rei": "João III (1521-57)"
+    },
+    {
+      "data": "1538",
+      "descobrimento": "João Fogaça chega à Papua-Nova Guiné enviado por António Galvão.",
+      "oceano_mar": "Pacífico",
+      "continente_arquipelago": "Oceania",
+      "rei": "João III (1521-57)"
+    },
+    {
+      "data": "1542–1543",
+      "descobrimento": "Fernão Mendes Pinto, Diogo Zeimoto e Cristóvão Borralho chegaram ao Japão.",
+      "oceano_mar": "Pacífico",
+      "continente_arquipelago": "Ásia (Japão)",
+      "rei": "João III (1521-57)"
+    },
+    {
+      "data": "1586",
+      "descobrimento": "António da Madalena um frade Capuchinho foi um dos primeiros visitantes ocidentais a chegar a Angkor (actual Camboja)",
+      "oceano_mar": "",
+      "continente_arquipelago": "Ásia (Cambodja)",
+      "rei": "Filipe I (1581-98)"
+    },
+    {
+      "data": "1602–1606",
+      "descobrimento": "Bento de Góis, missionário jesuíta, foi o primeiro europeu a percorrer o caminho terrestre da Índia para a China, através da Ásia Central.",
+      "oceano_mar": "",
+      "continente_arquipelago": "Ásia Central",
+      "rei": "Filipe II (1598-1621)"
+    },
+    {
+      "data": "1606",
+      "descobrimento": "Pedro Fernandes de Queirós alcançou as Novas Hébridas e aportou numa grande ilha que pensou ser parte do procurado continente a sul, a que chamou Ilha do Espírito Santo, actual Vanuatu.",
+      "oceano_mar": "Pacífico",
+      "continente_arquipelago": "Oceania (Melanésia)",
+      "rei": "Filipe II (1598-1621)"
+    },
+    {
+      "data": "1606",
+      "descobrimento": "Luís Vaz de Torres (nacionalidade incerta) descobriu o que é hoje chamado Estreito de Torres.",
+      "oceano_mar": "Pacífico",
+      "continente_arquipelago": "Oceania (Austrália, Nova Guiné)",
+      "rei": "Filipe II (1598-1621)"
+    },
+    {
+      "data": "1624",
+      "descobrimento": "António de Andrade e Manuel Marques, missionários jesuítas, viajaram de Agra (Índia) a Chaparangue, sendo os primeiros europeus documentados a chegar ao Tibete.",
+      "oceano_mar": "",
+      "continente_arquipelago": "Ásia (Tibete)",
+      "rei": "Filipe III (1621-40)"
+    },
+    {
+      "data": "1626",
+      "descobrimento": "Estêvão Cacella, missionário jesuíta, viajou através dos Himalaias e foi o primeiro europeu a entrar no Butão.",
+      "oceano_mar": "",
+      "continente_arquipelago": "Ásia (Butão)",
+      "rei": "Filipe III (1621-40)"
+    },
+    {
+      "data": "1636–1638",
+      "descobrimento": "Pedro Teixeira partiu de Belém do Pará subindo o rio Amazonas e alcançou Quito, no Equador, numa expedição de mais de mil homens.",
+      "oceano_mar": "Rio Amazonas",
+      "continente_arquipelago": "Brasil (Rio Amazonas)",
+      "rei": "Filipe III (1621-40)"
+    },
+    {
+      "data": "1660–1662",
+      "descobrimento": "(David Melgueiro partindo de Tanegashima poderá ter realizado a primeira travessia da passagem do Nordeste. Viagem pouco documentada, a serviço da marinha holandesa)",
+      "oceano_mar": "Atlântico Norte",
+      "continente_arquipelago": "Sibéria",
+      "rei": "Afonso VI (1656-62)"
+    }
+  ],
+  "meta": {
+    "title": "Cronologia dos Descobrimentos Portugueses - Free Download",
+    "description": "Cronologia das viagens, descobertas e explorações portuguesas entre os séculos XIV e XVII (de Ceuta e da Madeira ao Brasil, à Índia, ao Japão e ao Tibete), com data, descrição, oceano ou mar, região e rei de Portugal. Fonte: Wikipédia em português. Contains 82 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Cronologia dos Descobrimentos Portugueses | ListBase",
+    "seo_description": "Download Cronologia dos Descobrimentos Portugueses — 82 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 82 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Cronologia_dos_descobrimentos_portugueses"
+    ]
+  }
+}

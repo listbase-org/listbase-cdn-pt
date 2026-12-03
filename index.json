@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-03T02:29:40.152Z",
-  "total_datasets": 610,
-  "total_records": 762628,
+  "generated": "2026-12-03T02:29:49.523Z",
+  "total_datasets": 611,
+  "total_records": 762710,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -4628,6 +4628,32 @@
         "xlsx": {
           "name": "pt-castros-portugal_PT.xlsx",
           "size": 15552
+        }
+      }
+    },
+    {
+      "id": "pt-cronologia-descobrimentos-portugueses",
+      "name": "Cronologia dos Descobrimentos Portugueses",
+      "category": "history",
+      "record_count": 82,
+      "columns": [
+        "data",
+        "descobrimento",
+        "oceano_mar",
+        "continente_arquipelago",
+        "rei"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Cronologia_dos_descobrimentos_portugueses",
+      "updated": "2026-12",
+      "size": 29222,
+      "files": {
+        "csv": {
+          "name": "pt-cronologia-descobrimentos-portugueses_PT.csv",
+          "size": 17469
+        },
+        "xlsx": {
+          "name": "pt-cronologia-descobrimentos-portugueses_PT.xlsx",
+          "size": 14860
         }
       }
     },
