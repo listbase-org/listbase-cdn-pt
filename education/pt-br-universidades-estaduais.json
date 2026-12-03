@@ -1,0 +1,286 @@
+{
+  "id": "pt-br-universidades-estaduais",
+  "name": "Universidades e faculdades estaduais do Brasil",
+  "title": "Universidades e faculdades estaduais do Brasil",
+  "description": "Instituições públicas de ensino superior mantidas pelos governos estaduais do Brasil (universidades estaduais e algumas faculdades estaduais), com sigla e estado. Fonte: Wikipédia em português.",
+  "category": "education",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_universidades_estaduais_do_Brasil",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_universidades_estaduais_do_Brasil",
+  "updated": "2026-12",
+  "record_count": 49,
+  "columns": [
+    {
+      "key": "nome",
+      "label": "Nome",
+      "type": "string"
+    },
+    {
+      "key": "sigla",
+      "label": "Sigla",
+      "type": "string"
+    },
+    {
+      "key": "estado",
+      "label": "Estado",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nome": "Universidade do Distrito Federal Jorge Amaury",
+      "sigla": "UnDF",
+      "estado": "Distrito Federal"
+    },
+    {
+      "nome": "Universidade Estadual de Goiás",
+      "sigla": "UEG",
+      "estado": "Goiás"
+    },
+    {
+      "nome": "Universidade do Estado de Mato Grosso",
+      "sigla": "UNEMAT",
+      "estado": "Mato Grosso"
+    },
+    {
+      "nome": "Universidade Estadual de Mato Grosso do Sul",
+      "sigla": "UEMS",
+      "estado": "Mato Grosso do Sul"
+    },
+    {
+      "nome": "Universidade Estadual de Alagoas",
+      "sigla": "UNEAL",
+      "estado": "Alagoas"
+    },
+    {
+      "nome": "Universidade Estadual de Ciências da Saúde de Alagoas",
+      "sigla": "UNCISAL",
+      "estado": "Alagoas"
+    },
+    {
+      "nome": "Universidade do Estado da Bahia",
+      "sigla": "UNEB",
+      "estado": "Bahia"
+    },
+    {
+      "nome": "Universidade Estadual de Feira de Santana",
+      "sigla": "UEFS",
+      "estado": "Bahia"
+    },
+    {
+      "nome": "Universidade Estadual de Santa Cruz",
+      "sigla": "UESC",
+      "estado": "Bahia"
+    },
+    {
+      "nome": "Universidade Estadual do Sudoeste da Bahia",
+      "sigla": "UESB",
+      "estado": "Bahia"
+    },
+    {
+      "nome": "Universidade Estadual do Ceará",
+      "sigla": "UECE",
+      "estado": "Ceará"
+    },
+    {
+      "nome": "Universidade Estadual Vale do Acaraú",
+      "sigla": "UVA",
+      "estado": "Ceará"
+    },
+    {
+      "nome": "Universidade Regional do Cariri",
+      "sigla": "URCA",
+      "estado": "Ceará"
+    },
+    {
+      "nome": "Universidade Estadual do Maranhão",
+      "sigla": "UEMA",
+      "estado": "Maranhão"
+    },
+    {
+      "nome": "Universidade Estadual da Região Tocantina do Maranhão",
+      "sigla": "UEMASUL",
+      "estado": "Maranhão"
+    },
+    {
+      "nome": "Universidade Estadual da Paraíba",
+      "sigla": "UEPB",
+      "estado": "Paraíba"
+    },
+    {
+      "nome": "Universidade de Pernambuco",
+      "sigla": "UPE",
+      "estado": "Pernambuco"
+    },
+    {
+      "nome": "Universidade Estadual do Piauí",
+      "sigla": "UESPI",
+      "estado": "Piauí"
+    },
+    {
+      "nome": "Universidade do Estado do Rio Grande do Norte",
+      "sigla": "UERN",
+      "estado": "Rio Grande do Norte"
+    },
+    {
+      "nome": "Universidade Estadual de Sergipe",
+      "sigla": "UNESE",
+      "estado": "Sergipe"
+    },
+    {
+      "nome": "Universidade Estadual do Amapá",
+      "sigla": "UEAP",
+      "estado": "Amapá"
+    },
+    {
+      "nome": "Universidade do Estado do Amazonas",
+      "sigla": "UEA",
+      "estado": "Amazonas"
+    },
+    {
+      "nome": "Universidade do Estado do Pará",
+      "sigla": "UEPA",
+      "estado": "Pará"
+    },
+    {
+      "nome": "Universidade Estadual de Roraima",
+      "sigla": "UERR",
+      "estado": "Roraima"
+    },
+    {
+      "nome": "Universidade do Tocantins",
+      "sigla": "UNITINS",
+      "estado": "Tocantins"
+    },
+    {
+      "nome": "Faculdade de Música do Espírito Santo \"Maurício de Oliveira\"",
+      "sigla": "FAMES",
+      "estado": "Espírito Santo"
+    },
+    {
+      "nome": "Universidade Aberta Capixaba",
+      "sigla": "UnAC",
+      "estado": "Espírito Santo"
+    },
+    {
+      "nome": "Universidade do Estado de Minas Gerais",
+      "sigla": "UEMG",
+      "estado": "Minas Gerais"
+    },
+    {
+      "nome": "Universidade Estadual de Montes Claros",
+      "sigla": "UNIMONTES",
+      "estado": "Minas Gerais"
+    },
+    {
+      "nome": "Universidade do Estado do Rio de Janeiro",
+      "sigla": "UERJ",
+      "estado": "Rio de Janeiro"
+    },
+    {
+      "nome": "Universidade Estadual do Norte Fluminense Darcy Ribeiro",
+      "sigla": "UENF",
+      "estado": "Rio de Janeiro"
+    },
+    {
+      "nome": "Faculdade de Educação Tecnológica do Estado do Rio de Janeiro",
+      "sigla": "FAETERJ-Rio",
+      "estado": "Rio de Janeiro"
+    },
+    {
+      "nome": "Instituto Superior de Educação do Rio de Janeiro",
+      "sigla": "ISERJ",
+      "estado": "Rio de Janeiro"
+    },
+    {
+      "nome": "Universidade de São Paulo",
+      "sigla": "USP",
+      "estado": "São Paulo"
+    },
+    {
+      "nome": "Universidade Estadual de Campinas",
+      "sigla": "UNICAMP",
+      "estado": "São Paulo"
+    },
+    {
+      "nome": "Universidade Estadual Paulista \"Júlio de Mesquita Filho\"",
+      "sigla": "UNESP",
+      "estado": "São Paulo"
+    },
+    {
+      "nome": "Universidade Virtual do Estado de São Paulo",
+      "sigla": "UNIVESP",
+      "estado": "São Paulo"
+    },
+    {
+      "nome": "Faculdade de Medicina de Marília",
+      "sigla": "FAMEMA",
+      "estado": "São Paulo"
+    },
+    {
+      "nome": "Faculdade de Medicina de São José do Rio Preto",
+      "sigla": "FAMERP",
+      "estado": "São Paulo"
+    },
+    {
+      "nome": "Faculdade de Tecnologia de São Paulo",
+      "sigla": "FATEC",
+      "estado": "São Paulo"
+    },
+    {
+      "nome": "Universidade Estadual de Maringá",
+      "sigla": "UEM",
+      "estado": "Paraná"
+    },
+    {
+      "nome": "Universidade Estadual de Ponta Grossa",
+      "sigla": "UEPG",
+      "estado": "Paraná"
+    },
+    {
+      "nome": "Universidade Estadual de Londrina",
+      "sigla": "UEL",
+      "estado": "Paraná"
+    },
+    {
+      "nome": "Universidade Estadual do Oeste do Paraná",
+      "sigla": "UNIOESTE",
+      "estado": "Paraná"
+    },
+    {
+      "nome": "Universidade Estadual do Centro-Oeste",
+      "sigla": "UNICENTRO",
+      "estado": "Paraná"
+    },
+    {
+      "nome": "Universidade Estadual do Paraná",
+      "sigla": "UNESPAR",
+      "estado": "Paraná"
+    },
+    {
+      "nome": "Universidade Estadual do Norte do Paraná",
+      "sigla": "UENP",
+      "estado": "Paraná"
+    },
+    {
+      "nome": "Universidade Estadual do Rio Grande do Sul",
+      "sigla": "UERGS",
+      "estado": "Rio Grande do Sul"
+    },
+    {
+      "nome": "Universidade do Estado de Santa Catarina",
+      "sigla": "UDESC",
+      "estado": "Santa Catarina"
+    }
+  ],
+  "meta": {
+    "title": "Universidades e faculdades estaduais do Brasil - Free Download",
+    "description": "Instituições públicas de ensino superior mantidas pelos governos estaduais do Brasil (universidades estaduais e algumas faculdades estaduais), com sigla e estado. Fonte: Wikipédia em português. Contains 49 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Universidades e faculdades estaduais do Brasil | ListBase",
+    "seo_description": "Download Universidades e faculdades estaduais do Brasil — 49 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 49 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_universidades_estaduais_do_Brasil"
+    ]
+  }
+}

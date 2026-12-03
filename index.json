@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-03T02:29:31.103Z",
-  "total_datasets": 609,
-  "total_records": 762579,
+  "generated": "2026-12-03T02:29:40.152Z",
+  "total_datasets": 610,
+  "total_records": 762628,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "entertainment",
@@ -992,6 +992,30 @@
         "xlsx": {
           "name": "pt-br-ministros-educacao_PT.xlsx",
           "size": 10464
+        }
+      }
+    },
+    {
+      "id": "pt-br-universidades-estaduais",
+      "name": "Universidades e faculdades estaduais do Brasil",
+      "category": "education",
+      "record_count": 49,
+      "columns": [
+        "nome",
+        "sigla",
+        "estado"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_universidades_estaduais_do_Brasil",
+      "updated": "2026-12",
+      "size": 7727,
+      "files": {
+        "csv": {
+          "name": "pt-br-universidades-estaduais_PT.csv",
+          "size": 3070
+        },
+        "xlsx": {
+          "name": "pt-br-universidades-estaduais_PT.xlsx",
+          "size": 8383
         }
       }
     },
