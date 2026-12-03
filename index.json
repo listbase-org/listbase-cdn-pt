@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-02T02:32:21.275Z",
-  "total_datasets": 608,
-  "total_records": 762289,
+  "generated": "2026-12-03T02:29:31.103Z",
+  "total_datasets": 609,
+  "total_records": 762579,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "food",
@@ -2424,6 +2424,34 @@
         "xlsx": {
           "name": "pt-br-cotacao-dolar-real-por-ano_PT.xlsx",
           "size": 8095
+        }
+      }
+    },
+    {
+      "id": "pt-br-historico-meta-selic-copom",
+      "name": "Histórico da meta da taxa Selic por reunião do Copom",
+      "category": "finance",
+      "record_count": 290,
+      "columns": [
+        "reuniao_copom",
+        "data_reuniao",
+        "extraordinaria",
+        "inicio_vigencia",
+        "fim_vigencia",
+        "meta_selic_pct",
+        "selic_efetiva_anualizada_pct"
+      ],
+      "source": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros",
+      "updated": "2026-12",
+      "size": 76804,
+      "files": {
+        "csv": {
+          "name": "pt-br-historico-meta-selic-copom_PT.csv",
+          "size": 19184
+        },
+        "xlsx": {
+          "name": "pt-br-historico-meta-selic-copom_PT.xlsx",
+          "size": 18843
         }
       }
     },
