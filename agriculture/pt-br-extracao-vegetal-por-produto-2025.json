@@ -1,0 +1,424 @@
+{
+  "id": "pt-br-extracao-vegetal-por-produto-2025",
+  "name": "Produção da extração vegetal no Brasil por produto (2025)",
+  "title": "Produção da extração vegetal no Brasil por produto (2025)",
+  "description": "Quantidade produzida e valor da produção da extração vegetal no Brasil em 2025 por produto extrativo — açaí, castanha-do-pará, erva-mate, babaçu, carnaúba, piaçava, madeira em tora, lenha, entre outros. Fonte: IBGE, Produção da Extração Vegetal e da Silvicultura (PEVS), tabela 289 do SIDRA.",
+  "category": "agriculture",
+  "source": "https://sidra.ibge.gov.br/tabela/289",
+  "source_url": "https://sidra.ibge.gov.br/tabela/289",
+  "updated": "2026-12",
+  "record_count": 46,
+  "columns": [
+    {
+      "key": "codigo",
+      "label": "Codigo",
+      "type": "number"
+    },
+    {
+      "key": "produto",
+      "label": "Produto",
+      "type": "string"
+    },
+    {
+      "key": "grupo",
+      "label": "Grupo",
+      "type": "string"
+    },
+    {
+      "key": "quantidade",
+      "label": "Quantidade",
+      "type": "number"
+    },
+    {
+      "key": "unidade",
+      "label": "Unidade",
+      "type": "string"
+    },
+    {
+      "key": "valor_mil_reais",
+      "label": "Valor Mil Reais",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "codigo": "1.1",
+      "produto": "Açaí (fruto)",
+      "grupo": "Alimentícios",
+      "quantidade": 251032,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 1105411
+    },
+    {
+      "codigo": "1.2",
+      "produto": "Baru ou Cumaru (amêndoa)",
+      "grupo": "Alimentícios",
+      "quantidade": 1008,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 36953
+    },
+    {
+      "codigo": "1.3",
+      "produto": "Buriti (fruto)",
+      "grupo": "Alimentícios",
+      "quantidade": 2839,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 7377
+    },
+    {
+      "codigo": "1.4",
+      "produto": "Cajá (fruto)",
+      "grupo": "Alimentícios",
+      "quantidade": 2635,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 6883
+    },
+    {
+      "codigo": "1.5",
+      "produto": "Castanha-de-caju",
+      "grupo": "Alimentícios",
+      "quantidade": 2003,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 9157
+    },
+    {
+      "codigo": "1.6",
+      "produto": "Castanha-do-pará",
+      "grupo": "Alimentícios",
+      "quantidade": 26343,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 209624
+    },
+    {
+      "codigo": "1.7",
+      "produto": "Cupuaçu (fruto)",
+      "grupo": "Alimentícios",
+      "quantidade": 132,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 585
+    },
+    {
+      "codigo": "1.8",
+      "produto": "Erva-mate",
+      "grupo": "Alimentícios",
+      "quantidade": 420485,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 562343
+    },
+    {
+      "codigo": "1.9",
+      "produto": "Juçara (fruto)",
+      "grupo": "Alimentícios",
+      "quantidade": 38,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 368
+    },
+    {
+      "codigo": "1.10",
+      "produto": "Macaúba (fruto)",
+      "grupo": "Alimentícios",
+      "quantidade": 1073,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 1119
+    },
+    {
+      "codigo": "1.11",
+      "produto": "Mangaba (fruto)",
+      "grupo": "Alimentícios",
+      "quantidade": 2460,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 8820
+    },
+    {
+      "codigo": "1.12",
+      "produto": "Palmito",
+      "grupo": "Alimentícios",
+      "quantidade": 3469,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 19278
+    },
+    {
+      "codigo": "1.13",
+      "produto": "Pequi (fruto)",
+      "grupo": "Alimentícios",
+      "quantidade": 55603,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 71132
+    },
+    {
+      "codigo": "1.14",
+      "produto": "Pinhão",
+      "grupo": "Alimentícios",
+      "quantidade": 15346,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 93897
+    },
+    {
+      "codigo": "1.15",
+      "produto": "Pupunha (fruto)",
+      "grupo": "Alimentícios",
+      "quantidade": 408,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 2266
+    },
+    {
+      "codigo": "1.16",
+      "produto": "Tucumã ou Tucum (fruto)",
+      "grupo": "Alimentícios",
+      "quantidade": 3955,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 14667
+    },
+    {
+      "codigo": "1.17",
+      "produto": "Umbu (fruto)",
+      "grupo": "Alimentícios",
+      "quantidade": 16274,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 29076
+    },
+    {
+      "codigo": "1.18",
+      "produto": "Outros",
+      "grupo": "Alimentícios",
+      "quantidade": 3269,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 11772
+    },
+    {
+      "codigo": "2.2",
+      "produto": "Jaborandi (folha)",
+      "grupo": "Aromáticos, medicinais, tóxicos e corantes",
+      "quantidade": 218,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 1122
+    },
+    {
+      "codigo": "2.3",
+      "produto": "Urucum (semente)",
+      "grupo": "Aromáticos, medicinais, tóxicos e corantes",
+      "quantidade": 4,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 44
+    },
+    {
+      "codigo": "2.4",
+      "produto": "Outros",
+      "grupo": "Aromáticos, medicinais, tóxicos e corantes",
+      "quantidade": 270,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 797
+    },
+    {
+      "codigo": "3.2",
+      "produto": "Hevea (látex coagulado)",
+      "grupo": "Borrachas",
+      "quantidade": 1306,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 20836
+    },
+    {
+      "codigo": "4.1",
+      "produto": "Carnaúba (cera)",
+      "grupo": "Ceras",
+      "quantidade": 488,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 14932
+    },
+    {
+      "codigo": "4.2",
+      "produto": "Carnaúba (pó)",
+      "grupo": "Ceras",
+      "quantidade": 15065,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 255035
+    },
+    {
+      "codigo": "4.3",
+      "produto": "Outras",
+      "grupo": "Ceras",
+      "quantidade": 187,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 1032
+    },
+    {
+      "codigo": "5.1",
+      "produto": "Buriti",
+      "grupo": "Fibras",
+      "quantidade": 396,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 2921
+    },
+    {
+      "codigo": "5.2",
+      "produto": "Carnaúba",
+      "grupo": "Fibras",
+      "quantidade": 1423,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 4336
+    },
+    {
+      "codigo": "5.3",
+      "produto": "Piaçava",
+      "grupo": "Fibras",
+      "quantidade": 4978,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 8767
+    },
+    {
+      "codigo": "5.4",
+      "produto": "Outras",
+      "grupo": "Fibras",
+      "quantidade": 37,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 186
+    },
+    {
+      "codigo": "7.1",
+      "produto": "Carvão vegetal",
+      "grupo": "",
+      "quantidade": 481408,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 583205
+    },
+    {
+      "codigo": "7.2",
+      "produto": "Lenha",
+      "grupo": "",
+      "quantidade": 21164262,
+      "unidade": "Metros cúbicos",
+      "valor_mil_reais": 918909
+    },
+    {
+      "codigo": "7.3",
+      "produto": "Madeira em tora",
+      "grupo": "",
+      "quantidade": 10532490,
+      "unidade": "Metros cúbicos",
+      "valor_mil_reais": 2751097
+    },
+    {
+      "codigo": "8.1",
+      "produto": "Andiroba (amêndoa)",
+      "grupo": "Oleaginosos",
+      "quantidade": 359,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 1044
+    },
+    {
+      "codigo": "8.2",
+      "produto": "Babaçu (amêndoa)",
+      "grupo": "Oleaginosos",
+      "quantidade": 24338,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 86217
+    },
+    {
+      "codigo": "8.3",
+      "produto": "Copaíba (óleo)",
+      "grupo": "Oleaginosos",
+      "quantidade": 284,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 13907
+    },
+    {
+      "codigo": "8.4",
+      "produto": "Cumaru (amêndoa)",
+      "grupo": "Oleaginosos",
+      "quantidade": 247,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 27026
+    },
+    {
+      "codigo": "8.5",
+      "produto": "Licuri (coquilho)",
+      "grupo": "Oleaginosos",
+      "quantidade": 1114,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 3037
+    },
+    {
+      "codigo": "8.6",
+      "produto": "Murumuru",
+      "grupo": "Oleaginosos",
+      "quantidade": 400,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 2460
+    },
+    {
+      "codigo": "8.8",
+      "produto": "Pequi (amêndoa)",
+      "grupo": "Oleaginosos",
+      "quantidade": 760,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 4113
+    },
+    {
+      "codigo": "8.9",
+      "produto": "Tucum (amêndoa)",
+      "grupo": "Oleaginosos",
+      "quantidade": 201,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 473
+    },
+    {
+      "codigo": "8.10",
+      "produto": "Outros",
+      "grupo": "Oleaginosos",
+      "quantidade": 866,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 1455
+    },
+    {
+      "codigo": "9.1",
+      "produto": "Pinheiro brasileiro (nó de pinho)",
+      "grupo": "",
+      "quantidade": 6592,
+      "unidade": "Metros cúbicos",
+      "valor_mil_reais": 5948
+    },
+    {
+      "codigo": "9.2",
+      "produto": "Pinheiro brasileiro (árvores abatidas)",
+      "grupo": "",
+      "quantidade": 51,
+      "unidade": "Mil árvores",
+      "valor_mil_reais": ""
+    },
+    {
+      "codigo": "9.3",
+      "produto": "Pinheiro brasileiro (madeira em tora)",
+      "grupo": "",
+      "quantidade": 101216,
+      "unidade": "Metros cúbicos",
+      "valor_mil_reais": ""
+    },
+    {
+      "codigo": "10.1",
+      "produto": "Angico (casca)",
+      "grupo": "Tanantes",
+      "quantidade": 50,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 60
+    },
+    {
+      "codigo": "10.3",
+      "produto": "Outros",
+      "grupo": "Tanantes",
+      "quantidade": 2,
+      "unidade": "Toneladas",
+      "valor_mil_reais": 23
+    }
+  ],
+  "meta": {
+    "title": "Produção da extração vegetal no Brasil por produto (2025) - Free Download",
+    "description": "Quantidade produzida e valor da produção da extração vegetal no Brasil em 2025 por produto extrativo — açaí, castanha-do-pará, erva-mate, babaçu, carnaúba, piaçava, madeira em tora, lenha, entre outros. Fonte: IBGE, Produção da Extração Vegetal e da Silvicultura (PEVS), tabela 289 do SIDRA. Contains 46 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Produção da extração vegetal no Brasil por produto (2025) | ListBase",
+    "seo_description": "Download Produção da extração vegetal no Brasil por produto (2025) — 46 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 46 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sidra.ibge.gov.br/tabela/289"
+    ]
+  }
+}

@@ -1,12 +1,12 @@
 {
   "lang": "pt",
-  "generated": "2026-12-03T02:29:49.523Z",
-  "total_datasets": 611,
-  "total_records": 762710,
+  "generated": "2026-12-05T02:31:21.664Z",
+  "total_datasets": 612,
+  "total_records": 762756,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -131,6 +131,33 @@
         "xlsx": {
           "name": "pt-br-efetivo-dos-rebanhos-por-estado-2025_PT.xlsx",
           "size": 9180
+        }
+      }
+    },
+    {
+      "id": "pt-br-extracao-vegetal-por-produto-2025",
+      "name": "Produção da extração vegetal no Brasil por produto (2025)",
+      "category": "agriculture",
+      "record_count": 46,
+      "columns": [
+        "codigo",
+        "produto",
+        "grupo",
+        "quantidade",
+        "unidade",
+        "valor_mil_reais"
+      ],
+      "source": "https://sidra.ibge.gov.br/tabela/289",
+      "updated": "2026-12",
+      "size": 10934,
+      "files": {
+        "csv": {
+          "name": "pt-br-extracao-vegetal-por-produto-2025_PT.csv",
+          "size": 3070
+        },
+        "xlsx": {
+          "name": "pt-br-extracao-vegetal-por-produto-2025_PT.xlsx",
+          "size": 8829
         }
       }
     },
