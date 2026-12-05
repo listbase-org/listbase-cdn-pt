@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-05T02:31:21.664Z",
-  "total_datasets": 612,
-  "total_records": 762756,
+  "generated": "2026-12-05T02:31:30.598Z",
+  "total_datasets": 613,
+  "total_records": 762780,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -2749,6 +2749,33 @@
         "xlsx": {
           "name": "pt-br-pratos-tipicos-parana_PT.xlsx",
           "size": 7787
+        }
+      }
+    },
+    {
+      "id": "pt-br-producao-aquicultura-por-especie-2025",
+      "name": "Produção da aquicultura no Brasil por espécie (2025)",
+      "category": "food",
+      "record_count": 24,
+      "columns": [
+        "produto",
+        "tipo",
+        "producao_2025",
+        "unidade",
+        "valor_mil_reais_2025",
+        "producao_2020"
+      ],
+      "source": "https://sidra.ibge.gov.br/tabela/3940",
+      "updated": "2026-12",
+      "size": 7127,
+      "files": {
+        "csv": {
+          "name": "pt-br-producao-aquicultura-por-especie-2025_PT.csv",
+          "size": 1827
+        },
+        "xlsx": {
+          "name": "pt-br-producao-aquicultura-por-especie-2025_PT.xlsx",
+          "size": 8014
         }
       }
     },

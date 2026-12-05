@@ -1,0 +1,248 @@
+{
+  "id": "pt-br-producao-aquicultura-por-especie-2025",
+  "name": "Produção da aquicultura no Brasil por espécie (2025)",
+  "title": "Produção da aquicultura no Brasil por espécie (2025)",
+  "description": "Produção da aquicultura brasileira em 2025 por espécie de peixe e por outros produtos (camarão, ostras e mexilhões, alevinos etc.), com valor da produção e comparação com 2020. Fonte: IBGE, Pesquisa da Pecuária Municipal, tabela 3940 do SIDRA.",
+  "category": "food",
+  "source": "https://sidra.ibge.gov.br/tabela/3940",
+  "source_url": "https://sidra.ibge.gov.br/tabela/3940",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "produto",
+      "label": "Produto",
+      "type": "string"
+    },
+    {
+      "key": "tipo",
+      "label": "Tipo",
+      "type": "string"
+    },
+    {
+      "key": "producao_2025",
+      "label": "Producao 2025",
+      "type": "number"
+    },
+    {
+      "key": "unidade",
+      "label": "Unidade",
+      "type": "string"
+    },
+    {
+      "key": "valor_mil_reais_2025",
+      "label": "Valor Mil Reais 2025",
+      "type": "number"
+    },
+    {
+      "key": "producao_2020",
+      "label": "Producao 2020",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "produto": "Carpa",
+      "tipo": "peixe",
+      "producao_2025": 13610723,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 177975,
+      "producao_2020": 17018394
+    },
+    {
+      "produto": "Curimatã, curimbatá",
+      "tipo": "peixe",
+      "producao_2025": 3625667,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 44106,
+      "producao_2020": 3228784
+    },
+    {
+      "produto": "Dourado",
+      "tipo": "peixe",
+      "producao_2025": 70324,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 1684,
+      "producao_2020": 62748
+    },
+    {
+      "produto": "Jatuarana, piabanha e piracanjuba",
+      "tipo": "peixe",
+      "producao_2025": 412395,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 5390,
+      "producao_2020": 3531945
+    },
+    {
+      "produto": "Lambari",
+      "tipo": "peixe",
+      "producao_2025": 242873,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 4797,
+      "producao_2020": 630453
+    },
+    {
+      "produto": "Matrinxã",
+      "tipo": "peixe",
+      "producao_2025": 4784072,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 75174,
+      "producao_2020": 3587489
+    },
+    {
+      "produto": "Pacu e patinga",
+      "tipo": "peixe",
+      "producao_2025": 6534973,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 83741,
+      "producao_2020": 11103641
+    },
+    {
+      "produto": "Piau, piapara, piauçu, piava",
+      "tipo": "peixe",
+      "producao_2025": 2775652,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 39816,
+      "producao_2020": 2932249
+    },
+    {
+      "produto": "Pintado, cachara, cachapira e pintachara, surubim",
+      "tipo": "peixe",
+      "producao_2025": 18993336,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 321110,
+      "producao_2020": 11613059
+    },
+    {
+      "produto": "Pirapitinga",
+      "tipo": "peixe",
+      "producao_2025": 1844947,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 26941,
+      "producao_2020": 1676076
+    },
+    {
+      "produto": "Pirarucu",
+      "tipo": "peixe",
+      "producao_2025": 1678645,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 32801,
+      "producao_2020": 1885805
+    },
+    {
+      "produto": "Tambacu, tambatinga",
+      "tipo": "peixe",
+      "producao_2025": 64181175,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 752999,
+      "producao_2020": 43357060
+    },
+    {
+      "produto": "Tambaqui",
+      "tipo": "peixe",
+      "producao_2025": 124506554,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 1605564,
+      "producao_2020": 100544192
+    },
+    {
+      "produto": "Tilápia",
+      "tipo": "peixe",
+      "producao_2025": 533656294,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 5229225,
+      "producao_2020": 351870692
+    },
+    {
+      "produto": "Traíra e trairão",
+      "tipo": "peixe",
+      "producao_2025": 719657,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 8890,
+      "producao_2020": 813028
+    },
+    {
+      "produto": "Truta",
+      "tipo": "peixe",
+      "producao_2025": 1364454,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 33336,
+      "producao_2020": 2109293
+    },
+    {
+      "produto": "Tucunaré",
+      "tipo": "peixe",
+      "producao_2025": 197408,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 2573,
+      "producao_2020": 108800
+    },
+    {
+      "produto": "Outros peixes",
+      "tipo": "peixe",
+      "producao_2025": 3849445,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 42986,
+      "producao_2020": 3863000
+    },
+    {
+      "produto": "Alevinos",
+      "tipo": "outros produtos",
+      "producao_2025": 1984806,
+      "unidade": "Milheiros",
+      "valor_mil_reais_2025": 588612,
+      "producao_2020": 1400941
+    },
+    {
+      "produto": "Camarão",
+      "tipo": "outros produtos",
+      "producao_2025": 172394165,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 3629485,
+      "producao_2020": 66561265
+    },
+    {
+      "produto": "Larvas e pós-larvas de camarão",
+      "tipo": "outros produtos",
+      "producao_2025": 22278913,
+      "unidade": "Milheiros",
+      "valor_mil_reais_2025": 323306,
+      "producao_2020": 12541720
+    },
+    {
+      "produto": "Ostras, vieiras e mexilhões",
+      "tipo": "outros produtos",
+      "producao_2025": 9922467,
+      "unidade": "Quilogramas",
+      "valor_mil_reais_2025": 135175,
+      "producao_2020": 15781954
+    },
+    {
+      "produto": "Sementes de moluscos",
+      "tipo": "outros produtos",
+      "producao_2025": 52256,
+      "unidade": "Milheiros",
+      "valor_mil_reais_2025": 2127,
+      "producao_2020": 39373
+    },
+    {
+      "produto": "Outros produtos (rã, jacaré, siri, caranguejo, lagosta, etc)",
+      "tipo": "outros produtos",
+      "producao_2025": "",
+      "unidade": "",
+      "valor_mil_reais_2025": 4545,
+      "producao_2020": ""
+    }
+  ],
+  "meta": {
+    "title": "Produção da aquicultura no Brasil por espécie (2025) - Free Download",
+    "description": "Produção da aquicultura brasileira em 2025 por espécie de peixe e por outros produtos (camarão, ostras e mexilhões, alevinos etc.), com valor da produção e comparação com 2020. Fonte: IBGE, Pesquisa da Pecuária Municipal, tabela 3940 do SIDRA. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Produção da aquicultura no Brasil por espécie (2025) | ListBase",
+    "seo_description": "Download Produção da aquicultura no Brasil por espécie (2025) — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sidra.ibge.gov.br/tabela/3940"
+    ]
+  }
+}
