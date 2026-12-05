@@ -1,0 +1,971 @@
+{
+  "id": "pt-premios-play-premios-e-nomeacoes-por-artista",
+  "name": "Prémios PLAY – prémios e nomeações por artista",
+  "title": "Prémios PLAY – prémios e nomeações por artista",
+  "description": "Número total de prémios e nomeações de cada artista nos PLAY – Prémios da Música Portuguesa desde a 1.ª edição (2019); nomeações vazias correspondem a prémios de carreira atribuídos sem nomeação. Fonte: Wikipédia em português.",
+  "category": "music",
+  "source": "https://pt.wikipedia.org/wiki/Play_-_Prémios_da_Música_Portuguesa",
+  "source_url": "https://pt.wikipedia.org/wiki/Play_-_Prémios_da_Música_Portuguesa",
+  "updated": "2026-12",
+  "record_count": 186,
+  "columns": [
+    {
+      "key": "artista",
+      "label": "Artista",
+      "type": "string"
+    },
+    {
+      "key": "premios",
+      "label": "Premios",
+      "type": "number"
+    },
+    {
+      "key": "nomeacoes",
+      "label": "Nomeacoes",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "artista": "Dino D'Santiago",
+      "premios": 8,
+      "nomeacoes": 11
+    },
+    {
+      "artista": "Ana Moura",
+      "premios": 5,
+      "nomeacoes": 10
+    },
+    {
+      "artista": "Calema",
+      "premios": 5,
+      "nomeacoes": 7
+    },
+    {
+      "artista": "Camané",
+      "premios": 5,
+      "nomeacoes": 5
+    },
+    {
+      "artista": "Slow J",
+      "premios": 3,
+      "nomeacoes": 12
+    },
+    {
+      "artista": "Carminho",
+      "premios": 3,
+      "nomeacoes": 8
+    },
+    {
+      "artista": "Bárbara Bandeira",
+      "premios": 3,
+      "nomeacoes": 7
+    },
+    {
+      "artista": "Capitão Fausto",
+      "premios": 2,
+      "nomeacoes": 8
+    },
+    {
+      "artista": "Sara Correia",
+      "premios": 2,
+      "nomeacoes": 7
+    },
+    {
+      "artista": "Ivandro",
+      "premios": 2,
+      "nomeacoes": 6
+    },
+    {
+      "artista": "Mário Laginha",
+      "premios": 2,
+      "nomeacoes": 4
+    },
+    {
+      "artista": "Pedro Sampaio",
+      "premios": 2,
+      "nomeacoes": 4
+    },
+    {
+      "artista": "Conan Osiris",
+      "premios": 2,
+      "nomeacoes": 3
+    },
+    {
+      "artista": "Lena D'Água",
+      "premios": 2,
+      "nomeacoes": 3
+    },
+    {
+      "artista": "Bluay",
+      "premios": 2,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Jorge Palma",
+      "premios": 2,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Karetus",
+      "premios": 2,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Kendrick Lamar",
+      "premios": 2,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Luís Tinoco",
+      "premios": 2,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Carlão",
+      "premios": 1,
+      "nomeacoes": 7
+    },
+    {
+      "artista": "Plutonio",
+      "premios": 1,
+      "nomeacoes": 6
+    },
+    {
+      "artista": "ProfJam",
+      "premios": 1,
+      "nomeacoes": 5
+    },
+    {
+      "artista": "Aldina Duarte",
+      "premios": 1,
+      "nomeacoes": 4
+    },
+    {
+      "artista": "Bárbara Tinoco",
+      "premios": 1,
+      "nomeacoes": 4
+    },
+    {
+      "artista": "Dillaz",
+      "premios": 1,
+      "nomeacoes": 4
+    },
+    {
+      "artista": "Mariza",
+      "premios": 1,
+      "nomeacoes": 4
+    },
+    {
+      "artista": "Mizzy Miles",
+      "premios": 1,
+      "nomeacoes": 4
+    },
+    {
+      "artista": "Drumming GP",
+      "premios": 1,
+      "nomeacoes": 3
+    },
+    {
+      "artista": "Marisa Liz",
+      "premios": 1,
+      "nomeacoes": 3
+    },
+    {
+      "artista": "NAPA",
+      "premios": 1,
+      "nomeacoes": 3
+    },
+    {
+      "artista": "Ana Lua Caiano",
+      "premios": 1,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "António Pinho Vargas",
+      "premios": 1,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Capicua",
+      "premios": 1,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Clã",
+      "premios": 1,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Dead Combo",
+      "premios": 1,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "João Mortágua",
+      "premios": 1,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Iolanda",
+      "premios": 1,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Mão Morta",
+      "premios": 1,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Matias Damásio",
+      "premios": 1,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Raquel Tavares",
+      "premios": 1,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Branko",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Cosima",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Eduardo Cadinho",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Ensemble Bonne Corde",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Maninho",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "MC Pedrinho",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Nena",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Pedro Abrunhosa",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Pedro Lima",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Ricardo Toscano Trio",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Sango",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Isabel Silvestre",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Khiaro",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Júlio Pereira",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Luís Fialho",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Mari Froes",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Marotos da Concertina",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "SZA",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Tainá",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Trinix",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Toy",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Valas",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Vitorino",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Vozes de Manhouce",
+      "premios": 1,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Carlos do Carmo",
+      "premios": 1,
+      "nomeacoes": ""
+    },
+    {
+      "artista": "José Cid",
+      "premios": 1,
+      "nomeacoes": ""
+    },
+    {
+      "artista": "Simone de Oliveira",
+      "premios": 1,
+      "nomeacoes": ""
+    },
+    {
+      "artista": "Sérgio Godinho",
+      "premios": 1,
+      "nomeacoes": ""
+    },
+    {
+      "artista": "Xutos e Pontapés",
+      "premios": 1,
+      "nomeacoes": ""
+    },
+    {
+      "artista": "Wet Bed Gang",
+      "premios": 0,
+      "nomeacoes": 6
+    },
+    {
+      "artista": "António Zambujo",
+      "premios": 0,
+      "nomeacoes": 5
+    },
+    {
+      "artista": "Gisela João",
+      "premios": 0,
+      "nomeacoes": 5
+    },
+    {
+      "artista": "Aldina Duarte",
+      "premios": 0,
+      "nomeacoes": 4
+    },
+    {
+      "artista": "Blaya",
+      "premios": 0,
+      "nomeacoes": 4
+    },
+    {
+      "artista": "Buba Espinho",
+      "premios": 0,
+      "nomeacoes": 4
+    },
+    {
+      "artista": "João Barradas",
+      "premios": 0,
+      "nomeacoes": 4
+    },
+    {
+      "artista": "Maro",
+      "premios": 0,
+      "nomeacoes": 4
+    },
+    {
+      "artista": "Nenny",
+      "premios": 0,
+      "nomeacoes": 4
+    },
+    {
+      "artista": "Os Quatro e Meia",
+      "premios": 0,
+      "nomeacoes": 4
+    },
+    {
+      "artista": "Anitta",
+      "premios": 0,
+      "nomeacoes": 3
+    },
+    {
+      "artista": "Diogo Piçarra",
+      "premios": 0,
+      "nomeacoes": 3
+    },
+    {
+      "artista": "Ludmilla",
+      "premios": 0,
+      "nomeacoes": 3
+    },
+    {
+      "artista": "Sete Lágrimas",
+      "premios": 0,
+      "nomeacoes": 3
+    },
+    {
+      "artista": "Vizinhos",
+      "premios": 0,
+      "nomeacoes": 3
+    },
+    {
+      "artista": "Ariana Grande",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Bispo",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "C4 Pedro",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Carlos Leitão",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Cupertions & Luís Toscano",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "D.A.M.A",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Drake",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Giulia Be",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Julinho KSD",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Kevinho",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Luís Trigacheiro",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Luísa Sonza",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Papillon",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Stereossauro",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "The Gift",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Tony Carreira",
+      "premios": 0,
+      "nomeacoes": 2
+    },
+    {
+      "artista": "Pabllo Vittar",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "4 Mens",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Adriana Ferreira",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Ana Bacalhau",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Ana Duarte",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "André Fernandes",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "André Sousa Machado",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "benji price",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Bandidos do Cante",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Boss Ac",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Cardi B",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Carolina Deslandes",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "César Cardoso",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Chico da Tina",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Cláudia Pascoal",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Cristina Branco",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Cuca Roseta",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Daniel Bernardes",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Diabo na Cruz",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Emicida",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Estela Alexandre Orquestra",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Esperança",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Expensive Soul",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Femme Falafel",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Fernando Daniel",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Filipe Raposo",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Gasparzinho",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Gilberto Gil",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Gson",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Herlander",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "HMB",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Hugo Vasco Reis",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Inês Marques Lucas",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Isabel Vaz",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Isolda Crespi Rubio",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Ivete Sangalo",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "J. Mistery",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Jorge Guerreiro",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Katia Guerreiro",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Kayblack",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Luís Figueiredo",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Lina",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Linda Martini",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Luan Santana",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Marco Rodrigues",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Maria João & André Mehmari",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Maria Reis",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Marta Pereira da Costa",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Matheus Paraizo",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Matuê",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "MC GW",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "MC Jhey",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "MC Kevinho",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "MC Rodrigo",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Memória de Peixe",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Miguel Ângelo Trio",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Miguel Luz",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Moullinex GPU Panic",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Músicos do Tejo",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Murta",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Nelson Freitas",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Nininho Vaz Maia",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "NoA",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Olga Prats, Leonor Braga Santos, Irene Lima, Luís Pacheco Cunha, António Saiote",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Orquestra Jazz de Matosinhos & Chris Cheek",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Pedro Burmester",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Pedro Mafama",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Pedro Moutinho",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Piruka",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Quarteto Lopes-Graça, Leonor Braga Santos, Irene Lima",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Rebeca",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Ricardo Ribeiro",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Rui Bandeira",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Samuel Úria",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Sara Carreira",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Selma Uamusse",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Sérgio Godinho",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Shawn Mendes",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Silva",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "SYRO",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Tiago Nacarato",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Toka & Dança",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Tomás Costa",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Van Zee",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Vaiapraia",
+      "premios": 0,
+      "nomeacoes": 1
+    },
+    {
+      "artista": "Vasco Dantas",
+      "premios": 0,
+      "nomeacoes": 1
+    }
+  ],
+  "meta": {
+    "title": "Prémios PLAY – prémios e nomeações por artista - Free Download",
+    "description": "Número total de prémios e nomeações de cada artista nos PLAY – Prémios da Música Portuguesa desde a 1.ª edição (2019); nomeações vazias correspondem a prémios de carreira atribuídos sem nomeação. Fonte: Wikipédia em português. Contains 186 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Prémios PLAY – prémios e nomeações por artista | ListBase",
+    "seo_description": "Download Prémios PLAY – prémios e nomeações por artista — 186 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 186 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Play_-_Prémios_da_Música_Portuguesa"
+    ]
+  }
+}
