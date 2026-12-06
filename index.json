@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-05T02:31:52.557Z",
-  "total_datasets": 614,
-  "total_records": 762966,
+  "generated": "2026-12-06T02:36:10.679Z",
+  "total_datasets": 615,
+  "total_records": 762993,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -16998,6 +16998,39 @@
         "xlsx": {
           "name": "pt-br-municipios-por-populacao-2022_PT.xlsx",
           "size": 172520
+        }
+      }
+    },
+    {
+      "id": "pt-br-populacao-por-cor-ou-raca-por-uf-censo-2022",
+      "name": "População residente por cor ou raça nas unidades federativas – Censo 2022",
+      "category": "society",
+      "record_count": 27,
+      "columns": [
+        "unidade_federativa",
+        "populacao_total",
+        "branca",
+        "preta",
+        "amarela",
+        "parda",
+        "indigena",
+        "pct_branca",
+        "pct_preta",
+        "pct_parda",
+        "pct_amarela",
+        "pct_indigena"
+      ],
+      "source": "https://sidra.ibge.gov.br/tabela/9605",
+      "updated": "2026-12",
+      "size": 11944,
+      "files": {
+        "csv": {
+          "name": "pt-br-populacao-por-cor-ou-raca-por-uf-censo-2022_PT.csv",
+          "size": 2953
+        },
+        "xlsx": {
+          "name": "pt-br-populacao-por-cor-ou-raca-por-uf-censo-2022_PT.xlsx",
+          "size": 9234
         }
       }
     },
