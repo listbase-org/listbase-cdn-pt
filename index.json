@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-06T02:36:10.679Z",
-  "total_datasets": 615,
-  "total_records": 762993,
+  "generated": "2026-12-06T02:36:20.262Z",
+  "total_datasets": 616,
+  "total_records": 763081,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -17261,6 +17261,30 @@
         "xlsx": {
           "name": "pt-br-estadios-futebol_PT.xlsx",
           "size": 18430
+        }
+      }
+    },
+    {
+      "id": "pt-campeoes-nacionais-hoquei-em-patins",
+      "name": "Campeonato Português de Hóquei em Patins – campeões e vice-campeões",
+      "category": "sports",
+      "record_count": 88,
+      "columns": [
+        "epoca",
+        "campeao",
+        "vice_campeao"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Campeonato_Português_de_Hóquei_em_Patins",
+      "updated": "2026-12",
+      "size": 11768,
+      "files": {
+        "csv": {
+          "name": "pt-campeoes-nacionais-hoquei-em-patins_PT.csv",
+          "size": 3909
+        },
+        "xlsx": {
+          "name": "pt-campeoes-nacionais-hoquei-em-patins_PT.xlsx",
+          "size": 8899
         }
       }
     },

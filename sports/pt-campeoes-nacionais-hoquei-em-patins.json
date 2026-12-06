@@ -1,0 +1,481 @@
+{
+  "id": "pt-campeoes-nacionais-hoquei-em-patins",
+  "name": "Campeonato Português de Hóquei em Patins – campeões e vice-campeões",
+  "title": "Campeonato Português de Hóquei em Patins – campeões e vice-campeões",
+  "description": "Campeões e vice-campeões do Campeonato Nacional de Hóquei em Patins masculino de Portugal em cada época, desde 1938–39. Fonte: Wikipédia em português.",
+  "category": "sports",
+  "source": "https://pt.wikipedia.org/wiki/Campeonato_Português_de_Hóquei_em_Patins",
+  "source_url": "https://pt.wikipedia.org/wiki/Campeonato_Português_de_Hóquei_em_Patins",
+  "updated": "2026-12",
+  "record_count": 88,
+  "columns": [
+    {
+      "key": "epoca",
+      "label": "Epoca",
+      "type": "string"
+    },
+    {
+      "key": "campeao",
+      "label": "Campeao",
+      "type": "string"
+    },
+    {
+      "key": "vice_campeao",
+      "label": "Vice Campeao",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "epoca": "2025–26",
+      "campeao": "SL Benfica",
+      "vice_campeao": "Sporting"
+    },
+    {
+      "epoca": "2024–25",
+      "campeao": "FC Porto",
+      "vice_campeao": "OC Barcelos"
+    },
+    {
+      "epoca": "2023–24",
+      "campeao": "FC Porto",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "2022–23",
+      "campeao": "SL Benfica",
+      "vice_campeao": "Sporting"
+    },
+    {
+      "epoca": "2021–22",
+      "campeao": "FC Porto",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "2020–21",
+      "campeao": "Sporting",
+      "vice_campeao": "FC Porto"
+    },
+    {
+      "epoca": "2019–20",
+      "campeao": "Campeonato cancelado devido à pandemia de COVID–19",
+      "vice_campeao": "Campeonato cancelado devido à pandemia de COVID–19"
+    },
+    {
+      "epoca": "2018–19",
+      "campeao": "FC Porto",
+      "vice_campeao": "Oliveirense"
+    },
+    {
+      "epoca": "2017–18",
+      "campeao": "Sporting",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "2016–17",
+      "campeao": "FC Porto",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "2015–16",
+      "campeao": "SL Benfica",
+      "vice_campeao": "FC Porto"
+    },
+    {
+      "epoca": "2014–15",
+      "campeao": "SL Benfica",
+      "vice_campeao": "FC Porto"
+    },
+    {
+      "epoca": "2013–14",
+      "campeao": "AD Valongo",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "2012–13",
+      "campeao": "FC Porto",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "2011–12",
+      "campeao": "SL Benfica",
+      "vice_campeao": "FC Porto"
+    },
+    {
+      "epoca": "2010–11",
+      "campeao": "FC Porto",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "2009–10",
+      "campeao": "FC Porto",
+      "vice_campeao": "AJ Viana"
+    },
+    {
+      "epoca": "2008–09",
+      "campeao": "FC Porto",
+      "vice_campeao": "AJ Viana"
+    },
+    {
+      "epoca": "2007–08",
+      "campeao": "FC Porto",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "2006–07",
+      "campeao": "FC Porto",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "2005–06",
+      "campeao": "FC Porto",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "2004–05",
+      "campeao": "FC Porto",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "2003–04",
+      "campeao": "FC Porto",
+      "vice_campeao": "OC Barcelos"
+    },
+    {
+      "epoca": "2002–03",
+      "campeao": "FC Porto",
+      "vice_campeao": "OC Barcelos"
+    },
+    {
+      "epoca": "2001–02",
+      "campeao": "FC Porto",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "2000–01",
+      "campeao": "OC Barcelos",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "1999–00",
+      "campeao": "FC Porto",
+      "vice_campeao": "OC Barcelos"
+    },
+    {
+      "epoca": "1998–99",
+      "campeao": "FC Porto",
+      "vice_campeao": "OC Barcelos"
+    },
+    {
+      "epoca": "1997–98",
+      "campeao": "SL Benfica",
+      "vice_campeao": "FC Porto"
+    },
+    {
+      "epoca": "1996–97",
+      "campeao": "SL Benfica",
+      "vice_campeao": "OC Barcelos"
+    },
+    {
+      "epoca": "1995–96",
+      "campeao": "OC Barcelos",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "1994–95",
+      "campeao": "SL Benfica",
+      "vice_campeao": "OC Barcelos"
+    },
+    {
+      "epoca": "1993–94",
+      "campeao": "SL Benfica",
+      "vice_campeao": "OC Barcelos"
+    },
+    {
+      "epoca": "1992–93",
+      "campeao": "OC Barcelos",
+      "vice_campeao": "FC Porto"
+    },
+    {
+      "epoca": "1991–92",
+      "campeao": "SL Benfica",
+      "vice_campeao": "FC Porto"
+    },
+    {
+      "epoca": "1990–91",
+      "campeao": "FC Porto",
+      "vice_campeao": "OC Barcelos"
+    },
+    {
+      "epoca": "1989–90",
+      "campeao": "FC Porto",
+      "vice_campeao": "OC Barcelos"
+    },
+    {
+      "epoca": "1988–89",
+      "campeao": "FC Porto",
+      "vice_campeao": "OC Barcelos"
+    },
+    {
+      "epoca": "1987–88",
+      "campeao": "Sporting CP",
+      "vice_campeao": "FC Porto"
+    },
+    {
+      "epoca": "1986–87",
+      "campeao": "FC Porto",
+      "vice_campeao": "Oliveirense"
+    },
+    {
+      "epoca": "1985–86",
+      "campeao": "FC Porto",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "1984–85",
+      "campeao": "FC Porto",
+      "vice_campeao": "Sporting CP"
+    },
+    {
+      "epoca": "1983–84",
+      "campeao": "FC Porto",
+      "vice_campeao": "Sporting CP"
+    },
+    {
+      "epoca": "1982–83",
+      "campeao": "FC Porto",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "1981–82",
+      "campeao": "Sporting CP",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "1980–81",
+      "campeao": "SL Benfica",
+      "vice_campeao": "Sporting CP"
+    },
+    {
+      "epoca": "1979–80",
+      "campeao": "SL Benfica",
+      "vice_campeao": "Sporting CP"
+    },
+    {
+      "epoca": "1978–79",
+      "campeao": "SL Benfica",
+      "vice_campeao": "FC Porto"
+    },
+    {
+      "epoca": "1977–78",
+      "campeao": "Sporting CP",
+      "vice_campeao": "AD Oeiras"
+    },
+    {
+      "epoca": "1976–77",
+      "campeao": "Sporting CP",
+      "vice_campeao": "AD Oeiras"
+    },
+    {
+      "epoca": "1975–76",
+      "campeao": "Sporting CP",
+      "vice_campeao": "FC Porto"
+    },
+    {
+      "epoca": "1974–75",
+      "campeao": "Sporting CP",
+      "vice_campeao": "FC Porto"
+    },
+    {
+      "epoca": "1973–74",
+      "campeao": "SL Benfica",
+      "vice_campeao": "Clube Infante Sagres"
+    },
+    {
+      "epoca": "1972–73",
+      "campeao": "GD Lourenço Marques (MOÇ)",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "1971–72",
+      "campeao": "SL Benfica",
+      "vice_campeao": "GD Banco Comercial Angola (ANG)"
+    },
+    {
+      "epoca": "1970–71",
+      "campeao": "GD Lourenço Marques (MOÇ)",
+      "vice_campeao": "Ferroviário de Lourenço Marques (MOÇ)"
+    },
+    {
+      "epoca": "1969–70",
+      "campeao": "SL Benfica",
+      "vice_campeao": "FC Porto"
+    },
+    {
+      "epoca": "1968–69",
+      "campeao": "GD Lourenço Marques (MOÇ)",
+      "vice_campeao": "FC Porto"
+    },
+    {
+      "epoca": "1967–68",
+      "campeao": "SL Benfica",
+      "vice_campeao": "Ferroviário de Lourenço Marques (MOÇ)"
+    },
+    {
+      "epoca": "1966–67",
+      "campeao": "SL Benfica",
+      "vice_campeao": "CD Malhangalene (MOÇ)"
+    },
+    {
+      "epoca": "1965–66",
+      "campeao": "SL Benfica",
+      "vice_campeao": "Ferroviário de Lourenço Marques (MOÇ)"
+    },
+    {
+      "epoca": "1964–65",
+      "campeao": "GD CUF",
+      "vice_campeao": "AD Oeiras"
+    },
+    {
+      "epoca": "1963–64",
+      "campeao": "Campeonato não disputado.",
+      "vice_campeao": "Campeonato não disputado."
+    },
+    {
+      "epoca": "1962–63",
+      "campeao": "Campeonato não disputado.",
+      "vice_campeao": "Campeonato não disputado."
+    },
+    {
+      "epoca": "1961–62",
+      "campeao": "Ferroviário de Lourenço Marques (MOÇ)",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "1960–61",
+      "campeao": "SL Benfica",
+      "vice_campeao": "Campo de Ourique"
+    },
+    {
+      "epoca": "1959–60",
+      "campeao": "SL Benfica",
+      "vice_campeao": "CD Paço de Arcos"
+    },
+    {
+      "epoca": "1958–59",
+      "campeao": "HC Sintra",
+      "vice_campeao": "Clube Atlético de Campo de Ourique"
+    },
+    {
+      "epoca": "1957–58",
+      "campeao": "HC Sintra",
+      "vice_campeao": "CD Paço de Arcos"
+    },
+    {
+      "epoca": "1956–57",
+      "campeao": "SL Benfica",
+      "vice_campeao": "GDS Cascais"
+    },
+    {
+      "epoca": "1955–56",
+      "campeao": "SL Benfica",
+      "vice_campeao": "Clube Infante Sagres"
+    },
+    {
+      "epoca": "1954–55",
+      "campeao": "CD Paço de Arcos",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "1953–54",
+      "campeao": "Campo de Ourique",
+      "vice_campeao": "SL Benfica"
+    },
+    {
+      "epoca": "1952–53",
+      "campeao": "CD Paço de Arcos",
+      "vice_campeao": "Clube Atlético de Campo de Ourique"
+    },
+    {
+      "epoca": "1951–52",
+      "campeao": "SL Benfica",
+      "vice_campeao": "CD Paço de Arcos"
+    },
+    {
+      "epoca": "1950–51",
+      "campeao": "SL Benfica",
+      "vice_campeao": "CD Paço de Arcos"
+    },
+    {
+      "epoca": "1949–50",
+      "campeao": "HC Sintra",
+      "vice_campeao": "CD Paço de Arcos"
+    },
+    {
+      "epoca": "1948–49",
+      "campeao": "HC Sintra",
+      "vice_campeao": "CD Paço de Arcos"
+    },
+    {
+      "epoca": "1947–48",
+      "campeao": "CD Paço de Arcos",
+      "vice_campeao": "HC Sintra"
+    },
+    {
+      "epoca": "1946–47",
+      "campeao": "CD Paço de Arcos",
+      "vice_campeao": "HC Sintra"
+    },
+    {
+      "epoca": "1945–46",
+      "campeao": "CD Paço de Arcos",
+      "vice_campeao": "HC Sintra"
+    },
+    {
+      "epoca": "1944–45",
+      "campeao": "CD Paço de Arcos",
+      "vice_campeao": "HC Sintra"
+    },
+    {
+      "epoca": "1943–44",
+      "campeao": "CD Paço de Arcos",
+      "vice_campeao": "HC Sintra"
+    },
+    {
+      "epoca": "1942–43",
+      "campeao": "Clube Futebol Benfica",
+      "vice_campeao": "Académico FC"
+    },
+    {
+      "epoca": "1941–42",
+      "campeao": "CD Paço de Arcos",
+      "vice_campeao": "Clube Futebol Benfica"
+    },
+    {
+      "epoca": "1940–41",
+      "campeao": "Clube Futebol Benfica",
+      "vice_campeao": "CD Paço de Arcos"
+    },
+    {
+      "epoca": "1939–40",
+      "campeao": "Clube Futebol Benfica",
+      "vice_campeao": "Clube Infante Sagres"
+    },
+    {
+      "epoca": "1938–39",
+      "campeao": "Sporting CP",
+      "vice_campeao": "Clube Infante Sagres"
+    }
+  ],
+  "meta": {
+    "title": "Campeonato Português de Hóquei em Patins – campeões e vice-campeões - Free Download",
+    "description": "Campeões e vice-campeões do Campeonato Nacional de Hóquei em Patins masculino de Portugal em cada época, desde 1938–39. Fonte: Wikipédia em português. Contains 88 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Campeonato Português de Hóquei em Patins – campeões e vice-campeões | ListBase",
+    "seo_description": "Download Campeonato Português de Hóquei em Patins – campeões e vice-campeões — 88 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 88 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Campeonato_Português_de_Hóquei_em_Patins"
+    ]
+  }
+}
