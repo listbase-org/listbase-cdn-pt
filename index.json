@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-06T02:36:20.262Z",
-  "total_datasets": 616,
-  "total_records": 763081,
+  "generated": "2026-12-06T02:36:29.507Z",
+  "total_datasets": 617,
+  "total_records": 763284,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -4916,6 +4916,30 @@
         "xlsx": {
           "name": "pt-br-toponimos-tupi_PT.xlsx",
           "size": 9033
+        }
+      }
+    },
+    {
+      "id": "pt-diferencas-vocabulario-brasil-portugal",
+      "name": "Diferenças de vocabulário entre o português do Brasil e o português europeu",
+      "category": "language",
+      "record_count": 203,
+      "columns": [
+        "portugues_do_brasil",
+        "portugues_europeu",
+        "tema"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Versões_da_língua_portuguesa",
+      "updated": "2026-12",
+      "size": 32861,
+      "files": {
+        "csv": {
+          "name": "pt-diferencas-vocabulario-brasil-portugal_PT.csv",
+          "size": 13460
+        },
+        "xlsx": {
+          "name": "pt-diferencas-vocabulario-brasil-portugal_PT.xlsx",
+          "size": 13667
         }
       }
     },

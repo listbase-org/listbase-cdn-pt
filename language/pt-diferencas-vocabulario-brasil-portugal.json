@@ -1,0 +1,1056 @@
+{
+  "id": "pt-diferencas-vocabulario-brasil-portugal",
+  "name": "Diferenças de vocabulário entre o português do Brasil e o português europeu",
+  "title": "Diferenças de vocabulário entre o português do Brasil e o português europeu",
+  "description": "Palavras e expressões que diferem entre o português do Brasil e o português europeu (ex.: equipe/equipa, arquivo/ficheiro), organizadas por tema: plantas e animais, objetos, profissões, desporto, ciência e tecnologia, verbos, gramática, política, religião, matemática e estrangeirismos. Fonte: Wikipédia em português.",
+  "category": "language",
+  "source": "https://pt.wikipedia.org/wiki/Versões_da_língua_portuguesa",
+  "source_url": "https://pt.wikipedia.org/wiki/Versões_da_língua_portuguesa",
+  "updated": "2026-12",
+  "record_count": 203,
+  "columns": [
+    {
+      "key": "portugues_do_brasil",
+      "label": "Portugues Do Brasil",
+      "type": "string"
+    },
+    {
+      "key": "portugues_europeu",
+      "label": "Portugues Europeu",
+      "type": "string"
+    },
+    {
+      "key": "tema",
+      "label": "Tema",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "portugues_do_brasil": "água-viva",
+      "portugues_europeu": "alforreca",
+      "tema": "Nomes de plantas e animais"
+    },
+    {
+      "portugues_do_brasil": "alho-poró ou alho-francês",
+      "portugues_europeu": "alho-porro ou alho-francês",
+      "tema": "Nomes de plantas e animais"
+    },
+    {
+      "portugues_do_brasil": "brócolis",
+      "portugues_europeu": "brócolos",
+      "tema": "Nomes de plantas e animais"
+    },
+    {
+      "portugues_do_brasil": "bem-te-vi",
+      "portugues_europeu": "grande-kiskadi",
+      "tema": "Nomes de plantas e animais"
+    },
+    {
+      "portugues_do_brasil": "caqui",
+      "portugues_europeu": "dióspiro",
+      "tema": "Nomes de plantas e animais"
+    },
+    {
+      "portugues_do_brasil": "gergelim",
+      "portugues_europeu": "sésamo",
+      "tema": "Nomes de plantas e animais"
+    },
+    {
+      "portugues_do_brasil": "grama",
+      "portugues_europeu": "relva (tecnicamente, grama e relva são diferentes plantas)",
+      "tema": "Nomes de plantas e animais"
+    },
+    {
+      "portugues_do_brasil": "vaga-lume, pirilampo",
+      "portugues_europeu": "vaga-lume, pirilampo, luzecu",
+      "tema": "Nomes de plantas e animais"
+    },
+    {
+      "portugues_do_brasil": "pimentão",
+      "portugues_europeu": "pimento",
+      "tema": "Nomes de plantas e animais"
+    },
+    {
+      "portugues_do_brasil": "abobrinha",
+      "portugues_europeu": "courgette",
+      "tema": "Nomes de plantas e animais"
+    },
+    {
+      "portugues_do_brasil": "abridor de garrafas, sacarrolhas",
+      "portugues_europeu": "abre-garrafas, saca-caricas, sacarrolhas",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "abridor de latas, abre-latas",
+      "portugues_europeu": "abre-latas",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "aquarela",
+      "portugues_europeu": "aguarela",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "amaciante",
+      "portugues_europeu": "amaciador",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "banheiro",
+      "portugues_europeu": "casa de banho, quarto de banho",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "biruta",
+      "portugues_europeu": "manga de vento",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "sunga, calção de banho",
+      "portugues_europeu": "calção/calções de banho; fato de banho",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "caminhão",
+      "portugues_europeu": "camião/carrinha",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "carona",
+      "portugues_europeu": "boleia",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "carro conversível",
+      "portugues_europeu": "carro descapotável",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "carteira/carta de motorista",
+      "portugues_europeu": "carta de condução",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "cédula/carteira de identidade (RG)",
+      "portugues_europeu": "bilhete de identidade (BI)",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "ceia de Natal",
+      "portugues_europeu": "consoada",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "cesta de Natal",
+      "portugues_europeu": "cabaz de Natal",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "concreto",
+      "portugues_europeu": "betão",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "esparadrapo, bandeide",
+      "portugues_europeu": "adesivo, penso-rápido, penso-higiénico",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "favela",
+      "portugues_europeu": "bairro de lata, musseque ou caniço (em Angola e Moçambique)",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "ferro de passar, ferro de engomar",
+      "portugues_europeu": "ferro de engomar",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "estrada de ferro, ferrovia",
+      "portugues_europeu": "caminho de ferro, ferrovia",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "fila (de pessoas)",
+      "portugues_europeu": "fila (de pessoas), bicha",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "fones (de ouvido)",
+      "portugues_europeu": "auscultadores, auriculares, fones",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "grampeador",
+      "portugues_europeu": "agrafador",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "apontador (de lápis)",
+      "portugues_europeu": "afia-lápis, apara-lápis",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "bolsa",
+      "portugues_europeu": "mala ou carteira",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "jaqueta, blusão",
+      "portugues_europeu": "blusão; camisola",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "maiô",
+      "portugues_europeu": "fato de banho",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "mamadeira",
+      "portugues_europeu": "biberão",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "bala (doce), confeito",
+      "portugues_europeu": "rebuçado, bombom",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "metrô, metropolitano",
+      "portugues_europeu": "metro, metropolitano",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "pé de pato, nadadeiras",
+      "portugues_europeu": "barbatanas",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "ônibus",
+      "portugues_europeu": "autocarro, machimbombo (em alguns PALOP), microlete (Timor-Leste)",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "perua, van, lotação",
+      "portugues_europeu": "carrinha, furgão",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "pistolão, ter pistolão",
+      "portugues_europeu": "cunha, ter cunha",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "secretária eletrônica",
+      "portugues_europeu": "atendedor de chamadas",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "trem",
+      "portugues_europeu": "comboio",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "esterpe/estepe, pneu sobressalente, pneu de suporte",
+      "portugues_europeu": "pneu sobressalente",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "vaso (sanitário), privada",
+      "portugues_europeu": "sanita, retrete",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "fábrica",
+      "portugues_europeu": "fábrica, central",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "persiana, veneziana",
+      "portugues_europeu": "persiana, estore",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "vitrola, toca-discos",
+      "portugues_europeu": "gira-discos",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "ventilador",
+      "portugues_europeu": "ventoinha, ventilador",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "bonde",
+      "portugues_europeu": "eléctrico",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "telefone celular",
+      "portugues_europeu": "telemóvel",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "geleira",
+      "portugues_europeu": "glaciar",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "geladeira, refrigerador",
+      "portugues_europeu": "frigorífico ou geleira (Moçambique)",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "bueiro",
+      "portugues_europeu": "sarjeta",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "fazenda",
+      "portugues_europeu": "quinta",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "sobrado",
+      "portugues_europeu": "vivenda",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "galpão, armazém",
+      "portugues_europeu": "armazém industrial",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "açougue",
+      "portugues_europeu": "talho",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "sebo",
+      "portugues_europeu": "alfarrabista",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "(venda no) varejo",
+      "portugues_europeu": "(venda a) retalho",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "(venda no) atacado",
+      "portugues_europeu": "(venda por) grosso",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "bandejão, cantina, refeitório",
+      "portugues_europeu": "cantina",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "delegacia, distrito policial (DP)",
+      "portugues_europeu": "esquadra de polícia",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "suco (de fruta)",
+      "portugues_europeu": "sumo (de fruta)",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "pedágio",
+      "portugues_europeu": "portagem",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "Volkswagen Fusca",
+      "portugues_europeu": "Volkswagen Carocha",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "freio, breque",
+      "portugues_europeu": "travão",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "cadarço",
+      "portugues_europeu": "atacador, cordão",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "zíper, fecho ecler",
+      "portugues_europeu": "fecho de correr, fecho éclair",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "reunião de cúpula",
+      "portugues_europeu": "cimeira",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "totó, pebolim, pacau, botão ou fla-flu",
+      "portugues_europeu": "matraquilhos",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "café da manhã, desjejum",
+      "portugues_europeu": "pequeno-almoço, desjejum, matabicho (em Angola e Moçambique)",
+      "tema": "Objetos"
+    },
+    {
+      "portugues_do_brasil": "aeromoço(a), comissário(a) de bordo",
+      "portugues_europeu": "comissário(a) de bordo, hospedeiro(a) de bordo",
+      "tema": "Profissões ou atividades humanas similares"
+    },
+    {
+      "portugues_do_brasil": "boia-fria",
+      "portugues_europeu": "assalariado rural",
+      "tema": "Profissões ou atividades humanas similares"
+    },
+    {
+      "portugues_do_brasil": "diretor (de cinema) cineasta",
+      "portugues_europeu": "realizador, cineasta",
+      "tema": "Profissões ou atividades humanas similares"
+    },
+    {
+      "portugues_do_brasil": "frentista",
+      "portugues_europeu": "gasolineiro",
+      "tema": "Profissões ou atividades humanas similares"
+    },
+    {
+      "portugues_do_brasil": "inquilino, locatário",
+      "portugues_europeu": "inquilino, arrendatário",
+      "tema": "Profissões ou atividades humanas similares"
+    },
+    {
+      "portugues_do_brasil": "síndico",
+      "portugues_europeu": "administrador de condomínio",
+      "tema": "Profissões ou atividades humanas similares"
+    },
+    {
+      "portugues_do_brasil": "tecladista",
+      "portugues_europeu": "teclista",
+      "tema": "Profissões ou atividades humanas similares"
+    },
+    {
+      "portugues_do_brasil": "zelador",
+      "portugues_europeu": "porteiro",
+      "tema": "Profissões ou atividades humanas similares"
+    },
+    {
+      "portugues_do_brasil": "continuísta continuidade",
+      "portugues_europeu": "anotador anotação",
+      "tema": "Profissões ou atividades humanas similares"
+    },
+    {
+      "portugues_do_brasil": "aposentadoria, reforma",
+      "portugues_europeu": "reforma",
+      "tema": "Profissões ou atividades humanas similares"
+    },
+    {
+      "portugues_do_brasil": "equipe",
+      "portugues_europeu": "equipa",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "esporte",
+      "portugues_europeu": "desporto",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "gol",
+      "portugues_europeu": "golo",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "goleiro",
+      "portugues_europeu": "guarda-redes",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "zagueiro",
+      "portugues_europeu": "defesa",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "atacante",
+      "portugues_europeu": "avançado",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "volante",
+      "portugues_europeu": "médio",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "time, equipe",
+      "portugues_europeu": "clube, equipa",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "boliche",
+      "portugues_europeu": "bowling, boliche",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "cobrança de escanteio",
+      "portugues_europeu": "pontapé de canto",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "tiro de meta",
+      "portugues_europeu": "pontapé de baliza",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "gol-contra",
+      "portugues_europeu": "autogolo",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "handbol, handebol",
+      "portugues_europeu": "andebol",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "rúgbi, rugby",
+      "portugues_europeu": "râguebi, rugby",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "impedimento",
+      "portugues_europeu": "fora de jogo",
+      "tema": "Vocabulário desportivo"
+    },
+    {
+      "portugues_do_brasil": "arquivo (de computador)",
+      "portugues_europeu": "ficheiro (de computador)",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "disco rígido, HD",
+      "portugues_europeu": "disco duro, disco rígido",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "sistema operacional",
+      "portugues_europeu": "sistema operativo",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "geodésia",
+      "portugues_europeu": "geodesia",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "sensoriamento remoto",
+      "portugues_europeu": "detecção remota",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "isopor",
+      "portugues_europeu": "esferovite",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "mouse",
+      "portugues_europeu": "rato",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "laptop, notebook",
+      "portugues_europeu": "computador portátil, portátil",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "tela",
+      "portugues_europeu": "ecrã",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "console de videogame, videogame",
+      "portugues_europeu": "consola (de videojogos), videoconsola",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "Nitrogênio",
+      "portugues_europeu": "Azoto, nitrogénio",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "conexão, conectar",
+      "portugues_europeu": "ligação, ligar",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "controle remoto",
+      "portugues_europeu": "controlo remoto, telecomando, comando à distância, comando",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "caixa eletrônico terminal bancário terminal de autoatendimento",
+      "portugues_europeu": "caixa automático, caixa multibanco, multicaixa",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "telecine",
+      "portugues_europeu": "telecinema ou telecinematógrafo",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "impressora",
+      "portugues_europeu": "dispositivo de impressão",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "placa de vídeo",
+      "portugues_europeu": "placa ou aceleradora gráfica",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "configuração",
+      "portugues_europeu": "definição",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "padrão",
+      "portugues_europeu": "predefinido",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "controle dos pais controle parental",
+      "portugues_europeu": "restrição de acesso, controlo parental",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "senha",
+      "portugues_europeu": "palavra-passe, contrassenha, senha",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "usuário",
+      "portugues_europeu": "utilizador",
+      "tema": "Ciência e tecnologia"
+    },
+    {
+      "portugues_do_brasil": "aterrissar aterrissagem",
+      "portugues_europeu": "aterrar aterragem",
+      "tema": "Verbos"
+    },
+    {
+      "portugues_do_brasil": "decolar decolagem",
+      "portugues_europeu": "descolar descolagem",
+      "tema": "Verbos"
+    },
+    {
+      "portugues_do_brasil": "dublar dublagem",
+      "portugues_europeu": "dobrar dobragem",
+      "tema": "Verbos"
+    },
+    {
+      "portugues_do_brasil": "planejar planejamento",
+      "portugues_europeu": "planear planeamento",
+      "tema": "Verbos"
+    },
+    {
+      "portugues_do_brasil": "gerenciar gerenciamento",
+      "portugues_europeu": "gerir gestão",
+      "tema": "Verbos"
+    },
+    {
+      "portugues_do_brasil": "amarrar o cadarço",
+      "portugues_europeu": "atar/apertar o atacador",
+      "tema": "Verbos"
+    },
+    {
+      "portugues_do_brasil": "salvar (arquivo de computador)/gravar",
+      "portugues_europeu": "guardar/gravar",
+      "tema": "Verbos"
+    },
+    {
+      "portugues_do_brasil": "inicializar, inicialização",
+      "portugues_europeu": "arrancar, arranque",
+      "tema": "Verbos"
+    },
+    {
+      "portugues_do_brasil": "mesóclise",
+      "portugues_europeu": "tmese",
+      "tema": "Gramática e literatura"
+    },
+    {
+      "portugues_do_brasil": "hipérbole (figura de linguagem)",
+      "portugues_europeu": "auxese",
+      "tema": "Gramática e literatura"
+    },
+    {
+      "portugues_do_brasil": "metonímia",
+      "portugues_europeu": "transnominação",
+      "tema": "Gramática e literatura"
+    },
+    {
+      "portugues_do_brasil": "prosopopeia / personificação",
+      "portugues_europeu": "prosopeia / propeia",
+      "tema": "Gramática e literatura"
+    },
+    {
+      "portugues_do_brasil": "pronome adjetivo",
+      "portugues_europeu": "adjetivo determinativo / determinante",
+      "tema": "Gramática e literatura"
+    },
+    {
+      "portugues_do_brasil": "pronome substantivo",
+      "portugues_europeu": "pronome absoluto",
+      "tema": "Gramática e literatura"
+    },
+    {
+      "portugues_do_brasil": "contabilidade",
+      "portugues_europeu": "contabilística",
+      "tema": "Política e economia"
+    },
+    {
+      "portugues_do_brasil": "loteria",
+      "portugues_europeu": "lotaria",
+      "tema": "Política e economia"
+    },
+    {
+      "portugues_do_brasil": "propina",
+      "portugues_europeu": "corrupção",
+      "tema": "Política e economia"
+    },
+    {
+      "portugues_do_brasil": "indenização",
+      "portugues_europeu": "indemnização",
+      "tema": "Política e economia"
+    },
+    {
+      "portugues_do_brasil": "comitê",
+      "portugues_europeu": "comité",
+      "tema": "Política e economia"
+    },
+    {
+      "portugues_do_brasil": "valor mobiliário",
+      "portugues_europeu": "título financeiro",
+      "tema": "Política e economia"
+    },
+    {
+      "portugues_do_brasil": "estado mínimo",
+      "portugues_europeu": "estado minarquista",
+      "tema": "Política e economia"
+    },
+    {
+      "portugues_do_brasil": "estatismo",
+      "portugues_europeu": "estadismo",
+      "tema": "Política e economia"
+    },
+    {
+      "portugues_do_brasil": "unipartidarismo",
+      "portugues_europeu": "sistema unipartidário, sistema de partido único",
+      "tema": "Política e economia"
+    },
+    {
+      "portugues_do_brasil": "coalizão, coligação",
+      "portugues_europeu": "coligação",
+      "tema": "Política e economia"
+    },
+    {
+      "portugues_do_brasil": "missa",
+      "portugues_europeu": "celebração de eucaristia, missa",
+      "tema": "Religião"
+    },
+    {
+      "portugues_do_brasil": "liturgia das horas",
+      "portugues_europeu": "ofício divino",
+      "tema": "Religião"
+    },
+    {
+      "portugues_do_brasil": "rosário",
+      "portugues_europeu": "terço de devoção ou hiperdulia, rosário",
+      "tema": "Religião"
+    },
+    {
+      "portugues_do_brasil": "via sacra",
+      "portugues_europeu": "via-Crúcis, via sacra",
+      "tema": "Religião"
+    },
+    {
+      "portugues_do_brasil": "ladainha",
+      "portugues_europeu": "litania",
+      "tema": "Religião"
+    },
+    {
+      "portugues_do_brasil": "confissão / penitência",
+      "portugues_europeu": "reconciliação / sacramento de perdão / confissão",
+      "tema": "Religião"
+    },
+    {
+      "portugues_do_brasil": "vigília pascal / vigília de páscoa",
+      "portugues_europeu": "grande vigília",
+      "tema": "Religião"
+    },
+    {
+      "portugues_do_brasil": "Sábado Santo Sábado de Aleluia",
+      "portugues_europeu": "Véspera da Páscoa Sábado Negro",
+      "tema": "Religião"
+    },
+    {
+      "portugues_do_brasil": "ministério de Jesus",
+      "portugues_europeu": "vida pública de Jesus",
+      "tema": "Religião"
+    },
+    {
+      "portugues_do_brasil": "potenciação",
+      "portugues_europeu": "exponenciação",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "Aritmética",
+      "portugues_europeu": "Arimética",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "bissetriz",
+      "portugues_europeu": "bissectriz",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "sistema de equações lineares",
+      "portugues_europeu": "conjunto finito de pares ordenados",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "Idade Média, Medievo",
+      "portugues_europeu": "período medieval, Idade Média",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "Reforma Protestante",
+      "portugues_europeu": "reforma luterana",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "Contrarreforma",
+      "portugues_europeu": "reforma católica",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "Islã",
+      "portugues_europeu": "Islão",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "umidade",
+      "portugues_europeu": "humidade",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "relevo",
+      "portugues_europeu": "endogenia / exogenia",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "extrativismo",
+      "portugues_europeu": "atividade extrativa",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "elétron férmion bóson hádron",
+      "portugues_europeu": "eletrão fermião bosão hadrão",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "cálculo estequiométrico",
+      "portugues_europeu": "estequiometria",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "radioatividade",
+      "portugues_europeu": "radiatividade",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "raios X",
+      "portugues_europeu": "raios Roentgen, raios X",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "ciclo diplobionte",
+      "portugues_europeu": "ciclo alternante",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "bipartição ou divisão binária",
+      "portugues_europeu": "cissiparidade, bipartição ou divisão binária",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "brotamento ou gemulação",
+      "portugues_europeu": "gemiparidade ou gemulação",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "gêmeo xifópago ou siamês",
+      "portugues_europeu": "gémeo conjugado ou siamês",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "nomenclatura binomial ou científica",
+      "portugues_europeu": "nomenclatura binária",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "cladística",
+      "portugues_europeu": "sistemática filogenética",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "zootaxonomia",
+      "portugues_europeu": "zootaxia, zootaxonomia",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "Tireoide",
+      "portugues_europeu": "Tiroide",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "Bilhão",
+      "portugues_europeu": "Bilião",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "Próton",
+      "portugues_europeu": "Protão",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "Elétron",
+      "portugues_europeu": "Eletrão",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "Nêutron",
+      "portugues_europeu": "Neutrão",
+      "tema": "Matemática, geografia, história, física, química e biologia"
+    },
+    {
+      "portugues_do_brasil": "Cooper",
+      "portugues_europeu": "Jogging",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "HIV",
+      "portugues_europeu": "VIH",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "AIDS",
+      "portugues_europeu": "SIDA",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "DNA",
+      "portugues_europeu": "ADN",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "RNA",
+      "portugues_europeu": "ARN",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Band-Aid",
+      "portugues_europeu": "Penso-rápido",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Camiseta",
+      "portugues_europeu": "T-shirt",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Game show",
+      "portugues_europeu": "Concurso de televisão",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Jeans",
+      "portugues_europeu": "Calças de ganga",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Jet ski",
+      "portugues_europeu": "Mota de água",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Laptop, Notebook",
+      "portugues_europeu": "Computador portátil",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Mouse",
+      "portugues_europeu": "Rato (informática)",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "OTAN",
+      "portugues_europeu": "NATO",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Playground, parquinho",
+      "portugues_europeu": "Parque infantil",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Videogame",
+      "portugues_europeu": "Videojogo",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Webcam",
+      "portugues_europeu": "Câmara web",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Boliche",
+      "portugues_europeu": "Bowling",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Cross country",
+      "portugues_europeu": "Corrida a corta-mato",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Aberto da Austrália",
+      "portugues_europeu": "Open da Austrália",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Blecaute",
+      "portugues_europeu": "Blackout",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Roubo de carro",
+      "portugues_europeu": "Carjacking",
+      "tema": "Comparativo de uso de estrangeirismos"
+    },
+    {
+      "portugues_do_brasil": "Micro-ônibus",
+      "portugues_europeu": "Minibus",
+      "tema": "Comparativo de uso de estrangeirismos"
+    }
+  ],
+  "meta": {
+    "title": "Diferenças de vocabulário entre o português do Brasil e o português europeu - Free Download",
+    "description": "Palavras e expressões que diferem entre o português do Brasil e o português europeu (ex.: equipe/equipa, arquivo/ficheiro), organizadas por tema: plantas e animais, objetos, profissões, desporto, ciência e tecnologia, verbos, gramática, política, religião, matemática e estrangeirismos. Fonte: Wikipédia em português. Contains 203 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Diferenças de vocabulário entre o português do Brasil e o português europeu | ListBase",
+    "seo_description": "Download Diferenças de vocabulário entre o português do Brasil e o português europeu — 203 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 203 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Versões_da_língua_portuguesa"
+    ]
+  }
+}
