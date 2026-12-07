@@ -1,0 +1,2632 @@
+{
+  "id": "pt-br-abelhas-sem-ferrao",
+  "name": "Abelhas-sem-ferrão do Brasil",
+  "title": "Abelhas-sem-ferrão do Brasil",
+  "description": "Espécies de abelhas-sem-ferrão (meliponíneos) que ocorrem no Brasil, com gênero, subgênero, nome comum, unidades federativas de ocorrência, estado de conservação (IUCN) e autor da descrição. Fonte: Wikipédia em português.",
+  "category": "science",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_abelhas-sem-ferrão_do_Brasil",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_abelhas-sem-ferrão_do_Brasil",
+  "updated": "2026-12",
+  "record_count": 322,
+  "columns": [
+    {
+      "key": "genero",
+      "label": "Genero",
+      "type": "string"
+    },
+    {
+      "key": "especie",
+      "label": "Especie",
+      "type": "string"
+    },
+    {
+      "key": "nome_comum",
+      "label": "Nome Comum",
+      "type": "string"
+    },
+    {
+      "key": "ocorrencia_uf",
+      "label": "Ocorrencia Uf",
+      "type": "string"
+    },
+    {
+      "key": "estado_conservacao",
+      "label": "Estado Conservacao",
+      "type": "string"
+    },
+    {
+      "key": "descricao_autor_ano",
+      "label": "Descricao Autor Ano",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "genero": "Aparatrigona",
+      "especie": "Aparatrigona impunctata",
+      "nome_comum": "abelha-de-cupim",
+      "ocorrencia_uf": "AC, AP, AM, MT, PA, RO, RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Ducke, 1916"
+    },
+    {
+      "genero": "Camargoia",
+      "especie": "Camargoia camargoi",
+      "nome_comum": "",
+      "ocorrencia_uf": "AP, AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1989"
+    },
+    {
+      "genero": "Camargoia",
+      "especie": "Camargoia nordestina",
+      "nome_comum": "mombuca-vermelha, moça-branca",
+      "ocorrencia_uf": "CE, PI, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo, 1996"
+    },
+    {
+      "genero": "Camargoia",
+      "especie": "Camargoia pilicornis",
+      "nome_comum": "mombuca-vermelha, moça-branca",
+      "ocorrencia_uf": "MA, PA",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Ducke, 1910"
+    },
+    {
+      "genero": "Celetrigona",
+      "especie": "Celetrigona euclydiana",
+      "nome_comum": "Celetrigona euclydiana",
+      "ocorrencia_uf": "AC",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Pedro, 2009"
+    },
+    {
+      "genero": "Celetrigona",
+      "especie": "Celetrigona hirsuticornis",
+      "nome_comum": "Celetrigona hirsuticornis",
+      "ocorrencia_uf": "AC, AM, MT",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Pedro, 2009"
+    },
+    {
+      "genero": "Celetrigona",
+      "especie": "Celetrigona longicornis",
+      "nome_comum": "Celetrigona longicornis",
+      "ocorrencia_uf": "AM, GO, MA, MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1903"
+    },
+    {
+      "genero": "Celetrigona",
+      "especie": "Celetrigona manauara",
+      "nome_comum": "Celetrigona manauara",
+      "ocorrencia_uf": "AP, AM, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Pedro, 2009"
+    },
+    {
+      "genero": "Cephalotrigona",
+      "especie": "Cephalotrigona capitata",
+      "nome_comum": "mombucão, abelha-papaterra, currunchos, guare-negra, mombuca, eiruzú, negrito, eirusú, eirusú-grande, mumbuca, bombuca, jiu-butu",
+      "ocorrencia_uf": "AP, CE, ES, MT, MG, PR, PA, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Smith, 1854"
+    },
+    {
+      "genero": "Cephalotrigona",
+      "especie": "Cephalotrigona femorata",
+      "nome_comum": "mombuquinha, mombucão-amazonense",
+      "ocorrencia_uf": "AP, AM, MA, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Smith, 1854"
+    },
+    {
+      "genero": "Dolichotrigona",
+      "especie": "Dolichotrigona browni",
+      "nome_comum": "Dolichotrigona browni",
+      "ocorrencia_uf": "AC, MT, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Pedro, 2005"
+    },
+    {
+      "genero": "Dolichotrigona",
+      "especie": "Dolichotrigona clavicornis",
+      "nome_comum": "Dolichotrigona clavicornis",
+      "ocorrencia_uf": "AC",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Pedro, 2005"
+    },
+    {
+      "genero": "Dolichotrigona",
+      "especie": "Dolichotrigona longitarsis",
+      "nome_comum": "Dolichotrigona longitarsis",
+      "ocorrencia_uf": "AC, AM, MA, MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Ducke, 1916"
+    },
+    {
+      "genero": "Dolichotrigona",
+      "especie": "Dolichotrigona mendersoni",
+      "nome_comum": "Dolichotrigona mendersoni",
+      "ocorrencia_uf": "AC, AM, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Pedro, 2005"
+    },
+    {
+      "genero": "Dolichotrigona",
+      "especie": "Dolichotrigona moratoi",
+      "nome_comum": "Dolichotrigona moratoi",
+      "ocorrencia_uf": "AC, AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Pedro, 2005"
+    },
+    {
+      "genero": "Dolichotrigona",
+      "especie": "Dolichotrigona rondoni",
+      "nome_comum": "Dolichotrigona rondoni",
+      "ocorrencia_uf": "RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Pedro, 2005"
+    },
+    {
+      "genero": "Dolichotrigona",
+      "especie": "Dolichotrigona schulthessi",
+      "nome_comum": "Dolichotrigona schulthessi",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Dolichotrigona",
+      "especie": "Dolichotrigona tavaresi",
+      "nome_comum": "Dolichotrigona tavaresi",
+      "ocorrencia_uf": "AC, AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Pedro, 2005"
+    },
+    {
+      "genero": "Duckeola",
+      "especie": "Duckeola ghilianii",
+      "nome_comum": "caçadora-de-limão",
+      "ocorrencia_uf": "AP, AM, MT, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Spinola, 1853"
+    },
+    {
+      "genero": "Duckeola",
+      "especie": "Duckeola pavani",
+      "nome_comum": "Duckeola pavani",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1963"
+    },
+    {
+      "genero": "Friesella",
+      "especie": "Friesella schrottkyi",
+      "nome_comum": "mirim-preguiça, lambe-suor, abelha-mosquito",
+      "ocorrencia_uf": "ES, MG, PR, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Frieseomelitta",
+      "especie": "Frieseomelitta dispar",
+      "nome_comum": "Frieseomelitta dispar",
+      "ocorrencia_uf": "BA, ES, MG, PB",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Moure, 1950"
+    },
+    {
+      "genero": "Frieseomelitta",
+      "especie": "Frieseomelitta doederleini",
+      "nome_comum": "marmelada, zamboque, mané-de-abreu, moça-branca",
+      "ocorrencia_uf": "BA, CE, MA, MT, MG, PB, PE, PI, RN",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Frieseomelitta",
+      "especie": "Frieseomelitta flavicornis",
+      "nome_comum": "moça-branca, marmelada-amarela-mansa",
+      "ocorrencia_uf": "AP, AM, PA, RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Fabricius, 1798"
+    },
+    {
+      "genero": "Frieseomelitta",
+      "especie": "Frieseomelitta francoi",
+      "nome_comum": "moça-branca, caveca",
+      "ocorrencia_uf": "BA, ES, PB, PE, SE",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1946"
+    },
+    {
+      "genero": "Frieseomelitta",
+      "especie": "Frieseomelitta freiremaiai",
+      "nome_comum": "perna-longa",
+      "ocorrencia_uf": "BA, ES",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Moure, 1963"
+    },
+    {
+      "genero": "Frieseomelitta",
+      "especie": "Frieseomelitta languida",
+      "nome_comum": "mocinha-preta, marmelada-negra",
+      "ocorrencia_uf": "BA, GO, MG, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1990"
+    },
+    {
+      "genero": "Frieseomelitta",
+      "especie": "Frieseomelitta longipes",
+      "nome_comum": "cacho-de-uva",
+      "ocorrencia_uf": "PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Smith, 1854"
+    },
+    {
+      "genero": "Frieseomelitta",
+      "especie": "Frieseomelitta paranigra",
+      "nome_comum": "Frieseomelitta paranigra",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1940"
+    },
+    {
+      "genero": "Frieseomelitta",
+      "especie": "Frieseomelitta portoi",
+      "nome_comum": "Frieseomelitta portoi",
+      "ocorrencia_uf": "AM, MA, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Frieseomelitta",
+      "especie": "Frieseomelitta meadewaldoi",
+      "nome_comum": "Frieseomelitta meadewaldoi",
+      "ocorrencia_uf": "BR",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Frieseomelitta",
+      "especie": "Frieseomelitta silvestrii",
+      "nome_comum": "mocinha-preta, moça-preta, Marmelada, marmelada-negra, marmelada-preta, jatai-pretinha, yateí-pretello",
+      "ocorrencia_uf": "MT, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Frieseomelitta",
+      "especie": "Frieseomelitta trichocerata",
+      "nome_comum": "moça-branca, mosquito",
+      "ocorrencia_uf": "AP, AM, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1902"
+    },
+    {
+      "genero": "Frieseomelitta",
+      "especie": "Frieseomelitta varia",
+      "nome_comum": "marmelada-amarela, miguel-de-breu, manoel-de-breu, manoel-d'abreu, moça-branca, marmelada-amarela-brava, mehnodjành",
+      "ocorrencia_uf": "BA, GO, MT, MG, SP, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Geniotrigona",
+      "especie": "Geniotrigona incisa",
+      "nome_comum": "Geniotrigona incisa",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geniotrigona",
+      "especie": "Geniotrigona thoracica",
+      "nome_comum": "Geniotrigona thoracica",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Moure, 1961"
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona acapulconis",
+      "nome_comum": "Geotrigona acapulconis",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona aequinoctialis",
+      "nome_comum": "Geotrigona aequinoctialis",
+      "ocorrencia_uf": "CE, MA, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Ducke, 1925"
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona argentina",
+      "nome_comum": "Geotrigona argentina",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona chiriquiensis",
+      "nome_comum": "Geotrigona chiriquiensis",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona fulvatra",
+      "nome_comum": "Geotrigona fulvatra",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona fulvohirta",
+      "nome_comum": "Geotrigona fulvohirta",
+      "ocorrencia_uf": "AC, AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona fumipennis",
+      "nome_comum": "Geotrigona fumipennis",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona inusitata",
+      "nome_comum": "guira, aguirá, iruçu",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona joearroyoi",
+      "nome_comum": "Geotrigona joearroyoi",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona kaba",
+      "nome_comum": "Geotrigona kaba",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona kraussi",
+      "nome_comum": "Geotrigona kraussi",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona kwyrakai",
+      "nome_comum": "Geotrigona kwyrakai",
+      "ocorrencia_uf": "PA, RO",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona leucogastra",
+      "nome_comum": "Geotrigona leucogastra",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona lutzi",
+      "nome_comum": "Geotrigona lutzi",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona mattogrossensis",
+      "nome_comum": "Geotrigona mattogrossensis",
+      "ocorrencia_uf": "MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Ducke, 1925"
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona mombuca",
+      "nome_comum": "mombuca, quira, guira, papaterra, guiruçu, iruçu-mineiro",
+      "ocorrencia_uf": "BA, GO, MA, MT, MS, MG, PA, PI, SP, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Smith, 1863"
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona subfulva",
+      "nome_comum": "Geotrigona subfulva",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona subgrisea",
+      "nome_comum": "Geotrigona subgrisea",
+      "ocorrencia_uf": "RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Cockerell, 1920"
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona subnigra",
+      "nome_comum": "Geotrigona subnigra",
+      "ocorrencia_uf": "AP, AM, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1940"
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona subterranea",
+      "nome_comum": "uruçu-mineira",
+      "ocorrencia_uf": "BA, MG, PR, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1901"
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona tellurica",
+      "nome_comum": "Geotrigona tellurica",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona terricola",
+      "nome_comum": "Geotrigona terricola",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Geotrigona",
+      "especie": "Geotrigona xanthopoda",
+      "nome_comum": "Geotrigona xanthopoda",
+      "ocorrencia_uf": "PB",
+      "estado_conservacao": "NT",
+      "descricao_autor_ano": "Camargo & Moure, 1996"
+    },
+    {
+      "genero": "Heterotrigona",
+      "especie": "Heterotrigona itama",
+      "nome_comum": "Heterotrigona itama",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Homotrigona",
+      "especie": "Homotrigona fimbriata",
+      "nome_comum": "Homotrigona fimbriata",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta catira",
+      "nome_comum": "Lestrimelitta catira",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Gonzalez & Griswold, 2012"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta chacoana",
+      "nome_comum": "Lestrimelitta chacoana",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Roig-Alsina, 2010"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta chamelenis",
+      "nome_comum": "Lestrimelitta chamelenis",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Ayala, 1999"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta ciliata",
+      "nome_comum": "Lestrimelitta ciliata",
+      "ocorrencia_uf": "PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Marchi & Melo, 2006"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta danuncia",
+      "nome_comum": "Lestrimelitta danuncia",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Oliveira & Marchi, 2005"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta ehrhardti",
+      "nome_comum": "Lestrimelitta ehrhardti",
+      "ocorrencia_uf": "ES, MG, PR, RJ, SC, SP",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Friese, 1931"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta glaberrima",
+      "nome_comum": "Lestrimelitta glaberrima",
+      "ocorrencia_uf": "AP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Oliveira & Marchi, 2005"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta glabrata",
+      "nome_comum": "Lestrimelitta glabrata",
+      "ocorrencia_uf": "AC, AM, MT, RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Moure, 1990"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta guyanensis",
+      "nome_comum": "Lestrimelitta guyanensis",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Roubik, 1980"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta huilensis",
+      "nome_comum": "Lestrimelitta huilensis",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Gonzalez & Griswold, 2012"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta limao",
+      "nome_comum": "iratim, irati, limão, abelha-limão, eira-aquaietá, eira-aquai-etá, eíra-quãyetâ, irati, iriti, irutim",
+      "ocorrencia_uf": "BA, CE, DF, GO, MA, MG, RO, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Smith, 1863"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta maracaia",
+      "nome_comum": "Lestrimelitta maracaia",
+      "ocorrencia_uf": "AM, RO, RR",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Marchi & Melo, 2006"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta monodonta",
+      "nome_comum": "Lestrimelitta monodonta",
+      "ocorrencia_uf": "AM, MA, PA, RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Moure, 1990"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta mourei",
+      "nome_comum": "Lestrimelitta mourei",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Oliveira & Marchi, 2005"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta nana",
+      "nome_comum": "Lestrimelitta nana",
+      "ocorrencia_uf": "AP",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Melo, 2003"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta niitkib",
+      "nome_comum": "Lestrimelitta niitkib",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Ayala, 1999"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta opita",
+      "nome_comum": "Lestrimelitta opita",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Gonzalez & Griswold, 2012"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta rufa",
+      "nome_comum": "Lestrimelitta rufa",
+      "ocorrencia_uf": "AM, MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1903"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta rufipes",
+      "nome_comum": "limão-vermelha, iraxim",
+      "ocorrencia_uf": "AM, BA, CE, ES, GO, MA, MT, MG, PR, PA, PI, RS, RO, RR, SC, SP, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1903"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta similis",
+      "nome_comum": "Lestrimelitta similis",
+      "ocorrencia_uf": "PA",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Marchi & Melo, 2006"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta spinosa",
+      "nome_comum": "Lestrimelitta spinosa",
+      "ocorrencia_uf": "PA",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Marchi & Melo, 2007"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta sulina",
+      "nome_comum": "eirá-ti, irá-tinga, iratí, coalati, eirati, eirachi, kuañeti, abelha-limão",
+      "ocorrencia_uf": "PR, RS, SC",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Marchi & Melo, 2008"
+    },
+    {
+      "genero": "Lestrimelitta",
+      "especie": "Lestrimelitta tropica",
+      "nome_comum": "Lestrimelitta tropica",
+      "ocorrencia_uf": "BA, CE, RJ",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Marchi & Melo, 2006"
+    },
+    {
+      "genero": "Leurotrigona",
+      "especie": "Leurotrigona gracilis",
+      "nome_comum": "Leurotrigona gracilis",
+      "ocorrencia_uf": "AC, AM, RO",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Leurotrigona",
+      "especie": "Leurotrigona muelleri",
+      "nome_comum": "mirim, lambe-olhos",
+      "ocorrencia_uf": "BA, ES, GO, MA, MT, MS, MG, PR, PB, RO, SC, SP, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Leurotrigona",
+      "especie": "Leurotrigona pusilla",
+      "nome_comum": "lábios-de-morena",
+      "ocorrencia_uf": "AP, AM, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure & Camargo etc, 1988"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) favosa",
+      "nome_comum": "Melipona (Melipona) favosa",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Fabricius, 1798"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) baeri",
+      "nome_comum": "Melipona (Melipona) baeri",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Vachal, 1904"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) lunulata",
+      "nome_comum": "Melipona (Melipona) lunulata",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) mandacaia",
+      "nome_comum": "mandaçaia, uruçú-bahiana",
+      "ocorrencia_uf": "AL, BA, CE, MG, PB, PE, PI, RN, SE",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Smith, 1863"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) orbignyi",
+      "nome_comum": "manduri-matogrosso, jandaira-matogrossense",
+      "ocorrencia_uf": "MT, MS",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Guérin, 1844"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) peruviana",
+      "nome_comum": "Melipona (Melipona) peruviana",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) phenax",
+      "nome_comum": "manduri-do-mato-grosso",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Cockerell, 1919"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) subnitida",
+      "nome_comum": "jandaíra, uruçu",
+      "ocorrencia_uf": "AL, BA, CE, MA, PB, PE, PI, RN, SE",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Ducke, 1910"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) variegatipes",
+      "nome_comum": "Melipona (Melipona) variegatipes",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Gribodo, 1893"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) fuscata",
+      "nome_comum": "Melipona (Melipona) fuscata",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) lupitae",
+      "nome_comum": "Melipona (Melipona) lupitae",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) quadrifasciata",
+      "nome_comum": "mandaçaia, mandassaia, amanaçaí, amanaçaia, manaçaia-e-mandaçaia-grande, uruçu",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) quadrifasciata quadrifasciata",
+      "nome_comum": "mandaçaia, mandassaia, amanaçaí, amanaçaia, manaçaia-e-mandaçaia-grande, uruçu, mqq",
+      "ocorrencia_uf": "MS, MG, PR, RS, RJ, SC, SP",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) quadrifasciata anthidioides",
+      "nome_comum": "mandaçaia, mandassaia, amanaçaí, amanaçaia, manaçaia-e-mandaçaia-grande, uruçu, mqa",
+      "ocorrencia_uf": "AL, BA, ES, GO, MS, MG, PB, PE, RJ, SE, SP",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melipona) yucatanica",
+      "nome_comum": "Melipona (Melipona) yucatanica",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) bicolor bicolor",
+      "nome_comum": "Guarupu, fura-terra, garapu, graipu, guaraipo, guarapu, pé-de-pau, uruçu, Guirupu-(cor-telha/forma-ruiva), guaraipó",
+      "ocorrencia_uf": "BA, ES, MG, RJ, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) bicolor schenki",
+      "nome_comum": "Guaraipo-sulina, guarupu, curupú-(preta), pé-de-pau",
+      "ocorrencia_uf": "PR, RS, RJ, SC, SP",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Gribodo, 1893"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) concinnula",
+      "nome_comum": "Melipona (Eomelipona) concinnula",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) ogilviei",
+      "nome_comum": "Melipona (Eomelipona) ogilviei",
+      "ocorrencia_uf": "AP, AM, PA, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1932"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) puncticollis",
+      "nome_comum": "uruçu-amarela-preguiça",
+      "ocorrencia_uf": "AM, MA, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) marginata",
+      "nome_comum": "Melipona (Eomelipona) marginata",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) amazonica",
+      "nome_comum": "juparazinha",
+      "ocorrencia_uf": "AC, AP, AM, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schulz, 1905"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) asilvai",
+      "nome_comum": "manduri-rajada, rajada",
+      "ocorrencia_uf": "AL, BA, CE, ES, MG, PB, PE, PI, RN, SE",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1971"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) bradleyi",
+      "nome_comum": "Melipona (Eomelipona) bradleyi",
+      "ocorrencia_uf": "AP, AM, PA, RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1932"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) carrikeri",
+      "nome_comum": "Melipona (Eomelipona) carrikeri",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) illustris",
+      "nome_comum": "Melipona (Eomelipona) illustris",
+      "ocorrencia_uf": "AM, MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1932"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) carioca",
+      "nome_comum": "manduri-carioca",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) rufis",
+      "nome_comum": "manduri-amarela",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) obscurior",
+      "nome_comum": "Melipona (Eomelipona) obscurior",
+      "ocorrencia_uf": "MT, PR, RS, SC, SP",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) schwarzi",
+      "nome_comum": "Melipona (Eomelipona) schwarzi",
+      "ocorrencia_uf": "AC, AM, MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1963"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) torrida",
+      "nome_comum": "Melipona (Eomelipona) torrida",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Eomelipona) tumupasae",
+      "nome_comum": "Melipona (Eomelipona) tumupasae",
+      "ocorrencia_uf": "AC",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1932"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melikerria) ambigua",
+      "nome_comum": "Melipona (Melikerria) ambigua",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melikerria) compressipes",
+      "nome_comum": "tiúba, uruçu-cinzenta",
+      "ocorrencia_uf": "AP, AM, RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Smith, 1854"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melikerria) manaosensis",
+      "nome_comum": "jupará, jurupá, japará, jandaíra-negra-amazônia, tiuba, -uruçu-cinza, -jandaira-preta-de-manaus",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Schwarz, 1932"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melikerria) fasciculata",
+      "nome_comum": "uruçu-cinzenta-amazonia, tiúba-do-maranhão, tiúba, tuíba, uruçu-cinza",
+      "ocorrencia_uf": "MA, MT, PA, PI, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Smith, 1854"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melikerria) grandis",
+      "nome_comum": "Melipona (Melikerria) grandis",
+      "ocorrencia_uf": "AC, AM, MT, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Guérin, 1844"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melikerria) interrupta",
+      "nome_comum": "jandaíra, uruçu-mirim ou manduri",
+      "ocorrencia_uf": "AP, AM, PA",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melikerria) insularis",
+      "nome_comum": "Melipona (Melikerria) insularis",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melikerria) quinquefasciata",
+      "nome_comum": "mandaçaia-da-terra, mandaçaia-do-chão, uruçu-do-chão",
+      "ocorrencia_uf": "CE, DF, ES, GO, MT, MS, MG, PR, RS, RJ, RO, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melikerria) salti",
+      "nome_comum": "Melipona (Melikerria) salti",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Melikerria) triplaridis",
+      "nome_comum": "Melipona (Melikerria) triplaridis",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) apiformis",
+      "nome_comum": "Melipona (Michmelia) apiformis",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) belizeae",
+      "nome_comum": "Melipona (Michmelia) belizeae",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) boliviana",
+      "nome_comum": "Melipona (Michmelia) boliviana",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) capixaba",
+      "nome_comum": "uruçu-capixaba, uruçu-negra, uruçu-preta, pé-de-pau",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "EN B1ab(i, ii, iii)",
+      "descricao_autor_ano": "Moure & Camargo, 1994"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) colimana",
+      "nome_comum": "Melipona (Michmelia) colimana",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) eburnea",
+      "nome_comum": "uruçu-beiço",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) eburnea fuscopilosa",
+      "nome_comum": "uruçu-caboclo",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) fasciata",
+      "nome_comum": "Melipona (Michmelia) fasciata",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Latreille, 2008"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) fuscopilosa",
+      "nome_comum": "uruçú-roxa",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure & Kerr, 1950"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) indecisa",
+      "nome_comum": "Melipona (Michmelia) indecisa",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) lateralis",
+      "nome_comum": "pinto-de-velho, nariz-de-anta",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Erichson, 1848"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) mimetica",
+      "nome_comum": "Melipona (Michmelia) mimetica",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) panamica",
+      "nome_comum": "Melipona (Michmelia) panamica",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) scutellaris",
+      "nome_comum": "uruçu, uruçu-nordestina, uruçu-verdadeira",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "EN B2ab(i, ii, iii)",
+      "descricao_autor_ano": "Latreille, 1811"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) seminigra",
+      "nome_comum": "uruçu-boca-de-renda, jandaíra-amarela",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1903"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) seminigra abunensis",
+      "nome_comum": "Melipona (Michmelia) seminigra abunensis",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) seminigra merrillae",
+      "nome_comum": "uruçu-boca-de-renda, jupará-grande",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) seminigra pernigra",
+      "nome_comum": "boca-de-renda-perna-preta",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) seminigra seminigra",
+      "nome_comum": "uruçu-boca-de-renda, jandaíra-amarela",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Friese, 1903"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) solani",
+      "nome_comum": "Melipona (Michmelia) solani",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) trinitatis",
+      "nome_comum": "Melipona (Michmelia) trinitatis",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) seminigra picea (Incertae sedis)",
+      "nome_comum": "",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) fuliginosa",
+      "nome_comum": "manduri-preto, uruçu, uruçu-boi, erereú-negra, turuçu, mel-de-anta, turuçu, Colômbia---reréu-negra, jandaira-amarela-amazonense",
+      "ocorrencia_uf": "AC, AP, AM, BA, ES, GO, MA, MT, PA, PI, RO, RR, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) fallax",
+      "nome_comum": "Melipona (Michmelia) fallax",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) titania",
+      "nome_comum": "Melipona (Michmelia) titania",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Gribodo, 1893"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) melanoventer",
+      "nome_comum": "Melipona (Michmelia) melanoventer",
+      "ocorrencia_uf": "AC, AM, MA, MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1932"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) crinita",
+      "nome_comum": "jandaíra-amarela, uruçú-amarela-avermelhada",
+      "ocorrencia_uf": "AC, AM, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure & Kerr, 1950"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) illota",
+      "nome_comum": "Melipona (Michmelia) illota",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) nebulosa",
+      "nome_comum": "jurupara-vermelha",
+      "ocorrencia_uf": "AC, AM, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo, 1988"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) nigrescens",
+      "nome_comum": "Melipona (Michmelia) nigrescens",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) rufescens",
+      "nome_comum": "Melipona (Michmelia) rufescens",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) rufiventris",
+      "nome_comum": "uruçu-amarela, tuiuva, tujuba, bugia",
+      "ocorrencia_uf": "BA, GO, MT, MS, MG, PI, SP, TO",
+      "estado_conservacao": "EN B2ab(i, ii, iii)",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) brachychaeta",
+      "nome_comum": "rufiventris",
+      "ocorrencia_uf": "AC, MT, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1950"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) captiosa",
+      "nome_comum": "Melipona (Michmelia) captiosa",
+      "ocorrencia_uf": "AC, AP, AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1962"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) cramptoni",
+      "nome_comum": "Melipona (Michmelia) cramptoni",
+      "ocorrencia_uf": "RR",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) dubia",
+      "nome_comum": "guaraipo-amarela, uruçu-amarela, tuiuva, tujuba, bugia",
+      "ocorrencia_uf": "AC, AM, RO",
+      "estado_conservacao": "EN B2ab(i, ii, iii)",
+      "descricao_autor_ano": "Moure & Kerr, 1950"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) flavolineata",
+      "nome_comum": "uruçú-vermelha, uruçú-amarela, jandaira-laranja",
+      "ocorrencia_uf": "CE, MA, PA, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) fulva",
+      "nome_comum": "Melipona (Michmelia) fulva",
+      "ocorrencia_uf": "AP, AM, PA, RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) mondury",
+      "nome_comum": "mondury, bugia, tujuba, uruçu-amarela",
+      "ocorrencia_uf": "BA, ES, MG, PR, RS, RJ, SC, SP",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Smith, 1863"
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) paraensis",
+      "nome_comum": "uruçu-boca-de-ralo, uruçu-amarela, tuiuva, tujuba, bugia",
+      "ocorrencia_uf": "AP, AM, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) (Incertae sedis) rufiventris xantina",
+      "nome_comum": "Melipona (Michmelia) (Incertae sedis) rufiventris xantina",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona cripta",
+      "nome_comum": "jandaíra",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Melipona",
+      "especie": "Melipona (Michmelia) nitidifrons (Unplaced Species)",
+      "nome_comum": "",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Mourella",
+      "especie": "Mourella caerulea",
+      "nome_comum": "bieira, mirim-do-chão",
+      "ocorrencia_uf": "PR, RS, SC",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Nannotrigona",
+      "especie": "Nannotrigona chapadana",
+      "nome_comum": "iraí",
+      "ocorrencia_uf": "GO, MT",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1938"
+    },
+    {
+      "genero": "Nannotrigona",
+      "especie": "Nannotrigona dutrae",
+      "nome_comum": "Nannotrigona dutrae",
+      "ocorrencia_uf": "PA",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Friese, 1901"
+    },
+    {
+      "genero": "Nannotrigona",
+      "especie": "Nannotrigona melanocera",
+      "nome_comum": "Nannotrigona melanocera",
+      "ocorrencia_uf": "AC, AM, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1938"
+    },
+    {
+      "genero": "Nannotrigona",
+      "especie": "Nannotrigona minuta",
+      "nome_comum": "Nannotrigona minuta",
+      "ocorrencia_uf": "BR",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Nannotrigona",
+      "especie": "Nannotrigona punctata",
+      "nome_comum": "Nannotrigona punctata",
+      "ocorrencia_uf": "AP, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Smith, 1854"
+    },
+    {
+      "genero": "Nannotrigona",
+      "especie": "Nannotrigona schultzei",
+      "nome_comum": "Nannotrigona schultzei",
+      "ocorrencia_uf": "AP, AM, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1901"
+    },
+    {
+      "genero": "Nannotrigona",
+      "especie": "Nannotrigona testaceicornis",
+      "nome_comum": "iraí",
+      "ocorrencia_uf": "BA, ES, GO, MS, MG, PR, RS, RJ, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Odontotrigona",
+      "especie": "Odontotrigona haematoptera",
+      "nome_comum": "Odontotrigona haematoptera",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Oxytrigona",
+      "especie": "Oxytrigona flaveola",
+      "nome_comum": "Oxytrigona flaveola",
+      "ocorrencia_uf": "ES",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Oxytrigona",
+      "especie": "Oxytrigona ignis",
+      "nome_comum": "Oxytrigona ignis",
+      "ocorrencia_uf": "AM, MA, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo, 1984"
+    },
+    {
+      "genero": "Oxytrigona",
+      "especie": "Oxytrigona mulfordi",
+      "nome_comum": "Oxytrigona mulfordi",
+      "ocorrencia_uf": "AC, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1948"
+    },
+    {
+      "genero": "Oxytrigona",
+      "especie": "Oxytrigona obscura",
+      "nome_comum": "sicaé-negra",
+      "ocorrencia_uf": "AP, AM, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Oxytrigona",
+      "especie": "Oxytrigona tataira",
+      "nome_comum": "tataíra, cospe-fogo, caga-fogo, cagafogo, barra-fogo, botafogo, eitátá, ei-tata, eirá-tatá, atura, kangàrà-krá-kamrek",
+      "ocorrencia_uf": "BA, ES, MS, MG, PR, RJ, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Smith, 1863"
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona catabolonota",
+      "nome_comum": "Paratrigona catabolonota",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Moure, 1994"
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona compsa",
+      "nome_comum": "Paratrigona compsa",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Moure, 1994"
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona crassicornis",
+      "nome_comum": "Paratrigona crassicornis",
+      "ocorrencia_uf": "PA",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Camargo & Moure, 1994"
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona euxanthospila",
+      "nome_comum": "Paratrigona euxanthospila",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona haeckeli",
+      "nome_comum": "Paratrigona haeckeli",
+      "ocorrencia_uf": "MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona incerta",
+      "nome_comum": "Paratrigona incerta",
+      "ocorrencia_uf": "MG, PB",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona lineata",
+      "nome_comum": "mirim-da-terra, jataí-da-terra",
+      "ocorrencia_uf": "BA, CE, GO, MA, MT, MG, PR, PB, PA, PI, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona lineatifrons",
+      "nome_comum": "Paratrigona lineatifrons",
+      "ocorrencia_uf": "AM, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1938"
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona melanaspis",
+      "nome_comum": "Paratrigona melanaspis",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Moure, 1994"
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona myrmecophila",
+      "nome_comum": "Paratrigona myrmecophila",
+      "ocorrencia_uf": "RO",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Moure, 1989"
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona nuda",
+      "nome_comum": "Paratrigona nuda",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1943"
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona pacifica",
+      "nome_comum": "Paratrigona pacifica",
+      "ocorrencia_uf": "AC, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1943"
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona pannosa",
+      "nome_comum": "Paratrigona pannosa",
+      "ocorrencia_uf": "AP, AM, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1989"
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona peltata",
+      "nome_comum": "Paratrigona peltata",
+      "ocorrencia_uf": "MA, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Spinola, 1853"
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona prosopiformis",
+      "nome_comum": "Paratrigona prosopiformis",
+      "ocorrencia_uf": "AC, AM, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Gribodo, 1893"
+    },
+    {
+      "genero": "Paratrigona",
+      "especie": "Paratrigona subnuda",
+      "nome_comum": "jataí-da-terra, mirim-sem-brilho",
+      "ocorrencia_uf": "BA, MG, PR, RS, RJ, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1947"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona ailyae",
+      "nome_comum": "cupira",
+      "ocorrencia_uf": "AC, AM, CE, GO, MA, MT, MS, MG, PA, PI, RO, SP, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo, 1980"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona auripennis",
+      "nome_comum": "Partamona auripennis",
+      "ocorrencia_uf": "AP, AM, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Pedro & Camargo, 2003"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona batesi",
+      "nome_comum": "Partamona batesi",
+      "ocorrencia_uf": "AC, AM, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Pedro & Camargo, 2003"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona chapadicola",
+      "nome_comum": "boca-de-barro",
+      "ocorrencia_uf": "MA, PA, PE, PI, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Pedro & Camargo, 2003"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona combinata",
+      "nome_comum": "ngài-kàk-ñy, myre-ti, hasî-mane-bakuki",
+      "ocorrencia_uf": "AC, DF, GO, MA, MT, MS, MG, PA, RO, SP, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Pedro & Camargo, 2003"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona criptica",
+      "nome_comum": "Partamona criptica",
+      "ocorrencia_uf": "ES, MG, RJ, SP",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Pedro & Camargo, 2003"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona cupira",
+      "nome_comum": "cupira-preta, cupira, boca-de-sapo, cu-de-vaca",
+      "ocorrencia_uf": "DF, GO, MS, MG, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Smith, 1863"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona epiphytophila",
+      "nome_comum": "Partamona epiphytophila",
+      "ocorrencia_uf": "AC, AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Pedro & Camargo, 2003"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona ferreirai",
+      "nome_comum": "Partamona ferreirai",
+      "ocorrencia_uf": "AP, AM, PA, RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Pedro & Camargo, 2003"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona gregaria",
+      "nome_comum": "Partamona gregaria",
+      "ocorrencia_uf": "AM, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Pedro & Camargo, 2003"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona helleri",
+      "nome_comum": "boca-de-sapo",
+      "ocorrencia_uf": "BA, ES, MG, PR, RJ, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona littoralis",
+      "nome_comum": "cupira-paraibana",
+      "ocorrencia_uf": "PB, RN",
+      "estado_conservacao": "EN B1ab(i, ii, iii)",
+      "descricao_autor_ano": "Pedro & Camargo, 2003"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona mourei",
+      "nome_comum": "Partamona mourei",
+      "ocorrencia_uf": "AM, PA, RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo, 1980"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona mulata",
+      "nome_comum": "Partamona mulata",
+      "ocorrencia_uf": "MT, MS",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure in Camargo, 1980"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona nhambiquara",
+      "nome_comum": "cupira",
+      "ocorrencia_uf": "GO, MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Pedro & Camargo, 2003"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona nigrior",
+      "nome_comum": "Partamona nigrior",
+      "ocorrencia_uf": "RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Cockerell, 1925"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona pearsoni",
+      "nome_comum": "Partamona pearsoni",
+      "ocorrencia_uf": "AP, AM, MA, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1938"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona rustica",
+      "nome_comum": "Partamona rustica",
+      "ocorrencia_uf": "BA, MG",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Pedro & Camargo, 2003"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona seridoensis",
+      "nome_comum": "Partamona seridoensis",
+      "ocorrencia_uf": "CE, MA, PB, PE, RN",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Pedro & Camargo, 2003"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona sooretamae",
+      "nome_comum": "Partamona sooretamae",
+      "ocorrencia_uf": "BA, ES",
+      "estado_conservacao": "NT",
+      "descricao_autor_ano": "Pedro & Camargo, 2003"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona subtilis",
+      "nome_comum": "Partamona subtilis",
+      "ocorrencia_uf": "AC",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Pedro & Camargo, 2003"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona testacea",
+      "nome_comum": "Partamona testacea",
+      "ocorrencia_uf": "AC, AP, AM, CE, MA, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Klug, 1807"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona vicina",
+      "nome_comum": "cupira, kangàrà-kàk-ti",
+      "ocorrencia_uf": "AC, AP, AM, MT, PA, RO, RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo, 1980"
+    },
+    {
+      "genero": "Partamona",
+      "especie": "Partamona vitae",
+      "nome_comum": "Partamona vitae",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia alvarengai",
+      "nome_comum": "Plebeia alvarengai",
+      "ocorrencia_uf": "AM, MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1994"
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia catamarcensis",
+      "nome_comum": "Plebeia catamarcensis",
+      "ocorrencia_uf": "MS, RS",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia droryana",
+      "nome_comum": "mirim, mirim-droriana",
+      "ocorrencia_uf": "BA, ES, MG, PR, PE, RS, RJ, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia emerina",
+      "nome_comum": "timirim, mirim-emerina",
+      "ocorrencia_uf": "PR, RS, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia flavocincta",
+      "nome_comum": "Plebeia flavocincta",
+      "ocorrencia_uf": "BA, PB, PE, PI",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Cockerell, 1912"
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia grapiuna",
+      "nome_comum": "Plebeia grapiuna",
+      "ocorrencia_uf": "BA",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia juliani",
+      "nome_comum": "Plebeia juliani",
+      "ocorrencia_uf": "PR",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia lucii",
+      "nome_comum": "Plebeia lucii",
+      "ocorrencia_uf": "ES, MG",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Moure, 2004"
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia margaritae",
+      "nome_comum": "Plebeia margaritae",
+      "ocorrencia_uf": "AM, MT, RO",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia meridionalis",
+      "nome_comum": "Plebeia meridionalis",
+      "ocorrencia_uf": "ES, MG, PR, RJ",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia minima",
+      "nome_comum": "Plebeia minima",
+      "ocorrencia_uf": "AC, AP, AM, MA, MT, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Gribodo, 1893"
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia mosquito",
+      "nome_comum": "Plebeia mosquito",
+      "ocorrencia_uf": "MG, RJ",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Smith, 1863"
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia nigriceps",
+      "nome_comum": "mirim-negra",
+      "ocorrencia_uf": "PR, RS, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1901"
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia phrynostoma",
+      "nome_comum": "Plebeia phrynostoma",
+      "ocorrencia_uf": "ES, MG",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 2004"
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia poecilochroa",
+      "nome_comum": "Plebeia poecilochroa",
+      "ocorrencia_uf": "BA, ES, MG, PE",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Moure & Camargo, 1993"
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia pugnax",
+      "nome_comum": "mirim-ponta-de-arvore, mirim-guerreira",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Moure, 1994"
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia remota",
+      "nome_comum": "mirim-guaçú",
+      "ocorrencia_uf": "ES, MG, PR, RS, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Holmberg, 1903"
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia remota rufis",
+      "nome_comum": "mirim-guaçú-amarela",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Holmberg, 1903"
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia saiqui",
+      "nome_comum": "saiqui, jatí, mosquito, mirim-saiqui",
+      "ocorrencia_uf": "MG, PR, RS, RJ, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia variicolor",
+      "nome_comum": "Plebeia variicolor",
+      "ocorrencia_uf": "AM, PA, RO",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Plebeia",
+      "especie": "Plebeia wittmanni",
+      "nome_comum": "Plebeia wittmanni",
+      "ocorrencia_uf": "RS",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Moure & Camargo, 1989"
+    },
+    {
+      "genero": "Ptilotrigona",
+      "especie": "Ptilotrigona lurida",
+      "nome_comum": "aramá, araman, borá-boi, borá-cavalo, borá, tataíra-grande, abelha-piranha, moça-branca",
+      "ocorrencia_uf": "AC, AP, AM, MA, MT, PA, RO, RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Smith, 1854"
+    },
+    {
+      "genero": "Ptilotrigona",
+      "especie": "Ptilotrigona perenae",
+      "nome_comum": "Ptilotrigona perenae",
+      "ocorrencia_uf": "AC, AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1943"
+    },
+    {
+      "genero": "Scaptotrigona",
+      "especie": "Scaptotrigona affabra",
+      "nome_comum": "Scaptotrigona affabra",
+      "ocorrencia_uf": "PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1989"
+    },
+    {
+      "genero": "Scaptotrigona",
+      "especie": "Scaptotrigona bipunctata",
+      "nome_comum": "tubuna, canudo, tubuna, tapesuá",
+      "ocorrencia_uf": "AC, CE, MA, MG, PR, PA, RS, RJ, SC",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Scaptotrigona",
+      "especie": "Scaptotrigona depilis",
+      "nome_comum": "canudo, tubiba, torce-cabelos, tombuna, mandaguay, tapezuà, mandaguari",
+      "ocorrencia_uf": "MS, MG, PR, RS, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1942"
+    },
+    {
+      "genero": "Scaptotrigona",
+      "especie": "Scaptotrigona fulvicutis",
+      "nome_comum": "Scaptotrigona fulvicutis",
+      "ocorrencia_uf": "AP, AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1964"
+    },
+    {
+      "genero": "Scaptotrigona",
+      "especie": "Scaptotrigona nigrohirta",
+      "nome_comum": "canudo",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Scaptotrigona",
+      "especie": "Scaptotrigona polysticta",
+      "nome_comum": "benjoi, benjoim, sanharão-porco, bijui, mijui, bijui, bui-kaiaki, abelha-canudão, imrê-ti",
+      "ocorrencia_uf": "AC, GO, MA, MT, MG, PA, PI, RO, SP, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1950"
+    },
+    {
+      "genero": "Scaptotrigona",
+      "especie": "Scaptotrigona postica",
+      "nome_comum": "mandaguari, tibuna, timba-amarela",
+      "ocorrencia_uf": "BA, CE, GO, MA, MT, MS, MG, PA, PE, PI, SP, TO",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Latreille, 1807"
+    },
+    {
+      "genero": "Scaptotrigona",
+      "especie": "Scaptotrigona tricolorata",
+      "nome_comum": "Scaptotrigona tricolorata",
+      "ocorrencia_uf": "AM, MT, RO",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Scaptotrigona",
+      "especie": "Scaptotrigona tubiba",
+      "nome_comum": "tubiba, tapiaçú, tubi, tubim, tapissuá, tubi-bravo, boca-rasa, tuibá",
+      "ocorrencia_uf": "AP, BA, CE, MA, MG, PA, PE, PI, RJ, SE, SP",
+      "estado_conservacao": "DD",
+      "descricao_autor_ano": "Smith, 1863"
+    },
+    {
+      "genero": "Scaptotrigona",
+      "especie": "Scaptotrigona xanthotricha",
+      "nome_comum": "mandaguari-amarela, trompeta, mandaguari-amarelo, tujumirim, mandagoari, abelha-fedente",
+      "ocorrencia_uf": "BA, ES, MG, PR, RJ, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1950"
+    },
+    {
+      "genero": "Scaura",
+      "especie": "Scaura atlantica",
+      "nome_comum": "Scaura atlantica",
+      "ocorrencia_uf": "BA, ES, MG",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Melo, 2004"
+    },
+    {
+      "genero": "Scaura",
+      "especie": "Scaura latitarsis",
+      "nome_comum": "jataí-negra, pegoncito, sharabata, txashkû-mexupa",
+      "ocorrencia_uf": "AC, AP, AM, CE, MT, MG, PR, PA, RJ, RO, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Scaura",
+      "especie": "Scaura longula",
+      "nome_comum": "jataí-preta, ramichi-negra-grande, mehnô-rã-tyk",
+      "ocorrencia_uf": "AP, AM, BA, GO, MA, MT, MG, PA, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Scaura",
+      "especie": "Scaura tenuis",
+      "nome_comum": "ramichi-negra",
+      "ocorrencia_uf": "AM, MT, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Ducke, 1916"
+    },
+    {
+      "genero": "Schwarziana",
+      "especie": "Schwarziana mourei",
+      "nome_comum": "Schwarziana mourei",
+      "ocorrencia_uf": "GO, MS, MG, TO",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Schwarziana",
+      "especie": "Schwarziana quadripunctata",
+      "nome_comum": "guiruçú, iruçu, mel-do-chão, abelha-mulata, guiruçu, mulatinha, abelha-do-chão, papaterra, irussú-mineiro, irussú-do-chão, eira-ihvihgwih, doncellita, señorita, mombuca-mirim, mombuquinha",
+      "ocorrencia_uf": "BA, ES, GO, MG, PR, RS, RJ, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Schwarzula",
+      "especie": "Schwarzula coccidophila",
+      "nome_comum": "Schwarzula coccidophila",
+      "ocorrencia_uf": "AC, AM, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Pedro, 2002"
+    },
+    {
+      "genero": "Schwarzula",
+      "especie": "Schwarzula timida",
+      "nome_comum": "lambe-olhos, frecheira, mosquito-do-ouvido",
+      "ocorrencia_uf": "AC, AM, MT, MS, MG, PA, RO, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Silvestri, 1902"
+    },
+    {
+      "genero": "Tetragona",
+      "especie": "Tetragona beebei",
+      "nome_comum": "Tetragona beebei",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1938"
+    },
+    {
+      "genero": "Tetragona",
+      "especie": "Tetragona clavipes",
+      "nome_comum": "borá, vorá, vamos-embora, voraz, i-kàikà",
+      "ocorrencia_uf": "AC, AP, AM, BA, ES, GO, MA, MT, MS, MG, PR, PA, PI, RS, RJ, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Fabricius, 1804"
+    },
+    {
+      "genero": "Tetragona",
+      "especie": "Tetragona dorsalis",
+      "nome_comum": "borá-bico-de-vidro, tôtn-my, tôtn-my're",
+      "ocorrencia_uf": "AP, AM, CE, MA, MT, PA, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Smith, 1854"
+    },
+    {
+      "genero": "Tetragona",
+      "especie": "Tetragona essequiboensis",
+      "nome_comum": "Tetragona essequiboensis",
+      "ocorrencia_uf": "AM, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1940"
+    },
+    {
+      "genero": "Tetragona",
+      "especie": "Tetragona goettei",
+      "nome_comum": "mehr-xi-we'i, tataíra-pequena, shawa-puiki-buná",
+      "ocorrencia_uf": "AC, AM, MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Tetragona",
+      "especie": "Tetragona handlirschii",
+      "nome_comum": "Tetragona handlirschii",
+      "ocorrencia_uf": "AP, AM, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Tetragona",
+      "especie": "Tetragona kaieteurensis",
+      "nome_comum": "Tetragona kaieteurensis",
+      "ocorrencia_uf": "AM, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1938"
+    },
+    {
+      "genero": "Tetragona",
+      "especie": "Tetragona quadrangula",
+      "nome_comum": "borá, borá-de-chão, vorá, menire-udja",
+      "ocorrencia_uf": "GO, MA, MT, PA, SP, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Tetragona",
+      "especie": "Tetragona truncata",
+      "nome_comum": "Tetragona truncata",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1971"
+    },
+    {
+      "genero": "Tetragonisca",
+      "especie": "Tetragonisca angustula angustula",
+      "nome_comum": "jataí, jatí, alemãozinha, maria-seca, virginitas, virgencitas, angelitas, abelhas-ouro, mariita, mariola, jatai-verdadeira, españolita, ingleses, mosquitinha-verdadeira, my-krwàt, jimerito, ramichi-amarilla, moça-branca, jatahy-amarello, trez-portas, jatihy, jatai-piqueno, jatay, jaty, jatahy, mosquito-amarelo",
+      "ocorrencia_uf": "AP, AM, BA, CE, ES, GO, MA, MT, MS, MG, PR, PB, PA, PE, RS, RJ, RR, SC, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Latreille, 1811"
+    },
+    {
+      "genero": "Tetragonisca",
+      "especie": "Tetragonisca angustula fiebrigii",
+      "nome_comum": "jatí, yatei, yatai, yateí, jateí, abelhas-ouro, jataí-do-sul",
+      "ocorrencia_uf": "MT, MS, PR, RS, SP",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Tetragonisca",
+      "especie": "Tetragonisca iridipennis",
+      "nome_comum": "Tetragonisca iridipennis",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Tetragonisca",
+      "especie": "Tetragonisca weyrauchi",
+      "nome_comum": "jataí-acreana, pusebûki",
+      "ocorrencia_uf": "AC, MT, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1943"
+    },
+    {
+      "genero": "Tetragonisca",
+      "especie": "Tetragonisca buchwaldi",
+      "nome_comum": "Tetragonisca buchwaldi",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Trichotrigona",
+      "especie": "Trichotrigona extranea",
+      "nome_comum": "Trichotrigona extranea",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Camargo & Moure, 1983"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona albipennis",
+      "nome_comum": "Trigona albipennis",
+      "ocorrencia_uf": "AC, AM, MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Almeida, 1995"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona amalthea",
+      "nome_comum": "jandaíra-preta, sanharão-preta, abejona, pegone, morrocuje-negro, cabezunga, pozo-de-tacú",
+      "ocorrencia_uf": "AM, MT, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Olivier, 1789"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona amazonensis",
+      "nome_comum": "xupé-grande, xupé-mangangá, mangangá, txashku-buiki, arapuá-preto-médio, abelha-cu-de-vaca, nawa-bakû, ku-krãi-ti, abeja-arambaso, amo, corta-pelo",
+      "ocorrencia_uf": "AC, AM, MT, PA, RO, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Ducke, 1916"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona branneri",
+      "nome_comum": "guaxupé, corta-cabelo, arapuá, irapuá, pegon, mehñy-tyk, nawa-bakû, topoé-negra, mbulo-oni, kankantii-oni",
+      "ocorrencia_uf": "AM, GO, MA, MT, PA, RO, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Cockerell, 1912"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona chanchamayoensis",
+      "nome_comum": "arapuá-amarela-menor, cupira, imrê-ti-re",
+      "ocorrencia_uf": "AC, AM, MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1948"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona cilipes",
+      "nome_comum": "angelita, buhnide, mehnôrá-kamrek",
+      "ocorrencia_uf": "AC, AP, AM, GO, MT, PA, RO, RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Fabricius, 1804"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona crassipes",
+      "nome_comum": "aramá, sombra-de-sucha, fisi-wasi-wasi-oni",
+      "ocorrencia_uf": "AP, AM, MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Fabricius, 1793"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona dallatorreana",
+      "nome_comum": "kukraire, tu, sicae-amarilla-chica",
+      "ocorrencia_uf": "AP, AM, MA, MT, PA, RO, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona dimidiata",
+      "nome_comum": "Trigona dimidiata",
+      "ocorrencia_uf": "AM, MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Smith, 1854"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona guianae",
+      "nome_comum": "txashkû-taxipa, cu-de-vaca-vermelha, djô",
+      "ocorrencia_uf": "AC, AP, AM, CE, MT, PB, PA, RO, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Cockerell, 1910"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona fulviventris",
+      "nome_comum": "bunda-de-vaca, abelha-cachorro",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Guérin, 1835"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona fuscipennis",
+      "nome_comum": "abelha-brava",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Silveira et al., 2002"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona hyalinata",
+      "nome_comum": "xupé ou guaxupé, abelha-brava, timba-preta, abelha-cachorro, arapuá",
+      "ocorrencia_uf": "BA, DF, GO, MA, MT, MS, MG, PA, PI, SP, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Lepeletier, 1836"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona hypogea",
+      "nome_comum": "mombuca-carniceira",
+      "ocorrencia_uf": "AM, MA, MT, PA, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Silvestri, 1902"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona lacteipennis",
+      "nome_comum": "sombra-de-sucha, mehnôrá-kamrek",
+      "ocorrencia_uf": "AC, AM, GO, MT, PA, RO, RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona pallens",
+      "nome_comum": "olho-de-vidro, cutia-o-de-purga, colatakwa, tuu, myre, oloman-oni, lebi, redi-oni",
+      "ocorrencia_uf": "AC, AP, AM, GO, MA, PA, RO, RR, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Fabricius, 1798"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona pellucida",
+      "nome_comum": "Trigona pellucida",
+      "ocorrencia_uf": "MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Cockerell, 1912"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona recursa",
+      "nome_comum": "feiticeira, vamos-embôra, vamo-nos-embora, puka-kam-mehn",
+      "ocorrencia_uf": "AC, AM, CE, GO, MA, MT, MG, PA, PI, RO, SP, TO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Smith, 1863"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona sesquipedalis",
+      "nome_comum": "Trigona sesquipedalis",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona silvestriana",
+      "nome_comum": "abelha-sanharó-e-sanharó",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Vachal, 1908"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona spinipes",
+      "nome_comum": "irapuã, irapuá, abelha-irapuá, abelha-irapuã, arapuá, arapuã, aripuá, irapuá, arapica, arapu, axupé, caapuã, cabapuã, cupira, urapuca, guaxupé, enrola-cabelo, torce-cabelo, mel-de-cachorro, abelha-de-cachorro-e-abelha-cachorro",
+      "ocorrencia_uf": "AL, BA, CE, ES, GO, MA, MT, MS, MG, PR, PB, PA, PE, PI, RN, RS, RJ, SC, SE, SP, TO",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Fabricius, 1793"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona truculenta",
+      "nome_comum": "sanharão, sanharó",
+      "ocorrencia_uf": "AC, AP, AM, BA, GO, MA, MT, MS, MG, PA, RO, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Almeida, 1984"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona williana",
+      "nome_comum": "kajawo-dawa",
+      "ocorrencia_uf": "AC, AP, AM, MA, MT, PA, RO, RR",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Friese, 1900"
+    },
+    {
+      "genero": "Trigona",
+      "especie": "Trigona stigma",
+      "nome_comum": "Trigona stigma",
+      "ocorrencia_uf": "",
+      "estado_conservacao": "",
+      "descricao_autor_ano": "Smith, 1854"
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca bidentata",
+      "nome_comum": "Trigonisca bidentata",
+      "ocorrencia_uf": "RO",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca ceophloei",
+      "nome_comum": "Trigonisca ceophloei",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Schwarz, 1938"
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca dobzhanskyi",
+      "nome_comum": "Trigonisca dobzhanskyi",
+      "ocorrencia_uf": "AM, PA",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1950"
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca duckei",
+      "nome_comum": "lambe-olhos",
+      "ocorrencia_uf": "AM, CE, MA, MT, PA, RR",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca extrema",
+      "nome_comum": "Trigonisca extrema",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca flavicans",
+      "nome_comum": "Trigonisca flavicans",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1950"
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca fraissei",
+      "nome_comum": "Trigonisca fraissei",
+      "ocorrencia_uf": "AM, MT, PA, RO",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca graeffei",
+      "nome_comum": "Trigonisca graeffei",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca hirticornis",
+      "nome_comum": "Trigonisca hirticornis",
+      "ocorrencia_uf": "RO",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca intermedia",
+      "nome_comum": "Trigonisca intermedia",
+      "ocorrencia_uf": "BA, ES, MT, MG, SP",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1990"
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca meridionalis",
+      "nome_comum": "abelha-meridional",
+      "ocorrencia_uf": "MA, MT, MG, PA, SP",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": "Moure, 1990"
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca nataliae",
+      "nome_comum": "Trigonisca nataliae",
+      "ocorrencia_uf": "MA, MT, PA, RO",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Moure, 1950"
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca pediculana",
+      "nome_comum": "Trigonisca pediculana",
+      "ocorrencia_uf": "BA, CE, MA, PB",
+      "estado_conservacao": "LC",
+      "descricao_autor_ano": "Fabricius, 1804"
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca unidentata",
+      "nome_comum": "Trigonisca unidentata",
+      "ocorrencia_uf": "AM",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca variegatifrons",
+      "nome_comum": "Trigonisca variegatifrons",
+      "ocorrencia_uf": "MT, PA, RO",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    },
+    {
+      "genero": "Trigonisca",
+      "especie": "Trigonisca vitrifrons",
+      "nome_comum": "Trigonisca vitrifrons",
+      "ocorrencia_uf": "AM, PA",
+      "estado_conservacao": "NE",
+      "descricao_autor_ano": ""
+    }
+  ],
+  "meta": {
+    "title": "Abelhas-sem-ferrão do Brasil - Free Download",
+    "description": "Espécies de abelhas-sem-ferrão (meliponíneos) que ocorrem no Brasil, com gênero, subgênero, nome comum, unidades federativas de ocorrência, estado de conservação (IUCN) e autor da descrição. Fonte: Wikipédia em português. Contains 322 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Abelhas-sem-ferrão do Brasil | ListBase",
+    "seo_description": "Download Abelhas-sem-ferrão do Brasil — 322 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 322 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_abelhas-sem-ferrão_do_Brasil"
+    ]
+  }
+}

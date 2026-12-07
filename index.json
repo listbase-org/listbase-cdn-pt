@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-06T02:36:29.507Z",
-  "total_datasets": 617,
-  "total_records": 763284,
+  "generated": "2026-12-07T02:35:17.034Z",
+  "total_datasets": 618,
+  "total_records": 763606,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -16652,6 +16652,33 @@
         "xlsx": {
           "name": "pt-anfibios-de-portugal_PT.xlsx",
           "size": 9956
+        }
+      }
+    },
+    {
+      "id": "pt-br-abelhas-sem-ferrao",
+      "name": "Abelhas-sem-ferrão do Brasil",
+      "category": "science",
+      "record_count": 322,
+      "columns": [
+        "genero",
+        "especie",
+        "nome_comum",
+        "ocorrencia_uf",
+        "estado_conservacao",
+        "descricao_autor_ano"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_abelhas-sem-ferrão_do_Brasil",
+      "updated": "2026-12",
+      "size": 84969,
+      "files": {
+        "csv": {
+          "name": "pt-br-abelhas-sem-ferrao_PT.csv",
+          "size": 34395
+        },
+        "xlsx": {
+          "name": "pt-br-abelhas-sem-ferrao_PT.xlsx",
+          "size": 21502
         }
       }
     },
