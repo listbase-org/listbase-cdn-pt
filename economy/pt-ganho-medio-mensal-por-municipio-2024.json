@@ -1,0 +1,2833 @@
+{
+  "id": "pt-ganho-medio-mensal-por-municipio-2024",
+  "name": "Ganho médio mensal por município em Portugal (2024)",
+  "title": "Ganho médio mensal por município em Portugal (2024)",
+  "description": "Ganho médio mensal (em euros) dos trabalhadores por conta de outrem em cada um dos 308 municípios portugueses em 2024, no total e por nível de escolaridade (3.º ciclo, secundário, licenciatura, mestrado), com a respetiva sub-região NUTS III. Fonte: INE, a partir dos Quadros de Pessoal (MTSSS/GEP).",
+  "category": "economy",
+  "source": "https://www.ine.pt/xurl/indx/0012653",
+  "source_url": "https://www.ine.pt/xurl/indx/0012653",
+  "updated": "2026-12",
+  "record_count": 308,
+  "columns": [
+    {
+      "key": "municipio",
+      "label": "Municipio",
+      "type": "string"
+    },
+    {
+      "key": "nuts_iii",
+      "label": "Nuts Iii",
+      "type": "string"
+    },
+    {
+      "key": "ganho_medio_mensal_total_eur",
+      "label": "Ganho Medio Mensal Total Eur",
+      "type": "number"
+    },
+    {
+      "key": "ensino_basico_3_ciclo_eur",
+      "label": "Ensino Basico 3 Ciclo Eur",
+      "type": "number"
+    },
+    {
+      "key": "ensino_secundario_eur",
+      "label": "Ensino Secundario Eur",
+      "type": "number"
+    },
+    {
+      "key": "licenciatura_eur",
+      "label": "Licenciatura Eur",
+      "type": "number"
+    },
+    {
+      "key": "mestrado_eur",
+      "label": "Mestrado Eur",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "municipio": "Alcochete",
+      "nuts_iii": "Península de Setúbal",
+      "ganho_medio_mensal_total_eur": 2497.77,
+      "ensino_basico_3_ciclo_eur": 2852.67,
+      "ensino_secundario_eur": 2647.99,
+      "licenciatura_eur": 2368.38,
+      "mestrado_eur": 2988.58
+    },
+    {
+      "municipio": "Castro Verde",
+      "nuts_iii": "Baixo Alentejo",
+      "ganho_medio_mensal_total_eur": 2346.43,
+      "ensino_basico_3_ciclo_eur": 2176.03,
+      "ensino_secundario_eur": 2285.55,
+      "licenciatura_eur": 3307.83,
+      "mestrado_eur": 3643.18
+    },
+    {
+      "municipio": "Vila do Porto",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 2223.08,
+      "ensino_basico_3_ciclo_eur": 1207.89,
+      "ensino_secundario_eur": 1874.12,
+      "licenciatura_eur": 6610.22,
+      "mestrado_eur": 2157.72
+    },
+    {
+      "municipio": "Oeiras",
+      "nuts_iii": "Grande Lisboa",
+      "ganho_medio_mensal_total_eur": 2214.4,
+      "ensino_basico_3_ciclo_eur": 1295.28,
+      "ensino_secundario_eur": 1728.75,
+      "licenciatura_eur": 2877.27,
+      "mestrado_eur": 3047.69
+    },
+    {
+      "municipio": "Sines",
+      "nuts_iii": "Alentejo Litoral",
+      "ganho_medio_mensal_total_eur": 2189.54,
+      "ensino_basico_3_ciclo_eur": 1804.62,
+      "ensino_secundario_eur": 2061.54,
+      "licenciatura_eur": 3337.26,
+      "mestrado_eur": 3729.94
+    },
+    {
+      "municipio": "Lisboa",
+      "nuts_iii": "Grande Lisboa",
+      "ganho_medio_mensal_total_eur": 2120.94,
+      "ensino_basico_3_ciclo_eur": 1310.77,
+      "ensino_secundario_eur": 1637.41,
+      "licenciatura_eur": 2702.46,
+      "mestrado_eur": 2917.24
+    },
+    {
+      "municipio": "Porto",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1929.73,
+      "ensino_basico_3_ciclo_eur": 1234.43,
+      "ensino_secundario_eur": 1511.57,
+      "licenciatura_eur": 2368.35,
+      "mestrado_eur": 2705.25
+    },
+    {
+      "municipio": "Amadora",
+      "nuts_iii": "Grande Lisboa",
+      "ganho_medio_mensal_total_eur": 1885.42,
+      "ensino_basico_3_ciclo_eur": 1176.63,
+      "ensino_secundario_eur": 1427.58,
+      "licenciatura_eur": 2720.83,
+      "mestrado_eur": 2830.27
+    },
+    {
+      "municipio": "Matosinhos",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1820.25,
+      "ensino_basico_3_ciclo_eur": 1304.67,
+      "ensino_secundario_eur": 1462.45,
+      "licenciatura_eur": 2414.2,
+      "mestrado_eur": 2597.69
+    },
+    {
+      "municipio": "Palmela",
+      "nuts_iii": "Península de Setúbal",
+      "ganho_medio_mensal_total_eur": 1739.11,
+      "ensino_basico_3_ciclo_eur": 1600.99,
+      "ensino_secundario_eur": 1628.65,
+      "licenciatura_eur": 2585.54,
+      "mestrado_eur": 2626.45
+    },
+    {
+      "municipio": "Corvo",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1661.32,
+      "ensino_basico_3_ciclo_eur": 1586.87,
+      "ensino_secundario_eur": 1644.76,
+      "licenciatura_eur": 2245.39,
+      "mestrado_eur": ""
+    },
+    {
+      "municipio": "Aljustrel",
+      "nuts_iii": "Baixo Alentejo",
+      "ganho_medio_mensal_total_eur": 1660.78,
+      "ensino_basico_3_ciclo_eur": 1522.2,
+      "ensino_secundario_eur": 1481.58,
+      "licenciatura_eur": 2517.97,
+      "mestrado_eur": 2729.36
+    },
+    {
+      "municipio": "Maia",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1638.22,
+      "ensino_basico_3_ciclo_eur": 1259.26,
+      "ensino_secundario_eur": 1430.05,
+      "licenciatura_eur": 2340.98,
+      "mestrado_eur": 2455.79
+    },
+    {
+      "municipio": "Marinha Grande",
+      "nuts_iii": "Região de Leiria",
+      "ganho_medio_mensal_total_eur": 1619.22,
+      "ensino_basico_3_ciclo_eur": 1525.41,
+      "ensino_secundario_eur": 1510.2,
+      "licenciatura_eur": 2025.75,
+      "mestrado_eur": 2159.94
+    },
+    {
+      "municipio": "Aveiro",
+      "nuts_iii": "Região de Aveiro",
+      "ganho_medio_mensal_total_eur": 1618.69,
+      "ensino_basico_3_ciclo_eur": 1275.8,
+      "ensino_secundario_eur": 1364.69,
+      "licenciatura_eur": 2165.84,
+      "mestrado_eur": 2328.66
+    },
+    {
+      "municipio": "Estarreja",
+      "nuts_iii": "Região de Aveiro",
+      "ganho_medio_mensal_total_eur": 1600.63,
+      "ensino_basico_3_ciclo_eur": 1511.43,
+      "ensino_secundario_eur": 1553.44,
+      "licenciatura_eur": 2137.37,
+      "mestrado_eur": 2248.05
+    },
+    {
+      "municipio": "Vila Velha de Ródão",
+      "nuts_iii": "Beira Baixa",
+      "ganho_medio_mensal_total_eur": 1590.08,
+      "ensino_basico_3_ciclo_eur": 1433.97,
+      "ensino_secundario_eur": 1527.01,
+      "licenciatura_eur": 2344.34,
+      "mestrado_eur": 2378.7
+    },
+    {
+      "municipio": "Seixal",
+      "nuts_iii": "Península de Setúbal",
+      "ganho_medio_mensal_total_eur": 1584.78,
+      "ensino_basico_3_ciclo_eur": 1281.15,
+      "ensino_secundario_eur": 1750.08,
+      "licenciatura_eur": 2022.19,
+      "mestrado_eur": 2246.13
+    },
+    {
+      "municipio": "Campo Maior",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1582.01,
+      "ensino_basico_3_ciclo_eur": 1321.7,
+      "ensino_secundario_eur": 1405.83,
+      "licenciatura_eur": 2180.49,
+      "mestrado_eur": 3159.44
+    },
+    {
+      "municipio": "Ponta Delgada",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1577.41,
+      "ensino_basico_3_ciclo_eur": 1188.98,
+      "ensino_secundario_eur": 1558.19,
+      "licenciatura_eur": 2288.87,
+      "mestrado_eur": 2590.02
+    },
+    {
+      "municipio": "Vila Franca de Xira",
+      "nuts_iii": "Grande Lisboa",
+      "ganho_medio_mensal_total_eur": 1559.16,
+      "ensino_basico_3_ciclo_eur": 1295.65,
+      "ensino_secundario_eur": 1438.75,
+      "licenciatura_eur": 2290.02,
+      "mestrado_eur": 2532.33
+    },
+    {
+      "municipio": "Braga",
+      "nuts_iii": "Cávado",
+      "ganho_medio_mensal_total_eur": 1544.78,
+      "ensino_basico_3_ciclo_eur": 1233.57,
+      "ensino_secundario_eur": 1303.57,
+      "licenciatura_eur": 2037.52,
+      "mestrado_eur": 2441.26
+    },
+    {
+      "municipio": "Santa Cruz das Flores",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1542.37,
+      "ensino_basico_3_ciclo_eur": 1224.05,
+      "ensino_secundario_eur": 1477.06,
+      "licenciatura_eur": 4193.07,
+      "mestrado_eur": 1097
+    },
+    {
+      "municipio": "Ílhavo",
+      "nuts_iii": "Região de Aveiro",
+      "ganho_medio_mensal_total_eur": 1538.8,
+      "ensino_basico_3_ciclo_eur": 1325.47,
+      "ensino_secundario_eur": 1335.06,
+      "licenciatura_eur": 2037.23,
+      "mestrado_eur": 2264.43
+    },
+    {
+      "municipio": "Cascais",
+      "nuts_iii": "Grande Lisboa",
+      "ganho_medio_mensal_total_eur": 1532.21,
+      "ensino_basico_3_ciclo_eur": 1153.65,
+      "ensino_secundario_eur": 1313.5,
+      "licenciatura_eur": 2233.13,
+      "mestrado_eur": 2511.39
+    },
+    {
+      "municipio": "Sintra",
+      "nuts_iii": "Grande Lisboa",
+      "ganho_medio_mensal_total_eur": 1531.12,
+      "ensino_basico_3_ciclo_eur": 1226.51,
+      "ensino_secundario_eur": 1370.82,
+      "licenciatura_eur": 2321.57,
+      "mestrado_eur": 2600.17
+    },
+    {
+      "municipio": "Coimbra",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1528.26,
+      "ensino_basico_3_ciclo_eur": 1221.68,
+      "ensino_secundario_eur": 1282.37,
+      "licenciatura_eur": 1966.66,
+      "mestrado_eur": 2226.23
+    },
+    {
+      "municipio": "Loures",
+      "nuts_iii": "Grande Lisboa",
+      "ganho_medio_mensal_total_eur": 1526.65,
+      "ensino_basico_3_ciclo_eur": 1279.09,
+      "ensino_secundario_eur": 1408.26,
+      "licenciatura_eur": 2295.79,
+      "mestrado_eur": 2671.44
+    },
+    {
+      "municipio": "Setúbal",
+      "nuts_iii": "Península de Setúbal",
+      "ganho_medio_mensal_total_eur": 1503.56,
+      "ensino_basico_3_ciclo_eur": 1270.23,
+      "ensino_secundario_eur": 1373.46,
+      "licenciatura_eur": 2290.18,
+      "mestrado_eur": 2359.68
+    },
+    {
+      "municipio": "Figueira da Foz",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1499.17,
+      "ensino_basico_3_ciclo_eur": 1309.68,
+      "ensino_secundario_eur": 1425.72,
+      "licenciatura_eur": 2080.71,
+      "mestrado_eur": 2320.63
+    },
+    {
+      "municipio": "Vila Nova de Gaia",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1495.91,
+      "ensino_basico_3_ciclo_eur": 1249.14,
+      "ensino_secundario_eur": 1345.4,
+      "licenciatura_eur": 2042.64,
+      "mestrado_eur": 2259.22
+    },
+    {
+      "municipio": "Grândola",
+      "nuts_iii": "Alentejo Litoral",
+      "ganho_medio_mensal_total_eur": 1495.27,
+      "ensino_basico_3_ciclo_eur": 1188.87,
+      "ensino_secundario_eur": 1449.7,
+      "licenciatura_eur": 2442.68,
+      "mestrado_eur": 2861.63
+    },
+    {
+      "municipio": "Ovar",
+      "nuts_iii": "Região de Aveiro",
+      "ganho_medio_mensal_total_eur": 1494.33,
+      "ensino_basico_3_ciclo_eur": 1252.64,
+      "ensino_secundario_eur": 1360.97,
+      "licenciatura_eur": 2204.13,
+      "mestrado_eur": 2336.3
+    },
+    {
+      "municipio": "Vila do Conde",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1487.33,
+      "ensino_basico_3_ciclo_eur": 1346.64,
+      "ensino_secundario_eur": 1334.49,
+      "licenciatura_eur": 2067.82,
+      "mestrado_eur": 2168.01
+    },
+    {
+      "municipio": "Évora",
+      "nuts_iii": "Alentejo Central",
+      "ganho_medio_mensal_total_eur": 1484.46,
+      "ensino_basico_3_ciclo_eur": 1200.38,
+      "ensino_secundario_eur": 1360.38,
+      "licenciatura_eur": 2021.08,
+      "mestrado_eur": 2507.97
+    },
+    {
+      "municipio": "Faro",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1484.09,
+      "ensino_basico_3_ciclo_eur": 1184.18,
+      "ensino_secundario_eur": 1390.05,
+      "licenciatura_eur": 1997.45,
+      "mestrado_eur": 2518.01
+    },
+    {
+      "municipio": "Mangualde",
+      "nuts_iii": "Viseu Dão Lafões",
+      "ganho_medio_mensal_total_eur": 1477.77,
+      "ensino_basico_3_ciclo_eur": 1396.19,
+      "ensino_secundario_eur": 1435.4,
+      "licenciatura_eur": 1796.9,
+      "mestrado_eur": 2161.7
+    },
+    {
+      "municipio": "Vale de Cambra",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1471.13,
+      "ensino_basico_3_ciclo_eur": 1301.85,
+      "ensino_secundario_eur": 1334.69,
+      "licenciatura_eur": 2186.76,
+      "mestrado_eur": 2013.49
+    },
+    {
+      "municipio": "Trofa",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1466.93,
+      "ensino_basico_3_ciclo_eur": 1260.21,
+      "ensino_secundario_eur": 1333.97,
+      "licenciatura_eur": 2165.49,
+      "mestrado_eur": 2463.72
+    },
+    {
+      "municipio": "Funchal",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "ganho_medio_mensal_total_eur": 1464.72,
+      "ensino_basico_3_ciclo_eur": 1238.29,
+      "ensino_secundario_eur": 1303.3,
+      "licenciatura_eur": 2137.61,
+      "mestrado_eur": 2908.76
+    },
+    {
+      "municipio": "Alenquer",
+      "nuts_iii": "Oeste",
+      "ganho_medio_mensal_total_eur": 1463.9,
+      "ensino_basico_3_ciclo_eur": 1268.65,
+      "ensino_secundario_eur": 1388.57,
+      "licenciatura_eur": 2386,
+      "mestrado_eur": 2548.34
+    },
+    {
+      "municipio": "Oliveira de Azeméis",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1462.76,
+      "ensino_basico_3_ciclo_eur": 1296.48,
+      "ensino_secundario_eur": 1416.39,
+      "licenciatura_eur": 2227.72,
+      "mestrado_eur": 2167.53
+    },
+    {
+      "municipio": "Vila Nova de Famalicão",
+      "nuts_iii": "Ave",
+      "ganho_medio_mensal_total_eur": 1461.12,
+      "ensino_basico_3_ciclo_eur": 1296.25,
+      "ensino_secundario_eur": 1452.64,
+      "licenciatura_eur": 2051.43,
+      "mestrado_eur": 2099.8
+    },
+    {
+      "municipio": "Albergaria-a-Velha",
+      "nuts_iii": "Região de Aveiro",
+      "ganho_medio_mensal_total_eur": 1454.11,
+      "ensino_basico_3_ciclo_eur": 1324.06,
+      "ensino_secundario_eur": 1352.36,
+      "licenciatura_eur": 1967.27,
+      "mestrado_eur": 2117.72
+    },
+    {
+      "municipio": "Oliveira de Frades",
+      "nuts_iii": "Viseu Dão Lafões",
+      "ganho_medio_mensal_total_eur": 1452.59,
+      "ensino_basico_3_ciclo_eur": 1263.03,
+      "ensino_secundario_eur": 1357.61,
+      "licenciatura_eur": 2096.21,
+      "mestrado_eur": 2413.39
+    },
+    {
+      "municipio": "Guarda",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1452.31,
+      "ensino_basico_3_ciclo_eur": 1264.87,
+      "ensino_secundario_eur": 1303.94,
+      "licenciatura_eur": 1867.92,
+      "mestrado_eur": 2360.3
+    },
+    {
+      "municipio": "Leiria",
+      "nuts_iii": "Região de Leiria",
+      "ganho_medio_mensal_total_eur": 1450.37,
+      "ensino_basico_3_ciclo_eur": 1305.44,
+      "ensino_secundario_eur": 1334.46,
+      "licenciatura_eur": 1824.69,
+      "mestrado_eur": 2230.16
+    },
+    {
+      "municipio": "Mortágua",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1448.05,
+      "ensino_basico_3_ciclo_eur": 1189.66,
+      "ensino_secundario_eur": 1404.03,
+      "licenciatura_eur": 1809.29,
+      "mestrado_eur": 1951.61
+    },
+    {
+      "municipio": "Viana do Castelo",
+      "nuts_iii": "Alto Minho",
+      "ganho_medio_mensal_total_eur": 1446.48,
+      "ensino_basico_3_ciclo_eur": 1256.78,
+      "ensino_secundario_eur": 1296.48,
+      "licenciatura_eur": 2015.06,
+      "mestrado_eur": 2241.82
+    },
+    {
+      "municipio": "Entroncamento",
+      "nuts_iii": "Médio Tejo",
+      "ganho_medio_mensal_total_eur": 1444.6,
+      "ensino_basico_3_ciclo_eur": 1315.45,
+      "ensino_secundario_eur": 1330.93,
+      "licenciatura_eur": 1922.96,
+      "mestrado_eur": 2015.24
+    },
+    {
+      "municipio": "Mealhada",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1440.74,
+      "ensino_basico_3_ciclo_eur": 1400.21,
+      "ensino_secundario_eur": 1350.99,
+      "licenciatura_eur": 1765.38,
+      "mestrado_eur": 1584.71
+    },
+    {
+      "municipio": "Benavente",
+      "nuts_iii": "Lezíria do Tejo",
+      "ganho_medio_mensal_total_eur": 1434.17,
+      "ensino_basico_3_ciclo_eur": 1284.71,
+      "ensino_secundario_eur": 1374.21,
+      "licenciatura_eur": 2187.94,
+      "mestrado_eur": 2271.38
+    },
+    {
+      "municipio": "Almada",
+      "nuts_iii": "Península de Setúbal",
+      "ganho_medio_mensal_total_eur": 1431.81,
+      "ensino_basico_3_ciclo_eur": 1107.57,
+      "ensino_secundario_eur": 1226.14,
+      "licenciatura_eur": 2146.59,
+      "mestrado_eur": 2473.32
+    },
+    {
+      "municipio": "Constância",
+      "nuts_iii": "Médio Tejo",
+      "ganho_medio_mensal_total_eur": 1431.39,
+      "ensino_basico_3_ciclo_eur": 1276.12,
+      "ensino_secundario_eur": 1380.57,
+      "licenciatura_eur": 2115.72,
+      "mestrado_eur": 1912.07
+    },
+    {
+      "municipio": "São João da Madeira",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1431.23,
+      "ensino_basico_3_ciclo_eur": 1235.97,
+      "ensino_secundario_eur": 1310.23,
+      "licenciatura_eur": 2126.28,
+      "mestrado_eur": 2302.34
+    },
+    {
+      "municipio": "Porto de Mós",
+      "nuts_iii": "Região de Leiria",
+      "ganho_medio_mensal_total_eur": 1428.5,
+      "ensino_basico_3_ciclo_eur": 1306.42,
+      "ensino_secundario_eur": 1366.28,
+      "licenciatura_eur": 1850.42,
+      "mestrado_eur": 2194.13
+    },
+    {
+      "municipio": "Vila Real",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1427.16,
+      "ensino_basico_3_ciclo_eur": 1121.16,
+      "ensino_secundario_eur": 1207.77,
+      "licenciatura_eur": 1938.26,
+      "mestrado_eur": 2485.3
+    },
+    {
+      "municipio": "Abrantes",
+      "nuts_iii": "Médio Tejo",
+      "ganho_medio_mensal_total_eur": 1422.37,
+      "ensino_basico_3_ciclo_eur": 1186.49,
+      "ensino_secundario_eur": 1279.06,
+      "licenciatura_eur": 2006.38,
+      "mestrado_eur": 2830.83
+    },
+    {
+      "municipio": "Barreiro",
+      "nuts_iii": "Península de Setúbal",
+      "ganho_medio_mensal_total_eur": 1421.01,
+      "ensino_basico_3_ciclo_eur": 1263.43,
+      "ensino_secundario_eur": 1291.33,
+      "licenciatura_eur": 2073.33,
+      "mestrado_eur": 2236.92
+    },
+    {
+      "municipio": "Penacova",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1420.29,
+      "ensino_basico_3_ciclo_eur": 1457.64,
+      "ensino_secundario_eur": 1290.74,
+      "licenciatura_eur": 1682.37,
+      "mestrado_eur": 1445.65
+    },
+    {
+      "municipio": "Porto Santo",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "ganho_medio_mensal_total_eur": 1418.25,
+      "ensino_basico_3_ciclo_eur": 1278.6,
+      "ensino_secundario_eur": 1322.34,
+      "licenciatura_eur": 2694.27,
+      "mestrado_eur": 1794.13
+    },
+    {
+      "municipio": "Vila Nova de Cerveira",
+      "nuts_iii": "Alto Minho",
+      "ganho_medio_mensal_total_eur": 1417.36,
+      "ensino_basico_3_ciclo_eur": 1260.15,
+      "ensino_secundario_eur": 1365.85,
+      "licenciatura_eur": 2092.67,
+      "mestrado_eur": 2055.96
+    },
+    {
+      "municipio": "Santarém",
+      "nuts_iii": "Lezíria do Tejo",
+      "ganho_medio_mensal_total_eur": 1414.52,
+      "ensino_basico_3_ciclo_eur": 1232.48,
+      "ensino_secundario_eur": 1259.48,
+      "licenciatura_eur": 2027.3,
+      "mestrado_eur": 2571.67
+    },
+    {
+      "municipio": "Ferreira do Alentejo",
+      "nuts_iii": "Baixo Alentejo",
+      "ganho_medio_mensal_total_eur": 1410.31,
+      "ensino_basico_3_ciclo_eur": 1410.15,
+      "ensino_secundario_eur": 1311.58,
+      "licenciatura_eur": 2052.53,
+      "mestrado_eur": 2483.4
+    },
+    {
+      "municipio": "Oliveira do Bairro",
+      "nuts_iii": "Região de Aveiro",
+      "ganho_medio_mensal_total_eur": 1408.04,
+      "ensino_basico_3_ciclo_eur": 1305.27,
+      "ensino_secundario_eur": 1332.63,
+      "licenciatura_eur": 1871.75,
+      "mestrado_eur": 1752.77
+    },
+    {
+      "municipio": "Santa Maria da Feira",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1407.54,
+      "ensino_basico_3_ciclo_eur": 1204.19,
+      "ensino_secundario_eur": 1351.8,
+      "licenciatura_eur": 2115.33,
+      "mestrado_eur": 2126.47
+    },
+    {
+      "municipio": "Alcanena",
+      "nuts_iii": "Médio Tejo",
+      "ganho_medio_mensal_total_eur": 1401.37,
+      "ensino_basico_3_ciclo_eur": 1218.42,
+      "ensino_secundario_eur": 1293.15,
+      "licenciatura_eur": 1949.65,
+      "mestrado_eur": 2125.84
+    },
+    {
+      "municipio": "Torres Novas",
+      "nuts_iii": "Médio Tejo",
+      "ganho_medio_mensal_total_eur": 1396.38,
+      "ensino_basico_3_ciclo_eur": 1242.58,
+      "ensino_secundario_eur": 1233.52,
+      "licenciatura_eur": 2036.36,
+      "mestrado_eur": 2472.26
+    },
+    {
+      "municipio": "Batalha",
+      "nuts_iii": "Região de Leiria",
+      "ganho_medio_mensal_total_eur": 1393.54,
+      "ensino_basico_3_ciclo_eur": 1295.4,
+      "ensino_secundario_eur": 1338.87,
+      "licenciatura_eur": 1794.31,
+      "mestrado_eur": 1978.71
+    },
+    {
+      "municipio": "Nelas",
+      "nuts_iii": "Viseu Dão Lafões",
+      "ganho_medio_mensal_total_eur": 1391.89,
+      "ensino_basico_3_ciclo_eur": 1212.07,
+      "ensino_secundario_eur": 1337.2,
+      "licenciatura_eur": 1993.33,
+      "mestrado_eur": 1959.1
+    },
+    {
+      "municipio": "Cantanhede",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1391.43,
+      "ensino_basico_3_ciclo_eur": 1240.29,
+      "ensino_secundario_eur": 1300.06,
+      "licenciatura_eur": 1867.52,
+      "mestrado_eur": 1945.89
+    },
+    {
+      "municipio": "Arruda dos Vinhos",
+      "nuts_iii": "Oeste",
+      "ganho_medio_mensal_total_eur": 1388.5,
+      "ensino_basico_3_ciclo_eur": 1230.55,
+      "ensino_secundario_eur": 1297.05,
+      "licenciatura_eur": 2022.51,
+      "mestrado_eur": 2036.71
+    },
+    {
+      "municipio": "Valongo",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1387.69,
+      "ensino_basico_3_ciclo_eur": 1225.44,
+      "ensino_secundario_eur": 1324.27,
+      "licenciatura_eur": 1974.92,
+      "mestrado_eur": 2053.53
+    },
+    {
+      "municipio": "Bragança",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "ganho_medio_mensal_total_eur": 1385.5,
+      "ensino_basico_3_ciclo_eur": 1136.32,
+      "ensino_secundario_eur": 1167.8,
+      "licenciatura_eur": 1887.06,
+      "mestrado_eur": 2389.4
+    },
+    {
+      "municipio": "Águeda",
+      "nuts_iii": "Região de Aveiro",
+      "ganho_medio_mensal_total_eur": 1383.6,
+      "ensino_basico_3_ciclo_eur": 1251.78,
+      "ensino_secundario_eur": 1305.25,
+      "licenciatura_eur": 1867.07,
+      "mestrado_eur": 1995.57
+    },
+    {
+      "municipio": "Calheta (R.A.M.)",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "ganho_medio_mensal_total_eur": 1383.19,
+      "ensino_basico_3_ciclo_eur": 1284.64,
+      "ensino_secundario_eur": 1259.18,
+      "licenciatura_eur": 2287.5,
+      "mestrado_eur": 1558.39
+    },
+    {
+      "municipio": "Sever do Vouga",
+      "nuts_iii": "Região de Aveiro",
+      "ganho_medio_mensal_total_eur": 1382.89,
+      "ensino_basico_3_ciclo_eur": 1343.45,
+      "ensino_secundario_eur": 1308.78,
+      "licenciatura_eur": 1718.84,
+      "mestrado_eur": 1868.16
+    },
+    {
+      "municipio": "Horta",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1380.17,
+      "ensino_basico_3_ciclo_eur": 1170.2,
+      "ensino_secundario_eur": 1311.98,
+      "licenciatura_eur": 2237.95,
+      "mestrado_eur": 2059.7
+    },
+    {
+      "municipio": "Golegã",
+      "nuts_iii": "Lezíria do Tejo",
+      "ganho_medio_mensal_total_eur": 1376.87,
+      "ensino_basico_3_ciclo_eur": 1178.76,
+      "ensino_secundario_eur": 1230.87,
+      "licenciatura_eur": 1973.67,
+      "mestrado_eur": 2235.27
+    },
+    {
+      "municipio": "Santo Tirso",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1374.66,
+      "ensino_basico_3_ciclo_eur": 1232.27,
+      "ensino_secundario_eur": 1331.4,
+      "licenciatura_eur": 2068.62,
+      "mestrado_eur": 2009.03
+    },
+    {
+      "municipio": "Beja",
+      "nuts_iii": "Baixo Alentejo",
+      "ganho_medio_mensal_total_eur": 1372.21,
+      "ensino_basico_3_ciclo_eur": 1194.25,
+      "ensino_secundario_eur": 1285.1,
+      "licenciatura_eur": 1934.33,
+      "mestrado_eur": 2020.49
+    },
+    {
+      "municipio": "Vagos",
+      "nuts_iii": "Região de Aveiro",
+      "ganho_medio_mensal_total_eur": 1371.89,
+      "ensino_basico_3_ciclo_eur": 1222.96,
+      "ensino_secundario_eur": 1286.57,
+      "licenciatura_eur": 1786.2,
+      "mestrado_eur": 2040.69
+    },
+    {
+      "municipio": "Cartaxo",
+      "nuts_iii": "Lezíria do Tejo",
+      "ganho_medio_mensal_total_eur": 1369.86,
+      "ensino_basico_3_ciclo_eur": 1156.93,
+      "ensino_secundario_eur": 1372.77,
+      "licenciatura_eur": 1945.02,
+      "mestrado_eur": 2350.43
+    },
+    {
+      "municipio": "Vila Viçosa",
+      "nuts_iii": "Alentejo Central",
+      "ganho_medio_mensal_total_eur": 1369.34,
+      "ensino_basico_3_ciclo_eur": 1238.9,
+      "ensino_secundario_eur": 1302.49,
+      "licenciatura_eur": 1824.65,
+      "mestrado_eur": 2058.93
+    },
+    {
+      "municipio": "Angra do Heroísmo",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1363.35,
+      "ensino_basico_3_ciclo_eur": 1146.11,
+      "ensino_secundario_eur": 1197.81,
+      "licenciatura_eur": 1921.02,
+      "mestrado_eur": 3793.88
+    },
+    {
+      "municipio": "Vendas Novas",
+      "nuts_iii": "Alentejo Central",
+      "ganho_medio_mensal_total_eur": 1360.24,
+      "ensino_basico_3_ciclo_eur": 1252.98,
+      "ensino_secundario_eur": 1305.77,
+      "licenciatura_eur": 1929.74,
+      "mestrado_eur": 1820.48
+    },
+    {
+      "municipio": "Tondela",
+      "nuts_iii": "Viseu Dão Lafões",
+      "ganho_medio_mensal_total_eur": 1360.11,
+      "ensino_basico_3_ciclo_eur": 1171.28,
+      "ensino_secundario_eur": 1289.78,
+      "licenciatura_eur": 1952.02,
+      "mestrado_eur": 1912.52
+    },
+    {
+      "municipio": "Ourém",
+      "nuts_iii": "Médio Tejo",
+      "ganho_medio_mensal_total_eur": 1357.34,
+      "ensino_basico_3_ciclo_eur": 1302.07,
+      "ensino_secundario_eur": 1267.64,
+      "licenciatura_eur": 1705.72,
+      "mestrado_eur": 1948.62
+    },
+    {
+      "municipio": "Viseu",
+      "nuts_iii": "Viseu Dão Lafões",
+      "ganho_medio_mensal_total_eur": 1354.06,
+      "ensino_basico_3_ciclo_eur": 1168.16,
+      "ensino_secundario_eur": 1238.53,
+      "licenciatura_eur": 1792.87,
+      "mestrado_eur": 2081.68
+    },
+    {
+      "municipio": "Portalegre",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1352.25,
+      "ensino_basico_3_ciclo_eur": 1238.19,
+      "ensino_secundario_eur": 1250.05,
+      "licenciatura_eur": 1766.71,
+      "mestrado_eur": 1715.93
+    },
+    {
+      "municipio": "Vidigueira",
+      "nuts_iii": "Baixo Alentejo",
+      "ganho_medio_mensal_total_eur": 1348.37,
+      "ensino_basico_3_ciclo_eur": 1092.96,
+      "ensino_secundario_eur": 1252.22,
+      "licenciatura_eur": 2201.4,
+      "mestrado_eur": 2238.07
+    },
+    {
+      "municipio": "Loulé",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1346.73,
+      "ensino_basico_3_ciclo_eur": 1202.98,
+      "ensino_secundario_eur": 1317.95,
+      "licenciatura_eur": 1860.5,
+      "mestrado_eur": 2076.91
+    },
+    {
+      "municipio": "Moita",
+      "nuts_iii": "Península de Setúbal",
+      "ganho_medio_mensal_total_eur": 1346.32,
+      "ensino_basico_3_ciclo_eur": 1168.19,
+      "ensino_secundario_eur": 1288,
+      "licenciatura_eur": 2227.08,
+      "mestrado_eur": 1908.91
+    },
+    {
+      "municipio": "Lagoa",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1345.04,
+      "ensino_basico_3_ciclo_eur": 1200.14,
+      "ensino_secundario_eur": 1315.76,
+      "licenciatura_eur": 1848.34,
+      "mestrado_eur": 2058.32
+    },
+    {
+      "municipio": "Espinho",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1344.32,
+      "ensino_basico_3_ciclo_eur": 1184.2,
+      "ensino_secundario_eur": 1236.79,
+      "licenciatura_eur": 1909.38,
+      "mestrado_eur": 2039.13
+    },
+    {
+      "municipio": "Vila da Praia da Vitória",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1343.39,
+      "ensino_basico_3_ciclo_eur": 1214.36,
+      "ensino_secundario_eur": 1345.85,
+      "licenciatura_eur": 1988.95,
+      "mestrado_eur": 1966.67
+    },
+    {
+      "municipio": "Caldas da Rainha",
+      "nuts_iii": "Oeste",
+      "ganho_medio_mensal_total_eur": 1343.35,
+      "ensino_basico_3_ciclo_eur": 1258.76,
+      "ensino_secundario_eur": 1237.74,
+      "licenciatura_eur": 1719.97,
+      "mestrado_eur": 2472.93
+    },
+    {
+      "municipio": "Almeirim",
+      "nuts_iii": "Lezíria do Tejo",
+      "ganho_medio_mensal_total_eur": 1343.22,
+      "ensino_basico_3_ciclo_eur": 1213.99,
+      "ensino_secundario_eur": 1324.85,
+      "licenciatura_eur": 1872.58,
+      "mestrado_eur": 2038.38
+    },
+    {
+      "municipio": "Santa Cruz",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "ganho_medio_mensal_total_eur": 1343.04,
+      "ensino_basico_3_ciclo_eur": 1185.62,
+      "ensino_secundario_eur": 1304.63,
+      "licenciatura_eur": 2254.25,
+      "mestrado_eur": 1690.13
+    },
+    {
+      "municipio": "Machico",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "ganho_medio_mensal_total_eur": 1341.95,
+      "ensino_basico_3_ciclo_eur": 1194.93,
+      "ensino_secundario_eur": 1278.73,
+      "licenciatura_eur": 2047.69,
+      "mestrado_eur": 1988.58
+    },
+    {
+      "municipio": "Mafra",
+      "nuts_iii": "Grande Lisboa",
+      "ganho_medio_mensal_total_eur": 1341.42,
+      "ensino_basico_3_ciclo_eur": 1230.2,
+      "ensino_secundario_eur": 1287.01,
+      "licenciatura_eur": 1900.53,
+      "mestrado_eur": 1973.18
+    },
+    {
+      "municipio": "São Roque do Pico",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1340,
+      "ensino_basico_3_ciclo_eur": 1267.05,
+      "ensino_secundario_eur": 1272.55,
+      "licenciatura_eur": 1866.63,
+      "mestrado_eur": 1573.13
+    },
+    {
+      "municipio": "Pombal",
+      "nuts_iii": "Região de Leiria",
+      "ganho_medio_mensal_total_eur": 1335.27,
+      "ensino_basico_3_ciclo_eur": 1233.39,
+      "ensino_secundario_eur": 1282.37,
+      "licenciatura_eur": 1778,
+      "mestrado_eur": 1921.48
+    },
+    {
+      "municipio": "Santiago do Cacém",
+      "nuts_iii": "Alentejo Litoral",
+      "ganho_medio_mensal_total_eur": 1333.75,
+      "ensino_basico_3_ciclo_eur": 1159,
+      "ensino_secundario_eur": 1244.26,
+      "licenciatura_eur": 2033.39,
+      "mestrado_eur": 2131.92
+    },
+    {
+      "municipio": "Condeixa-a-Nova",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1331.82,
+      "ensino_basico_3_ciclo_eur": 1226.63,
+      "ensino_secundario_eur": 1226.84,
+      "licenciatura_eur": 1656.17,
+      "mestrado_eur": 1676.54
+    },
+    {
+      "municipio": "Azambuja",
+      "nuts_iii": "Lezíria do Tejo",
+      "ganho_medio_mensal_total_eur": 1330.88,
+      "ensino_basico_3_ciclo_eur": 1235.38,
+      "ensino_secundario_eur": 1147.12,
+      "licenciatura_eur": 2292.78,
+      "mestrado_eur": 3046.95
+    },
+    {
+      "municipio": "Rio Maior",
+      "nuts_iii": "Lezíria do Tejo",
+      "ganho_medio_mensal_total_eur": 1330.5,
+      "ensino_basico_3_ciclo_eur": 1221.72,
+      "ensino_secundario_eur": 1280.99,
+      "licenciatura_eur": 1751.48,
+      "mestrado_eur": 1786.06
+    },
+    {
+      "municipio": "Gondomar",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1329.46,
+      "ensino_basico_3_ciclo_eur": 1175.77,
+      "ensino_secundario_eur": 1258.04,
+      "licenciatura_eur": 1820.94,
+      "mestrado_eur": 1996.47
+    },
+    {
+      "municipio": "Penafiel",
+      "nuts_iii": "Tâmega e Sousa",
+      "ganho_medio_mensal_total_eur": 1328.01,
+      "ensino_basico_3_ciclo_eur": 1140.85,
+      "ensino_secundario_eur": 1200.02,
+      "licenciatura_eur": 1990.14,
+      "mestrado_eur": 2942.85
+    },
+    {
+      "municipio": "Tomar",
+      "nuts_iii": "Médio Tejo",
+      "ganho_medio_mensal_total_eur": 1327.09,
+      "ensino_basico_3_ciclo_eur": 1134.3,
+      "ensino_secundario_eur": 1203.86,
+      "licenciatura_eur": 1841.9,
+      "mestrado_eur": 2218.39
+    },
+    {
+      "municipio": "Póvoa de Varzim",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1323.9,
+      "ensino_basico_3_ciclo_eur": 1156.74,
+      "ensino_secundario_eur": 1247.28,
+      "licenciatura_eur": 1859.73,
+      "mestrado_eur": 1925.21
+    },
+    {
+      "municipio": "Alcácer do Sal",
+      "nuts_iii": "Alentejo Litoral",
+      "ganho_medio_mensal_total_eur": 1322.48,
+      "ensino_basico_3_ciclo_eur": 1205.08,
+      "ensino_secundario_eur": 1254.65,
+      "licenciatura_eur": 2027.44,
+      "mestrado_eur": 1997.52
+    },
+    {
+      "municipio": "Santa Cruz da Graciosa",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1316.43,
+      "ensino_basico_3_ciclo_eur": 1159.95,
+      "ensino_secundario_eur": 1412.86,
+      "licenciatura_eur": 1895.07,
+      "mestrado_eur": 2401.39
+    },
+    {
+      "municipio": "Torres Vedras",
+      "nuts_iii": "Oeste",
+      "ganho_medio_mensal_total_eur": 1313.78,
+      "ensino_basico_3_ciclo_eur": 1160.8,
+      "ensino_secundario_eur": 1275,
+      "licenciatura_eur": 1884.02,
+      "mestrado_eur": 2112.45
+    },
+    {
+      "municipio": "Alcobaça",
+      "nuts_iii": "Oeste",
+      "ganho_medio_mensal_total_eur": 1312.56,
+      "ensino_basico_3_ciclo_eur": 1220.46,
+      "ensino_secundario_eur": 1263.04,
+      "licenciatura_eur": 1723.87,
+      "mestrado_eur": 1819.12
+    },
+    {
+      "municipio": "Covilhã",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1310.41,
+      "ensino_basico_3_ciclo_eur": 1104.29,
+      "ensino_secundario_eur": 1162.89,
+      "licenciatura_eur": 1821.52,
+      "mestrado_eur": 2127.74
+    },
+    {
+      "municipio": "Montemor-o-Velho",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1304.28,
+      "ensino_basico_3_ciclo_eur": 1202.2,
+      "ensino_secundario_eur": 1338.21,
+      "licenciatura_eur": 1584.55,
+      "mestrado_eur": 1777.65
+    },
+    {
+      "municipio": "Sesimbra",
+      "nuts_iii": "Península de Setúbal",
+      "ganho_medio_mensal_total_eur": 1302.97,
+      "ensino_basico_3_ciclo_eur": 1271.22,
+      "ensino_secundario_eur": 1235.48,
+      "licenciatura_eur": 1714.59,
+      "mestrado_eur": 1802.83
+    },
+    {
+      "municipio": "Chamusca",
+      "nuts_iii": "Lezíria do Tejo",
+      "ganho_medio_mensal_total_eur": 1302.73,
+      "ensino_basico_3_ciclo_eur": 1195.4,
+      "ensino_secundario_eur": 1234.21,
+      "licenciatura_eur": 1874.79,
+      "mestrado_eur": 1397.89
+    },
+    {
+      "municipio": "Anadia",
+      "nuts_iii": "Região de Aveiro",
+      "ganho_medio_mensal_total_eur": 1301.75,
+      "ensino_basico_3_ciclo_eur": 1178.1,
+      "ensino_secundario_eur": 1244.98,
+      "licenciatura_eur": 1757.65,
+      "mestrado_eur": 1617.76
+    },
+    {
+      "municipio": "Coruche",
+      "nuts_iii": "Lezíria do Tejo",
+      "ganho_medio_mensal_total_eur": 1300.35,
+      "ensino_basico_3_ciclo_eur": 1182.42,
+      "ensino_secundario_eur": 1296.38,
+      "licenciatura_eur": 1760.6,
+      "mestrado_eur": 1854.59
+    },
+    {
+      "municipio": "Nazaré",
+      "nuts_iii": "Oeste",
+      "ganho_medio_mensal_total_eur": 1297.92,
+      "ensino_basico_3_ciclo_eur": 1150.92,
+      "ensino_secundario_eur": 1247.41,
+      "licenciatura_eur": 1872.84,
+      "mestrado_eur": 2075.08
+    },
+    {
+      "municipio": "Lousã",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1297.42,
+      "ensino_basico_3_ciclo_eur": 1203.94,
+      "ensino_secundario_eur": 1212.22,
+      "licenciatura_eur": 1718.93,
+      "mestrado_eur": 1910.15
+    },
+    {
+      "municipio": "Vila Nova de Poiares",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1296.7,
+      "ensino_basico_3_ciclo_eur": 1197.5,
+      "ensino_secundario_eur": 1245.62,
+      "licenciatura_eur": 1730.46,
+      "mestrado_eur": 2001.39
+    },
+    {
+      "municipio": "Castelo Branco",
+      "nuts_iii": "Beira Baixa",
+      "ganho_medio_mensal_total_eur": 1295.22,
+      "ensino_basico_3_ciclo_eur": 1183.65,
+      "ensino_secundario_eur": 1190.3,
+      "licenciatura_eur": 1660.52,
+      "mestrado_eur": 2004.2
+    },
+    {
+      "municipio": "Portimão",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1294.27,
+      "ensino_basico_3_ciclo_eur": 1131.41,
+      "ensino_secundario_eur": 1217.73,
+      "licenciatura_eur": 1818.97,
+      "mestrado_eur": 2849.46
+    },
+    {
+      "municipio": "Soure",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1294.07,
+      "ensino_basico_3_ciclo_eur": 1207.85,
+      "ensino_secundario_eur": 1224.24,
+      "licenciatura_eur": 1634.93,
+      "mestrado_eur": 1667.96
+    },
+    {
+      "municipio": "Óbidos",
+      "nuts_iii": "Oeste",
+      "ganho_medio_mensal_total_eur": 1294.02,
+      "ensino_basico_3_ciclo_eur": 1118.09,
+      "ensino_secundario_eur": 1199.48,
+      "licenciatura_eur": 1734.12,
+      "mestrado_eur": 2181.08
+    },
+    {
+      "municipio": "Carregal do Sal",
+      "nuts_iii": "Viseu Dão Lafões",
+      "ganho_medio_mensal_total_eur": 1293.82,
+      "ensino_basico_3_ciclo_eur": 1220.51,
+      "ensino_secundario_eur": 1242.17,
+      "licenciatura_eur": 1627.79,
+      "mestrado_eur": 1656.27
+    },
+    {
+      "municipio": "Guimarães",
+      "nuts_iii": "Ave",
+      "ganho_medio_mensal_total_eur": 1290.22,
+      "ensino_basico_3_ciclo_eur": 1158.88,
+      "ensino_secundario_eur": 1228.16,
+      "licenciatura_eur": 1854.22,
+      "mestrado_eur": 1868.49
+    },
+    {
+      "municipio": "Proença-a-Nova",
+      "nuts_iii": "Beira Baixa",
+      "ganho_medio_mensal_total_eur": 1289.29,
+      "ensino_basico_3_ciclo_eur": 1039.98,
+      "ensino_secundario_eur": 1171.03,
+      "licenciatura_eur": 2000.55,
+      "mestrado_eur": 2468.72
+    },
+    {
+      "municipio": "Lagoa (R.A.A.)",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1287.88,
+      "ensino_basico_3_ciclo_eur": 1141.26,
+      "ensino_secundario_eur": 1229.09,
+      "licenciatura_eur": 1844.26,
+      "mestrado_eur": 1843.49
+    },
+    {
+      "municipio": "Ribeira de Pena",
+      "nuts_iii": "Alto Tâmega e Barroso",
+      "ganho_medio_mensal_total_eur": 1285.87,
+      "ensino_basico_3_ciclo_eur": 1192.65,
+      "ensino_secundario_eur": 1202.28,
+      "licenciatura_eur": 1610.14,
+      "mestrado_eur": 1409.33
+    },
+    {
+      "municipio": "Alvito",
+      "nuts_iii": "Baixo Alentejo",
+      "ganho_medio_mensal_total_eur": 1284.91,
+      "ensino_basico_3_ciclo_eur": 1141.68,
+      "ensino_secundario_eur": 1259.74,
+      "licenciatura_eur": 1799.21,
+      "mestrado_eur": 2439.88
+    },
+    {
+      "municipio": "Ponte de Sor",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1283.68,
+      "ensino_basico_3_ciclo_eur": 1183.98,
+      "ensino_secundario_eur": 1240.1,
+      "licenciatura_eur": 1819.14,
+      "mestrado_eur": 1695.08
+    },
+    {
+      "municipio": "Penela",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1280.72,
+      "ensino_basico_3_ciclo_eur": 1179.79,
+      "ensino_secundario_eur": 1210.83,
+      "licenciatura_eur": 1591.76,
+      "mestrado_eur": 1701.3
+    },
+    {
+      "municipio": "Montijo",
+      "nuts_iii": "Península de Setúbal",
+      "ganho_medio_mensal_total_eur": 1280.18,
+      "ensino_basico_3_ciclo_eur": 1135.21,
+      "ensino_secundario_eur": 1253.5,
+      "licenciatura_eur": 1887.51,
+      "mestrado_eur": 2047.82
+    },
+    {
+      "municipio": "Portel",
+      "nuts_iii": "Alentejo Central",
+      "ganho_medio_mensal_total_eur": 1277.19,
+      "ensino_basico_3_ciclo_eur": 1121.31,
+      "ensino_secundario_eur": 1272.3,
+      "licenciatura_eur": 1945.39,
+      "mestrado_eur": 1962.42
+    },
+    {
+      "municipio": "Albufeira",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1276.59,
+      "ensino_basico_3_ciclo_eur": 1169.27,
+      "ensino_secundario_eur": 1259.42,
+      "licenciatura_eur": 1713.69,
+      "mestrado_eur": 2124.46
+    },
+    {
+      "municipio": "Salvaterra de Magos",
+      "nuts_iii": "Lezíria do Tejo",
+      "ganho_medio_mensal_total_eur": 1276.06,
+      "ensino_basico_3_ciclo_eur": 1206.52,
+      "ensino_secundario_eur": 1237.15,
+      "licenciatura_eur": 1866.87,
+      "mestrado_eur": 1708.74
+    },
+    {
+      "municipio": "Lagos",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1271.51,
+      "ensino_basico_3_ciclo_eur": 1164.59,
+      "ensino_secundario_eur": 1247.78,
+      "licenciatura_eur": 1786.19,
+      "mestrado_eur": 2037.86
+    },
+    {
+      "municipio": "Silves",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1270.35,
+      "ensino_basico_3_ciclo_eur": 1143.51,
+      "ensino_secundario_eur": 1236.66,
+      "licenciatura_eur": 1878.7,
+      "mestrado_eur": 2169
+    },
+    {
+      "municipio": "Estremoz",
+      "nuts_iii": "Alentejo Central",
+      "ganho_medio_mensal_total_eur": 1268.01,
+      "ensino_basico_3_ciclo_eur": 1194.35,
+      "ensino_secundario_eur": 1208.93,
+      "licenciatura_eur": 1751.3,
+      "mestrado_eur": 1884.33
+    },
+    {
+      "municipio": "Barcelos",
+      "nuts_iii": "Cávado",
+      "ganho_medio_mensal_total_eur": 1267,
+      "ensino_basico_3_ciclo_eur": 1204.04,
+      "ensino_secundario_eur": 1211.04,
+      "licenciatura_eur": 1716,
+      "mestrado_eur": 1897.17
+    },
+    {
+      "municipio": "Valença",
+      "nuts_iii": "Alto Minho",
+      "ganho_medio_mensal_total_eur": 1266.97,
+      "ensino_basico_3_ciclo_eur": 1182.48,
+      "ensino_secundario_eur": 1231.04,
+      "licenciatura_eur": 1669.23,
+      "mestrado_eur": 1791.54
+    },
+    {
+      "municipio": "Arouca",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1263.56,
+      "ensino_basico_3_ciclo_eur": 1169.67,
+      "ensino_secundario_eur": 1234.07,
+      "licenciatura_eur": 1709.54,
+      "mestrado_eur": 1727.76
+    },
+    {
+      "municipio": "Fundão",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1262.77,
+      "ensino_basico_3_ciclo_eur": 1090.56,
+      "ensino_secundario_eur": 1187.27,
+      "licenciatura_eur": 1651.39,
+      "mestrado_eur": 1770.37
+    },
+    {
+      "municipio": "Idanha-a-Nova",
+      "nuts_iii": "Beira Baixa",
+      "ganho_medio_mensal_total_eur": 1262.19,
+      "ensino_basico_3_ciclo_eur": 1050.2,
+      "ensino_secundario_eur": 1169.67,
+      "licenciatura_eur": 1689.47,
+      "mestrado_eur": 1960.27
+    },
+    {
+      "municipio": "Mora",
+      "nuts_iii": "Alentejo Central",
+      "ganho_medio_mensal_total_eur": 1261.09,
+      "ensino_basico_3_ciclo_eur": 1188.03,
+      "ensino_secundario_eur": 1319.87,
+      "licenciatura_eur": 1774.74,
+      "mestrado_eur": 1542.82
+    },
+    {
+      "municipio": "Celorico da Beira",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1260.91,
+      "ensino_basico_3_ciclo_eur": 1239.55,
+      "ensino_secundario_eur": 1236.01,
+      "licenciatura_eur": 1466.34,
+      "mestrado_eur": 2112.38
+    },
+    {
+      "municipio": "Ponte de Lima",
+      "nuts_iii": "Alto Minho",
+      "ganho_medio_mensal_total_eur": 1260.09,
+      "ensino_basico_3_ciclo_eur": 1150.18,
+      "ensino_secundario_eur": 1216.66,
+      "licenciatura_eur": 1722.92,
+      "mestrado_eur": 1787.53
+    },
+    {
+      "municipio": "Ansião",
+      "nuts_iii": "Região de Leiria",
+      "ganho_medio_mensal_total_eur": 1259.2,
+      "ensino_basico_3_ciclo_eur": 1172.25,
+      "ensino_secundario_eur": 1221.68,
+      "licenciatura_eur": 1519.53,
+      "mestrado_eur": 2180.3
+    },
+    {
+      "municipio": "Vila do Bispo",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1258.48,
+      "ensino_basico_3_ciclo_eur": 1188.76,
+      "ensino_secundario_eur": 1205.05,
+      "licenciatura_eur": 1642.25,
+      "mestrado_eur": 2094.47
+    },
+    {
+      "municipio": "Vila Real de Santo António",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1258.21,
+      "ensino_basico_3_ciclo_eur": 1203.81,
+      "ensino_secundario_eur": 1201.74,
+      "licenciatura_eur": 1989.82,
+      "mestrado_eur": 2106.08
+    },
+    {
+      "municipio": "Monforte",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1257.67,
+      "ensino_basico_3_ciclo_eur": 1100.83,
+      "ensino_secundario_eur": 1148.72,
+      "licenciatura_eur": 1711.07,
+      "mestrado_eur": 1865.56
+    },
+    {
+      "municipio": "Ribeira Grande",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1256.34,
+      "ensino_basico_3_ciclo_eur": 1137.7,
+      "ensino_secundario_eur": 1234.07,
+      "licenciatura_eur": 2008.89,
+      "mestrado_eur": 2455.1
+    },
+    {
+      "municipio": "Odivelas",
+      "nuts_iii": "Grande Lisboa",
+      "ganho_medio_mensal_total_eur": 1255.86,
+      "ensino_basico_3_ciclo_eur": 1138.62,
+      "ensino_secundario_eur": 1212.63,
+      "licenciatura_eur": 1716.47,
+      "mestrado_eur": 1828.31
+    },
+    {
+      "municipio": "Sabrosa",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1255.54,
+      "ensino_basico_3_ciclo_eur": 1089.28,
+      "ensino_secundario_eur": 1170.98,
+      "licenciatura_eur": 1775.46,
+      "mestrado_eur": 1595.93
+    },
+    {
+      "municipio": "Alpiarça",
+      "nuts_iii": "Lezíria do Tejo",
+      "ganho_medio_mensal_total_eur": 1254.8,
+      "ensino_basico_3_ciclo_eur": 1142.19,
+      "ensino_secundario_eur": 1236.53,
+      "licenciatura_eur": 1888.42,
+      "mestrado_eur": 1693.04
+    },
+    {
+      "municipio": "Lourinhã",
+      "nuts_iii": "Oeste",
+      "ganho_medio_mensal_total_eur": 1254.54,
+      "ensino_basico_3_ciclo_eur": 1231.58,
+      "ensino_secundario_eur": 1203.08,
+      "licenciatura_eur": 1550.57,
+      "mestrado_eur": 1704.12
+    },
+    {
+      "municipio": "Paredes de Coura",
+      "nuts_iii": "Alto Minho",
+      "ganho_medio_mensal_total_eur": 1253.73,
+      "ensino_basico_3_ciclo_eur": 1109.78,
+      "ensino_secundario_eur": 1236.55,
+      "licenciatura_eur": 1751.61,
+      "mestrado_eur": 1978.17
+    },
+    {
+      "municipio": "Ferreira do Zêzere",
+      "nuts_iii": "Médio Tejo",
+      "ganho_medio_mensal_total_eur": 1252.76,
+      "ensino_basico_3_ciclo_eur": 1194.43,
+      "ensino_secundario_eur": 1207.3,
+      "licenciatura_eur": 1587.27,
+      "mestrado_eur": 1497.73
+    },
+    {
+      "municipio": "Avis",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1252.21,
+      "ensino_basico_3_ciclo_eur": 1151.73,
+      "ensino_secundario_eur": 1208.24,
+      "licenciatura_eur": 1770.69,
+      "mestrado_eur": 1686.1
+    },
+    {
+      "municipio": "Chaves",
+      "nuts_iii": "Alto Tâmega e Barroso",
+      "ganho_medio_mensal_total_eur": 1250.38,
+      "ensino_basico_3_ciclo_eur": 1105.52,
+      "ensino_secundario_eur": 1201.77,
+      "licenciatura_eur": 1659.7,
+      "mestrado_eur": 2120.34
+    },
+    {
+      "municipio": "Olhão",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1249.95,
+      "ensino_basico_3_ciclo_eur": 1142.73,
+      "ensino_secundario_eur": 1211.56,
+      "licenciatura_eur": 1691.71,
+      "mestrado_eur": 1794.61
+    },
+    {
+      "municipio": "Arraiolos",
+      "nuts_iii": "Alentejo Central",
+      "ganho_medio_mensal_total_eur": 1248.92,
+      "ensino_basico_3_ciclo_eur": 1186,
+      "ensino_secundario_eur": 1213.28,
+      "licenciatura_eur": 1710.97,
+      "mestrado_eur": 1782.48
+    },
+    {
+      "municipio": "Montemor-o-Novo",
+      "nuts_iii": "Alentejo Central",
+      "ganho_medio_mensal_total_eur": 1248.47,
+      "ensino_basico_3_ciclo_eur": 1171.38,
+      "ensino_secundario_eur": 1195.9,
+      "licenciatura_eur": 1633.71,
+      "mestrado_eur": 1844.63
+    },
+    {
+      "municipio": "Oleiros",
+      "nuts_iii": "Beira Baixa",
+      "ganho_medio_mensal_total_eur": 1248.08,
+      "ensino_basico_3_ciclo_eur": 1181.64,
+      "ensino_secundario_eur": 1241.92,
+      "licenciatura_eur": 1553.53,
+      "mestrado_eur": 1860.54
+    },
+    {
+      "municipio": "Borba",
+      "nuts_iii": "Alentejo Central",
+      "ganho_medio_mensal_total_eur": 1247.65,
+      "ensino_basico_3_ciclo_eur": 1178.66,
+      "ensino_secundario_eur": 1185.72,
+      "licenciatura_eur": 1814.04,
+      "mestrado_eur": 1610.56
+    },
+    {
+      "municipio": "Esposende",
+      "nuts_iii": "Cávado",
+      "ganho_medio_mensal_total_eur": 1244.65,
+      "ensino_basico_3_ciclo_eur": 1121,
+      "ensino_secundario_eur": 1203.55,
+      "licenciatura_eur": 1774.06,
+      "mestrado_eur": 1724.05
+    },
+    {
+      "municipio": "Cadaval",
+      "nuts_iii": "Oeste",
+      "ganho_medio_mensal_total_eur": 1244,
+      "ensino_basico_3_ciclo_eur": 1152.27,
+      "ensino_secundario_eur": 1180.85,
+      "licenciatura_eur": 1748.5,
+      "mestrado_eur": 2113.03
+    },
+    {
+      "municipio": "Monção",
+      "nuts_iii": "Alto Minho",
+      "ganho_medio_mensal_total_eur": 1242.72,
+      "ensino_basico_3_ciclo_eur": 1145.32,
+      "ensino_secundario_eur": 1240.07,
+      "licenciatura_eur": 1547.57,
+      "mestrado_eur": 1585.97
+    },
+    {
+      "municipio": "Paredes",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "ganho_medio_mensal_total_eur": 1242.54,
+      "ensino_basico_3_ciclo_eur": 1144.83,
+      "ensino_secundario_eur": 1192.85,
+      "licenciatura_eur": 1720.91,
+      "mestrado_eur": 1689.6
+    },
+    {
+      "municipio": "Peso da Régua",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1242.41,
+      "ensino_basico_3_ciclo_eur": 1123.31,
+      "ensino_secundario_eur": 1181.72,
+      "licenciatura_eur": 1612.81,
+      "mestrado_eur": 1921.23
+    },
+    {
+      "municipio": "Amarante",
+      "nuts_iii": "Tâmega e Sousa",
+      "ganho_medio_mensal_total_eur": 1239.94,
+      "ensino_basico_3_ciclo_eur": 1146.25,
+      "ensino_secundario_eur": 1154.58,
+      "licenciatura_eur": 1707.13,
+      "mestrado_eur": 2012.02
+    },
+    {
+      "municipio": "Lamego",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1239.31,
+      "ensino_basico_3_ciclo_eur": 1156.84,
+      "ensino_secundario_eur": 1158.53,
+      "licenciatura_eur": 1656.73,
+      "mestrado_eur": 1998.94
+    },
+    {
+      "municipio": "Bombarral",
+      "nuts_iii": "Oeste",
+      "ganho_medio_mensal_total_eur": 1239.08,
+      "ensino_basico_3_ciclo_eur": 1127.12,
+      "ensino_secundario_eur": 1240.82,
+      "licenciatura_eur": 1695.45,
+      "mestrado_eur": 1660.02
+    },
+    {
+      "municipio": "Tabuaço",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1239.06,
+      "ensino_basico_3_ciclo_eur": 1061.62,
+      "ensino_secundario_eur": 1159.64,
+      "licenciatura_eur": 1835.81,
+      "mestrado_eur": 2139.19
+    },
+    {
+      "municipio": "Sobral de Monte Agraço",
+      "nuts_iii": "Oeste",
+      "ganho_medio_mensal_total_eur": 1238.9,
+      "ensino_basico_3_ciclo_eur": 1121.33,
+      "ensino_secundario_eur": 1274.66,
+      "licenciatura_eur": 1642.35,
+      "mestrado_eur": 1951.73
+    },
+    {
+      "municipio": "Mira",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1238.85,
+      "ensino_basico_3_ciclo_eur": 1123.55,
+      "ensino_secundario_eur": 1139.17,
+      "licenciatura_eur": 1560.12,
+      "mestrado_eur": 2002.48
+    },
+    {
+      "municipio": "Tábua",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1237.89,
+      "ensino_basico_3_ciclo_eur": 1104.67,
+      "ensino_secundario_eur": 1206.04,
+      "licenciatura_eur": 1780.92,
+      "mestrado_eur": 2091.89
+    },
+    {
+      "municipio": "Amares",
+      "nuts_iii": "Cávado",
+      "ganho_medio_mensal_total_eur": 1237.72,
+      "ensino_basico_3_ciclo_eur": 1182.73,
+      "ensino_secundario_eur": 1208.48,
+      "licenciatura_eur": 1661.65,
+      "mestrado_eur": 1849.54
+    },
+    {
+      "municipio": "São Brás de Alportel",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1237.63,
+      "ensino_basico_3_ciclo_eur": 1097.56,
+      "ensino_secundario_eur": 1205.98,
+      "licenciatura_eur": 1757.05,
+      "mestrado_eur": 2153.95
+    },
+    {
+      "municipio": "Reguengos de Monsaraz",
+      "nuts_iii": "Alentejo Central",
+      "ganho_medio_mensal_total_eur": 1237.17,
+      "ensino_basico_3_ciclo_eur": 1101.97,
+      "ensino_secundario_eur": 1241.56,
+      "licenciatura_eur": 1760.15,
+      "mestrado_eur": 1670.62
+    },
+    {
+      "municipio": "Elvas",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1237.08,
+      "ensino_basico_3_ciclo_eur": 1112.31,
+      "ensino_secundario_eur": 1178.59,
+      "licenciatura_eur": 1645.11,
+      "mestrado_eur": 2093.54
+    },
+    {
+      "municipio": "Velas",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1236.49,
+      "ensino_basico_3_ciclo_eur": 1124.6,
+      "ensino_secundario_eur": 1252.11,
+      "licenciatura_eur": 1653.93,
+      "mestrado_eur": 2561.29
+    },
+    {
+      "municipio": "Mirandela",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "ganho_medio_mensal_total_eur": 1234.81,
+      "ensino_basico_3_ciclo_eur": 1056.77,
+      "ensino_secundario_eur": 1133.26,
+      "licenciatura_eur": 1655.97,
+      "mestrado_eur": 2332.28
+    },
+    {
+      "municipio": "Câmara de Lobos",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "ganho_medio_mensal_total_eur": 1233.56,
+      "ensino_basico_3_ciclo_eur": 1131.77,
+      "ensino_secundario_eur": 1220.11,
+      "licenciatura_eur": 1841.98,
+      "mestrado_eur": 1886.52
+    },
+    {
+      "municipio": "Peniche",
+      "nuts_iii": "Oeste",
+      "ganho_medio_mensal_total_eur": 1232.21,
+      "ensino_basico_3_ciclo_eur": 1123.98,
+      "ensino_secundario_eur": 1243.88,
+      "licenciatura_eur": 1678.81,
+      "mestrado_eur": 1861.53
+    },
+    {
+      "municipio": "Sousel",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1229.19,
+      "ensino_basico_3_ciclo_eur": 1117.82,
+      "ensino_secundario_eur": 1166.8,
+      "licenciatura_eur": 1740.39,
+      "mestrado_eur": 2236.31
+    },
+    {
+      "municipio": "Almodôvar",
+      "nuts_iii": "Baixo Alentejo",
+      "ganho_medio_mensal_total_eur": 1227.37,
+      "ensino_basico_3_ciclo_eur": 1132.19,
+      "ensino_secundario_eur": 1238.84,
+      "licenciatura_eur": 1757.76,
+      "mestrado_eur": 1976.31
+    },
+    {
+      "municipio": "Redondo",
+      "nuts_iii": "Alentejo Central",
+      "ganho_medio_mensal_total_eur": 1224.94,
+      "ensino_basico_3_ciclo_eur": 1128.24,
+      "ensino_secundario_eur": 1166.54,
+      "licenciatura_eur": 1673.84,
+      "mestrado_eur": 2430.79
+    },
+    {
+      "municipio": "Gouveia",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1223,
+      "ensino_basico_3_ciclo_eur": 1093.49,
+      "ensino_secundario_eur": 1150.78,
+      "licenciatura_eur": 1649.09,
+      "mestrado_eur": 2010.6
+    },
+    {
+      "municipio": "Vouzela",
+      "nuts_iii": "Viseu Dão Lafões",
+      "ganho_medio_mensal_total_eur": 1222.44,
+      "ensino_basico_3_ciclo_eur": 1109.31,
+      "ensino_secundario_eur": 1183.2,
+      "licenciatura_eur": 1652.31,
+      "mestrado_eur": 1749.85
+    },
+    {
+      "municipio": "Madalena",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1222.29,
+      "ensino_basico_3_ciclo_eur": 1115.23,
+      "ensino_secundario_eur": 1237.44,
+      "licenciatura_eur": 1604.68,
+      "mestrado_eur": 1681.84
+    },
+    {
+      "municipio": "Vila Nova da Barquinha",
+      "nuts_iii": "Médio Tejo",
+      "ganho_medio_mensal_total_eur": 1222.17,
+      "ensino_basico_3_ciclo_eur": 1105.95,
+      "ensino_secundario_eur": 1198.62,
+      "licenciatura_eur": 1530.5,
+      "mestrado_eur": 1938.17
+    },
+    {
+      "municipio": "Arcos de Valdevez",
+      "nuts_iii": "Alto Minho",
+      "ganho_medio_mensal_total_eur": 1221.81,
+      "ensino_basico_3_ciclo_eur": 1073.81,
+      "ensino_secundario_eur": 1164.33,
+      "licenciatura_eur": 1707.83,
+      "mestrado_eur": 2168.74
+    },
+    {
+      "municipio": "Moura",
+      "nuts_iii": "Baixo Alentejo",
+      "ganho_medio_mensal_total_eur": 1220.62,
+      "ensino_basico_3_ciclo_eur": 1111.41,
+      "ensino_secundario_eur": 1187.77,
+      "licenciatura_eur": 1745.13,
+      "mestrado_eur": 1668.85
+    },
+    {
+      "municipio": "Trancoso",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1219.5,
+      "ensino_basico_3_ciclo_eur": 1087.44,
+      "ensino_secundario_eur": 1137.69,
+      "licenciatura_eur": 1633.78,
+      "mestrado_eur": 1807.94
+    },
+    {
+      "municipio": "São João da Pesqueira",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1216.09,
+      "ensino_basico_3_ciclo_eur": 1043.73,
+      "ensino_secundario_eur": 1207.41,
+      "licenciatura_eur": 1786.22,
+      "mestrado_eur": 2100.9
+    },
+    {
+      "municipio": "Alvaiázere",
+      "nuts_iii": "Região de Leiria",
+      "ganho_medio_mensal_total_eur": 1214.4,
+      "ensino_basico_3_ciclo_eur": 1142.29,
+      "ensino_secundario_eur": 1159.18,
+      "licenciatura_eur": 1578.62,
+      "mestrado_eur": 1724.04
+    },
+    {
+      "municipio": "Oliveira do Hospital",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1214.21,
+      "ensino_basico_3_ciclo_eur": 1127.27,
+      "ensino_secundario_eur": 1174.43,
+      "licenciatura_eur": 1579.3,
+      "mestrado_eur": 1632.22
+    },
+    {
+      "municipio": "Tarouca",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1214.06,
+      "ensino_basico_3_ciclo_eur": 1131.74,
+      "ensino_secundario_eur": 1150.25,
+      "licenciatura_eur": 1853.77,
+      "mestrado_eur": 1797.68
+    },
+    {
+      "municipio": "Alandroal",
+      "nuts_iii": "Alentejo Central",
+      "ganho_medio_mensal_total_eur": 1211.27,
+      "ensino_basico_3_ciclo_eur": 1097.87,
+      "ensino_secundario_eur": 1224.24,
+      "licenciatura_eur": 1925.53,
+      "mestrado_eur": 2019.13
+    },
+    {
+      "municipio": "Fronteira",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1211.23,
+      "ensino_basico_3_ciclo_eur": 1087.04,
+      "ensino_secundario_eur": 1292.72,
+      "licenciatura_eur": 1783.51,
+      "mestrado_eur": 2700.36
+    },
+    {
+      "municipio": "Alcoutim",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1208.27,
+      "ensino_basico_3_ciclo_eur": 1053.46,
+      "ensino_secundario_eur": 1132.18,
+      "licenciatura_eur": 1584.48,
+      "mestrado_eur": 2917.85
+    },
+    {
+      "municipio": "Tavira",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1203.79,
+      "ensino_basico_3_ciclo_eur": 1089.01,
+      "ensino_secundario_eur": 1186.51,
+      "licenciatura_eur": 1742.1,
+      "mestrado_eur": 1795.66
+    },
+    {
+      "municipio": "Murtosa",
+      "nuts_iii": "Região de Aveiro",
+      "ganho_medio_mensal_total_eur": 1202.92,
+      "ensino_basico_3_ciclo_eur": 1097.04,
+      "ensino_secundario_eur": 1204.06,
+      "licenciatura_eur": 1552.23,
+      "mestrado_eur": 1589.92
+    },
+    {
+      "municipio": "Ribeira Brava",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "ganho_medio_mensal_total_eur": 1202.8,
+      "ensino_basico_3_ciclo_eur": 1074.57,
+      "ensino_secundario_eur": 1159.25,
+      "licenciatura_eur": 1622.33,
+      "mestrado_eur": 2139.34
+    },
+    {
+      "municipio": "Alijó",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1202.47,
+      "ensino_basico_3_ciclo_eur": 1057.31,
+      "ensino_secundario_eur": 1174.18,
+      "licenciatura_eur": 1629.81,
+      "mestrado_eur": 1711.28
+    },
+    {
+      "municipio": "Macedo de Cavaleiros",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "ganho_medio_mensal_total_eur": 1201.18,
+      "ensino_basico_3_ciclo_eur": 1061.11,
+      "ensino_secundario_eur": 1122.64,
+      "licenciatura_eur": 1645.79,
+      "mestrado_eur": 1958.04
+    },
+    {
+      "municipio": "Santa Comba Dão",
+      "nuts_iii": "Viseu Dão Lafões",
+      "ganho_medio_mensal_total_eur": 1199.76,
+      "ensino_basico_3_ciclo_eur": 1137.89,
+      "ensino_secundario_eur": 1172.54,
+      "licenciatura_eur": 1550.2,
+      "mestrado_eur": 1586.98
+    },
+    {
+      "municipio": "Seia",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1197.59,
+      "ensino_basico_3_ciclo_eur": 1072.4,
+      "ensino_secundario_eur": 1166.44,
+      "licenciatura_eur": 1549.07,
+      "mestrado_eur": 2281.28
+    },
+    {
+      "municipio": "Vila Nova de Foz Côa",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1196.94,
+      "ensino_basico_3_ciclo_eur": 1067.02,
+      "ensino_secundario_eur": 1132.13,
+      "licenciatura_eur": 1588.55,
+      "mestrado_eur": 2404.75
+    },
+    {
+      "municipio": "Paços de Ferreira",
+      "nuts_iii": "Tâmega e Sousa",
+      "ganho_medio_mensal_total_eur": 1196.54,
+      "ensino_basico_3_ciclo_eur": 1139.88,
+      "ensino_secundario_eur": 1190.38,
+      "licenciatura_eur": 1692,
+      "mestrado_eur": 1690.9
+    },
+    {
+      "municipio": "Mourão",
+      "nuts_iii": "Alentejo Central",
+      "ganho_medio_mensal_total_eur": 1195.75,
+      "ensino_basico_3_ciclo_eur": 1070.65,
+      "ensino_secundario_eur": 1193.9,
+      "licenciatura_eur": 1788.89,
+      "mestrado_eur": 2453.25
+    },
+    {
+      "municipio": "Castelo de Vide",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1193.28,
+      "ensino_basico_3_ciclo_eur": 1124.37,
+      "ensino_secundario_eur": 1193.07,
+      "licenciatura_eur": 1544.84,
+      "mestrado_eur": ""
+    },
+    {
+      "municipio": "Murça",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1189.33,
+      "ensino_basico_3_ciclo_eur": 1075.28,
+      "ensino_secundario_eur": 1147.28,
+      "licenciatura_eur": 1522.52,
+      "mestrado_eur": 2103.17
+    },
+    {
+      "municipio": "Viana do Alentejo",
+      "nuts_iii": "Alentejo Central",
+      "ganho_medio_mensal_total_eur": 1187.17,
+      "ensino_basico_3_ciclo_eur": 1115.83,
+      "ensino_secundario_eur": 1164.42,
+      "licenciatura_eur": 1499.2,
+      "mestrado_eur": 1664.54
+    },
+    {
+      "municipio": "Penalva do Castelo",
+      "nuts_iii": "Viseu Dão Lafões",
+      "ganho_medio_mensal_total_eur": 1187.14,
+      "ensino_basico_3_ciclo_eur": 1155.15,
+      "ensino_secundario_eur": 1138.04,
+      "licenciatura_eur": 1442.94,
+      "mestrado_eur": 1513.93
+    },
+    {
+      "municipio": "Lajes das Flores",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1186.72,
+      "ensino_basico_3_ciclo_eur": 1143.06,
+      "ensino_secundario_eur": 1101.71,
+      "licenciatura_eur": 1961.16,
+      "mestrado_eur": ""
+    },
+    {
+      "municipio": "Terras de Bouro",
+      "nuts_iii": "Cávado",
+      "ganho_medio_mensal_total_eur": 1184.39,
+      "ensino_basico_3_ciclo_eur": 1022.13,
+      "ensino_secundario_eur": 1134.58,
+      "licenciatura_eur": 1866.22,
+      "mestrado_eur": 2345.1
+    },
+    {
+      "municipio": "Vila Verde",
+      "nuts_iii": "Cávado",
+      "ganho_medio_mensal_total_eur": 1183.36,
+      "ensino_basico_3_ciclo_eur": 1089.22,
+      "ensino_secundario_eur": 1143.4,
+      "licenciatura_eur": 1576.72,
+      "mestrado_eur": 1663.34
+    },
+    {
+      "municipio": "Marco de Canaveses",
+      "nuts_iii": "Tâmega e Sousa",
+      "ganho_medio_mensal_total_eur": 1183.25,
+      "ensino_basico_3_ciclo_eur": 1141.4,
+      "ensino_secundario_eur": 1152.44,
+      "licenciatura_eur": 1530.28,
+      "mestrado_eur": 1510.37
+    },
+    {
+      "municipio": "Baião",
+      "nuts_iii": "Tâmega e Sousa",
+      "ganho_medio_mensal_total_eur": 1181.51,
+      "ensino_basico_3_ciclo_eur": 1147,
+      "ensino_secundario_eur": 1132.3,
+      "licenciatura_eur": 1482.51,
+      "mestrado_eur": 1998.81
+    },
+    {
+      "municipio": "Mogadouro",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "ganho_medio_mensal_total_eur": 1181.27,
+      "ensino_basico_3_ciclo_eur": 1015.78,
+      "ensino_secundario_eur": 1109.51,
+      "licenciatura_eur": 1542.26,
+      "mestrado_eur": 3594.32
+    },
+    {
+      "municipio": "Arronches",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1179.71,
+      "ensino_basico_3_ciclo_eur": 1086.62,
+      "ensino_secundario_eur": 1097.28,
+      "licenciatura_eur": 1521.23,
+      "mestrado_eur": 1156.61
+    },
+    {
+      "municipio": "Sertã",
+      "nuts_iii": "Beira Baixa",
+      "ganho_medio_mensal_total_eur": 1179.24,
+      "ensino_basico_3_ciclo_eur": 1104.31,
+      "ensino_secundario_eur": 1131.08,
+      "licenciatura_eur": 1677.22,
+      "mestrado_eur": 1605.14
+    },
+    {
+      "municipio": "Felgueiras",
+      "nuts_iii": "Tâmega e Sousa",
+      "ganho_medio_mensal_total_eur": 1179.19,
+      "ensino_basico_3_ciclo_eur": 1115.48,
+      "ensino_secundario_eur": 1164.85,
+      "licenciatura_eur": 1707.33,
+      "mestrado_eur": 1865.97
+    },
+    {
+      "municipio": "Cuba",
+      "nuts_iii": "Baixo Alentejo",
+      "ganho_medio_mensal_total_eur": 1178.12,
+      "ensino_basico_3_ciclo_eur": 1065.23,
+      "ensino_secundario_eur": 1126.5,
+      "licenciatura_eur": 1691.95,
+      "mestrado_eur": 1286.05
+    },
+    {
+      "municipio": "Vizela",
+      "nuts_iii": "Ave",
+      "ganho_medio_mensal_total_eur": 1177.98,
+      "ensino_basico_3_ciclo_eur": 1065.18,
+      "ensino_secundario_eur": 1252.05,
+      "licenciatura_eur": 1563.46,
+      "mestrado_eur": 1774.34
+    },
+    {
+      "municipio": "Serpa",
+      "nuts_iii": "Baixo Alentejo",
+      "ganho_medio_mensal_total_eur": 1176.91,
+      "ensino_basico_3_ciclo_eur": 1106.76,
+      "ensino_secundario_eur": 1165.87,
+      "licenciatura_eur": 1589.22,
+      "mestrado_eur": 1694.34
+    },
+    {
+      "municipio": "Ourique",
+      "nuts_iii": "Baixo Alentejo",
+      "ganho_medio_mensal_total_eur": 1176.74,
+      "ensino_basico_3_ciclo_eur": 1079.38,
+      "ensino_secundario_eur": 1161.75,
+      "licenciatura_eur": 1690.44,
+      "mestrado_eur": 2612.02
+    },
+    {
+      "municipio": "Miranda do Corvo",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1176.36,
+      "ensino_basico_3_ciclo_eur": 1061.17,
+      "ensino_secundario_eur": 1166.49,
+      "licenciatura_eur": 1469.8,
+      "mestrado_eur": 1402.82
+    },
+    {
+      "municipio": "Lousada",
+      "nuts_iii": "Tâmega e Sousa",
+      "ganho_medio_mensal_total_eur": 1172.59,
+      "ensino_basico_3_ciclo_eur": 1121.62,
+      "ensino_secundario_eur": 1146.79,
+      "licenciatura_eur": 1624.17,
+      "mestrado_eur": 1600.18
+    },
+    {
+      "municipio": "Castanheira de Pêra",
+      "nuts_iii": "Região de Leiria",
+      "ganho_medio_mensal_total_eur": 1171.76,
+      "ensino_basico_3_ciclo_eur": 1106.48,
+      "ensino_secundario_eur": 1172.26,
+      "licenciatura_eur": 1499.46,
+      "mestrado_eur": 1670.93
+    },
+    {
+      "municipio": "Sabugal",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1171.51,
+      "ensino_basico_3_ciclo_eur": 1057.93,
+      "ensino_secundario_eur": 1128.16,
+      "licenciatura_eur": 1485.67,
+      "mestrado_eur": 2158.26
+    },
+    {
+      "municipio": "Aljezur",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1167.09,
+      "ensino_basico_3_ciclo_eur": 1093.36,
+      "ensino_secundario_eur": 1174.73,
+      "licenciatura_eur": 1523.98,
+      "mestrado_eur": 3231.93
+    },
+    {
+      "municipio": "Manteigas",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1166.49,
+      "ensino_basico_3_ciclo_eur": 1064.83,
+      "ensino_secundario_eur": 1132.39,
+      "licenciatura_eur": 1514.3,
+      "mestrado_eur": 1849.55
+    },
+    {
+      "municipio": "Cinfães",
+      "nuts_iii": "Tâmega e Sousa",
+      "ganho_medio_mensal_total_eur": 1166.44,
+      "ensino_basico_3_ciclo_eur": 1177.9,
+      "ensino_secundario_eur": 1130.23,
+      "licenciatura_eur": 1410.72,
+      "mestrado_eur": 1477.74
+    },
+    {
+      "municipio": "Fafe",
+      "nuts_iii": "Ave",
+      "ganho_medio_mensal_total_eur": 1165.19,
+      "ensino_basico_3_ciclo_eur": 1092.56,
+      "ensino_secundario_eur": 1139.43,
+      "licenciatura_eur": 1589.18,
+      "mestrado_eur": 1606.62
+    },
+    {
+      "municipio": "Pedrógão Grande",
+      "nuts_iii": "Região de Leiria",
+      "ganho_medio_mensal_total_eur": 1163.43,
+      "ensino_basico_3_ciclo_eur": 1044.7,
+      "ensino_secundario_eur": 1115.64,
+      "licenciatura_eur": 1512,
+      "mestrado_eur": 1573.85
+    },
+    {
+      "municipio": "Montalegre",
+      "nuts_iii": "Alto Tâmega e Barroso",
+      "ganho_medio_mensal_total_eur": 1163.22,
+      "ensino_basico_3_ciclo_eur": 1098,
+      "ensino_secundario_eur": 1163.58,
+      "licenciatura_eur": 1395.5,
+      "mestrado_eur": 1469.1
+    },
+    {
+      "municipio": "Castro Daire",
+      "nuts_iii": "Viseu Dão Lafões",
+      "ganho_medio_mensal_total_eur": 1163.21,
+      "ensino_basico_3_ciclo_eur": 1116.07,
+      "ensino_secundario_eur": 1136.43,
+      "licenciatura_eur": 1403.52,
+      "mestrado_eur": 1543.7
+    },
+    {
+      "municipio": "Arganil",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1163.12,
+      "ensino_basico_3_ciclo_eur": 1076.18,
+      "ensino_secundario_eur": 1142.71,
+      "licenciatura_eur": 1637.04,
+      "mestrado_eur": 1633.94
+    },
+    {
+      "municipio": "Almeida",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1162.99,
+      "ensino_basico_3_ciclo_eur": 1141.86,
+      "ensino_secundario_eur": 1136.59,
+      "licenciatura_eur": 1379.17,
+      "mestrado_eur": 1683.92
+    },
+    {
+      "municipio": "Vila Flor",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "ganho_medio_mensal_total_eur": 1162.82,
+      "ensino_basico_3_ciclo_eur": 1035.78,
+      "ensino_secundario_eur": 1126.46,
+      "licenciatura_eur": 1581.97,
+      "mestrado_eur": 2452
+    },
+    {
+      "municipio": "Castelo de Paiva",
+      "nuts_iii": "Tâmega e Sousa",
+      "ganho_medio_mensal_total_eur": 1162.54,
+      "ensino_basico_3_ciclo_eur": 1096.4,
+      "ensino_secundario_eur": 1124.56,
+      "licenciatura_eur": 1609.46,
+      "mestrado_eur": 1782.46
+    },
+    {
+      "municipio": "Melgaço",
+      "nuts_iii": "Alto Minho",
+      "ganho_medio_mensal_total_eur": 1162.53,
+      "ensino_basico_3_ciclo_eur": 1041.24,
+      "ensino_secundario_eur": 1082.9,
+      "licenciatura_eur": 1613.05,
+      "mestrado_eur": 1368.21
+    },
+    {
+      "municipio": "Vila Pouca de Aguiar",
+      "nuts_iii": "Alto Tâmega e Barroso",
+      "ganho_medio_mensal_total_eur": 1162.41,
+      "ensino_basico_3_ciclo_eur": 1086.36,
+      "ensino_secundario_eur": 1171.24,
+      "licenciatura_eur": 1410.5,
+      "mestrado_eur": 1442.58
+    },
+    {
+      "municipio": "Mação",
+      "nuts_iii": "Médio Tejo",
+      "ganho_medio_mensal_total_eur": 1161.71,
+      "ensino_basico_3_ciclo_eur": 1080.59,
+      "ensino_secundario_eur": 1176.66,
+      "licenciatura_eur": 1443.06,
+      "mestrado_eur": 1824.07
+    },
+    {
+      "municipio": "Povoação",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1161.46,
+      "ensino_basico_3_ciclo_eur": 1096.58,
+      "ensino_secundario_eur": 1151.02,
+      "licenciatura_eur": 1895.67,
+      "mestrado_eur": 2089.13
+    },
+    {
+      "municipio": "Armamar",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1158.94,
+      "ensino_basico_3_ciclo_eur": 1047.64,
+      "ensino_secundario_eur": 1178.87,
+      "licenciatura_eur": 1520.98,
+      "mestrado_eur": 1698.88
+    },
+    {
+      "municipio": "Figueiró dos Vinhos",
+      "nuts_iii": "Região de Leiria",
+      "ganho_medio_mensal_total_eur": 1158.19,
+      "ensino_basico_3_ciclo_eur": 1062.34,
+      "ensino_secundario_eur": 1103.98,
+      "licenciatura_eur": 1533.15,
+      "mestrado_eur": 1824.15
+    },
+    {
+      "municipio": "Alter do Chão",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1156.8,
+      "ensino_basico_3_ciclo_eur": 1052.76,
+      "ensino_secundario_eur": 1160.03,
+      "licenciatura_eur": 1482.19,
+      "mestrado_eur": 1399.89
+    },
+    {
+      "municipio": "Castro Marim",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1155.1,
+      "ensino_basico_3_ciclo_eur": 1105.67,
+      "ensino_secundario_eur": 1137.7,
+      "licenciatura_eur": 1714.78,
+      "mestrado_eur": 1321.44
+    },
+    {
+      "municipio": "Lajes do Pico",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1155.04,
+      "ensino_basico_3_ciclo_eur": 1141.5,
+      "ensino_secundario_eur": 1121.98,
+      "licenciatura_eur": 1333.98,
+      "mestrado_eur": 1118.98
+    },
+    {
+      "municipio": "Gavião",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1152.94,
+      "ensino_basico_3_ciclo_eur": 1161.61,
+      "ensino_secundario_eur": 1048.77,
+      "licenciatura_eur": 1496.51,
+      "mestrado_eur": ""
+    },
+    {
+      "municipio": "Pinhel",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1150.17,
+      "ensino_basico_3_ciclo_eur": 1036.54,
+      "ensino_secundario_eur": 1117.16,
+      "licenciatura_eur": 1654.07,
+      "mestrado_eur": 3167.35
+    },
+    {
+      "municipio": "Ponta do Sol",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "ganho_medio_mensal_total_eur": 1146.2,
+      "ensino_basico_3_ciclo_eur": 1076.59,
+      "ensino_secundario_eur": 1113.59,
+      "licenciatura_eur": 1439.54,
+      "mestrado_eur": 1341
+    },
+    {
+      "municipio": "Boticas",
+      "nuts_iii": "Alto Tâmega e Barroso",
+      "ganho_medio_mensal_total_eur": 1146.03,
+      "ensino_basico_3_ciclo_eur": 1062.57,
+      "ensino_secundario_eur": 1113.94,
+      "licenciatura_eur": 1738.09,
+      "mestrado_eur": 1747.73
+    },
+    {
+      "municipio": "Caminha",
+      "nuts_iii": "Alto Minho",
+      "ganho_medio_mensal_total_eur": 1144.99,
+      "ensino_basico_3_ciclo_eur": 1054.52,
+      "ensino_secundario_eur": 1083.69,
+      "licenciatura_eur": 1487.52,
+      "mestrado_eur": 1619.06
+    },
+    {
+      "municipio": "Odemira",
+      "nuts_iii": "Alentejo Litoral",
+      "ganho_medio_mensal_total_eur": 1144.94,
+      "ensino_basico_3_ciclo_eur": 1066.09,
+      "ensino_secundario_eur": 1134.78,
+      "licenciatura_eur": 1791.67,
+      "mestrado_eur": 2123.39
+    },
+    {
+      "municipio": "Resende",
+      "nuts_iii": "Tâmega e Sousa",
+      "ganho_medio_mensal_total_eur": 1142.39,
+      "ensino_basico_3_ciclo_eur": 1226.88,
+      "ensino_secundario_eur": 1036.15,
+      "licenciatura_eur": 1402.18,
+      "mestrado_eur": 1318.71
+    },
+    {
+      "municipio": "Penamacor",
+      "nuts_iii": "Beira Baixa",
+      "ganho_medio_mensal_total_eur": 1142.07,
+      "ensino_basico_3_ciclo_eur": 1079.41,
+      "ensino_secundario_eur": 1100.69,
+      "licenciatura_eur": 1558.69,
+      "mestrado_eur": 1813.71
+    },
+    {
+      "municipio": "Vila Franca do Campo",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1141.76,
+      "ensino_basico_3_ciclo_eur": 1081.87,
+      "ensino_secundario_eur": 1129.59,
+      "licenciatura_eur": 1656.06,
+      "mestrado_eur": 1316.09
+    },
+    {
+      "municipio": "Carrazeda de Ansiães",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1137.97,
+      "ensino_basico_3_ciclo_eur": 1074.16,
+      "ensino_secundario_eur": 1071.84,
+      "licenciatura_eur": 1707.4,
+      "mestrado_eur": 1636.21
+    },
+    {
+      "municipio": "Santana",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "ganho_medio_mensal_total_eur": 1137.83,
+      "ensino_basico_3_ciclo_eur": 1031.54,
+      "ensino_secundario_eur": 1132.3,
+      "licenciatura_eur": 1561.88,
+      "mestrado_eur": ""
+    },
+    {
+      "municipio": "Belmonte",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1137.15,
+      "ensino_basico_3_ciclo_eur": 1006.81,
+      "ensino_secundario_eur": 1096.74,
+      "licenciatura_eur": 1631.2,
+      "mestrado_eur": 1999.04
+    },
+    {
+      "municipio": "Pampilhosa da Serra",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1136.42,
+      "ensino_basico_3_ciclo_eur": 1116.01,
+      "ensino_secundario_eur": 1099.94,
+      "licenciatura_eur": 1550.92,
+      "mestrado_eur": 1645.55
+    },
+    {
+      "municipio": "Miranda do Douro",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "ganho_medio_mensal_total_eur": 1136.37,
+      "ensino_basico_3_ciclo_eur": 1040.99,
+      "ensino_secundario_eur": 1119.93,
+      "licenciatura_eur": 1393.12,
+      "mestrado_eur": 1396.65
+    },
+    {
+      "municipio": "Vila Nova de Paiva",
+      "nuts_iii": "Viseu Dão Lafões",
+      "ganho_medio_mensal_total_eur": 1135.32,
+      "ensino_basico_3_ciclo_eur": 1059.71,
+      "ensino_secundario_eur": 1156.88,
+      "licenciatura_eur": 1440.02,
+      "mestrado_eur": 1646.1
+    },
+    {
+      "municipio": "Ponte da Barca",
+      "nuts_iii": "Alto Minho",
+      "ganho_medio_mensal_total_eur": 1135.06,
+      "ensino_basico_3_ciclo_eur": 1077.51,
+      "ensino_secundario_eur": 1113,
+      "licenciatura_eur": 1436.74,
+      "mestrado_eur": 1337.22
+    },
+    {
+      "municipio": "Freixo de Espada à Cinta",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1131.58,
+      "ensino_basico_3_ciclo_eur": 910.12,
+      "ensino_secundario_eur": 1023.62,
+      "licenciatura_eur": 1596.34,
+      "mestrado_eur": 2345.01
+    },
+    {
+      "municipio": "Calheta (R.A.A.)",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1129.92,
+      "ensino_basico_3_ciclo_eur": 1066.05,
+      "ensino_secundario_eur": 1102.51,
+      "licenciatura_eur": 1532.97,
+      "mestrado_eur": 1753.2
+    },
+    {
+      "municipio": "Póvoa de Lanhoso",
+      "nuts_iii": "Ave",
+      "ganho_medio_mensal_total_eur": 1128.63,
+      "ensino_basico_3_ciclo_eur": 1060.16,
+      "ensino_secundario_eur": 1087.7,
+      "licenciatura_eur": 1496.86,
+      "mestrado_eur": 1662.94
+    },
+    {
+      "municipio": "Monchique",
+      "nuts_iii": "Algarve",
+      "ganho_medio_mensal_total_eur": 1127.6,
+      "ensino_basico_3_ciclo_eur": 1025.55,
+      "ensino_secundario_eur": 1102.42,
+      "licenciatura_eur": 1685.53,
+      "mestrado_eur": 1349.64
+    },
+    {
+      "municipio": "Figueira de Castelo Rodrigo",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1124.31,
+      "ensino_basico_3_ciclo_eur": 1029.97,
+      "ensino_secundario_eur": 1109.53,
+      "licenciatura_eur": 1623.04,
+      "mestrado_eur": 1842.93
+    },
+    {
+      "municipio": "Nisa",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1121.69,
+      "ensino_basico_3_ciclo_eur": 1089.73,
+      "ensino_secundario_eur": 1096.68,
+      "licenciatura_eur": 1358.27,
+      "mestrado_eur": ""
+    },
+    {
+      "municipio": "Mértola",
+      "nuts_iii": "Baixo Alentejo",
+      "ganho_medio_mensal_total_eur": 1120.78,
+      "ensino_basico_3_ciclo_eur": 1041.21,
+      "ensino_secundario_eur": 1069,
+      "licenciatura_eur": 1600.44,
+      "mestrado_eur": 1880.38
+    },
+    {
+      "municipio": "Vinhais",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "ganho_medio_mensal_total_eur": 1119.57,
+      "ensino_basico_3_ciclo_eur": 1031.75,
+      "ensino_secundario_eur": 1062.55,
+      "licenciatura_eur": 1511.39,
+      "mestrado_eur": 3157.57
+    },
+    {
+      "municipio": "São Pedro do Sul",
+      "nuts_iii": "Viseu Dão Lafões",
+      "ganho_medio_mensal_total_eur": 1116.99,
+      "ensino_basico_3_ciclo_eur": 1037.27,
+      "ensino_secundario_eur": 1082.52,
+      "licenciatura_eur": 1479,
+      "mestrado_eur": 1587.54
+    },
+    {
+      "municipio": "Mêda",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1116.61,
+      "ensino_basico_3_ciclo_eur": 1042.25,
+      "ensino_secundario_eur": 1084.8,
+      "licenciatura_eur": 1509.45,
+      "mestrado_eur": 1390.55
+    },
+    {
+      "municipio": "Nordeste",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "ganho_medio_mensal_total_eur": 1114.83,
+      "ensino_basico_3_ciclo_eur": 1075.19,
+      "ensino_secundario_eur": 1067.47,
+      "licenciatura_eur": 1567.7,
+      "mestrado_eur": 1716.15
+    },
+    {
+      "municipio": "Moimenta da Beira",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1107.36,
+      "ensino_basico_3_ciclo_eur": 1030.61,
+      "ensino_secundario_eur": 1059.98,
+      "licenciatura_eur": 1366.44,
+      "mestrado_eur": 1311.9
+    },
+    {
+      "municipio": "Celorico de Basto",
+      "nuts_iii": "Tâmega e Sousa",
+      "ganho_medio_mensal_total_eur": 1104.84,
+      "ensino_basico_3_ciclo_eur": 1072.78,
+      "ensino_secundario_eur": 1081.92,
+      "licenciatura_eur": 1373.65,
+      "mestrado_eur": 1321.88
+    },
+    {
+      "municipio": "Vieira do Minho",
+      "nuts_iii": "Ave",
+      "ganho_medio_mensal_total_eur": 1104.03,
+      "ensino_basico_3_ciclo_eur": 1044.68,
+      "ensino_secundario_eur": 1082.16,
+      "licenciatura_eur": 1553.82,
+      "mestrado_eur": 1671.65
+    },
+    {
+      "municipio": "São Vicente",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "ganho_medio_mensal_total_eur": 1103.95,
+      "ensino_basico_3_ciclo_eur": 1015.23,
+      "ensino_secundario_eur": 1118.18,
+      "licenciatura_eur": 1510.68,
+      "mestrado_eur": 1603.78
+    },
+    {
+      "municipio": "Sernancelhe",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1103.38,
+      "ensino_basico_3_ciclo_eur": 1044.8,
+      "ensino_secundario_eur": 1101.26,
+      "licenciatura_eur": 1434.17,
+      "mestrado_eur": 1140.67
+    },
+    {
+      "municipio": "Crato",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1101.78,
+      "ensino_basico_3_ciclo_eur": 1066.22,
+      "ensino_secundario_eur": 1084.4,
+      "licenciatura_eur": 1387.2,
+      "mestrado_eur": ""
+    },
+    {
+      "municipio": "Fornos de Algodres",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "ganho_medio_mensal_total_eur": 1099.27,
+      "ensino_basico_3_ciclo_eur": 1071.45,
+      "ensino_secundario_eur": 1105.41,
+      "licenciatura_eur": 1361.31,
+      "mestrado_eur": 1718.24
+    },
+    {
+      "municipio": "Barrancos",
+      "nuts_iii": "Baixo Alentejo",
+      "ganho_medio_mensal_total_eur": 1098.22,
+      "ensino_basico_3_ciclo_eur": 1039.98,
+      "ensino_secundario_eur": 1115.46,
+      "licenciatura_eur": 1632.55,
+      "mestrado_eur": ""
+    },
+    {
+      "municipio": "Sátão",
+      "nuts_iii": "Viseu Dão Lafões",
+      "ganho_medio_mensal_total_eur": 1097.21,
+      "ensino_basico_3_ciclo_eur": 1059.01,
+      "ensino_secundario_eur": 1053.48,
+      "licenciatura_eur": 1567.25,
+      "mestrado_eur": 1399.31
+    },
+    {
+      "municipio": "Vimioso",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "ganho_medio_mensal_total_eur": 1096.86,
+      "ensino_basico_3_ciclo_eur": 984.95,
+      "ensino_secundario_eur": 1091.93,
+      "licenciatura_eur": 1336.34,
+      "mestrado_eur": 1206.62
+    },
+    {
+      "municipio": "Cabeceiras de Basto",
+      "nuts_iii": "Ave",
+      "ganho_medio_mensal_total_eur": 1092.04,
+      "ensino_basico_3_ciclo_eur": 1048.7,
+      "ensino_secundario_eur": 1087.73,
+      "licenciatura_eur": 1339.44,
+      "mestrado_eur": 1417.97
+    },
+    {
+      "municipio": "Torre de Moncorvo",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1089.39,
+      "ensino_basico_3_ciclo_eur": 1004.64,
+      "ensino_secundario_eur": 1064.84,
+      "licenciatura_eur": 1473.95,
+      "mestrado_eur": 1582.3
+    },
+    {
+      "municipio": "Góis",
+      "nuts_iii": "Região de Coimbra",
+      "ganho_medio_mensal_total_eur": 1089,
+      "ensino_basico_3_ciclo_eur": 1067.94,
+      "ensino_secundario_eur": 1040.3,
+      "licenciatura_eur": 1365.67,
+      "mestrado_eur": 1391.67
+    },
+    {
+      "municipio": "Santa Marta de Penaguião",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1088.72,
+      "ensino_basico_3_ciclo_eur": 1004.01,
+      "ensino_secundario_eur": 1066.96,
+      "licenciatura_eur": 1398.39,
+      "mestrado_eur": 1328.2
+    },
+    {
+      "municipio": "Mondim de Basto",
+      "nuts_iii": "Ave",
+      "ganho_medio_mensal_total_eur": 1088.48,
+      "ensino_basico_3_ciclo_eur": 1047.01,
+      "ensino_secundario_eur": 1068.06,
+      "licenciatura_eur": 1449.32,
+      "mestrado_eur": 1439.33
+    },
+    {
+      "municipio": "Aguiar da Beira",
+      "nuts_iii": "Viseu Dão Lafões",
+      "ganho_medio_mensal_total_eur": 1088.34,
+      "ensino_basico_3_ciclo_eur": 1044.3,
+      "ensino_secundario_eur": 1051.65,
+      "licenciatura_eur": 1304.02,
+      "mestrado_eur": 1749.05
+    },
+    {
+      "municipio": "Sardoal",
+      "nuts_iii": "Médio Tejo",
+      "ganho_medio_mensal_total_eur": 1085.46,
+      "ensino_basico_3_ciclo_eur": 1041.19,
+      "ensino_secundario_eur": 1103.45,
+      "licenciatura_eur": 1259.39,
+      "mestrado_eur": 1603.49
+    },
+    {
+      "municipio": "Valpaços",
+      "nuts_iii": "Alto Tâmega e Barroso",
+      "ganho_medio_mensal_total_eur": 1084.84,
+      "ensino_basico_3_ciclo_eur": 1012.75,
+      "ensino_secundario_eur": 1034.8,
+      "licenciatura_eur": 1402.29,
+      "mestrado_eur": 1507.73
+    },
+    {
+      "municipio": "Alfândega da Fé",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "ganho_medio_mensal_total_eur": 1083.62,
+      "ensino_basico_3_ciclo_eur": 1031.5,
+      "ensino_secundario_eur": 1001.05,
+      "licenciatura_eur": 1397.52,
+      "mestrado_eur": 1374.15
+    },
+    {
+      "municipio": "Mesão Frio",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1082.7,
+      "ensino_basico_3_ciclo_eur": 1048.38,
+      "ensino_secundario_eur": 1086.23,
+      "licenciatura_eur": 1370.32,
+      "mestrado_eur": 1509.06
+    },
+    {
+      "municipio": "Vila de Rei",
+      "nuts_iii": "Beira Baixa",
+      "ganho_medio_mensal_total_eur": 1062.83,
+      "ensino_basico_3_ciclo_eur": 982.25,
+      "ensino_secundario_eur": 1022.95,
+      "licenciatura_eur": 1416.88,
+      "mestrado_eur": 1383.79
+    },
+    {
+      "municipio": "Porto Moniz",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "ganho_medio_mensal_total_eur": 1056.7,
+      "ensino_basico_3_ciclo_eur": 970.38,
+      "ensino_secundario_eur": 1036.65,
+      "licenciatura_eur": 1444.68,
+      "mestrado_eur": ""
+    },
+    {
+      "municipio": "Marvão",
+      "nuts_iii": "Alto Alentejo",
+      "ganho_medio_mensal_total_eur": 1055.21,
+      "ensino_basico_3_ciclo_eur": 997.59,
+      "ensino_secundario_eur": 1042.11,
+      "licenciatura_eur": 1237.78,
+      "mestrado_eur": 1935.14
+    },
+    {
+      "municipio": "Penedono",
+      "nuts_iii": "Douro",
+      "ganho_medio_mensal_total_eur": 1034.07,
+      "ensino_basico_3_ciclo_eur": 989.48,
+      "ensino_secundario_eur": 1015.89,
+      "licenciatura_eur": 1363.21,
+      "mestrado_eur": ""
+    }
+  ],
+  "meta": {
+    "title": "Ganho médio mensal por município em Portugal (2024) - Free Download",
+    "description": "Ganho médio mensal (em euros) dos trabalhadores por conta de outrem em cada um dos 308 municípios portugueses em 2024, no total e por nível de escolaridade (3.º ciclo, secundário, licenciatura, mestrado), com a respetiva sub-região NUTS III. Fonte: INE, a partir dos Quadros de Pessoal (MTSSS/GEP). Contains 308 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ganho médio mensal por município em Portugal (2024) | ListBase",
+    "seo_description": "Download Ganho médio mensal por município em Portugal (2024) — 308 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 308 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ine.pt/xurl/indx/0012653"
+    ]
+  }
+}

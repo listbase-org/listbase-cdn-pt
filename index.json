@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-07T02:35:17.034Z",
-  "total_datasets": 618,
-  "total_records": 763606,
+  "generated": "2026-12-07T02:35:26.745Z",
+  "total_datasets": 619,
+  "total_records": 763914,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -853,6 +853,34 @@
         "xlsx": {
           "name": "pt-br-rendimento-domiciliar-per-capita-por-estado_PT.xlsx",
           "size": 9091
+        }
+      }
+    },
+    {
+      "id": "pt-ganho-medio-mensal-por-municipio-2024",
+      "name": "Ganho médio mensal por município em Portugal (2024)",
+      "category": "economy",
+      "record_count": 308,
+      "columns": [
+        "municipio",
+        "nuts_iii",
+        "ganho_medio_mensal_total_eur",
+        "ensino_basico_3_ciclo_eur",
+        "ensino_secundario_eur",
+        "licenciatura_eur",
+        "mestrado_eur"
+      ],
+      "source": "https://www.ine.pt/xurl/indx/0012653",
+      "updated": "2026-12",
+      "size": 88664,
+      "files": {
+        "csv": {
+          "name": "pt-ganho-medio-mensal-por-municipio-2024_PT.csv",
+          "size": 25411
+        },
+        "xlsx": {
+          "name": "pt-ganho-medio-mensal-por-municipio-2024_PT.xlsx",
+          "size": 23211
         }
       }
     },
