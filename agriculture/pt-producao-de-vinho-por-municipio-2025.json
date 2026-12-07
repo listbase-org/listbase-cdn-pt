@@ -1,0 +1,2686 @@
+{
+  "id": "pt-producao-de-vinho-por-municipio-2025",
+  "name": "Produção de vinho por município em Portugal (2025)",
+  "title": "Produção de vinho por município em Portugal (2025)",
+  "description": "Produção vinícola declarada em vinho (hectolitros) pelos produtores em 2025, por município de vinificação, no total e por qualidade: DOP, vinho licoroso DOP, IGP, vinho com indicação de casta e vinho sem certificação. Inclui apenas municípios com produção declarada. Fonte: INE, Estatísticas da Produção Vegetal.",
+  "category": "agriculture",
+  "source": "https://www.ine.pt/xurl/indx/0012835",
+  "source_url": "https://www.ine.pt/xurl/indx/0012835",
+  "updated": "2026-12",
+  "record_count": 262,
+  "columns": [
+    {
+      "key": "municipio",
+      "label": "Municipio",
+      "type": "string"
+    },
+    {
+      "key": "nuts_iii",
+      "label": "Nuts Iii",
+      "type": "string"
+    },
+    {
+      "key": "producao_total_hl",
+      "label": "Producao Total Hl",
+      "type": "number"
+    },
+    {
+      "key": "vinho_dop_hl",
+      "label": "Vinho Dop Hl",
+      "type": "number"
+    },
+    {
+      "key": "vinho_licoroso_dop_hl",
+      "label": "Vinho Licoroso Dop Hl",
+      "type": "number"
+    },
+    {
+      "key": "vinho_igp_hl",
+      "label": "Vinho Igp Hl",
+      "type": "number"
+    },
+    {
+      "key": "vinho_com_indicacao_casta_hl",
+      "label": "Vinho Com Indicacao Casta Hl",
+      "type": "number"
+    },
+    {
+      "key": "vinho_sem_certificacao_hl",
+      "label": "Vinho Sem Certificacao Hl",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "municipio": "Torres Vedras",
+      "nuts_iii": "Oeste",
+      "producao_total_hl": 423612,
+      "vinho_dop_hl": 16132,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 388745,
+      "vinho_com_indicacao_casta_hl": 14,
+      "vinho_sem_certificacao_hl": 18721
+    },
+    {
+      "municipio": "Almeirim",
+      "nuts_iii": "Lezíria do Tejo",
+      "producao_total_hl": 286477,
+      "vinho_dop_hl": 36141,
+      "vinho_licoroso_dop_hl": 443,
+      "vinho_igp_hl": 185822,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 64071
+    },
+    {
+      "municipio": "Alenquer",
+      "nuts_iii": "Oeste",
+      "producao_total_hl": 278936,
+      "vinho_dop_hl": 17795,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 243355,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 17787
+    },
+    {
+      "municipio": "Alijó",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 218618,
+      "vinho_dop_hl": 77879,
+      "vinho_licoroso_dop_hl": 126819,
+      "vinho_igp_hl": 2718,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 11203
+    },
+    {
+      "municipio": "Palmela",
+      "nuts_iii": "Península de Setúbal",
+      "producao_total_hl": 194208,
+      "vinho_dop_hl": 115299,
+      "vinho_licoroso_dop_hl": 7102,
+      "vinho_igp_hl": 51881,
+      "vinho_com_indicacao_casta_hl": 340,
+      "vinho_sem_certificacao_hl": 19586
+    },
+    {
+      "municipio": "Reguengos de Monsaraz",
+      "nuts_iii": "Alentejo Central",
+      "producao_total_hl": 191483,
+      "vinho_dop_hl": 137717,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 53696,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 71
+    },
+    {
+      "municipio": "Felgueiras",
+      "nuts_iii": "Tâmega e Sousa",
+      "producao_total_hl": 153884,
+      "vinho_dop_hl": 138912,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 7329,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 7643
+    },
+    {
+      "municipio": "Pinhel",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "producao_total_hl": 148821,
+      "vinho_dop_hl": 46495,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 31000,
+      "vinho_com_indicacao_casta_hl": 8,
+      "vinho_sem_certificacao_hl": 71318
+    },
+    {
+      "municipio": "São João da Pesqueira",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 145933,
+      "vinho_dop_hl": 56449,
+      "vinho_licoroso_dop_hl": 77675,
+      "vinho_igp_hl": 63,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 11746
+    },
+    {
+      "municipio": "Penafiel",
+      "nuts_iii": "Tâmega e Sousa",
+      "producao_total_hl": 136396,
+      "vinho_dop_hl": 131475,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 4805,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 116
+    },
+    {
+      "municipio": "Mafra",
+      "nuts_iii": "Grande Lisboa",
+      "producao_total_hl": 128875,
+      "vinho_dop_hl": 471,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 128130,
+      "vinho_com_indicacao_casta_hl": 26,
+      "vinho_sem_certificacao_hl": 247
+    },
+    {
+      "municipio": "Lamego",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 122522,
+      "vinho_dop_hl": 40942,
+      "vinho_licoroso_dop_hl": 71950,
+      "vinho_igp_hl": 296,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 9335
+    },
+    {
+      "municipio": "Vila Nova de Foz Côa",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 114540,
+      "vinho_dop_hl": 61843,
+      "vinho_licoroso_dop_hl": 43964,
+      "vinho_igp_hl": 514,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 8219
+    },
+    {
+      "municipio": "Setúbal",
+      "nuts_iii": "Península de Setúbal",
+      "producao_total_hl": 112199,
+      "vinho_dop_hl": 1697,
+      "vinho_licoroso_dop_hl": 3021,
+      "vinho_igp_hl": 106204,
+      "vinho_com_indicacao_casta_hl": 27,
+      "vinho_sem_certificacao_hl": 1250
+    },
+    {
+      "municipio": "Cartaxo",
+      "nuts_iii": "Lezíria do Tejo",
+      "producao_total_hl": 107508,
+      "vinho_dop_hl": 22278,
+      "vinho_licoroso_dop_hl": 42,
+      "vinho_igp_hl": 79168,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 6020
+    },
+    {
+      "municipio": "Vila Real",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 105560,
+      "vinho_dop_hl": 57963,
+      "vinho_licoroso_dop_hl": 45398,
+      "vinho_igp_hl": 1227,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 973
+    },
+    {
+      "municipio": "Borba",
+      "nuts_iii": "Alentejo Central",
+      "producao_total_hl": 105463,
+      "vinho_dop_hl": 97441,
+      "vinho_licoroso_dop_hl": 164,
+      "vinho_igp_hl": 7858,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Sabrosa",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 97868,
+      "vinho_dop_hl": 47676,
+      "vinho_licoroso_dop_hl": 47147,
+      "vinho_igp_hl": 291,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 2754
+    },
+    {
+      "municipio": "Anadia",
+      "nuts_iii": "Região de Aveiro",
+      "producao_total_hl": 96192,
+      "vinho_dop_hl": 45352,
+      "vinho_licoroso_dop_hl": 24,
+      "vinho_igp_hl": 33071,
+      "vinho_com_indicacao_casta_hl": 2653,
+      "vinho_sem_certificacao_hl": 15093
+    },
+    {
+      "municipio": "Redondo",
+      "nuts_iii": "Alentejo Central",
+      "producao_total_hl": 95594,
+      "vinho_dop_hl": 74339,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 21233,
+      "vinho_com_indicacao_casta_hl": 13,
+      "vinho_sem_certificacao_hl": 9
+    },
+    {
+      "municipio": "Amarante",
+      "nuts_iii": "Tâmega e Sousa",
+      "producao_total_hl": 92256,
+      "vinho_dop_hl": 89690,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1659,
+      "vinho_com_indicacao_casta_hl": 3,
+      "vinho_sem_certificacao_hl": 904
+    },
+    {
+      "municipio": "Montijo",
+      "nuts_iii": "Península de Setúbal",
+      "producao_total_hl": 90639,
+      "vinho_dop_hl": 25250,
+      "vinho_licoroso_dop_hl": 6755,
+      "vinho_igp_hl": 58185,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 449
+    },
+    {
+      "municipio": "Vidigueira",
+      "nuts_iii": "Baixo Alentejo",
+      "producao_total_hl": 89568,
+      "vinho_dop_hl": 71811,
+      "vinho_licoroso_dop_hl": 50,
+      "vinho_igp_hl": 17216,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 492
+    },
+    {
+      "municipio": "Lourinhã",
+      "nuts_iii": "Oeste",
+      "producao_total_hl": 87346,
+      "vinho_dop_hl": 1492,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 80909,
+      "vinho_com_indicacao_casta_hl": 1819,
+      "vinho_sem_certificacao_hl": 3127
+    },
+    {
+      "municipio": "Alpiarça",
+      "nuts_iii": "Lezíria do Tejo",
+      "producao_total_hl": 87318,
+      "vinho_dop_hl": 11396,
+      "vinho_licoroso_dop_hl": 281,
+      "vinho_igp_hl": 67442,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 8200
+    },
+    {
+      "municipio": "Cadaval",
+      "nuts_iii": "Oeste",
+      "producao_total_hl": 85519,
+      "vinho_dop_hl": 7998,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 71098,
+      "vinho_com_indicacao_casta_hl": 604,
+      "vinho_sem_certificacao_hl": 5819
+    },
+    {
+      "municipio": "Évora",
+      "nuts_iii": "Alentejo Central",
+      "producao_total_hl": 78504,
+      "vinho_dop_hl": 40454,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 37939,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 111
+    },
+    {
+      "municipio": "Peso da Régua",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 76224,
+      "vinho_dop_hl": 29778,
+      "vinho_licoroso_dop_hl": 42359,
+      "vinho_igp_hl": 92,
+      "vinho_com_indicacao_casta_hl": 5,
+      "vinho_sem_certificacao_hl": 3990
+    },
+    {
+      "municipio": "Celorico de Basto",
+      "nuts_iii": "Tâmega e Sousa",
+      "producao_total_hl": 70597,
+      "vinho_dop_hl": 69532,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 985,
+      "vinho_com_indicacao_casta_hl": 28,
+      "vinho_sem_certificacao_hl": 52
+    },
+    {
+      "municipio": "Azambuja",
+      "nuts_iii": "Lezíria do Tejo",
+      "producao_total_hl": 67862,
+      "vinho_dop_hl": 11825,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 45131,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 10905
+    },
+    {
+      "municipio": "Melgaço",
+      "nuts_iii": "Alto Minho",
+      "producao_total_hl": 64148,
+      "vinho_dop_hl": 63542,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 376,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 230
+    },
+    {
+      "municipio": "Ponte de Lima",
+      "nuts_iii": "Alto Minho",
+      "producao_total_hl": 63651,
+      "vinho_dop_hl": 62343,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 221,
+      "vinho_com_indicacao_casta_hl": 269,
+      "vinho_sem_certificacao_hl": 817
+    },
+    {
+      "municipio": "Monção",
+      "nuts_iii": "Alto Minho",
+      "producao_total_hl": 63464,
+      "vinho_dop_hl": 63145,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 210,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 109
+    },
+    {
+      "municipio": "Estremoz",
+      "nuts_iii": "Alentejo Central",
+      "producao_total_hl": 62493,
+      "vinho_dop_hl": 38178,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 24315,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Vendas Novas",
+      "nuts_iii": "Alentejo Central",
+      "producao_total_hl": 54533,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 54128,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 405
+    },
+    {
+      "municipio": "Penalva do Castelo",
+      "nuts_iii": "Viseu Dão Lafões",
+      "producao_total_hl": 52500,
+      "vinho_dop_hl": 51325,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 25,
+      "vinho_com_indicacao_casta_hl": 384,
+      "vinho_sem_certificacao_hl": 766
+    },
+    {
+      "municipio": "Barcelos",
+      "nuts_iii": "Cávado",
+      "producao_total_hl": 51166,
+      "vinho_dop_hl": 49136,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1747,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 283
+    },
+    {
+      "municipio": "Tabuaço",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 50954,
+      "vinho_dop_hl": 25025,
+      "vinho_licoroso_dop_hl": 23763,
+      "vinho_igp_hl": 5,
+      "vinho_com_indicacao_casta_hl": 25,
+      "vinho_sem_certificacao_hl": 2136
+    },
+    {
+      "municipio": "Caldas da Rainha",
+      "nuts_iii": "Oeste",
+      "producao_total_hl": 49062,
+      "vinho_dop_hl": 1362,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 44836,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 2865
+    },
+    {
+      "municipio": "Arraiolos",
+      "nuts_iii": "Alentejo Central",
+      "producao_total_hl": 47727,
+      "vinho_dop_hl": 3151,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 43062,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 1514
+    },
+    {
+      "municipio": "Mogadouro",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "producao_total_hl": 45202,
+      "vinho_dop_hl": 1174,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 94,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 43935
+    },
+    {
+      "municipio": "Santa Marta de Penaguião",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 43192,
+      "vinho_dop_hl": 17010,
+      "vinho_licoroso_dop_hl": 21497,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 4685
+    },
+    {
+      "municipio": "Beja",
+      "nuts_iii": "Baixo Alentejo",
+      "producao_total_hl": 41362,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 41296,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 66
+    },
+    {
+      "municipio": "Mangualde",
+      "nuts_iii": "Viseu Dão Lafões",
+      "producao_total_hl": 40887,
+      "vinho_dop_hl": 40607,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 12,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 268
+    },
+    {
+      "municipio": "Moimenta da Beira",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 38288,
+      "vinho_dop_hl": 15800,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1041,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 21447
+    },
+    {
+      "municipio": "Ponte da Barca",
+      "nuts_iii": "Alto Minho",
+      "producao_total_hl": 36691,
+      "vinho_dop_hl": 36229,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 152,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 310
+    },
+    {
+      "municipio": "Figueira de Castelo Rodrigo",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "producao_total_hl": 35257,
+      "vinho_dop_hl": 35214,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 43
+    },
+    {
+      "municipio": "Cantanhede",
+      "nuts_iii": "Região de Coimbra",
+      "producao_total_hl": 31655,
+      "vinho_dop_hl": 26198,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 57,
+      "vinho_com_indicacao_casta_hl": 10,
+      "vinho_sem_certificacao_hl": 5390
+    },
+    {
+      "municipio": "Bombarral",
+      "nuts_iii": "Oeste",
+      "producao_total_hl": 31264,
+      "vinho_dop_hl": 359,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 4948,
+      "vinho_com_indicacao_casta_hl": 12230,
+      "vinho_sem_certificacao_hl": 13728
+    },
+    {
+      "municipio": "Valongo",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "producao_total_hl": 31221,
+      "vinho_dop_hl": 31029,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 176,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 15
+    },
+    {
+      "municipio": "Viseu",
+      "nuts_iii": "Viseu Dão Lafões",
+      "producao_total_hl": 30431,
+      "vinho_dop_hl": 26707,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 2609,
+      "vinho_com_indicacao_casta_hl": 9,
+      "vinho_sem_certificacao_hl": 1106
+    },
+    {
+      "municipio": "Mêda",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "producao_total_hl": 27613,
+      "vinho_dop_hl": 15337,
+      "vinho_licoroso_dop_hl": 8613,
+      "vinho_igp_hl": 2399,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 1264
+    },
+    {
+      "municipio": "Amares",
+      "nuts_iii": "Cávado",
+      "producao_total_hl": 27350,
+      "vinho_dop_hl": 26223,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 907,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 220
+    },
+    {
+      "municipio": "Carrazeda de Ansiães",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 27222,
+      "vinho_dop_hl": 2075,
+      "vinho_licoroso_dop_hl": 24438,
+      "vinho_igp_hl": 30,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 679
+    },
+    {
+      "municipio": "Santarém",
+      "nuts_iii": "Lezíria do Tejo",
+      "producao_total_hl": 26214,
+      "vinho_dop_hl": 2335,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 4740,
+      "vinho_com_indicacao_casta_hl": 9054,
+      "vinho_sem_certificacao_hl": 10085
+    },
+    {
+      "municipio": "Fafe",
+      "nuts_iii": "Ave",
+      "producao_total_hl": 26125,
+      "vinho_dop_hl": 24804,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1113,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 209
+    },
+    {
+      "municipio": "Murça",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 25262,
+      "vinho_dop_hl": 8910,
+      "vinho_licoroso_dop_hl": 7990,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 8363
+    },
+    {
+      "municipio": "Guimarães",
+      "nuts_iii": "Ave",
+      "producao_total_hl": 24042,
+      "vinho_dop_hl": 22383,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1214,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 445
+    },
+    {
+      "municipio": "Nelas",
+      "nuts_iii": "Viseu Dão Lafões",
+      "producao_total_hl": 23160,
+      "vinho_dop_hl": 21634,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 665,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 862
+    },
+    {
+      "municipio": "Freixo de Espada à Cinta",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 21639,
+      "vinho_dop_hl": 11391,
+      "vinho_licoroso_dop_hl": 8969,
+      "vinho_igp_hl": 88,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 1192
+    },
+    {
+      "municipio": "Vila Nova de Famalicão",
+      "nuts_iii": "Ave",
+      "producao_total_hl": 21262,
+      "vinho_dop_hl": 18512,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1979,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 771
+    },
+    {
+      "municipio": "Gouveia",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "producao_total_hl": 20843,
+      "vinho_dop_hl": 20417,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 47,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 380
+    },
+    {
+      "municipio": "Trancoso",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "producao_total_hl": 20270,
+      "vinho_dop_hl": 8980,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 9610,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 1680
+    },
+    {
+      "municipio": "Armamar",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 20065,
+      "vinho_dop_hl": 9920,
+      "vinho_licoroso_dop_hl": 1942,
+      "vinho_igp_hl": 49,
+      "vinho_com_indicacao_casta_hl": 64,
+      "vinho_sem_certificacao_hl": 8089
+    },
+    {
+      "municipio": "Lousada",
+      "nuts_iii": "Tâmega e Sousa",
+      "producao_total_hl": 19062,
+      "vinho_dop_hl": 17839,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 334,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 889
+    },
+    {
+      "municipio": "Mourão",
+      "nuts_iii": "Alentejo Central",
+      "producao_total_hl": 18997,
+      "vinho_dop_hl": 13015,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 5982,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Baião",
+      "nuts_iii": "Tâmega e Sousa",
+      "producao_total_hl": 17411,
+      "vinho_dop_hl": 16498,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 816,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 98
+    },
+    {
+      "municipio": "Vila Flor",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "producao_total_hl": 17343,
+      "vinho_dop_hl": 10427,
+      "vinho_licoroso_dop_hl": 6480,
+      "vinho_igp_hl": 51,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 385
+    },
+    {
+      "municipio": "Carregal do Sal",
+      "nuts_iii": "Viseu Dão Lafões",
+      "producao_total_hl": 17303,
+      "vinho_dop_hl": 16013,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 56,
+      "vinho_com_indicacao_casta_hl": 71,
+      "vinho_sem_certificacao_hl": 1164
+    },
+    {
+      "municipio": "Vizela",
+      "nuts_iii": "Ave",
+      "producao_total_hl": 17018,
+      "vinho_dop_hl": 16594,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 419,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 5
+    },
+    {
+      "municipio": "Serpa",
+      "nuts_iii": "Baixo Alentejo",
+      "producao_total_hl": 14048,
+      "vinho_dop_hl": 7309,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 6687,
+      "vinho_com_indicacao_casta_hl": 52,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Tondela",
+      "nuts_iii": "Viseu Dão Lafões",
+      "producao_total_hl": 13929,
+      "vinho_dop_hl": 11706,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 80,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 2143
+    },
+    {
+      "municipio": "Montemor-o-Novo",
+      "nuts_iii": "Alentejo Central",
+      "producao_total_hl": 13755,
+      "vinho_dop_hl": 8932,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 4815,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 8
+    },
+    {
+      "municipio": "Torre de Moncorvo",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 12794,
+      "vinho_dop_hl": 4691,
+      "vinho_licoroso_dop_hl": 6956,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 15,
+      "vinho_sem_certificacao_hl": 1132
+    },
+    {
+      "municipio": "Mesão Frio",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 12767,
+      "vinho_dop_hl": 6178,
+      "vinho_licoroso_dop_hl": 5259,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 43,
+      "vinho_sem_certificacao_hl": 1287
+    },
+    {
+      "municipio": "Castelo de Paiva",
+      "nuts_iii": "Tâmega e Sousa",
+      "producao_total_hl": 12710,
+      "vinho_dop_hl": 12598,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 80,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 33
+    },
+    {
+      "municipio": "Arruda dos Vinhos",
+      "nuts_iii": "Oeste",
+      "producao_total_hl": 11831,
+      "vinho_dop_hl": 629,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 9764,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 1438
+    },
+    {
+      "municipio": "Moura",
+      "nuts_iii": "Baixo Alentejo",
+      "producao_total_hl": 11182,
+      "vinho_dop_hl": 7418,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 3382,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 382
+    },
+    {
+      "municipio": "Valpaços",
+      "nuts_iii": "Alto Tâmega e Barroso",
+      "producao_total_hl": 9521,
+      "vinho_dop_hl": 7523,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 330,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 1669
+    },
+    {
+      "municipio": "Tarouca",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 9447,
+      "vinho_dop_hl": 7255,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 2192
+    },
+    {
+      "municipio": "Rio Maior",
+      "nuts_iii": "Lezíria do Tejo",
+      "producao_total_hl": 9249,
+      "vinho_dop_hl": 1683,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 4987,
+      "vinho_com_indicacao_casta_hl": 9,
+      "vinho_sem_certificacao_hl": 2570
+    },
+    {
+      "municipio": "Póvoa de Lanhoso",
+      "nuts_iii": "Ave",
+      "producao_total_hl": 9156,
+      "vinho_dop_hl": 8867,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 282,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 6
+    },
+    {
+      "municipio": "Avis",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 8820,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 8740,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 80
+    },
+    {
+      "municipio": "Oliveira do Bairro",
+      "nuts_iii": "Região de Aveiro",
+      "producao_total_hl": 8478,
+      "vinho_dop_hl": 4462,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 22,
+      "vinho_com_indicacao_casta_hl": 10,
+      "vinho_sem_certificacao_hl": 3984
+    },
+    {
+      "municipio": "Santa Cruz",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "producao_total_hl": 8401,
+      "vinho_dop_hl": 335,
+      "vinho_licoroso_dop_hl": 8064,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 3
+    },
+    {
+      "municipio": "Câmara de Lobos",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "producao_total_hl": 8264,
+      "vinho_dop_hl": 70,
+      "vinho_licoroso_dop_hl": 8078,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 115
+    },
+    {
+      "municipio": "Cabeceiras de Basto",
+      "nuts_iii": "Ave",
+      "producao_total_hl": 8187,
+      "vinho_dop_hl": 7463,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 554,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 170
+    },
+    {
+      "municipio": "Elvas",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 8089,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 8089,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Marco de Canaveses",
+      "nuts_iii": "Tâmega e Sousa",
+      "producao_total_hl": 7959,
+      "vinho_dop_hl": 7307,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 401,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 251
+    },
+    {
+      "municipio": "Portalegre",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 7762,
+      "vinho_dop_hl": 6781,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 846,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 135
+    },
+    {
+      "municipio": "Mondim de Basto",
+      "nuts_iii": "Ave",
+      "producao_total_hl": 7644,
+      "vinho_dop_hl": 6724,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 671,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 249
+    },
+    {
+      "municipio": "Mealhada",
+      "nuts_iii": "Região de Coimbra",
+      "producao_total_hl": 7427,
+      "vinho_dop_hl": 4957,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 2470
+    },
+    {
+      "municipio": "Cuba",
+      "nuts_iii": "Baixo Alentejo",
+      "producao_total_hl": 7193,
+      "vinho_dop_hl": 5833,
+      "vinho_licoroso_dop_hl": 25,
+      "vinho_igp_hl": 1335,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Madalena",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "producao_total_hl": 7136,
+      "vinho_dop_hl": 4631,
+      "vinho_licoroso_dop_hl": 103,
+      "vinho_igp_hl": 1155,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 1247
+    },
+    {
+      "municipio": "Machico",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "producao_total_hl": 6936,
+      "vinho_dop_hl": 542,
+      "vinho_licoroso_dop_hl": 6383,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 12
+    },
+    {
+      "municipio": "Vinhais",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "producao_total_hl": 6912,
+      "vinho_dop_hl": 403,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 820,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 5690
+    },
+    {
+      "municipio": "Águeda",
+      "nuts_iii": "Região de Aveiro",
+      "producao_total_hl": 6470,
+      "vinho_dop_hl": 5272,
+      "vinho_licoroso_dop_hl": 9,
+      "vinho_igp_hl": 624,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 565
+    },
+    {
+      "municipio": "Macedo de Cavaleiros",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "producao_total_hl": 6188,
+      "vinho_dop_hl": 952,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1064,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 4172
+    },
+    {
+      "municipio": "Loures",
+      "nuts_iii": "Grande Lisboa",
+      "producao_total_hl": 6132,
+      "vinho_dop_hl": 4344,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1022,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 766
+    },
+    {
+      "municipio": "Fronteira",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 6039,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 5689,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 350
+    },
+    {
+      "municipio": "Campo Maior",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 6005,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 5992,
+      "vinho_com_indicacao_casta_hl": 1,
+      "vinho_sem_certificacao_hl": 12
+    },
+    {
+      "municipio": "Torres Novas",
+      "nuts_iii": "Médio Tejo",
+      "producao_total_hl": 5882,
+      "vinho_dop_hl": 3458,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1173,
+      "vinho_com_indicacao_casta_hl": 5,
+      "vinho_sem_certificacao_hl": 1246
+    },
+    {
+      "municipio": "Fundão",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "producao_total_hl": 5598,
+      "vinho_dop_hl": 3704,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1368,
+      "vinho_com_indicacao_casta_hl": 33,
+      "vinho_sem_certificacao_hl": 493
+    },
+    {
+      "municipio": "Vale de Cambra",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "producao_total_hl": 5563,
+      "vinho_dop_hl": 4406,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1150,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 6
+    },
+    {
+      "municipio": "Santo Tirso",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "producao_total_hl": 5451,
+      "vinho_dop_hl": 4011,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 811,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 629
+    },
+    {
+      "municipio": "Sobral de Monte Agraço",
+      "nuts_iii": "Oeste",
+      "producao_total_hl": 5286,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 4080,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 1206
+    },
+    {
+      "municipio": "Braga",
+      "nuts_iii": "Cávado",
+      "producao_total_hl": 5082,
+      "vinho_dop_hl": 4341,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 664,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 77
+    },
+    {
+      "municipio": "Resende",
+      "nuts_iii": "Tâmega e Sousa",
+      "producao_total_hl": 5058,
+      "vinho_dop_hl": 4590,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 339,
+      "vinho_com_indicacao_casta_hl": 21,
+      "vinho_sem_certificacao_hl": 109
+    },
+    {
+      "municipio": "Tomar",
+      "nuts_iii": "Médio Tejo",
+      "producao_total_hl": 4945,
+      "vinho_dop_hl": 2179,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 2248,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 518
+    },
+    {
+      "municipio": "Belmonte",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "producao_total_hl": 4877,
+      "vinho_dop_hl": 4781,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 96
+    },
+    {
+      "municipio": "Tavira",
+      "nuts_iii": "Algarve",
+      "producao_total_hl": 4798,
+      "vinho_dop_hl": 548,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 4210,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 40
+    },
+    {
+      "municipio": "Mortágua",
+      "nuts_iii": "Região de Coimbra",
+      "producao_total_hl": 4703,
+      "vinho_dop_hl": 4382,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 321
+    },
+    {
+      "municipio": "Benavente",
+      "nuts_iii": "Lezíria do Tejo",
+      "producao_total_hl": 4576,
+      "vinho_dop_hl": 1833,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 2743,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Silves",
+      "nuts_iii": "Algarve",
+      "producao_total_hl": 4466,
+      "vinho_dop_hl": 33,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 3929,
+      "vinho_com_indicacao_casta_hl": 475,
+      "vinho_sem_certificacao_hl": 29
+    },
+    {
+      "municipio": "Vila Viçosa",
+      "nuts_iii": "Alentejo Central",
+      "producao_total_hl": 4392,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 4392,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Aljustrel",
+      "nuts_iii": "Baixo Alentejo",
+      "producao_total_hl": 4340,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 3601,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 739
+    },
+    {
+      "municipio": "Alcácer do Sal",
+      "nuts_iii": "Alentejo Litoral",
+      "producao_total_hl": 4252,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 4252,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Batalha",
+      "nuts_iii": "Região de Leiria",
+      "producao_total_hl": 3927,
+      "vinho_dop_hl": 250,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1647,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 2030
+    },
+    {
+      "municipio": "Esposende",
+      "nuts_iii": "Cávado",
+      "producao_total_hl": 3843,
+      "vinho_dop_hl": 3717,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 126
+    },
+    {
+      "municipio": "Salvaterra de Magos",
+      "nuts_iii": "Lezíria do Tejo",
+      "producao_total_hl": 3737,
+      "vinho_dop_hl": 504,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 3233,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Portimão",
+      "nuts_iii": "Algarve",
+      "producao_total_hl": 3489,
+      "vinho_dop_hl": 10,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 3479,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Miranda do Douro",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "producao_total_hl": 3457,
+      "vinho_dop_hl": 134,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 1,
+      "vinho_sem_certificacao_hl": 3321
+    },
+    {
+      "municipio": "Viana do Castelo",
+      "nuts_iii": "Alto Minho",
+      "producao_total_hl": 3418,
+      "vinho_dop_hl": 2761,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 253,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 404
+    },
+    {
+      "municipio": "Óbidos",
+      "nuts_iii": "Oeste",
+      "producao_total_hl": 3395,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 2937,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 458
+    },
+    {
+      "municipio": "Seia",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "producao_total_hl": 3390,
+      "vinho_dop_hl": 3337,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 54
+    },
+    {
+      "municipio": "Chaves",
+      "nuts_iii": "Alto Tâmega e Barroso",
+      "producao_total_hl": 3246,
+      "vinho_dop_hl": 1501,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 132,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 1613
+    },
+    {
+      "municipio": "Vila Verde",
+      "nuts_iii": "Cávado",
+      "producao_total_hl": 2965,
+      "vinho_dop_hl": 2714,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 77,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 174
+    },
+    {
+      "municipio": "Monforte",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 2898,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 2898,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Coruche",
+      "nuts_iii": "Lezíria do Tejo",
+      "producao_total_hl": 2826,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 2773,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 54
+    },
+    {
+      "municipio": "Odemira",
+      "nuts_iii": "Alentejo Litoral",
+      "producao_total_hl": 2768,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 2750,
+      "vinho_com_indicacao_casta_hl": 5,
+      "vinho_sem_certificacao_hl": 14
+    },
+    {
+      "municipio": "Coimbra",
+      "nuts_iii": "Região de Coimbra",
+      "producao_total_hl": 2583,
+      "vinho_dop_hl": 1249,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 506,
+      "vinho_com_indicacao_casta_hl": 20,
+      "vinho_sem_certificacao_hl": 809
+    },
+    {
+      "municipio": "Ourém",
+      "nuts_iii": "Médio Tejo",
+      "producao_total_hl": 2495,
+      "vinho_dop_hl": 303,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1019,
+      "vinho_com_indicacao_casta_hl": 347,
+      "vinho_sem_certificacao_hl": 826
+    },
+    {
+      "municipio": "Alvito",
+      "nuts_iii": "Baixo Alentejo",
+      "producao_total_hl": 2442,
+      "vinho_dop_hl": 1557,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 885,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Arcos de Valdevez",
+      "nuts_iii": "Alto Minho",
+      "producao_total_hl": 2437,
+      "vinho_dop_hl": 2066,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 270,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 102
+    },
+    {
+      "municipio": "Lagoa",
+      "nuts_iii": "Algarve",
+      "producao_total_hl": 2412,
+      "vinho_dop_hl": 187,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 2225,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 1
+    },
+    {
+      "municipio": "Mirandela",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "producao_total_hl": 2393,
+      "vinho_dop_hl": 1915,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 442,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 36
+    },
+    {
+      "municipio": "Peniche",
+      "nuts_iii": "Oeste",
+      "producao_total_hl": 2350,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 2350,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Castro Verde",
+      "nuts_iii": "Baixo Alentejo",
+      "producao_total_hl": 2250,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 2250,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Ribeira de Pena",
+      "nuts_iii": "Alto Tâmega e Barroso",
+      "producao_total_hl": 2179,
+      "vinho_dop_hl": 1907,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 272,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Valença",
+      "nuts_iii": "Alto Minho",
+      "producao_total_hl": 2091,
+      "vinho_dop_hl": 1639,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 6,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 447
+    },
+    {
+      "municipio": "Miranda do Corvo",
+      "nuts_iii": "Região de Coimbra",
+      "producao_total_hl": 2006,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1306,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 700
+    },
+    {
+      "municipio": "Funchal",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "producao_total_hl": 1998,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 1992,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 6
+    },
+    {
+      "municipio": "Sátão",
+      "nuts_iii": "Viseu Dão Lafões",
+      "producao_total_hl": 1986,
+      "vinho_dop_hl": 1943,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 43
+    },
+    {
+      "municipio": "Vila Franca de Xira",
+      "nuts_iii": "Grande Lisboa",
+      "producao_total_hl": 1930,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1140,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 790
+    },
+    {
+      "municipio": "São Roque do Pico",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "producao_total_hl": 1724,
+      "vinho_dop_hl": 1150,
+      "vinho_licoroso_dop_hl": 53,
+      "vinho_igp_hl": 294,
+      "vinho_com_indicacao_casta_hl": 5,
+      "vinho_sem_certificacao_hl": 223
+    },
+    {
+      "municipio": "Cinfães",
+      "nuts_iii": "Tâmega e Sousa",
+      "producao_total_hl": 1702,
+      "vinho_dop_hl": 1327,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 148,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 228
+    },
+    {
+      "municipio": "Abrantes",
+      "nuts_iii": "Médio Tejo",
+      "producao_total_hl": 1680,
+      "vinho_dop_hl": 13,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1667,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Sousel",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 1659,
+      "vinho_dop_hl": 935,
+      "vinho_licoroso_dop_hl": 21,
+      "vinho_igp_hl": 702,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Sintra",
+      "nuts_iii": "Grande Lisboa",
+      "producao_total_hl": 1566,
+      "vinho_dop_hl": 241,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1245,
+      "vinho_com_indicacao_casta_hl": 20,
+      "vinho_sem_certificacao_hl": 61
+    },
+    {
+      "municipio": "Ferreira do Zêzere",
+      "nuts_iii": "Médio Tejo",
+      "producao_total_hl": 1418,
+      "vinho_dop_hl": 38,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 34,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 1346
+    },
+    {
+      "municipio": "Alcobaça",
+      "nuts_iii": "Oeste",
+      "producao_total_hl": 1406,
+      "vinho_dop_hl": 34,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 871,
+      "vinho_com_indicacao_casta_hl": 29,
+      "vinho_sem_certificacao_hl": 473
+    },
+    {
+      "municipio": "Sardoal",
+      "nuts_iii": "Médio Tejo",
+      "producao_total_hl": 1328,
+      "vinho_dop_hl": 940,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 368,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 21
+    },
+    {
+      "municipio": "Vimioso",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "producao_total_hl": 1312,
+      "vinho_dop_hl": 9,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 1304
+    },
+    {
+      "municipio": "Crato",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 1279,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1279,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Paredes",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "producao_total_hl": 1256,
+      "vinho_dop_hl": 910,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 73,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 274
+    },
+    {
+      "municipio": "Oliveira do Hospital",
+      "nuts_iii": "Região de Coimbra",
+      "producao_total_hl": 1222,
+      "vinho_dop_hl": 1162,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 10,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 50
+    },
+    {
+      "municipio": "Arronches",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 1115,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1115,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Santa Comba Dão",
+      "nuts_iii": "Viseu Dão Lafões",
+      "producao_total_hl": 1101,
+      "vinho_dop_hl": 937,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 163
+    },
+    {
+      "municipio": "Leiria",
+      "nuts_iii": "Região de Leiria",
+      "producao_total_hl": 1098,
+      "vinho_dop_hl": 20,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 326,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 752
+    },
+    {
+      "municipio": "Covilhã",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "producao_total_hl": 1091,
+      "vinho_dop_hl": 1055,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 36
+    },
+    {
+      "municipio": "Penela",
+      "nuts_iii": "Região de Coimbra",
+      "producao_total_hl": 1087,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 745,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 343
+    },
+    {
+      "municipio": "Grândola",
+      "nuts_iii": "Alentejo Litoral",
+      "producao_total_hl": 1082,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1053,
+      "vinho_com_indicacao_casta_hl": 6,
+      "vinho_sem_certificacao_hl": 23
+    },
+    {
+      "municipio": "Montalegre",
+      "nuts_iii": "Alto Tâmega e Barroso",
+      "producao_total_hl": 1071,
+      "vinho_dop_hl": 1056,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 15
+    },
+    {
+      "municipio": "Alcochete",
+      "nuts_iii": "Península de Setúbal",
+      "producao_total_hl": 922,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 922,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Oeiras",
+      "nuts_iii": "Grande Lisboa",
+      "producao_total_hl": 863,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 572,
+      "vinho_igp_hl": 258,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 32
+    },
+    {
+      "municipio": "Ponte de Sor",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 842,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 839,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 3
+    },
+    {
+      "municipio": "Gondomar",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "producao_total_hl": 835,
+      "vinho_dop_hl": 670,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 60,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 105
+    },
+    {
+      "municipio": "Vila da Praia da Vitória",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "producao_total_hl": 786,
+      "vinho_dop_hl": 189,
+      "vinho_licoroso_dop_hl": 5,
+      "vinho_igp_hl": 51,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 541
+    },
+    {
+      "municipio": "São Vicente",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "producao_total_hl": 774,
+      "vinho_dop_hl": 449,
+      "vinho_licoroso_dop_hl": 2,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 324
+    },
+    {
+      "municipio": "Condeixa-a-Nova",
+      "nuts_iii": "Região de Coimbra",
+      "producao_total_hl": 749,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 159,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 591
+    },
+    {
+      "municipio": "Alter do Chão",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 737,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 737,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Santa Cruz da Graciosa",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "producao_total_hl": 684,
+      "vinho_dop_hl": 162,
+      "vinho_licoroso_dop_hl": 4,
+      "vinho_igp_hl": 28,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 490
+    },
+    {
+      "municipio": "Guarda",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "producao_total_hl": 676,
+      "vinho_dop_hl": 229,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 236,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 211
+    },
+    {
+      "municipio": "Castelo Branco",
+      "nuts_iii": "Beira Baixa",
+      "producao_total_hl": 648,
+      "vinho_dop_hl": 600,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 48
+    },
+    {
+      "municipio": "Albufeira",
+      "nuts_iii": "Algarve",
+      "producao_total_hl": 617,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 617,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Loulé",
+      "nuts_iii": "Algarve",
+      "producao_total_hl": 603,
+      "vinho_dop_hl": 17,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 586,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Mértola",
+      "nuts_iii": "Baixo Alentejo",
+      "producao_total_hl": 593,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 593,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Santiago do Cacém",
+      "nuts_iii": "Alentejo Litoral",
+      "producao_total_hl": 569,
+      "vinho_dop_hl": 86,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 423,
+      "vinho_com_indicacao_casta_hl": 43,
+      "vinho_sem_certificacao_hl": 18
+    },
+    {
+      "municipio": "Mora",
+      "nuts_iii": "Alentejo Central",
+      "producao_total_hl": 485,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 454,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 31
+    },
+    {
+      "municipio": "Porto Santo",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "producao_total_hl": 466,
+      "vinho_dop_hl": 385,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 80
+    },
+    {
+      "municipio": "Arouca",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "producao_total_hl": 458,
+      "vinho_dop_hl": 368,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 56,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 34
+    },
+    {
+      "municipio": "Vila Franca do Campo",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "producao_total_hl": 454,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 66,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 388
+    },
+    {
+      "municipio": "Sernancelhe",
+      "nuts_iii": "Douro",
+      "producao_total_hl": 446,
+      "vinho_dop_hl": 100,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 346
+    },
+    {
+      "municipio": "Penamacor",
+      "nuts_iii": "Beira Baixa",
+      "producao_total_hl": 445,
+      "vinho_dop_hl": 445,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Proença-a-Nova",
+      "nuts_iii": "Beira Baixa",
+      "producao_total_hl": 379,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 250,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 129
+    },
+    {
+      "municipio": "Pombal",
+      "nuts_iii": "Região de Leiria",
+      "producao_total_hl": 378,
+      "vinho_dop_hl": 192,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 157,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 29
+    },
+    {
+      "municipio": "Sesimbra",
+      "nuts_iii": "Península de Setúbal",
+      "producao_total_hl": 361,
+      "vinho_dop_hl": 36,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 325,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Albergaria-a-Velha",
+      "nuts_iii": "Região de Aveiro",
+      "producao_total_hl": 342,
+      "vinho_dop_hl": 195,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 137,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 10
+    },
+    {
+      "municipio": "São Pedro do Sul",
+      "nuts_iii": "Viseu Dão Lafões",
+      "producao_total_hl": 328,
+      "vinho_dop_hl": 246,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 21,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 61
+    },
+    {
+      "municipio": "Bragança",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "producao_total_hl": 306,
+      "vinho_dop_hl": 76,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 178,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 52
+    },
+    {
+      "municipio": "Vila Velha de Ródão",
+      "nuts_iii": "Beira Baixa",
+      "producao_total_hl": 287,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 287,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Ansião",
+      "nuts_iii": "Região de Leiria",
+      "producao_total_hl": 285,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 142,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 143
+    },
+    {
+      "municipio": "Marvão",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 256,
+      "vinho_dop_hl": 156,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 100,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Vila Nova de Cerveira",
+      "nuts_iii": "Alto Minho",
+      "producao_total_hl": 241,
+      "vinho_dop_hl": 225,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 16
+    },
+    {
+      "municipio": "Tábua",
+      "nuts_iii": "Região de Coimbra",
+      "producao_total_hl": 221,
+      "vinho_dop_hl": 221,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Angra do Heroísmo",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "producao_total_hl": 221,
+      "vinho_dop_hl": 28,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 19,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 175
+    },
+    {
+      "municipio": "Trofa",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "producao_total_hl": 210,
+      "vinho_dop_hl": 92,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 110,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 8
+    },
+    {
+      "municipio": "Vila do Conde",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "producao_total_hl": 192,
+      "vinho_dop_hl": 178,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 14,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Alvaiázere",
+      "nuts_iii": "Região de Leiria",
+      "producao_total_hl": 192,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 8,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 184
+    },
+    {
+      "municipio": "Vagos",
+      "nuts_iii": "Região de Aveiro",
+      "producao_total_hl": 187,
+      "vinho_dop_hl": 136,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 51
+    },
+    {
+      "municipio": "Sertã",
+      "nuts_iii": "Beira Baixa",
+      "producao_total_hl": 187,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 81,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 106
+    },
+    {
+      "municipio": "Paços de Ferreira",
+      "nuts_iii": "Tâmega e Sousa",
+      "producao_total_hl": 186,
+      "vinho_dop_hl": 161,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 25,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Maia",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "producao_total_hl": 185,
+      "vinho_dop_hl": 154,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 25,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 6
+    },
+    {
+      "municipio": "Calheta (R.A.A.)",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "producao_total_hl": 183,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 183
+    },
+    {
+      "municipio": "Sever do Vouga",
+      "nuts_iii": "Região de Aveiro",
+      "producao_total_hl": 173,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 173,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Lagos",
+      "nuts_iii": "Algarve",
+      "producao_total_hl": 166,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 126,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 40
+    },
+    {
+      "municipio": "Alfândega da Fé",
+      "nuts_iii": "Terras de Trás-os-Montes",
+      "producao_total_hl": 153,
+      "vinho_dop_hl": 145,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 8
+    },
+    {
+      "municipio": "Terras de Bouro",
+      "nuts_iii": "Cávado",
+      "producao_total_hl": 144,
+      "vinho_dop_hl": 116,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 23,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 6
+    },
+    {
+      "municipio": "Porto de Mós",
+      "nuts_iii": "Região de Leiria",
+      "producao_total_hl": 143,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 143
+    },
+    {
+      "municipio": "Lajes do Pico",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "producao_total_hl": 135,
+      "vinho_dop_hl": 14,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 13,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 108
+    },
+    {
+      "municipio": "Vila Pouca de Aguiar",
+      "nuts_iii": "Alto Tâmega e Barroso",
+      "producao_total_hl": 134,
+      "vinho_dop_hl": 98,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 36
+    },
+    {
+      "municipio": "Portel",
+      "nuts_iii": "Alentejo Central",
+      "producao_total_hl": 119,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 119,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Soure",
+      "nuts_iii": "Região de Coimbra",
+      "producao_total_hl": 118,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 118
+    },
+    {
+      "municipio": "Viana do Alentejo",
+      "nuts_iii": "Alentejo Central",
+      "producao_total_hl": 116,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 116,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Celorico da Beira",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "producao_total_hl": 114,
+      "vinho_dop_hl": 112,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 2
+    },
+    {
+      "municipio": "Vila do Porto",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "producao_total_hl": 110,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 20,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 90
+    },
+    {
+      "municipio": "Vieira do Minho",
+      "nuts_iii": "Ave",
+      "producao_total_hl": 108,
+      "vinho_dop_hl": 68,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 40,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Matosinhos",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "producao_total_hl": 95,
+      "vinho_dop_hl": 95,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Oliveira de Frades",
+      "nuts_iii": "Viseu Dão Lafões",
+      "producao_total_hl": 95,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 95
+    },
+    {
+      "municipio": "Oleiros",
+      "nuts_iii": "Beira Baixa",
+      "producao_total_hl": 94,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 54,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 40
+    },
+    {
+      "municipio": "Lousã",
+      "nuts_iii": "Região de Coimbra",
+      "producao_total_hl": 91,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 91,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Ourique",
+      "nuts_iii": "Baixo Alentejo",
+      "producao_total_hl": 85,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 35,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 50
+    },
+    {
+      "municipio": "Ponta Delgada",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "producao_total_hl": 85,
+      "vinho_dop_hl": 2,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 75,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 9
+    },
+    {
+      "municipio": "Fornos de Algodres",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "producao_total_hl": 84,
+      "vinho_dop_hl": 79,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 5
+    },
+    {
+      "municipio": "Castelo de Vide",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 78,
+      "vinho_dop_hl": 9,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 69
+    },
+    {
+      "municipio": "Lisboa",
+      "nuts_iii": "Grande Lisboa",
+      "producao_total_hl": 77,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 47,
+      "vinho_com_indicacao_casta_hl": 8,
+      "vinho_sem_certificacao_hl": 23
+    },
+    {
+      "municipio": "Mação",
+      "nuts_iii": "Médio Tejo",
+      "producao_total_hl": 76,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 61,
+      "vinho_com_indicacao_casta_hl": 3,
+      "vinho_sem_certificacao_hl": 12
+    },
+    {
+      "municipio": "Caminha",
+      "nuts_iii": "Alto Minho",
+      "producao_total_hl": 72,
+      "vinho_dop_hl": 60,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 12,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "São Brás de Alportel",
+      "nuts_iii": "Algarve",
+      "producao_total_hl": 70,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 70
+    },
+    {
+      "municipio": "Porto",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "producao_total_hl": 66,
+      "vinho_dop_hl": 66,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Póvoa de Varzim",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "producao_total_hl": 66,
+      "vinho_dop_hl": 64,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 3,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Aveiro",
+      "nuts_iii": "Região de Aveiro",
+      "producao_total_hl": 60,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 60
+    },
+    {
+      "municipio": "Aljezur",
+      "nuts_iii": "Algarve",
+      "producao_total_hl": 56,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 56
+    },
+    {
+      "municipio": "Penacova",
+      "nuts_iii": "Região de Coimbra",
+      "producao_total_hl": 56,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 36,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 20
+    },
+    {
+      "municipio": "Arganil",
+      "nuts_iii": "Região de Coimbra",
+      "producao_total_hl": 53,
+      "vinho_dop_hl": 53,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Chamusca",
+      "nuts_iii": "Lezíria do Tejo",
+      "producao_total_hl": 53,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 53
+    },
+    {
+      "municipio": "Porto Moniz",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "producao_total_hl": 53,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 53
+    },
+    {
+      "municipio": "Vouzela",
+      "nuts_iii": "Viseu Dão Lafões",
+      "producao_total_hl": 47,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 47
+    },
+    {
+      "municipio": "Boticas",
+      "nuts_iii": "Alto Tâmega e Barroso",
+      "producao_total_hl": 43,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 43,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Santana",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "producao_total_hl": 39,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 39
+    },
+    {
+      "municipio": "Ribeira Brava",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "producao_total_hl": 32,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 32
+    },
+    {
+      "municipio": "Monchique",
+      "nuts_iii": "Algarve",
+      "producao_total_hl": 30,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 30,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Estarreja",
+      "nuts_iii": "Região de Aveiro",
+      "producao_total_hl": 30,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 10,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 20
+    },
+    {
+      "municipio": "Ílhavo",
+      "nuts_iii": "Região de Aveiro",
+      "producao_total_hl": 30,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 25,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 5
+    },
+    {
+      "municipio": "Nisa",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 28,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 20,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 8
+    },
+    {
+      "municipio": "Faro",
+      "nuts_iii": "Algarve",
+      "producao_total_hl": 26,
+      "vinho_dop_hl": 17,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 9,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Golegã",
+      "nuts_iii": "Lezíria do Tejo",
+      "producao_total_hl": 26,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 26,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Almeida",
+      "nuts_iii": "Beiras e Serra da Estrela",
+      "producao_total_hl": 24,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 24
+    },
+    {
+      "municipio": "Vila Nova de Gaia",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "producao_total_hl": 21,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 21
+    },
+    {
+      "municipio": "Figueiró dos Vinhos",
+      "nuts_iii": "Região de Leiria",
+      "producao_total_hl": 19,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 19
+    },
+    {
+      "municipio": "Cascais",
+      "nuts_iii": "Grande Lisboa",
+      "producao_total_hl": 19,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 19,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Horta",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "producao_total_hl": 16,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 7,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 9
+    },
+    {
+      "municipio": "Oliveira de Azeméis",
+      "nuts_iii": "Área Metropolitana do Porto",
+      "producao_total_hl": 15,
+      "vinho_dop_hl": 3,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 5,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 7
+    },
+    {
+      "municipio": "Castro Marim",
+      "nuts_iii": "Algarve",
+      "producao_total_hl": 14,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 14,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Calheta (R.A.M.)",
+      "nuts_iii": "Região Autónoma da Madeira",
+      "producao_total_hl": 14,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 14
+    },
+    {
+      "municipio": "Vila Real de Santo António",
+      "nuts_iii": "Algarve",
+      "producao_total_hl": 11,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 11,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Aguiar da Beira",
+      "nuts_iii": "Viseu Dão Lafões",
+      "producao_total_hl": 10,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 10
+    },
+    {
+      "municipio": "Paredes de Coura",
+      "nuts_iii": "Alto Minho",
+      "producao_total_hl": 6,
+      "vinho_dop_hl": 6,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    },
+    {
+      "municipio": "Montemor-o-Velho",
+      "nuts_iii": "Região de Coimbra",
+      "producao_total_hl": 6,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 6
+    },
+    {
+      "municipio": "Pedrógão Grande",
+      "nuts_iii": "Região de Leiria",
+      "producao_total_hl": 5,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 0,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 5
+    },
+    {
+      "municipio": "Velas",
+      "nuts_iii": "Região Autónoma dos Açores",
+      "producao_total_hl": 5,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 4,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 1
+    },
+    {
+      "municipio": "Gavião",
+      "nuts_iii": "Alto Alentejo",
+      "producao_total_hl": 1,
+      "vinho_dop_hl": 0,
+      "vinho_licoroso_dop_hl": 0,
+      "vinho_igp_hl": 1,
+      "vinho_com_indicacao_casta_hl": 0,
+      "vinho_sem_certificacao_hl": 0
+    }
+  ],
+  "meta": {
+    "title": "Produção de vinho por município em Portugal (2025) - Free Download",
+    "description": "Produção vinícola declarada em vinho (hectolitros) pelos produtores em 2025, por município de vinificação, no total e por qualidade: DOP, vinho licoroso DOP, IGP, vinho com indicação de casta e vinho sem certificação. Inclui apenas municípios com produção declarada. Fonte: INE, Estatísticas da Produção Vegetal. Contains 262 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Produção de vinho por município em Portugal (2025) | ListBase",
+    "seo_description": "Download Produção de vinho por município em Portugal (2025) — 262 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 262 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ine.pt/xurl/indx/0012835"
+    ]
+  }
+}

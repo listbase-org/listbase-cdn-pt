@@ -1,12 +1,12 @@
 {
   "lang": "pt",
-  "generated": "2026-12-07T02:35:26.745Z",
-  "total_datasets": 619,
-  "total_records": 763914,
+  "generated": "2026-12-07T02:35:35.526Z",
+  "total_datasets": 620,
+  "total_records": 764176,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -345,6 +345,35 @@
         "xlsx": {
           "name": "pt-ministros-agricultura-portugal_PT.xlsx",
           "size": 13673
+        }
+      }
+    },
+    {
+      "id": "pt-producao-de-vinho-por-municipio-2025",
+      "name": "Produção de vinho por município em Portugal (2025)",
+      "category": "agriculture",
+      "record_count": 262,
+      "columns": [
+        "municipio",
+        "nuts_iii",
+        "producao_total_hl",
+        "vinho_dop_hl",
+        "vinho_licoroso_dop_hl",
+        "vinho_igp_hl",
+        "vinho_com_indicacao_casta_hl",
+        "vinho_sem_certificacao_hl"
+      ],
+      "source": "https://www.ine.pt/xurl/indx/0012835",
+      "updated": "2026-12",
+      "size": 77201,
+      "files": {
+        "csv": {
+          "name": "pt-producao-de-vinho-por-municipio-2025_PT.csv",
+          "size": 17179
+        },
+        "xlsx": {
+          "name": "pt-producao-de-vinho-por-municipio-2025_PT.xlsx",
+          "size": 19176
         }
       }
     },
