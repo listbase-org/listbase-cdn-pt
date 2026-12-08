@@ -1,0 +1,366 @@
+{
+  "id": "pt-br-reitores-universidade-de-sao-paulo",
+  "name": "Reitores da Universidade de São Paulo (USP)",
+  "title": "Reitores da Universidade de São Paulo (USP)",
+  "description": "Lista dos reitores da Universidade de São Paulo desde a sua fundação em 1934, com anos de nascimento e falecimento, período do mandato e unidade de origem.",
+  "category": "education",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_reitores_da_Universidade_de_São_Paulo",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_reitores_da_Universidade_de_São_Paulo",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "n",
+      "label": "N",
+      "type": "number"
+    },
+    {
+      "key": "reitor",
+      "label": "Reitor",
+      "type": "string"
+    },
+    {
+      "key": "ano_nascimento",
+      "label": "Ano Nascimento",
+      "type": "number"
+    },
+    {
+      "key": "ano_falecimento",
+      "label": "Ano Falecimento",
+      "type": "number"
+    },
+    {
+      "key": "periodo",
+      "label": "Periodo",
+      "type": "string"
+    },
+    {
+      "key": "inicio",
+      "label": "Inicio",
+      "type": "number"
+    },
+    {
+      "key": "fim",
+      "label": "Fim",
+      "type": "number"
+    },
+    {
+      "key": "unidade_de_origem",
+      "label": "Unidade De Origem",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "n": 1,
+      "reitor": "Reinaldo Porchat",
+      "ano_nascimento": 1868,
+      "ano_falecimento": 1953,
+      "periodo": "1934–1938",
+      "inicio": 1934,
+      "fim": 1938,
+      "unidade_de_origem": "Faculdade de Direito"
+    },
+    {
+      "n": 2,
+      "reitor": "Lúcio Martins Rodrigues",
+      "ano_nascimento": 1876,
+      "ano_falecimento": 1970,
+      "periodo": "1938–1939",
+      "inicio": 1938,
+      "fim": 1939,
+      "unidade_de_origem": "Escola Politécnica"
+    },
+    {
+      "n": 3,
+      "reitor": "Domingos Rubião Alves Meira",
+      "ano_nascimento": 1878,
+      "ano_falecimento": 1946,
+      "periodo": "1939–1941",
+      "inicio": 1939,
+      "fim": 1941,
+      "unidade_de_origem": "Faculdade de Medicina"
+    },
+    {
+      "n": 4,
+      "reitor": "Jorge Americano",
+      "ano_nascimento": 1891,
+      "ano_falecimento": 1969,
+      "periodo": "1941–1946",
+      "inicio": 1941,
+      "fim": 1946,
+      "unidade_de_origem": "Faculdade de Direito"
+    },
+    {
+      "n": 5,
+      "reitor": "Antônio de Almeida Prado",
+      "ano_nascimento": 1889,
+      "ano_falecimento": 1965,
+      "periodo": "1946–1947",
+      "inicio": 1946,
+      "fim": 1947,
+      "unidade_de_origem": "Faculdade de Medicina"
+    },
+    {
+      "n": 6,
+      "reitor": "Lineu Prestes",
+      "ano_nascimento": 1897,
+      "ano_falecimento": 1958,
+      "periodo": "1947–1949",
+      "inicio": 1947,
+      "fim": 1949,
+      "unidade_de_origem": "Faculdade de Farmácia e Odontologia"
+    },
+    {
+      "n": 7,
+      "reitor": "Miguel Reale",
+      "ano_nascimento": 1910,
+      "ano_falecimento": 2006,
+      "periodo": "1949–1950",
+      "inicio": 1949,
+      "fim": 1950,
+      "unidade_de_origem": "Faculdade de Direito"
+    },
+    {
+      "n": 8,
+      "reitor": "Luciano Gualberto",
+      "ano_nascimento": 1883,
+      "ano_falecimento": 1959,
+      "periodo": "1950–1951",
+      "inicio": 1950,
+      "fim": 1951,
+      "unidade_de_origem": "Faculdade de Medicina"
+    },
+    {
+      "n": 9,
+      "reitor": "Ernesto Moraes Leme",
+      "ano_nascimento": 1896,
+      "ano_falecimento": 1986,
+      "periodo": "1951–1953",
+      "inicio": 1951,
+      "fim": 1953,
+      "unidade_de_origem": "Faculdade de Direito"
+    },
+    {
+      "n": 10,
+      "reitor": "José Melo Moraes",
+      "ano_nascimento": "",
+      "ano_falecimento": "",
+      "periodo": "1954–1955",
+      "inicio": 1954,
+      "fim": 1955,
+      "unidade_de_origem": "Escola Superior de Agricultura Luiz de Queiroz"
+    },
+    {
+      "n": 11,
+      "reitor": "Alípio Correia Neto",
+      "ano_nascimento": 1898,
+      "ano_falecimento": 1988,
+      "periodo": "1955–1957",
+      "inicio": 1955,
+      "fim": 1957,
+      "unidade_de_origem": "Faculdade de Medicina"
+    },
+    {
+      "n": 12,
+      "reitor": "Gabriel Silvestre Teixeira de Carvalho",
+      "ano_nascimento": "",
+      "ano_falecimento": "",
+      "periodo": "1957–1960",
+      "inicio": 1957,
+      "fim": 1960,
+      "unidade_de_origem": "Faculdade de Medicina Veterinária e Zootecnia"
+    },
+    {
+      "n": 13,
+      "reitor": "Antônio Barros de Ulhôa Cintra",
+      "ano_nascimento": 1907,
+      "ano_falecimento": 1998,
+      "periodo": "1960–1963",
+      "inicio": 1960,
+      "fim": 1963,
+      "unidade_de_origem": "Faculdade de Medicina"
+    },
+    {
+      "n": 14,
+      "reitor": "Luís Antônio da Gama e Silva",
+      "ano_nascimento": 1913,
+      "ano_falecimento": 1979,
+      "periodo": "1963–1969",
+      "inicio": 1963,
+      "fim": 1969,
+      "unidade_de_origem": "Faculdade de Direito"
+    },
+    {
+      "n": 15,
+      "reitor": "Hélio Lourenço de Oliveira",
+      "ano_nascimento": 1917,
+      "ano_falecimento": 1985,
+      "periodo": "1967–1969",
+      "inicio": 1967,
+      "fim": 1969,
+      "unidade_de_origem": "Faculdade de Medicina de Ribeirão Preto"
+    },
+    {
+      "n": 16,
+      "reitor": "Miguel Reale",
+      "ano_nascimento": 1910,
+      "ano_falecimento": 2006,
+      "periodo": "1969–1973",
+      "inicio": 1969,
+      "fim": 1973,
+      "unidade_de_origem": "Faculdade de Direito"
+    },
+    {
+      "n": 17,
+      "reitor": "Orlando Marques de Paiva",
+      "ano_nascimento": "",
+      "ano_falecimento": "",
+      "periodo": "1973–1977",
+      "inicio": 1973,
+      "fim": 1977,
+      "unidade_de_origem": "Faculdade de Medicina Veterinária e Zootecnia"
+    },
+    {
+      "n": 18,
+      "reitor": "Waldyr Muniz Oliva",
+      "ano_nascimento": 1930,
+      "ano_falecimento": "",
+      "periodo": "1978–1982",
+      "inicio": 1978,
+      "fim": 1982,
+      "unidade_de_origem": "Instituto de Matemática e Estatística"
+    },
+    {
+      "n": 19,
+      "reitor": "Antônio Hélio Guerra Vieira",
+      "ano_nascimento": 1930,
+      "ano_falecimento": "",
+      "periodo": "1983–1986",
+      "inicio": 1983,
+      "fim": 1986,
+      "unidade_de_origem": "Escola Politécnica"
+    },
+    {
+      "n": 20,
+      "reitor": "José Goldemberg",
+      "ano_nascimento": 1928,
+      "ano_falecimento": "",
+      "periodo": "1986–1990",
+      "inicio": 1986,
+      "fim": 1990,
+      "unidade_de_origem": "Instituto de Física"
+    },
+    {
+      "n": 21,
+      "reitor": "Roberto Leal Lobo e Silva Filho",
+      "ano_nascimento": 1938,
+      "ano_falecimento": "",
+      "periodo": "1990–1993",
+      "inicio": 1990,
+      "fim": 1993,
+      "unidade_de_origem": "Instituto de Física e Química de São Carlos"
+    },
+    {
+      "n": 22,
+      "reitor": "Flávio Fava de Moraes",
+      "ano_nascimento": 1938,
+      "ano_falecimento": "",
+      "periodo": "1993–1997",
+      "inicio": 1993,
+      "fim": 1997,
+      "unidade_de_origem": "Instituto de Ciências Biomédicas"
+    },
+    {
+      "n": 23,
+      "reitor": "Jacques Marcovitch",
+      "ano_nascimento": 1947,
+      "ano_falecimento": "",
+      "periodo": "1997–2001",
+      "inicio": 1997,
+      "fim": 2001,
+      "unidade_de_origem": "Faculdade de Economia e Administração"
+    },
+    {
+      "n": 24,
+      "reitor": "Adolpho José Melfi",
+      "ano_nascimento": 1937,
+      "ano_falecimento": "",
+      "periodo": "2001–2005",
+      "inicio": 2001,
+      "fim": 2005,
+      "unidade_de_origem": "Instituto de Geociências"
+    },
+    {
+      "n": 25,
+      "reitor": "Suely Vilela Sampaio",
+      "ano_nascimento": 1954,
+      "ano_falecimento": "",
+      "periodo": "2005–2009",
+      "inicio": 2005,
+      "fim": 2009,
+      "unidade_de_origem": "Faculdade de Ciências Farmacêuticas de Ribeirão Preto"
+    },
+    {
+      "n": 26,
+      "reitor": "João Grandino Rodas",
+      "ano_nascimento": 1945,
+      "ano_falecimento": "",
+      "periodo": "2009–2013",
+      "inicio": 2009,
+      "fim": 2013,
+      "unidade_de_origem": "Faculdade de Direito da Universidade de São Paulo"
+    },
+    {
+      "n": 27,
+      "reitor": "Marco Antonio Zago",
+      "ano_nascimento": 1946,
+      "ano_falecimento": "",
+      "periodo": "2014–2018",
+      "inicio": 2014,
+      "fim": 2018,
+      "unidade_de_origem": "Faculdade de Medicina de Ribeirão Preto"
+    },
+    {
+      "n": 28,
+      "reitor": "Vahan Agopyan",
+      "ano_nascimento": 1951,
+      "ano_falecimento": "",
+      "periodo": "2018–2022",
+      "inicio": 2018,
+      "fim": 2022,
+      "unidade_de_origem": "Escola Politécnica"
+    },
+    {
+      "n": 29,
+      "reitor": "Carlos Gilberto Carlotti Júnior",
+      "ano_nascimento": 1960,
+      "ano_falecimento": "",
+      "periodo": "2022–2026",
+      "inicio": 2022,
+      "fim": 2026,
+      "unidade_de_origem": "Faculdade de Medicina de Ribeirão Preto"
+    },
+    {
+      "n": 30,
+      "reitor": "Aluísio Augusto Cotrim Segurado",
+      "ano_nascimento": 1957,
+      "ano_falecimento": "",
+      "periodo": "2026–2030",
+      "inicio": 2026,
+      "fim": 2030,
+      "unidade_de_origem": "Faculdade de Medicina"
+    }
+  ],
+  "meta": {
+    "title": "Reitores da Universidade de São Paulo (USP) - Free Download",
+    "description": "Lista dos reitores da Universidade de São Paulo desde a sua fundação em 1934, com anos de nascimento e falecimento, período do mandato e unidade de origem. Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Reitores da Universidade de São Paulo (USP) | ListBase",
+    "seo_description": "Download Reitores da Universidade de São Paulo (USP) — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_reitores_da_Universidade_de_São_Paulo"
+    ]
+  }
+}

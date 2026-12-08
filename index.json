@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-08T02:38:46.583Z",
-  "total_datasets": 622,
-  "total_records": 764236,
+  "generated": "2026-12-08T02:39:50.382Z",
+  "total_datasets": 623,
+  "total_records": 764266,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -1076,6 +1076,35 @@
         "xlsx": {
           "name": "pt-br-ministros-educacao_PT.xlsx",
           "size": 10464
+        }
+      }
+    },
+    {
+      "id": "pt-br-reitores-universidade-de-sao-paulo",
+      "name": "Reitores da Universidade de São Paulo (USP)",
+      "category": "education",
+      "record_count": 30,
+      "columns": [
+        "n",
+        "reitor",
+        "ano_nascimento",
+        "ano_falecimento",
+        "periodo",
+        "inicio",
+        "fim",
+        "unidade_de_origem"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_reitores_da_Universidade_de_São_Paulo",
+      "updated": "2026-12",
+      "size": 10026,
+      "files": {
+        "csv": {
+          "name": "pt-br-reitores-universidade-de-sao-paulo_PT.csv",
+          "size": 3164
+        },
+        "xlsx": {
+          "name": "pt-br-reitores-universidade-de-sao-paulo_PT.xlsx",
+          "size": 8935
         }
       }
     },
