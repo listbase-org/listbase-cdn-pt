@@ -1,0 +1,240 @@
+{
+  "id": "pt-br-tribunais-de-justica-estaduais",
+  "name": "Tribunais de Justiça dos estados brasileiros",
+  "title": "Tribunais de Justiça dos estados brasileiros",
+  "description": "Os 27 Tribunais de Justiça das unidades federativas do Brasil, com data de criação e número de desembargadores.",
+  "category": "law",
+  "source": "https://pt.wikipedia.org/wiki/Tribunal_de_Justiça_(Brasil)",
+  "source_url": "https://pt.wikipedia.org/wiki/Tribunal_de_Justiça_(Brasil)",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "unidade_federativa",
+      "label": "Unidade Federativa",
+      "type": "string"
+    },
+    {
+      "key": "tribunal",
+      "label": "Tribunal",
+      "type": "string"
+    },
+    {
+      "key": "data_criacao",
+      "label": "Data Criacao",
+      "type": "string"
+    },
+    {
+      "key": "ano_criacao",
+      "label": "Ano Criacao",
+      "type": "number"
+    },
+    {
+      "key": "desembargadores",
+      "label": "Desembargadores",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "unidade_federativa": "Acre",
+      "tribunal": "Tribunal de Justiça do Estado do Acre",
+      "data_criacao": "15 de junho de 1963",
+      "ano_criacao": 1963,
+      "desembargadores": 12
+    },
+    {
+      "unidade_federativa": "Alagoas",
+      "tribunal": "Tribunal de Justiça do Estado de Alagoas",
+      "data_criacao": "1 de julho de 1892",
+      "ano_criacao": 1892,
+      "desembargadores": 18
+    },
+    {
+      "unidade_federativa": "Amapá",
+      "tribunal": "Tribunal de Justiça do Estado do Amapá",
+      "data_criacao": "25 de janeiro de 1991",
+      "ano_criacao": 1991,
+      "desembargadores": 9
+    },
+    {
+      "unidade_federativa": "Amazonas",
+      "tribunal": "Tribunal de Justiça do Estado do Amazonas",
+      "data_criacao": "4 de julho de 1891",
+      "ano_criacao": 1891,
+      "desembargadores": 26
+    },
+    {
+      "unidade_federativa": "Bahia",
+      "tribunal": "Tribunal de Justiça do Estado da Bahia",
+      "data_criacao": "7 de março de 1609",
+      "ano_criacao": 1609,
+      "desembargadores": 70
+    },
+    {
+      "unidade_federativa": "Ceará",
+      "tribunal": "Tribunal de Justiça do Estado do Ceará",
+      "data_criacao": "3 de fevereiro de 1874",
+      "ano_criacao": 1874,
+      "desembargadores": 53
+    },
+    {
+      "unidade_federativa": "Distrito Federal",
+      "tribunal": "Tribunal de Justiça do Distrito Federal e dos Territórios",
+      "data_criacao": "21 de abril de 1960",
+      "ano_criacao": 1960,
+      "desembargadores": 48
+    },
+    {
+      "unidade_federativa": "Espírito Santo",
+      "tribunal": "Tribunal de Justiça do Estado do Espírito Santo",
+      "data_criacao": "4 de julho de 1891",
+      "ano_criacao": 1891,
+      "desembargadores": 30
+    },
+    {
+      "unidade_federativa": "Goiás",
+      "tribunal": "Tribunal de Justiça do Estado de Goiás",
+      "data_criacao": "1 de maio de 1874",
+      "ano_criacao": 1874,
+      "desembargadores": 78
+    },
+    {
+      "unidade_federativa": "Maranhão",
+      "tribunal": "Tribunal de Justiça do Estado do Maranhão",
+      "data_criacao": "04 de novembro de 1813",
+      "ano_criacao": 1813,
+      "desembargadores": 33
+    },
+    {
+      "unidade_federativa": "Mato Grosso",
+      "tribunal": "Tribunal de Justiça do Estado de Mato Grosso",
+      "data_criacao": "6 de agosto de 1873",
+      "ano_criacao": 1873,
+      "desembargadores": 39
+    },
+    {
+      "unidade_federativa": "Mato Grosso do Sul",
+      "tribunal": "Tribunal de Justiça do Estado de Mato Grosso do Sul",
+      "data_criacao": "11 de outubro 1977",
+      "ano_criacao": 1977,
+      "desembargadores": 37
+    },
+    {
+      "unidade_federativa": "Minas Gerais",
+      "tribunal": "Tribunal de Justiça do Estado de Minas Gerais",
+      "data_criacao": "6 de agosto de 1873",
+      "ano_criacao": 1873,
+      "desembargadores": 150
+    },
+    {
+      "unidade_federativa": "Pará",
+      "tribunal": "Tribunal de Justiça do Estado do Pará",
+      "data_criacao": "3 de fevereiro de 1874",
+      "ano_criacao": 1874,
+      "desembargadores": 30
+    },
+    {
+      "unidade_federativa": "Paraíba",
+      "tribunal": "Tribunal de Justiça do Estado da Paraíba",
+      "data_criacao": "30 de setembro de 1891",
+      "ano_criacao": 1891,
+      "desembargadores": 26
+    },
+    {
+      "unidade_federativa": "Paraná",
+      "tribunal": "Tribunal de Justiça do Estado do Paraná",
+      "data_criacao": "12 de junho de 1891",
+      "ano_criacao": 1891,
+      "desembargadores": 135
+    },
+    {
+      "unidade_federativa": "Pernambuco",
+      "tribunal": "Tribunal de Justiça do Estado de Pernambuco",
+      "data_criacao": "06 de fevereiro de 1821",
+      "ano_criacao": 1821,
+      "desembargadores": 58
+    },
+    {
+      "unidade_federativa": "Piauí",
+      "tribunal": "Tribunal de Justiça do Estado do Piauí",
+      "data_criacao": "05 de maio de 1902",
+      "ano_criacao": 1902,
+      "desembargadores": 22
+    },
+    {
+      "unidade_federativa": "Rio de Janeiro",
+      "tribunal": "Tribunal de Justiça do Estado do Rio de Janeiro",
+      "data_criacao": "15 de março de 1975",
+      "ano_criacao": 1975,
+      "desembargadores": 210
+    },
+    {
+      "unidade_federativa": "Rio Grande do Norte",
+      "tribunal": "Tribunal de Justiça do Estado do Rio Grande do Norte",
+      "data_criacao": "9 de junho de 1892",
+      "ano_criacao": 1892,
+      "desembargadores": 15
+    },
+    {
+      "unidade_federativa": "Rio Grande do Sul",
+      "tribunal": "Tribunal de Justiça do Estado do Rio Grande do Sul",
+      "data_criacao": "3 de fevereiro de 1874",
+      "ano_criacao": 1874,
+      "desembargadores": 170
+    },
+    {
+      "unidade_federativa": "Rondônia",
+      "tribunal": "Tribunal de Justiça do Estado de Rondônia",
+      "data_criacao": "22 de dezembro de 1981",
+      "ano_criacao": 1981,
+      "desembargadores": 21
+    },
+    {
+      "unidade_federativa": "Roraima",
+      "tribunal": "Tribunal de Justiça do Estado de Roraima",
+      "data_criacao": "25 de abril de 1991",
+      "ano_criacao": 1991,
+      "desembargadores": 10
+    },
+    {
+      "unidade_federativa": "Santa Catarina",
+      "tribunal": "Tribunal de Justiça do Estado de Santa Catarina",
+      "data_criacao": "28 de agosto de 1891",
+      "ano_criacao": 1891,
+      "desembargadores": 96
+    },
+    {
+      "unidade_federativa": "São Paulo",
+      "tribunal": "Tribunal de Justiça do Estado de São Paulo",
+      "data_criacao": "8 de dezembro de 1891",
+      "ano_criacao": 1891,
+      "desembargadores": 360
+    },
+    {
+      "unidade_federativa": "Sergipe",
+      "tribunal": "Tribunal de Justiça do Estado de Sergipe",
+      "data_criacao": "18 de maio de 1892",
+      "ano_criacao": 1892,
+      "desembargadores": 15
+    },
+    {
+      "unidade_federativa": "Tocantins",
+      "tribunal": "Tribunal de Justiça do Estado de Tocantins",
+      "data_criacao": "06 de janeiro de 1989",
+      "ano_criacao": 1989,
+      "desembargadores": 12
+    }
+  ],
+  "meta": {
+    "title": "Tribunais de Justiça dos estados brasileiros - Free Download",
+    "description": "Os 27 Tribunais de Justiça das unidades federativas do Brasil, com data de criação e número de desembargadores. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tribunais de Justiça dos estados brasileiros | ListBase",
+    "seo_description": "Download Tribunais de Justiça dos estados brasileiros — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Tribunal_de_Justiça_(Brasil)"
+    ]
+  }
+}

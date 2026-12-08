@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-07T02:35:35.526Z",
-  "total_datasets": 620,
-  "total_records": 764176,
+  "generated": "2026-12-08T02:38:37.544Z",
+  "total_datasets": 621,
+  "total_records": 764203,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -5251,6 +5251,32 @@
         "xlsx": {
           "name": "pt-br-procuradores-gerais-republica_PT.xlsx",
           "size": 9477
+        }
+      }
+    },
+    {
+      "id": "pt-br-tribunais-de-justica-estaduais",
+      "name": "Tribunais de Justiça dos estados brasileiros",
+      "category": "law",
+      "record_count": 27,
+      "columns": [
+        "unidade_federativa",
+        "tribunal",
+        "data_criacao",
+        "ano_criacao",
+        "desembargadores"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Tribunal_de_Justiça_(Brasil)",
+      "updated": "2026-12",
+      "size": 7767,
+      "files": {
+        "csv": {
+          "name": "pt-br-tribunais-de-justica-estaduais_PT.csv",
+          "size": 2643
+        },
+        "xlsx": {
+          "name": "pt-br-tribunais-de-justica-estaduais_PT.xlsx",
+          "size": 8043
         }
       }
     },
