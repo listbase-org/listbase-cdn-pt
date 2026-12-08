@@ -1,0 +1,244 @@
+{
+  "id": "pt-psi-fecho-anual",
+  "name": "PSI (Portuguese Stock Index): fecho anual e variação",
+  "title": "PSI (Portuguese Stock Index): fecho anual e variação",
+  "description": "Valor de fecho anual do índice PSI (antigo PSI-20) da Euronext Lisboa, com a variação anual em pontos e em percentagem.",
+  "category": "finance",
+  "source": "https://pt.wikipedia.org/wiki/Portuguese_Stock_Index",
+  "source_url": "https://pt.wikipedia.org/wiki/Portuguese_Stock_Index",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "ano",
+      "label": "Ano",
+      "type": "number"
+    },
+    {
+      "key": "fecho_pontos",
+      "label": "Fecho Pontos",
+      "type": "number"
+    },
+    {
+      "key": "variacao_pontos",
+      "label": "Variacao Pontos",
+      "type": "number"
+    },
+    {
+      "key": "variacao_pct",
+      "label": "Variacao Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "ano": 1993,
+      "fecho_pontos": 4288.09,
+      "variacao_pontos": 1288.09,
+      "variacao_pct": 42.94
+    },
+    {
+      "ano": 1994,
+      "fecho_pontos": 4157.25,
+      "variacao_pontos": -130.84,
+      "variacao_pct": -3.05
+    },
+    {
+      "ano": 1995,
+      "fecho_pontos": 3896.24,
+      "variacao_pontos": -261.01,
+      "variacao_pct": -6.28
+    },
+    {
+      "ano": 1996,
+      "fecho_pontos": 5146.33,
+      "variacao_pontos": 1250.09,
+      "variacao_pct": 32.08
+    },
+    {
+      "ano": 1997,
+      "fecho_pontos": 8803.5,
+      "variacao_pontos": 3657.17,
+      "variacao_pct": 71.06
+    },
+    {
+      "ano": 1998,
+      "fecho_pontos": 10998.92,
+      "variacao_pontos": 2195.42,
+      "variacao_pct": 24.94
+    },
+    {
+      "ano": 1999,
+      "fecho_pontos": 11960.51,
+      "variacao_pontos": 961.59,
+      "variacao_pct": 8.74
+    },
+    {
+      "ano": 2000,
+      "fecho_pontos": 10404.09,
+      "variacao_pontos": -1556.42,
+      "variacao_pct": -13.01
+    },
+    {
+      "ano": 2001,
+      "fecho_pontos": 7831.49,
+      "variacao_pontos": -2572.6,
+      "variacao_pct": -24.73
+    },
+    {
+      "ano": 2002,
+      "fecho_pontos": 5824.7,
+      "variacao_pontos": -2006.79,
+      "variacao_pct": -25.62
+    },
+    {
+      "ano": 2003,
+      "fecho_pontos": 6747.41,
+      "variacao_pontos": 922.71,
+      "variacao_pct": 15.84
+    },
+    {
+      "ano": 2004,
+      "fecho_pontos": 7600.16,
+      "variacao_pontos": 852.75,
+      "variacao_pct": 12.64
+    },
+    {
+      "ano": 2005,
+      "fecho_pontos": 8618.67,
+      "variacao_pontos": 1018.51,
+      "variacao_pct": 13.4
+    },
+    {
+      "ano": 2006,
+      "fecho_pontos": 11197.59,
+      "variacao_pontos": 2578.92,
+      "variacao_pct": 29.92
+    },
+    {
+      "ano": 2007,
+      "fecho_pontos": 13019.36,
+      "variacao_pontos": 1821.77,
+      "variacao_pct": 16.27
+    },
+    {
+      "ano": 2008,
+      "fecho_pontos": 6341.34,
+      "variacao_pontos": -6678.02,
+      "variacao_pct": -51.29
+    },
+    {
+      "ano": 2009,
+      "fecho_pontos": 8463.85,
+      "variacao_pontos": 2122.51,
+      "variacao_pct": 33.47
+    },
+    {
+      "ano": 2010,
+      "fecho_pontos": 7588.31,
+      "variacao_pontos": -875.54,
+      "variacao_pct": -10.34
+    },
+    {
+      "ano": 2011,
+      "fecho_pontos": 5494.27,
+      "variacao_pontos": -2094.04,
+      "variacao_pct": -27.6
+    },
+    {
+      "ano": 2012,
+      "fecho_pontos": 5655.15,
+      "variacao_pontos": 160.88,
+      "variacao_pct": 2.93
+    },
+    {
+      "ano": 2013,
+      "fecho_pontos": 6558.85,
+      "variacao_pontos": 903.7,
+      "variacao_pct": 15.98
+    },
+    {
+      "ano": 2014,
+      "fecho_pontos": 4798.99,
+      "variacao_pontos": -1759.86,
+      "variacao_pct": -26.83
+    },
+    {
+      "ano": 2015,
+      "fecho_pontos": 5317.67,
+      "variacao_pontos": 518.68,
+      "variacao_pct": 10.81
+    },
+    {
+      "ano": 2016,
+      "fecho_pontos": 4679.2,
+      "variacao_pontos": -638.47,
+      "variacao_pct": -12.01
+    },
+    {
+      "ano": 2017,
+      "fecho_pontos": 5388.33,
+      "variacao_pontos": 709.13,
+      "variacao_pct": 15.15
+    },
+    {
+      "ano": 2018,
+      "fecho_pontos": 4731.47,
+      "variacao_pontos": -656.86,
+      "variacao_pct": -12.19
+    },
+    {
+      "ano": 2019,
+      "fecho_pontos": 5214.14,
+      "variacao_pontos": 482.67,
+      "variacao_pct": 10.2
+    },
+    {
+      "ano": 2020,
+      "fecho_pontos": 4898.36,
+      "variacao_pontos": -315.78,
+      "variacao_pct": -6.06
+    },
+    {
+      "ano": 2021,
+      "fecho_pontos": 5569.48,
+      "variacao_pontos": 671.12,
+      "variacao_pct": 13.7
+    },
+    {
+      "ano": 2022,
+      "fecho_pontos": 5726.11,
+      "variacao_pontos": 156.63,
+      "variacao_pct": 2.74
+    },
+    {
+      "ano": 2023,
+      "fecho_pontos": 6396.48,
+      "variacao_pontos": 670.37,
+      "variacao_pct": 11.71
+    },
+    {
+      "ano": 2024,
+      "fecho_pontos": 6377.26,
+      "variacao_pontos": -19.22,
+      "variacao_pct": -0.3
+    },
+    {
+      "ano": 2025,
+      "fecho_pontos": 8263.65,
+      "variacao_pontos": 1886.39,
+      "variacao_pct": 29.58
+    }
+  ],
+  "meta": {
+    "title": "PSI (Portuguese Stock Index): fecho anual e variação - Free Download",
+    "description": "Valor de fecho anual do índice PSI (antigo PSI-20) da Euronext Lisboa, com a variação anual em pontos e em percentagem. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "PSI (Portuguese Stock Index): fecho anual e variação | ListBase",
+    "seo_description": "Download PSI (Portuguese Stock Index): fecho anual e variação — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Portuguese_Stock_Index"
+    ]
+  }
+}

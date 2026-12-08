@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-08T02:38:37.544Z",
-  "total_datasets": 621,
-  "total_records": 764203,
+  "generated": "2026-12-08T02:38:46.583Z",
+  "total_datasets": 622,
+  "total_records": 764236,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "food",
@@ -2734,6 +2734,31 @@
         "xlsx": {
           "name": "pt-metro-sp-linha-17-ouro-estacoes_PT.xlsx",
           "size": 8300
+        }
+      }
+    },
+    {
+      "id": "pt-psi-fecho-anual",
+      "name": "PSI (Portuguese Stock Index): fecho anual e variação",
+      "category": "finance",
+      "record_count": 33,
+      "columns": [
+        "ano",
+        "fecho_pontos",
+        "variacao_pontos",
+        "variacao_pct"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Portuguese_Stock_Index",
+      "updated": "2026-12",
+      "size": 5804,
+      "files": {
+        "csv": {
+          "name": "pt-psi-fecho-anual_PT.csv",
+          "size": 1206
+        },
+        "xlsx": {
+          "name": "pt-psi-fecho-anual_PT.xlsx",
+          "size": 7721
         }
       }
     },
