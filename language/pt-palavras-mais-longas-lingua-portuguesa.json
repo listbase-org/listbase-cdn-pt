@@ -1,0 +1,184 @@
+{
+  "id": "pt-palavras-mais-longas-lingua-portuguesa",
+  "name": "Palavras mais longas da língua portuguesa",
+  "title": "Palavras mais longas da língua portuguesa",
+  "description": "As palavras mais longas da língua portuguesa, como pneumoultramicroscopicossilicovulcanoconiótico, com o seu significado e número de letras.",
+  "category": "language",
+  "source": "https://pt.wikipedia.org/wiki/Lista_das_palavras_mais_longas_da_língua_portuguesa",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_das_palavras_mais_longas_da_língua_portuguesa",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "posicao",
+      "label": "Posicao",
+      "type": "number"
+    },
+    {
+      "key": "palavra",
+      "label": "Palavra",
+      "type": "string"
+    },
+    {
+      "key": "significado",
+      "label": "Significado",
+      "type": "string"
+    },
+    {
+      "key": "numero_de_letras",
+      "label": "Numero De Letras",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "posicao": 1,
+      "palavra": "Pneumoultramicroscopicossilicovulcanoconiotico",
+      "significado": "Doente diagnosticado com silicose.",
+      "numero_de_letras": 46
+    },
+    {
+      "posicao": 2,
+      "palavra": "Pneumoultramicroscopicossilicovulcanoconiose",
+      "significado": "Doença pulmonar causada pela inspiração de cinzas vulcânicas, vulgo, silicose.",
+      "numero_de_letras": 44
+    },
+    {
+      "posicao": 3,
+      "palavra": "Paraclorobenzilpirrolidinonetilbenzimidazol",
+      "significado": "Fármaco normalmente utilizado para o tratamento de hemorroidas.",
+      "numero_de_letras": 43
+    },
+    {
+      "posicao": 4,
+      "palavra": "Piperidinoetoxicarbometoxibenzofenona",
+      "significado": "Fármaco utilizado como analgésico e antipirético.",
+      "numero_de_letras": 37
+    },
+    {
+      "posicao": 5,
+      "palavra": "Dimetilaminofenildimetilpirazolona",
+      "significado": "Principio ativo de um fármaco utilizado para dor de cabeça.",
+      "numero_de_letras": 34
+    },
+    {
+      "posicao": 6,
+      "palavra": "Hipopotomonstrosesquipedaliofobia",
+      "significado": "Medo excessivo e irracional de palavras grandes.",
+      "numero_de_letras": 33
+    },
+    {
+      "posicao": 6,
+      "palavra": "Tetrabrometacresolsulfonoftaleína",
+      "significado": "Composto químico indicador de PH.",
+      "numero_de_letras": 33
+    },
+    {
+      "posicao": 7,
+      "palavra": "Monosialotetraesosilgangliosideo",
+      "significado": "Composto químico presente em diversos medicamentos.",
+      "numero_de_letras": 32
+    },
+    {
+      "posicao": 8,
+      "palavra": "Anticonstitucionalissimamente",
+      "significado": "Advérbio de modo referente a algo feito de forma muito anticonstitucional.",
+      "numero_de_letras": 29
+    },
+    {
+      "posicao": 9,
+      "palavra": "Oftalmotorrinolaringologista",
+      "significado": "Especialista médico da área que cuida de olhos, ouvidos, nariz e garganta.",
+      "numero_de_letras": 28
+    },
+    {
+      "posicao": 10,
+      "palavra": "Acetilparafenilenadiamínico",
+      "significado": "Principio ativo de fármaco utilizado como analgésico",
+      "numero_de_letras": 27
+    },
+    {
+      "posicao": 10,
+      "palavra": "Colpocisturetrocistostômico",
+      "significado": "Nome de procedimento ginecológico utilizado para ligar o colo da bexiga a parede da vagina",
+      "numero_de_letras": 27
+    },
+    {
+      "posicao": 11,
+      "palavra": "Dimetatarsoquartifalângico",
+      "significado": "Nome técnico de um músculo presente no pé",
+      "numero_de_letras": 26
+    },
+    {
+      "posicao": 12,
+      "palavra": "Dacriocistossiringotômico",
+      "significado": "Nome relacionado ao procedimento de Dacriocistossiringotomia",
+      "numero_de_letras": 25
+    },
+    {
+      "posicao": 12,
+      "palavra": "Cineangiocoronariografico",
+      "significado": "Relacionado ao exame cineangiocoronariografia",
+      "numero_de_letras": 25
+    },
+    {
+      "posicao": 12,
+      "palavra": "Alcoilbenzenossulfonático",
+      "significado": "Nome técnico de substancia quimica",
+      "numero_de_letras": 25
+    },
+    {
+      "posicao": 13,
+      "palavra": "Cineangiocoronariografia",
+      "significado": "Exame laboratorial para analise da artéria coronária. (Cateterismo)",
+      "numero_de_letras": 24
+    },
+    {
+      "posicao": 13,
+      "palavra": "Dacriocistossiringotomia",
+      "significado": "Nome de procedimento oftalmologico para ligar o saco lacrimal ao vaso lacrimal",
+      "numero_de_letras": 24
+    },
+    {
+      "posicao": 14,
+      "palavra": "Amidoazobenzossulfônico",
+      "significado": "Nome técnico para um ácido na quimica",
+      "numero_de_letras": 23
+    },
+    {
+      "posicao": 14,
+      "palavra": "Anticonstitucionalmente",
+      "significado": "Ato não constitucional",
+      "numero_de_letras": 23
+    },
+    {
+      "posicao": 14,
+      "palavra": "Desconstitucionalização",
+      "significado": "Palavra técnica do direito utilizada para criação de uma norma infra-constitucional",
+      "numero_de_letras": 23
+    },
+    {
+      "posicao": 14,
+      "palavra": "Duodenopancreatectômico",
+      "significado": "Relacionado ao procedimento duodenopancreatectomia.",
+      "numero_de_letras": 23
+    },
+    {
+      "posicao": 14,
+      "palavra": "Histerossalpingográfico",
+      "significado": "Exame realizado na ginecologia para analise da vagina e trombas uterinas (HSG)",
+      "numero_de_letras": 23
+    }
+  ],
+  "meta": {
+    "title": "Palavras mais longas da língua portuguesa - Free Download",
+    "description": "As palavras mais longas da língua portuguesa, como pneumoultramicroscopicossilicovulcanoconiótico, com o seu significado e número de letras. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Palavras mais longas da língua portuguesa | ListBase",
+    "seo_description": "Download Palavras mais longas da língua portuguesa — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_das_palavras_mais_longas_da_língua_portuguesa"
+    ]
+  }
+}

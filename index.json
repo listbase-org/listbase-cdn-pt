@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-09T02:37:08.019Z",
-  "total_datasets": 625,
-  "total_records": 764647,
+  "generated": "2026-12-09T02:37:19.158Z",
+  "total_datasets": 626,
+  "total_records": 764670,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -5171,6 +5171,31 @@
         "xlsx": {
           "name": "pt-gentilicos-de-localidades-portuguesas_PT.xlsx",
           "size": 43462
+        }
+      }
+    },
+    {
+      "id": "pt-palavras-mais-longas-lingua-portuguesa",
+      "name": "Palavras mais longas da língua portuguesa",
+      "category": "language",
+      "record_count": 23,
+      "columns": [
+        "posicao",
+        "palavra",
+        "significado",
+        "numero_de_letras"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_das_palavras_mais_longas_da_língua_portuguesa",
+      "updated": "2026-12",
+      "size": 6294,
+      "files": {
+        "csv": {
+          "name": "pt-palavras-mais-longas-lingua-portuguesa_PT.csv",
+          "size": 2432
+        },
+        "xlsx": {
+          "name": "pt-palavras-mais-longas-lingua-portuguesa_PT.xlsx",
+          "size": 8186
         }
       }
     },
