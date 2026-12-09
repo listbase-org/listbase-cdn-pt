@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-08T02:39:50.382Z",
-  "total_datasets": 623,
-  "total_records": 764266,
+  "generated": "2026-12-09T02:36:58.594Z",
+  "total_datasets": 624,
+  "total_records": 764328,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -4665,6 +4665,31 @@
         "xlsx": {
           "name": "pt-br-tocantins-cnes_PT.xlsx",
           "size": 230393
+        }
+      }
+    },
+    {
+      "id": "pt-bandeiras-de-portugal",
+      "name": "Bandeiras de Portugal: oficiais, militares e históricas",
+      "category": "history",
+      "record_count": 62,
+      "columns": [
+        "categoria",
+        "periodo",
+        "uso",
+        "descricao"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_bandeiras_de_Portugal",
+      "updated": "2026-12",
+      "size": 20719,
+      "files": {
+        "csv": {
+          "name": "pt-bandeiras-de-portugal_PT.csv",
+          "size": 13701
+        },
+        "xlsx": {
+          "name": "pt-bandeiras-de-portugal_PT.xlsx",
+          "size": 11055
         }
       }
     },

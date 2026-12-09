@@ -1,0 +1,418 @@
+{
+  "id": "pt-bandeiras-de-portugal",
+  "name": "Bandeiras de Portugal: oficiais, militares e históricas",
+  "title": "Bandeiras de Portugal: oficiais, militares e históricas",
+  "description": "Bandeiras usadas em Portugal pelas regiões autónomas, entidades do Estado, Exército, Marinha e regimes históricos (incluindo o Estado Novo), com período de uso, função e descrição heráldica.",
+  "category": "history",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_bandeiras_de_Portugal",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_bandeiras_de_Portugal",
+  "updated": "2026-12",
+  "record_count": 62,
+  "columns": [
+    {
+      "key": "categoria",
+      "label": "Categoria",
+      "type": "string"
+    },
+    {
+      "key": "periodo",
+      "label": "Periodo",
+      "type": "string"
+    },
+    {
+      "key": "uso",
+      "label": "Uso",
+      "type": "string"
+    },
+    {
+      "key": "descricao",
+      "label": "Descricao",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "categoria": "Bandeiras das regiões autónomas",
+      "periodo": "1979 - presente",
+      "uso": "Bandeira da Região Autónoma dos Açores",
+      "descricao": "Bandeira retangular com as proporções 3:5. Campo partido de azul escuro e branco, o primeiro ocupando dois quintos do comprimento e o segundo ocupando o restante, brocante sobre a linha divisória um açor voante de forma naturalista estilizada e por cima deste e em semicírculo, nove estrelas com cinco raios, tudo de ouro, o escudo de Portugal no cantão superior junto à tralha. Esta bandeira consiste numa variante da bandeira autonomista açoriana do final do século XIX, a qual por sua vez se baseava na bandeira nacional de Portugal utilizada entre 1830 e 1910, que historicamente foi pela primeira vez arvorada em Angra do Heroísmo. O açor é o emblema falante dos Açores e as estrelas representam as nove ilhas do arquipélago."
+    },
+    {
+      "categoria": "Bandeiras das regiões autónomas",
+      "periodo": "1978 - presente",
+      "uso": "Bandeira da Região Autónoma da Madeira",
+      "descricao": "Bandeira armorial, retangular com as proporções 3:5, correspondendo à quadratura do escudo das armas da Região Autónoma da Madeira, ordenado como de azul, pala de ouro carregada de uma cruz de Cristo."
+    },
+    {
+      "categoria": "Bandeiras de entidades do Estado",
+      "periodo": "1911 - presente",
+      "uso": "Bandeira do Presidente da República",
+      "descricao": "Campo de verde, com as armas nacionais ao centro."
+    },
+    {
+      "categoria": "Bandeiras de entidades do Estado",
+      "periodo": "2006 - presente",
+      "uso": "Bandeira da Assembleia da República",
+      "descricao": "Bandeira retangular, com a proporção 2:3. Campo de branco, com as armas nacionais ao centro e uma bordadura de verde."
+    },
+    {
+      "categoria": "Bandeiras de entidades do Estado",
+      "periodo": "1972 - presente",
+      "uso": "Bandeira do Primeiro-Ministro",
+      "descricao": "Campo de branco, aspa de verde, com as armas nacionais ao centro brocante sobre ela, bordadura de vermelho carregada com uma coroa de folhas de louro de ouro e frutada do mesmo. Substituiu a anterior bandeira do Presidente do Conselho de Ministros."
+    },
+    {
+      "categoria": "Bandeiras de entidades do Estado",
+      "periodo": "1911 - presente",
+      "uso": "Bandeira de Ministro do Governo da República Portuguesa",
+      "descricao": "Campo de branco, aspa de verde, com as armas nacionais ao centro brocantes sobre ela. Servia também de bandeira do chefe do governo, de presidente do Parlamento e de outras entidades do Estado antes das mesmas terem bandeiras próprias."
+    },
+    {
+      "categoria": "Bandeiras de entidades do Estado",
+      "periodo": "1952 - presente",
+      "uso": "Bandeira do Ministro da Defesa Nacional",
+      "descricao": "Bandeira quadrada. Campo de azul, cinco besantes de prata dispostos em aspa, bordadura do mesmo filetada de prata, carregada de louros de ouro, frutados de prata e acantonada de dragões de ouro afrontados. É neste momento a única bandeira das entidades do Estado que não constitui uma variante da Bandeira Nacional."
+    },
+    {
+      "categoria": "Bandeiras militares",
+      "periodo": "30 de junho de 1911 -presente",
+      "uso": "Bandeira Regimental / Estandarte Nacional das unidades militares e militarizadas",
+      "descricao": "Bandeira talhada de seda, com uma altura de 1,20 m e comprimento de 1,30 m. Campo partido de verde e vermelho, escudo das Armas Nacionais assente sobre uma esfera armilar em ouro, rodeada por duas vergônteas de loureiro do mesmo cujas hastes se cruzam na parte inferior da esfera, ligadas por um laço branco que contém o verso de Camões \"Esta é a ditosa pátria minha amada\". As Forças Armadas e algumas outras forças utilizam modelos de estandartes nacionais que divergem do padrão original de 1911."
+    },
+    {
+      "categoria": "Bandeiras militares",
+      "periodo": "30 de junho de 1911 -presente",
+      "uso": "Jaque (bandeira de proa) dos navios de guerra",
+      "descricao": "Bandeira quadrada. Campo de vermelho tendo as Armas Nacionais ao centro, orla de vermelho."
+    },
+    {
+      "categoria": "Bandeiras militares",
+      "periodo": "30 de junho de 1911 -presente",
+      "uso": "Flâmula dos navios de guerra",
+      "descricao": "Bandeira triangular estreita e comprida. Campo partido de verde e vermelho."
+    },
+    {
+      "categoria": "Exército",
+      "periodo": "Século XX - presente",
+      "uso": "Marechal do exército português",
+      "descricao": "Quatro estrelas de ouro dispostas em quadrado numa bandeira quadrada"
+    },
+    {
+      "categoria": "Exército",
+      "periodo": "Século XX - presente",
+      "uso": "General do exército português",
+      "descricao": "Quatro estrelas de prata dispostas em quadrado numa bandeira quadrada"
+    },
+    {
+      "categoria": "Exército",
+      "periodo": "Século XX - presente",
+      "uso": "Tenente-General do exército português",
+      "descricao": "Três estrelas de prata dispostas em triângulo numa bandeira quadrada"
+    },
+    {
+      "categoria": "Exército",
+      "periodo": "Século XX - presente",
+      "uso": "Major-General do exército português",
+      "descricao": "Duas estrelas prateadas lado a lado numa bandeira quadrada"
+    },
+    {
+      "categoria": "Marinha",
+      "periodo": "Século XX - presente",
+      "uso": "Comandante-em-chefe da Marinha Portuguesa",
+      "descricao": "Campo branco retangular esquartejado por uma cruz verde, a cruz de Cristo no canto superior direito."
+    },
+    {
+      "categoria": "Marinha",
+      "periodo": "Século XX - presente",
+      "uso": "Almirante da Marinha Portuguesa",
+      "descricao": "Campo branco retangular esquartejado por uma cruz verde, o brasão menor de Portugal no cantão superior direito."
+    },
+    {
+      "categoria": "Marinha",
+      "periodo": "Século XX - presente",
+      "uso": "Almirante da Marinha Portuguesa",
+      "descricao": "Campo branco retangular esquartejado por uma cruz verde."
+    },
+    {
+      "categoria": "Marinha",
+      "periodo": "Século XX - presente",
+      "uso": "Vice-almirante-geral da Marinha Portuguesa",
+      "descricao": "Campo branco retangular esquartejado por uma cruz verde, um círculo vermelho no canto superior direito."
+    },
+    {
+      "categoria": "Marinha",
+      "periodo": "Século XX - presente",
+      "uso": "Contra-almirante da Marinha Portuguesa",
+      "descricao": "Campo branco retangular esquartejado por uma cruz verde, um círculo vermelho no canto superior direito e inferior direito cantões."
+    },
+    {
+      "categoria": "Outras bandeiras",
+      "periodo": "1383 até 1385",
+      "uso": "Bandeira nacional de jure, durante a Crise dinástica de 1383 a 1385.",
+      "descricao": "Campo 1:1 dividido de forma igual em 4 com Bandeira armorial das armas de Portugal usadas entre 1248 até 1385 no canto superior direito e inferior esquerda e do Reino de Leão e Castela no canto superior esquerdo e inferior direito."
+    },
+    {
+      "categoria": "Outras bandeiras",
+      "periodo": "1475 até 1479",
+      "uso": "Bandeira nacional de jure, durante 1475 a 1479.",
+      "descricao": "Campo 1:1 dividido de forma igual em 4 com Bandeira armorial das armas de Portugal usadas entre 1385 até 1485 no canto superior esquerdo e inferior direito e do Reino de Leão e Castela no canto superior direito e inferior esquerda."
+    },
+    {
+      "categoria": "Outras bandeiras",
+      "periodo": "1829 até 1832 2:3",
+      "uso": "Bandeira da Regência de Angra.",
+      "descricao": "Campo partido de azul e branco, com as Armas de Portugal sobre a partição."
+    },
+    {
+      "categoria": "Bandeiras de entidades do Estado",
+      "periodo": "1911 - 1974",
+      "uso": "Bandeira do Ministro da Marinha",
+      "descricao": "Campo de branco, cruz de São Jorge de verde, com as armas nacionais ao centro brocantes sobre ela. Como o cargo de ministro da Marinha foi abolido em 1974, a bandeira não é utilizada atualmente."
+    },
+    {
+      "categoria": "Bandeiras de entidades do Estado",
+      "periodo": "1911 - 2011",
+      "uso": "Bandeira de governador civil de distrito",
+      "descricao": "Bandeira farpada. Campo de branco, faixa de verde, com as armas nacionais ao centro brocantes sobre ela. Como deixaram de ser nomeados governadores civis a partir de 2011, a bandeira não é utilizada atualmente."
+    },
+    {
+      "categoria": "Bandeiras de entidades do Estado",
+      "periodo": "1952 - 1972",
+      "uso": "Bandeira do Presidente do Conselho de Ministros",
+      "descricao": "Bandeira quadrada. Campo de azul, cinco besantes de prata dispostos em aspa, bordadura do mesmo filetada de prata, carregada de louros de ouro, frutados de prata e acantonada com as cinco quinas das armas de Portugal em campo de prata."
+    },
+    {
+      "categoria": "Bandeiras de entidades do Estado",
+      "periodo": "1930 - 1974",
+      "uso": "Bandeira do Ministro da Guerra / Ministro do Exército",
+      "descricao": "Campo partido de verde e vermelho, com cinco estrelas de branco brocantes, dispostas em pentágono, com um dos vértices para cima. Bandeira não utilizada atualmente, em virtude da extinção do cargo de ministro do Exército em 1974."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1400s 1:1",
+      "uso": "Pavilhão/Insígnia civil, usado em navios de comércio.",
+      "descricao": "Campo azul, cinco besantes de prata em sautor (quadratura de uma quina do brasão de Portugal)."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1400s 1:1",
+      "uso": "Pavilhão/Insígnia civil, usado em navios de comércio.",
+      "descricao": "Campo prata, cinco besantes de azuis em sautor (quadratura de uma quina do brasão de Portugal)."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1400s 1:1",
+      "uso": "Pavilhão/Insígnia civil, usado em navios de comércio.",
+      "descricao": "Campo azul, cinco besantes de prata em sautor (quadratura de uma quina do brasão de Portugal), com borda vermelha."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1400s 1:1",
+      "uso": "Pavilhão/Insígnia civil, usado em navios de comércio.",
+      "descricao": "Campo prata, cinco besantes de azuis em sautor (quadratura de uma quina do brasão de Portugal), com borda vermelha."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1500s 1:1",
+      "uso": "Pavilhão/Insígnia estatal e de guerra, usado nos navios no tempo dos descobrimentos.",
+      "descricao": "Campo branco, com a cruz da Ordem de Cristo."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1500s 1:1",
+      "uso": "Pavilhão/Insígnia estatal e de guerra, usado nos navios das armadas da Índia.",
+      "descricao": "Campo branco, com a cruz da Ordem de Cristo."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1500 até 1521 2:3",
+      "uso": "Pavilhão/Insígnia estatal e de guerra, usado na colonização no Brasil.",
+      "descricao": "Retângulo com uma Cruz da Ordem de Cristo e o escudo português."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1616 até 1640 2:3",
+      "uso": "Pavilhão/Insígnia nacional (variante da bandeira nacional usada em embarcações).",
+      "descricao": "Campo branco, com as Armas de Portugal junto a mastro."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1640 até 1667 2:3",
+      "uso": "Pavilhão/Insígnia nacional (variante da bandeira nacional usada em embarcações).",
+      "descricao": "Campo branco, com as Armas de Portugal junto a mastro."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1600s 2:3",
+      "uso": "Estandarte real, variante usada em embarcações principalmente galeões da Índia.",
+      "descricao": "Campo branco, com imagem da Virgem Maria junto a mastro."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1600s até 1700s 2:3",
+      "uso": "Pavilhão/Insígnia civil, usado em navios da armada de comércio e frotas do estado do Brasil com menos de 15 peças de artilharia.",
+      "descricao": "Campo faixado, quatro faixas verdes e três brancas."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1600s até 1700s 2:3",
+      "uso": "Pavilhão/Insígnia estatal, general da frota do Brasil.",
+      "descricao": "Campo faixado de verde e branco, com as Armas Reais de Portugal."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1600s até 1700s 2:3",
+      "uso": "Pavilhão/Insígnia estatal e de guerra, usado nos galeões da Índia.",
+      "descricao": "Campo branco, com as armas reais de Portugal assentes numa cruz da Ordem de Cristo junto a mastro."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1600s 2:3",
+      "uso": "Pavilhão/Insígnia civil, usado nos navios mercantes portugueses.",
+      "descricao": "Campo branco, com a cruz da Ordem de Cristo junto a mastro."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1680s 2:3",
+      "uso": "Pavilhão/Insígnia usado nas embarcações onde o objetivo da tripulação era converter a América ao catolicismo.",
+      "descricao": "Campo branco, uma esfera armilar de púrpura, acompanhada à esquerda pelas armas de Portugal e à direita por um frade segurando um rosário e uma cruz vermelha."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1700s 2:3",
+      "uso": "Pavilhão/Insígnia civil, usado nos navios de comércio na Índia.",
+      "descricao": "Campo branco com uma esfera armilar de vermelha."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1700s 2:3",
+      "uso": "Pavilhão/Insígnia civil, usado nos navios de Comércio no Brasil.",
+      "descricao": "Campo branco, com uma esfera armilar."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1700s 2:3",
+      "uso": "Pavilhão/Insígnia civil, usado pelos navios mercantes do Porto.",
+      "descricao": "Campo faixado, seis faixas verdes e cinco brancas."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1750s 2:3",
+      "uso": "Pavilhão/Insígnia da Companhia do Grão-Pará e Maranhão.",
+      "descricao": "Campo branco, com imagem da Virgem Maria junto a mastro."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1750s 2:3",
+      "uso": "Pavilhão/Insígnia da Companhia de Pernambuco e Paraíba.",
+      "descricao": "Campo branco, com imagem de um frade junto a mastro."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1816 até 1826 2:3",
+      "uso": "Pavilhão/Insígnia nacional (variante da bandeira nacional em embarcações).",
+      "descricao": "Campo branco, com as Armas do Reino Unido de Portugal, Brasil e Algarves junto a mastro."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1826 até 1830 2:3",
+      "uso": "Pavilhão/Insígnia nacional (variante da bandeira nacional em embarcações).",
+      "descricao": "Campo branco, com as Armas de Portugal junto a mastro."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1828 até 1910",
+      "uso": "Jaque nacional (bandeira de proa) dos navios de guerra.",
+      "descricao": "Bandeira quadrada. De campo branco, com uma borda azul, armas reais de Portugal ao centro."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1820s 2:3",
+      "uso": "Estandarte real, também usado em mar.",
+      "descricao": ""
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1834 até 1910 2:3",
+      "uso": "Estandarte real (variante usada em embarcações).",
+      "descricao": "Campo vermelho, com as Armas de Portugal junto a mastro."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1830 até 1910 2:3",
+      "uso": "Pavilhão/Insígnia nacional (variante da bandeira nacional usada em embarcações).",
+      "descricao": "Campo partido de azul e branco, ocupando o azul um terço e o branco o restante, com as Armas de Portugal sobre a partição."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1830 até 1910",
+      "uso": "Jaque nacional (bandeira de proa) dos navios de guerra.",
+      "descricao": "Bandeira quadrada. De campo branco, com uma borda azul, armas reais de Portugal ao centro."
+    },
+    {
+      "categoria": "Pavilhões/Insígnias e Jaques",
+      "periodo": "1917 até 1929",
+      "uso": "Bandeira de piloto.",
+      "descricao": "Retangular azul e branca."
+    },
+    {
+      "categoria": "Flâmulas",
+      "periodo": "1640 até 1750",
+      "uso": "",
+      "descricao": "Verde e branca."
+    },
+    {
+      "categoria": "Flâmulas",
+      "periodo": "1750 até 1830",
+      "uso": "",
+      "descricao": "Flâmula totalmente branca fazendo referência as cores da bandeira portuguesa na época."
+    },
+    {
+      "categoria": "Flâmulas",
+      "periodo": "1830 até 1910",
+      "uso": "",
+      "descricao": "Flâmula azul e branca fazendo referência as cores da bandeira portuguesa na época."
+    },
+    {
+      "categoria": "Bandeiras do Estado Novo",
+      "periodo": "1930 até 1970",
+      "uso": "Bandeira do Partido União Nacional",
+      "descricao": "Quadrado com borda azul e as quinas de Portugal no meio."
+    },
+    {
+      "categoria": "Bandeiras do Estado Novo",
+      "periodo": "1936 até 1974",
+      "uso": "Bandeira da Legião Portuguesa",
+      "descricao": "Quadrado com borda verde e a cruz da Ordem de Avis no meio em verde."
+    },
+    {
+      "categoria": "Bandeiras do Estado Novo",
+      "periodo": "1936 até 1974",
+      "uso": "Bandeira da Mocidade Portuguesa.",
+      "descricao": "bandeira idêntica á nacional de Portugal de 1385 até 1485."
+    },
+    {
+      "categoria": "Bandeiras do Estado Novo",
+      "periodo": "1936 até 1974",
+      "uso": "Bandeira da Mocidade Portuguesa Feminina",
+      "descricao": "bandeira idêntica á nacional de Portugal de 1385 até 1485 mas na diagonal."
+    },
+    {
+      "categoria": "Bandeiras do Estado Novo",
+      "periodo": "1940",
+      "uso": "Bandeira da Exposição do Mundo Português",
+      "descricao": "Quadrado com borda verde, cruz da ordem de Cristo em vermelho e branco e no meio uma cruz em azul."
+    }
+  ],
+  "meta": {
+    "title": "Bandeiras de Portugal: oficiais, militares e históricas - Free Download",
+    "description": "Bandeiras usadas em Portugal pelas regiões autónomas, entidades do Estado, Exército, Marinha e regimes históricos (incluindo o Estado Novo), com período de uso, função e descrição heráldica. Contains 62 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bandeiras de Portugal: oficiais, militares e históricas | ListBase",
+    "seo_description": "Download Bandeiras de Portugal: oficiais, militares e históricas — 62 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 62 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_bandeiras_de_Portugal"
+    ]
+  }
+}
