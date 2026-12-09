@@ -1,0 +1,1636 @@
+{
+  "id": "pt-especies-invasoras-portugal",
+  "name": "Espécies invasoras em Portugal",
+  "title": "Espécies invasoras em Portugal",
+  "description": "Espécies exóticas invasoras registadas em Portugal (plantas, moluscos, insetos, crustáceos, peixes, anfíbios, répteis, aves e mamíferos), com nome científico, nome comum quando existente e grupo taxonómico.",
+  "category": "environment",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_espécies_invasoras_em_Portugal",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_espécies_invasoras_em_Portugal",
+  "updated": "2026-12",
+  "record_count": 319,
+  "columns": [
+    {
+      "key": "especie",
+      "label": "Especie",
+      "type": "string"
+    },
+    {
+      "key": "nome_comum",
+      "label": "Nome Comum",
+      "type": "string"
+    },
+    {
+      "key": "grupo",
+      "label": "Grupo",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "especie": "Alternanthera pungens Kunth",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Abutilon sonneratianum (Cav.) Sweet *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Abutilon theophrasti Medik.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Acacia spp",
+      "nome_comum": "Acácia-negra, acácia-australiana",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Acanthus mollis L *",
+      "nome_comum": "acanto, acanto-manso, branca-ursina, erva-gigante, gigante ou pé-de-urso.",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Acer negundo L.",
+      "nome_comum": "Bordo",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Acer pseudoplatanus L. *",
+      "nome_comum": "Bordo, padreiro ou sicómoro",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Adiantum hispidulum Sw. *",
+      "nome_comum": "Feto",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Adiantum raddianum C Presl *",
+      "nome_comum": "Cabelo-de-vénus, avenca-comum, avenca-do-canadá ou avenca-delta",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Agapanthus praecox Willd. ssp. orientalis (F. M. Leight) F. M. Leight *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Agave americana L.",
+      "nome_comum": "Agave, piteira, pita",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Ageratina adenophora (Spreng.) R.M.King & H.Rob.",
+      "nome_comum": "Abundância, inça-muito ou milho-cozido",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Ageratina riparia (Regel) R. M. King & H. Rob. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Albizzia lophanta (Will.) Benth",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Albizia julibrissin Durazz.",
+      "nome_comum": "Árvore-da-seda",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Ailanthus altissima (Miller) Swingle",
+      "nome_comum": "Árvore-do-céu, espanta-lobos",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Aloe arborescens Mill. *",
+      "nome_comum": "Aloé",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Alternanthera philoxeroides (Mart.) Griseb.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Alternanthera caracasana Kunth",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Alternanthera nodiflora R. Br.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaranthus albus L.",
+      "nome_comum": "baldro-branco, baldros-brancos, bredo-branco ou tristes",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaranthus blitoides S. Watson",
+      "nome_comum": "Bredo, erva-aranha",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaranthus blitum L. ssp. emarginatus (Moq. ex Uline & Bray) Carretero, Muñoz Garmendia & Pedrol",
+      "nome_comum": "Beldro, beldro-manso, bredos, bredo-manso, bredo-roxo, caruru-folha-de-cuia ou caruru-vermelho",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaranthus caudatus L.",
+      "nome_comum": "Kiwicha",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaranthus cruentus L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaranthus deflexus L.",
+      "nome_comum": "Mucama",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaranthus hybridus L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaranthus hypochondriacus L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaranthus muricatus (Gillies ex Moq.) Hieron.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaranthus paniculatus L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaranthus powellii S. Watson",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaranthus retroflexus L.",
+      "nome_comum": "Amaranto",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaranthus viridis L.",
+      "nome_comum": "Caruru, Caruru-de-mancha, bredo, amaranto",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaranthus x ozanonii Thell. ex Priszter",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Amaryllis belladonna L *",
+      "nome_comum": "Beladona-falsa, amarílis",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Aptenia cordifolia (L. f.) Schwantes *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Araujia sericifera Brot.",
+      "nome_comum": "pepino-de-seda e timbo",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Arctotheca calendula (L.) Levyns",
+      "nome_comum": "erva-gorda",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Arundo donax L.",
+      "nome_comum": "Cana-do-reino, cana-comum",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Asclepias curassavica L.",
+      "nome_comum": "oficial-de-sala",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Asclepias syriaca L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Asparagus asparagoides (L.) Druce *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Aster squamatus (Spreng.) Hieron.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Atriplex rosea L. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Atriplex semibaccata R. Br. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Azolla filiculoides Lam.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Baccharis halimifolia L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Baccharis spicata (Lam.) Baill.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Bidens aurea (Aiton) Sherff",
+      "nome_comum": "Chá-da-horta",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Bidens frondosa L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Bidens pilosa L.",
+      "nome_comum": "Picão-preto",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Brachiaria mutica (Forssk.) Stapf *",
+      "nome_comum": "Erva-de-para",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Cabomba caroliniana Gray",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Cardiospermum grandiflorum Sw. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Carpobrotus acinaciformis (L.) L. Bolus",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Carpobrotus edulis (L.) N.E. Br.",
+      "nome_comum": "Chorão-das-praias",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Cenchrus ciliaris L. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Centranthus ruber (L.) DC. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Chasmanthe aethiopica (L.) N.E. Br. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Chrysanthemum coronarium L. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Cirsium vulgare (Savi) Ten. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Colocasia esculenta (L.) Schott *",
+      "nome_comum": "Inhame dos Açores",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Commelina diffusa Burm. F. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Conyza bonariensis (L.) Cronq.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Conyza canadensis (L.) Cronq.",
+      "nome_comum": "Avoadinha, cauda-da-raposa",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Conyza sumatrensis (Retz.) E. Walker",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Coronopus didymus (L.) J.E. Sm. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Cortaderia selloana (Schultes & Schultes fil.) Ascherson & Graebner",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Cotula australis (Sieber ex Spreng.) Hook. fil. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Cotula coronopifolia L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Crassula ovata (Mill.) Druce *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Crassula multicava Lem. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Crinum bulbispermum (Burm.) Milne-Redh. & Schweick. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Crocosmia x crocosmiiflora (Lemoine) N.E. Br. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Cyperus rotundus L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Cyrtomium falcatum (L. fil.) C. Presl *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Cytisus scoparius (L.) Link *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Cytisus striatus (Hill) Rothm. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Datura innoxia Mill. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Datura stramonium L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Delairea odorata Lem. (= Senecio mikanoides Otto ex Walp.) *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Doodia caudata (Cav.) R. Br. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Duchesnea indica (Andr.) Focke *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Egeria densa Planch.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Eichhornia crassipes (C.F.P. Mart.) Solms-Laub.",
+      "nome_comum": "Jacinto-de-água-comum, aguapé",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Elodea canadensis Michx",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Elodea nuttallii (Planch.) St. John",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Erigeron karvinskianus DC.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Eryngium pandanifolium Cham. & Schlecht.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Eschscholzia californica Champ. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Fallopia baldschuanica (Regel) J. Holub",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Fallopia japonica (Houtt.) Ronse Decr. (= Reynoutria japonica Houtt.)",
+      "nome_comum": "Falópia-japonesa",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Fallopia sachalinensis (Schmidt) Ronse Decr.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Fallopia x bohemica (J. Chrtek & A. Chrtková) J. P. Bailey",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Fuschia arborescens Sims *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Fuschia magellanica Lam. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Galinsoga parviflora Cav.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Galinsoga quadriradiata Ruiz et Pav.*",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Gleditsia triacanthos L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Gomphocarpus fruticosus (L.) Aiton fil.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Gunnera tinctoria (Molina) Mirbel",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Hakea salicifolia (Vent.) B.L. Burtt",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Hakea sericea Schrad.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Hedychium gardnerianum Ker-Gawl.",
+      "nome_comum": "Gengibre-havaiano, conteira, jarroca, roca",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Helichrysum foetidum (L.) Cass. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Heracleum mantegazzianum Sommier & Levier",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Heracleum persicum Fischer",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Heracleum sosnowskyi Mandenova",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Holcus lanatus L. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Hydrangea macrophylla (Thunb.) Ser. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Hydrilla verticillata (L. f.) Royle",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Hydrocotyle ranunculoides L. f.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Impatiens glandulifera Royle",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Ipomoea acuminata (Vahl) Roemer & Schult.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Ipomoea indica (Burm.) Merr.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Ipomea purpurea (L.) Roth *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Isatis tinctoria L. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Kalanchoe daigremontiana Raym.-Hamet & H. Perrier *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Kalanchoe delagonensis Eckl. et Zeyh. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Kalanchoe fedtschenkoi Raym.-Hamet et Perrier *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Kalanchoe pinnata (Lam.) Pers. N *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Lagarosiphon major (Ridley) Moss",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Lantana camara L.",
+      "nome_comum": "Camará, cambará-de-cheiro",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Lepidium didymum L. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Leptospermum scoparium J. R. Forst. & G. Forst. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Leucaena leucocephala (Lam.) De Wit *",
+      "nome_comum": "Peladeira, liliaque, huage, guaje, acácia-pálida",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Leycesteria formosa Wall. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Lonicera japonica Thunb.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Ludwigia grandiflora (Michx.) Greuter & Burdet",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Ludwigia peploides (Kunth) Raven",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Ludwigia uruguayensis (Cambess.) H.Hara",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Lycopersicon esculentum Mill. var. esculentum *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Lysichiton americanus Hultén & St. John",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Malephora crocea (Jacq.) Schwantes *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Melinis repens (Willd.) Zizka *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Malvastrum coromandelianum (L.) Garcke *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Microstegium vimineum (Trin.) A. Camus",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Myriophyllum aquaticum (Velloso) Verdc.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Myriophyllum brasiliensis Camb.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Myriophyllum heterophyllum Michaux",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Nicotiana glauca R.C. Graham",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Nymphaea mexicana Zucc.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Opuntia elata Salm-Dyck",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Opuntia maxima Miller",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Opuntia subulata (Muehlenpf.) Engelm (= Austrocylindropuntia subulata)",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Opuntia tuna (L.) Mill. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Oxalis corniculata L. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Oxalis pes-caprae L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Oxalis purpurea L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Paraserianthes lophantha (Willd.) I.C. Nielsen [=Albizia distachya (Vent) J.F. Macbr.] *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Parthenium hysterophorus L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Paspalum paspalodes (Michx) Scribner",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Paspalum vaginatum Swartz",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Passiflora tripartita (Juss.) Poir. var. mollissima (Kunth) Holm-Niels. & P. Jørg. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Paulownia tomentosa (Thunberg) Steudel",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Pelargonium inquinans (L.) L'Hér. ex Ait. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Pennisetum purpureum Schum. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Pennisetum setaceum (Forssk.) Chiov.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Pennisetum villosum R. Br. ex Fresen",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Persicaria perfoliata (L.) H. Gross (= Polygonum perfoliatum L.)",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Petroselinum crispum (Mill.) A.W. Hill *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Physalis peruviana L. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Phytolacca americana L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Pistia stratiotes L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Pittosporum undulatum Vent.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Podranea ricasoliana (Tanfani) Sprague *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Polygonum capitatum Buch.-Ham.ex D.Don *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Pueraria lobata (Willdenow) Ohwi (= P. montana var lobata)",
+      "nome_comum": "Kudzu",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Psidium cattleyanum Sabine *",
+      "nome_comum": "Araçá-amarelo, araçazeiro",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Rhus coriaria L. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Ricinus communis L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Robinia pseudoacacia L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Sagittaria latifolia Willd.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Salpichroa origanifolia (Lam.) Thell. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Salvinia molesta D.S. Mitchell",
+      "nome_comum": "Salvínia-gigante",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Senecio bicolor (Willd.) Tod. ssp. cinerea (DC.) Chater",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Senecio inaequidens DC.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Senecio mikanioides Otto ex Walp. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Senecio petasites (Sims) DC. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Setaria verticillata (L.) P. Beauv. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Solanum lycopersicum L. var. lycopersicum *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Solanum mauritianum Scop.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Soleirolia soleirolii (Req.) Dandy *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Sorghum halepense (L.) Pers.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Spartina densiflora Brongn.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Symphyotrichum subulatum (Michx.) G. L. Nesom var. squamatum (Spreng.) S. D. Sundb. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Tamarix gallica L. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Tetragonia tetragonioides (Pall.) Kuntze *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Tradescantia fluminensis Velloso",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Tradescantia zebrina Hort. ex Bosse Vollst. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Tropaeolum majus L.",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Ulex europaeus L. *",
+      "nome_comum": "Retama-espinhosa, espinilho, tojo",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Ulex minor Roth *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Verbena bonariensis L. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Verbena rigida Spreng. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Vinca major L. *",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Zantedeschia aethiopica (L.) Spreng.*",
+      "nome_comum": "",
+      "grupo": "Plantas"
+    },
+    {
+      "especie": "Achatina fulica (= Lissachatina) fulica",
+      "nome_comum": "Caracol-gigante-africano",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Anodonta woodiana",
+      "nome_comum": "Amêijoa",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Arion distinctus *",
+      "nome_comum": "Lesma",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Arion hortensis *",
+      "nome_comum": "Lesma",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Corbicula fluminea",
+      "nome_comum": "Amêijoa-asiática",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Cornu aspersum *",
+      "nome_comum": "Caracol",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Deroceras invadens *",
+      "nome_comum": "Lesma",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Deroceras reticulatum *",
+      "nome_comum": "Lesma",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Dreissena bugensis",
+      "nome_comum": "",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Dreissena polymorpha",
+      "nome_comum": "",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Euglandina rosea *",
+      "nome_comum": "",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Limnoperna fortunei",
+      "nome_comum": "",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Limax maximus *",
+      "nome_comum": "",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Mya arenaria",
+      "nome_comum": "",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Pomacea canaliculata",
+      "nome_comum": "Ampulária, arauá",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Pomacea insularum",
+      "nome_comum": "",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Potamopyrgus antipodarum",
+      "nome_comum": "",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Pteropurpura (= Ocinebrellus) inornata",
+      "nome_comum": "",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Ruditapes philippinarum",
+      "nome_comum": "",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Theba pisana *",
+      "nome_comum": "",
+      "grupo": "Moluscos"
+    },
+    {
+      "especie": "Lasius neglectus",
+      "nome_comum": "",
+      "grupo": "Insetos"
+    },
+    {
+      "especie": "Linepithema humile",
+      "nome_comum": "formiga-argentina",
+      "grupo": "Insetos"
+    },
+    {
+      "especie": "Pheidole megacephala",
+      "nome_comum": "Formiga-leona",
+      "grupo": "Insetos"
+    },
+    {
+      "especie": "Vespa spp. (todas as espécies não europeias)",
+      "nome_comum": "Vespa-asiática, vespa-velutina, vespa-comum",
+      "grupo": "Insetos"
+    },
+    {
+      "especie": "Amphibalanus amphitrite",
+      "nome_comum": "",
+      "grupo": "Crustáceos"
+    },
+    {
+      "especie": "Austrominius modestus",
+      "nome_comum": "Percebo-Australásiatico",
+      "grupo": "Crustáceos"
+    },
+    {
+      "especie": "Cherax destructor",
+      "nome_comum": "",
+      "grupo": "Crustáceos"
+    },
+    {
+      "especie": "Eriocheir sinensis",
+      "nome_comum": "caranguejo-peludo-chinês",
+      "grupo": "Crustáceos"
+    },
+    {
+      "especie": "Orconectes spp.",
+      "nome_comum": "",
+      "grupo": "Crustáceos"
+    },
+    {
+      "especie": "Pacifastacus leniusculus",
+      "nome_comum": "",
+      "grupo": "Crustáceos"
+    },
+    {
+      "especie": "Procambarus clarkii",
+      "nome_comum": "lagostim-vermelho do pântano",
+      "grupo": "Crustáceos"
+    },
+    {
+      "especie": "Procambarus fallax forma virginalis",
+      "nome_comum": "",
+      "grupo": "Crustáceos"
+    },
+    {
+      "especie": "Blackfordia virginica",
+      "nome_comum": "Cnidaria",
+      "grupo": "Outros invertebrados"
+    },
+    {
+      "especie": "Botryllus schlosseri",
+      "nome_comum": "",
+      "grupo": "Outros invertebrados"
+    },
+    {
+      "especie": "Corella eumyota",
+      "nome_comum": "",
+      "grupo": "Outros invertebrados"
+    },
+    {
+      "especie": "Desdemona ornata",
+      "nome_comum": "",
+      "grupo": "Outros invertebrados"
+    },
+    {
+      "especie": "Tricellaria inopinata",
+      "nome_comum": "",
+      "grupo": "Outros invertebrados"
+    },
+    {
+      "especie": "Alburnus alburnus",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Ameiurus melas (= Ictalurus meles)",
+      "nome_comum": "Cabeça-preta",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Australoheros facetus (Cichlasoma facetum)",
+      "nome_comum": "Chancito, castanhola",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Carassius auratus",
+      "nome_comum": "Peixe-vermelho, carpa-dourada, kinguio",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Carassius gibelio",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Channa spp.",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Ctenopharyngodon idella",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Esox lucius",
+      "nome_comum": "lúcio-do-norte",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Fundulus heteroclitus",
+      "nome_comum": "Fúndulo",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Gambusia holbrooki",
+      "nome_comum": "gambúsia-oriental",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Gobio lozanoi",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Gymnocephalus cernuus",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Hypophthalmichthys molitrix",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Ictalurus punctatus",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Lepomis cyanellus",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Lepomis gibbosus",
+      "nome_comum": "perca-do-sol",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Micropterus salmoides",
+      "nome_comum": "Lubina-negra, haro, perca-americana, lobina-negra, robalo, achigã",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Misgurnus anguillicaudatus",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Oreochromis spp.",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Osmerus mordax",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Perca fluviatilis",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Perccottus glenii",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Pseudorasbora parva",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Pterois spp.",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Rutilus rutilus",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Salvelinus fontinalis",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Sander lucioperca",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Scardinius erythrophthalmus",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Silurus glanis",
+      "nome_comum": "siluro",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Tilapia spp.",
+      "nome_comum": "",
+      "grupo": "Peixes"
+    },
+    {
+      "especie": "Bufo marinus",
+      "nome_comum": "",
+      "grupo": "Anfíbios"
+    },
+    {
+      "especie": "Lithobates catesbeianus (= Rana catesbeiana)",
+      "nome_comum": "Rã-toro",
+      "grupo": "Anfíbios"
+    },
+    {
+      "especie": "Rana ridibunda",
+      "nome_comum": "",
+      "grupo": "Anfíbios"
+    },
+    {
+      "especie": "Xenopus laevis",
+      "nome_comum": "Rã-de-unhas-africana",
+      "grupo": "Anfíbios"
+    },
+    {
+      "especie": "Chelydra serpentina",
+      "nome_comum": "",
+      "grupo": "Répteis"
+    },
+    {
+      "especie": "Chrysemys picta",
+      "nome_comum": "",
+      "grupo": "Répteis"
+    },
+    {
+      "especie": "Graptemys spp.",
+      "nome_comum": "",
+      "grupo": "Répteis"
+    },
+    {
+      "especie": "Hemidactylus mabouia *",
+      "nome_comum": "",
+      "grupo": "Répteis"
+    },
+    {
+      "especie": "Macroclemys temminckii",
+      "nome_comum": "",
+      "grupo": "Répteis"
+    },
+    {
+      "especie": "Pseudemys spp.",
+      "nome_comum": "",
+      "grupo": "Répteis"
+    },
+    {
+      "especie": "Ramphotyphlops braminus *",
+      "nome_comum": "",
+      "grupo": "Répteis"
+    },
+    {
+      "especie": "Tarentola mauritanica *",
+      "nome_comum": "",
+      "grupo": "Répteis"
+    },
+    {
+      "especie": "Lampropeltis getula ssp. californiae *",
+      "nome_comum": "",
+      "grupo": "Répteis"
+    },
+    {
+      "especie": "Trachemys spp.",
+      "nome_comum": "",
+      "grupo": "Répteis"
+    },
+    {
+      "especie": "Acridotheres cristatellus",
+      "nome_comum": "",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Acridotheres tristis",
+      "nome_comum": "Maína-comum",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Alectoris chukar",
+      "nome_comum": "",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Alectoris graeca",
+      "nome_comum": "",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Alopochen aegyptiacus",
+      "nome_comum": "ganso-do-egipto",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Corvus splendens",
+      "nome_comum": "",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Coturnix japonica",
+      "nome_comum": "",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Euplectes afer",
+      "nome_comum": "",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Estrila astrild *",
+      "nome_comum": "",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Myiopsitta monachus *",
+      "nome_comum": "",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Poicephalus senegalus *",
+      "nome_comum": "",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Oxyura jamaicensis",
+      "nome_comum": "pato-de-rabo-alçado-americano",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Streptopelia decaocto *",
+      "nome_comum": "",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Ploceus melanocephalus",
+      "nome_comum": "",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Pycnonotus cafer",
+      "nome_comum": "Bulbul-cafre",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Psittacula krameri *",
+      "nome_comum": "",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Quelea quelea",
+      "nome_comum": "",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Threskiornis aethiopicus",
+      "nome_comum": "",
+      "grupo": "Aves"
+    },
+    {
+      "especie": "Ammotragus lervia",
+      "nome_comum": "",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Callosciurus erythraeus",
+      "nome_comum": "",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Capra aegagrus hircus",
+      "nome_comum": "Cabra",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Castor canadensis",
+      "nome_comum": "Castor-americano",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Erinaceus spp. *",
+      "nome_comum": "Ouriço-terrestre",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Felis silvestris f. catus *",
+      "nome_comum": "Gato, gato doméstico",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Herpestes javanicus",
+      "nome_comum": "Mangusta-javanesa",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Hystrix cristata",
+      "nome_comum": "Porco-espinho do Norte de África",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Muntiacus reevesi",
+      "nome_comum": "",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Mus musculus",
+      "nome_comum": "Rato-comum, murganho, rato-doméstico",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Mus domesticus *",
+      "nome_comum": "",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Mustela spp. *",
+      "nome_comum": "Arminho",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Myocastor coypus",
+      "nome_comum": "Nutria, caxingui, ratão-d'água",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Nasua nasua",
+      "nome_comum": "Quati-de-cauda-anelada",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Neovison (= Mustela) vison",
+      "nome_comum": "",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Nyctereutes procyonoides",
+      "nome_comum": "Cão-mapache",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Ondatra zibethicus",
+      "nome_comum": "Rato-almaiscarado",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Oryctolagus cuniculus *",
+      "nome_comum": "Coelho-comum, coelho-europeu",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Procyon spp.",
+      "nome_comum": "Mapaches",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Rattus spp. *",
+      "nome_comum": "Rato-preto, rato-de-barco, rato-do-telhado, rato-comum, pericote",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Sciurus carolinensis",
+      "nome_comum": "Esquilo das Carolinas, esquilo cinzento das Carolinas, esquilo cinzento oriental, esquilo do este",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Sciurus niger",
+      "nome_comum": "Esquilo",
+      "grupo": "Mamíferos"
+    },
+    {
+      "especie": "Tamias sibiricus",
+      "nome_comum": "Esquilo-da-sibéria",
+      "grupo": "Mamíferos"
+    }
+  ],
+  "meta": {
+    "title": "Espécies invasoras em Portugal - Free Download",
+    "description": "Espécies exóticas invasoras registadas em Portugal (plantas, moluscos, insetos, crustáceos, peixes, anfíbios, répteis, aves e mamíferos), com nome científico, nome comum quando existente e grupo taxonómico. Contains 319 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Espécies invasoras em Portugal | ListBase",
+    "seo_description": "Download Espécies invasoras em Portugal — 319 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 319 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_espécies_invasoras_em_Portugal"
+    ]
+  }
+}
