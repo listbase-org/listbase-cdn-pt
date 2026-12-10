@@ -1,0 +1,583 @@
+{
+  "id": "pt-br-festival-de-parintins-campeoes",
+  "name": "Campeões do Festival Folclórico de Parintins",
+  "title": "Campeões do Festival Folclórico de Parintins",
+  "description": "Resultados anuais da disputa entre os bois-bumbás Garantido e Caprichoso no Festival Folclórico de Parintins (Amazonas), de 1967 a 2026: edição, ano, campeão e vice-campeão com os temas apresentados (quando registados).",
+  "category": "culture",
+  "source": "https://pt.wikipedia.org/wiki/Festival_de_Parintins",
+  "source_url": "https://pt.wikipedia.org/wiki/Festival_de_Parintins",
+  "updated": "2026-12",
+  "record_count": 58,
+  "columns": [
+    {
+      "key": "edicao",
+      "label": "Edicao",
+      "type": "string"
+    },
+    {
+      "key": "ano",
+      "label": "Ano",
+      "type": "number"
+    },
+    {
+      "key": "campeao",
+      "label": "Campeao",
+      "type": "string"
+    },
+    {
+      "key": "tema_do_campeao",
+      "label": "Tema Do Campeao",
+      "type": "string"
+    },
+    {
+      "key": "vice_campeao",
+      "label": "Vice Campeao",
+      "type": "string"
+    },
+    {
+      "key": "tema_do_vice",
+      "label": "Tema Do Vice",
+      "type": "string"
+    },
+    {
+      "key": "observacao",
+      "label": "Observacao",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edicao": "2º",
+      "ano": 1967,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "3º",
+      "ano": 1968,
+      "campeao": "Garantido",
+      "tema_do_campeao": "",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "4º",
+      "ano": 1969,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "5º",
+      "ano": 1970,
+      "campeao": "Garantido",
+      "tema_do_campeao": "",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "6º",
+      "ano": 1971,
+      "campeao": "Garantido",
+      "tema_do_campeao": "",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "7º",
+      "ano": 1972,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "8º",
+      "ano": 1973,
+      "campeao": "Garantido",
+      "tema_do_campeao": "",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "9º",
+      "ano": 1974,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "10º",
+      "ano": 1975,
+      "campeao": "Garantido",
+      "tema_do_campeao": "",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "11º",
+      "ano": 1976,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "12º",
+      "ano": 1977,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "13º",
+      "ano": 1978,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "",
+      "vice_campeao": "",
+      "tema_do_vice": "",
+      "observacao": "Vitória do Caprichoso por W.O."
+    },
+    {
+      "edicao": "14º",
+      "ano": 1979,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "15º",
+      "ano": 1980,
+      "campeao": "Garantido",
+      "tema_do_campeao": "",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "16º",
+      "ano": 1981,
+      "campeao": "Garantido",
+      "tema_do_campeao": "",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "17º",
+      "ano": 1982,
+      "campeao": "Garantido",
+      "tema_do_campeao": "",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "18º",
+      "ano": 1983,
+      "campeao": "Garantido",
+      "tema_do_campeao": "",
+      "vice_campeao": "Campineiro",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "19º",
+      "ano": 1984,
+      "campeao": "Garantido",
+      "tema_do_campeao": "",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "O Infinito",
+      "observacao": ""
+    },
+    {
+      "edicao": "20º",
+      "ano": 1985,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "Negrão Maravilha",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "21º",
+      "ano": 1986,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Garantido e Você, uma Amizade que Ninguém Destrói",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "Arte, Amor e Paz",
+      "observacao": ""
+    },
+    {
+      "edicao": "22º",
+      "ano": 1987,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "Revolução da Arte no Mundo",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "",
+      "observacao": ""
+    },
+    {
+      "edicao": "23º",
+      "ano": 1988,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Brinquedo de São João",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "Rei Negro, Tributo a Liberdade",
+      "observacao": ""
+    },
+    {
+      "edicao": "24º",
+      "ano": 1989,
+      "campeao": "Garantido",
+      "tema_do_campeao": "O Eterno Campeão",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "A Força da Natureza",
+      "observacao": ""
+    },
+    {
+      "edicao": "25º",
+      "ano": 1990,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "Raízes de um Povo",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Garantido, Amor, Magia da Ilha",
+      "observacao": ""
+    },
+    {
+      "edicao": "26º",
+      "ano": 1991,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Uma Origem Cabocla",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "Cultura Cabocla",
+      "observacao": ""
+    },
+    {
+      "edicao": "27º",
+      "ano": 1992,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "A Arte de Folclorear",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Folguedo de São João",
+      "observacao": ""
+    },
+    {
+      "edicao": "28º",
+      "ano": 1993,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Rio Amazonas, Esse Rio é Minha Vida",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "No Silêncio da Mata",
+      "observacao": ""
+    },
+    {
+      "edicao": "29º",
+      "ano": 1994,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "Capricho dos Deuses",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Templo das Eternas Lendas",
+      "observacao": ""
+    },
+    {
+      "edicao": "30º",
+      "ano": 1995,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "Luz e Mistérios da Floresta",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Uma Viagem à Amazônia",
+      "observacao": ""
+    },
+    {
+      "edicao": "31º",
+      "ano": 1996,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "Criação Cabocla",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Lendas, Rituais e Sonhos",
+      "observacao": ""
+    },
+    {
+      "edicao": "32º",
+      "ano": 1997,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Parintins Para o Mundo Ver",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "O Boi de Parintins",
+      "observacao": ""
+    },
+    {
+      "edicao": "33º",
+      "ano": 1998,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "85 Anos de Cultura",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "500 Anos do Passado Para Construir o Futuro",
+      "observacao": ""
+    },
+    {
+      "edicao": "34º",
+      "ano": 1999,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Mito, Cultura e Arte",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "Faz da Arte Sua História",
+      "observacao": ""
+    },
+    {
+      "edicao": "35º",
+      "ano": 2000,
+      "campeao": "Garantido / Caprichoso",
+      "tema_do_campeao": "Meu Brinquedo de São João / A Terra é Azul",
+      "vice_campeao": "",
+      "tema_do_vice": "",
+      "observacao": "Empate – título dividido entre Garantido e Caprichoso"
+    },
+    {
+      "edicao": "36º",
+      "ano": 2001,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Amazônia Viva",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "Amor e Paixão",
+      "observacao": ""
+    },
+    {
+      "edicao": "37º",
+      "ano": 2002,
+      "campeao": "Garantido",
+      "tema_do_campeao": "O Boi da Amazônia",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "Amazônia Cabocla de Alma Indígena",
+      "observacao": ""
+    },
+    {
+      "edicao": "38º",
+      "ano": 2003,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "90 Anos de Raízes e Tradições na Amazônia",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Amazônia, Santuário Esmeralda",
+      "observacao": ""
+    },
+    {
+      "edicao": "39º",
+      "ano": 2004,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Amazônia, Coração Brasileiro",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "Amazonas: Terra do Folclore, Fonte de Vida",
+      "observacao": ""
+    },
+    {
+      "edicao": "40º",
+      "ano": 2005,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Festa da Natureza",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "A Estrela do Brasil",
+      "observacao": ""
+    },
+    {
+      "edicao": "41º",
+      "ano": 2006,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Terra, a Grande Maloca",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "Amazônia Solo Sagrado",
+      "observacao": ""
+    },
+    {
+      "edicao": "42º",
+      "ano": 2007,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "O Eldorado é Aqui",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Guardiões da Amazônia",
+      "observacao": ""
+    },
+    {
+      "edicao": "43º",
+      "ano": 2008,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "O Futuro é Agora",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "O Boi da Preservação",
+      "observacao": ""
+    },
+    {
+      "edicao": "44º",
+      "ano": 2009,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Emoção",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "Amazonas, Onde o Verde Encontra o Azul",
+      "observacao": ""
+    },
+    {
+      "edicao": "45º",
+      "ano": 2010,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "O Canto da Floresta",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Paixão",
+      "observacao": ""
+    },
+    {
+      "edicao": "46º",
+      "ano": 2011,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Miscigenação",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "A Magia Que Encanta",
+      "observacao": ""
+    },
+    {
+      "edicao": "47º",
+      "ano": 2012,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "Viva a Cultura Popular!",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Tradição",
+      "observacao": ""
+    },
+    {
+      "edicao": "48º",
+      "ano": 2013,
+      "campeao": "Garantido",
+      "tema_do_campeao": "O Boi do Centenário",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "O Centenário de uma Paixão",
+      "observacao": ""
+    },
+    {
+      "edicao": "49º",
+      "ano": 2014,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Fé",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "Amazônia Táwapayêra",
+      "observacao": ""
+    },
+    {
+      "edicao": "50º",
+      "ano": 2015,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "Amazônia",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Vida",
+      "observacao": ""
+    },
+    {
+      "edicao": "51º",
+      "ano": 2016,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Celebração",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "Viva Parintins!",
+      "observacao": ""
+    },
+    {
+      "edicao": "52º",
+      "ano": 2017,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "A Poética do Imaginário Caboclo",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Magia e Fascínio no Coração da Amazônia",
+      "observacao": ""
+    },
+    {
+      "edicao": "53º",
+      "ano": 2018,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "Sabedoria Popular: Uma revolução ancestral",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Auto da Resistência Cultural",
+      "observacao": ""
+    },
+    {
+      "edicao": "54º",
+      "ano": 2019,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Nós, o Povo!",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "Um Canto de Esperança para Mátria Brasilis",
+      "observacao": ""
+    },
+    {
+      "edicao": "55º",
+      "ano": 2022,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "Amazônia Nossa Luta em Poesia",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Amazônia do Povo Vermelho",
+      "observacao": ""
+    },
+    {
+      "edicao": "56º",
+      "ano": 2023,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "O Brado do Povo Guerreiro",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Garantido Por Toda Vida",
+      "observacao": ""
+    },
+    {
+      "edicao": "57º",
+      "ano": 2024,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "Cultura - O Triunfo do Povo",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Segredos do Coração",
+      "observacao": ""
+    },
+    {
+      "edicao": "58º",
+      "ano": 2025,
+      "campeao": "Garantido",
+      "tema_do_campeao": "Boi do Povo, Boi do Povão",
+      "vice_campeao": "Caprichoso",
+      "tema_do_vice": "É Tempo de Retomada",
+      "observacao": ""
+    },
+    {
+      "edicao": "59º",
+      "ano": 2026,
+      "campeao": "Caprichoso",
+      "tema_do_campeao": "Brinquedo Que Canta Seu Chão",
+      "vice_campeao": "Garantido",
+      "tema_do_vice": "Parintins: Portal do Encantamento",
+      "observacao": ""
+    }
+  ],
+  "meta": {
+    "title": "Campeões do Festival Folclórico de Parintins - Free Download",
+    "description": "Resultados anuais da disputa entre os bois-bumbás Garantido e Caprichoso no Festival Folclórico de Parintins (Amazonas), de 1967 a 2026: edição, ano, campeão e vice-campeão com os temas apresentados (quando registados). Contains 58 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Campeões do Festival Folclórico de Parintins | ListBase",
+    "seo_description": "Download Campeões do Festival Folclórico de Parintins — 58 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 58 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Festival_de_Parintins"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-10T02:28:14.430Z",
-  "total_datasets": 627,
-  "total_records": 764691,
+  "generated": "2026-12-10T02:28:23.487Z",
+  "total_datasets": 628,
+  "total_records": 764749,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "economy",
@@ -474,6 +474,34 @@
         "xlsx": {
           "name": "pt-br-escolas-de-samba_PT.xlsx",
           "size": 14722
+        }
+      }
+    },
+    {
+      "id": "pt-br-festival-de-parintins-campeoes",
+      "name": "Campeões do Festival Folclórico de Parintins",
+      "category": "culture",
+      "record_count": 58,
+      "columns": [
+        "edicao",
+        "ano",
+        "campeao",
+        "tema_do_campeao",
+        "vice_campeao",
+        "tema_do_vice",
+        "observacao"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Festival_de_Parintins",
+      "updated": "2026-12",
+      "size": 15630,
+      "files": {
+        "csv": {
+          "name": "pt-br-festival-de-parintins-campeoes_PT.csv",
+          "size": 4775
+        },
+        "xlsx": {
+          "name": "pt-br-festival-de-parintins-campeoes_PT.xlsx",
+          "size": 9916
         }
       }
     },
