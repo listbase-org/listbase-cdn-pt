@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-09T02:37:19.158Z",
-  "total_datasets": 626,
-  "total_records": 764670,
+  "generated": "2026-12-10T02:28:14.430Z",
+  "total_datasets": 627,
+  "total_records": 764691,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -5971,6 +5971,39 @@
         "xlsx": {
           "name": "pt-ministros-negocios-estrangeiros_PT.xlsx",
           "size": 24068
+        }
+      }
+    },
+    {
+      "id": "pt-presidenciais-2026-resultados-por-circulo",
+      "name": "Eleições presidenciais portuguesas de 2026 – resultados por círculo",
+      "category": "politics",
+      "record_count": 21,
+      "columns": [
+        "circulo",
+        "seguro_1a_volta_pct",
+        "ventura_1a_volta_pct",
+        "cotrim_figueiredo_1a_volta_pct",
+        "gouveia_e_melo_1a_volta_pct",
+        "marques_mendes_1a_volta_pct",
+        "mais_votado_1a_volta",
+        "seguro_2a_volta_votos",
+        "ventura_2a_volta_votos",
+        "seguro_2a_volta_pct",
+        "ventura_2a_volta_pct",
+        "vencedor_2a_volta"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Eleições_presidenciais_portuguesas_de_2026",
+      "updated": "2026-12",
+      "size": 13701,
+      "files": {
+        "csv": {
+          "name": "pt-presidenciais-2026-resultados-por-circulo_PT.csv",
+          "size": 2981
+        },
+        "xlsx": {
+          "name": "pt-presidenciais-2026-resultados-por-circulo_PT.xlsx",
+          "size": 8591
         }
       }
     },

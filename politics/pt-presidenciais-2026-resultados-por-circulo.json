@@ -1,0 +1,380 @@
+{
+  "id": "pt-presidenciais-2026-resultados-por-circulo",
+  "name": "Eleições presidenciais portuguesas de 2026 – resultados por círculo",
+  "title": "Eleições presidenciais portuguesas de 2026 – resultados por círculo",
+  "description": "Resultados das eleições presidenciais de 2026 em Portugal por distrito, região autónoma e círculo da emigração: percentagens dos cinco candidatos mais votados na 1.ª volta e votos e percentagens de António José Seguro e André Ventura na 2.ª volta.",
+  "category": "politics",
+  "source": "https://pt.wikipedia.org/wiki/Eleições_presidenciais_portuguesas_de_2026",
+  "source_url": "https://pt.wikipedia.org/wiki/Eleições_presidenciais_portuguesas_de_2026",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "circulo",
+      "label": "Circulo",
+      "type": "string"
+    },
+    {
+      "key": "seguro_1a_volta_pct",
+      "label": "Seguro 1a Volta Pct",
+      "type": "number"
+    },
+    {
+      "key": "ventura_1a_volta_pct",
+      "label": "Ventura 1a Volta Pct",
+      "type": "number"
+    },
+    {
+      "key": "cotrim_figueiredo_1a_volta_pct",
+      "label": "Cotrim Figueiredo 1a Volta Pct",
+      "type": "number"
+    },
+    {
+      "key": "gouveia_e_melo_1a_volta_pct",
+      "label": "Gouveia E Melo 1a Volta Pct",
+      "type": "number"
+    },
+    {
+      "key": "marques_mendes_1a_volta_pct",
+      "label": "Marques Mendes 1a Volta Pct",
+      "type": "number"
+    },
+    {
+      "key": "mais_votado_1a_volta",
+      "label": "Mais Votado 1a Volta",
+      "type": "string"
+    },
+    {
+      "key": "seguro_2a_volta_votos",
+      "label": "Seguro 2a Volta Votos",
+      "type": "number"
+    },
+    {
+      "key": "ventura_2a_volta_votos",
+      "label": "Ventura 2a Volta Votos",
+      "type": "number"
+    },
+    {
+      "key": "seguro_2a_volta_pct",
+      "label": "Seguro 2a Volta Pct",
+      "type": "number"
+    },
+    {
+      "key": "ventura_2a_volta_pct",
+      "label": "Ventura 2a Volta Pct",
+      "type": "number"
+    },
+    {
+      "key": "vencedor_2a_volta",
+      "label": "Vencedor 2a Volta",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "circulo": "Aveiro",
+      "seguro_1a_volta_pct": 28.6,
+      "ventura_1a_volta_pct": 22.88,
+      "cotrim_figueiredo_1a_volta_pct": 16.37,
+      "gouveia_e_melo_1a_volta_pct": 13.03,
+      "marques_mendes_1a_volta_pct": 14.64,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 242501,
+      "ventura_2a_volta_votos": 116769,
+      "seguro_2a_volta_pct": 67.5,
+      "ventura_2a_volta_pct": 32.5,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Beja",
+      "seguro_1a_volta_pct": 33.7,
+      "ventura_1a_volta_pct": 28.82,
+      "cotrim_figueiredo_1a_volta_pct": 9.55,
+      "gouveia_e_melo_1a_volta_pct": 11.61,
+      "marques_mendes_1a_volta_pct": 5.86,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 41013,
+      "ventura_2a_volta_votos": 24657,
+      "seguro_2a_volta_pct": 62.45,
+      "ventura_2a_volta_pct": 37.55,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Braga",
+      "seguro_1a_volta_pct": 30.76,
+      "ventura_1a_volta_pct": 22.42,
+      "cotrim_figueiredo_1a_volta_pct": 16.51,
+      "gouveia_e_melo_1a_volta_pct": 10.75,
+      "marques_mendes_1a_volta_pct": 15.4,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 318063,
+      "ventura_2a_volta_votos": 156388,
+      "seguro_2a_volta_pct": 67.04,
+      "ventura_2a_volta_pct": 32.96,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Bragança",
+      "seguro_1a_volta_pct": 30.79,
+      "ventura_1a_volta_pct": 27.93,
+      "cotrim_figueiredo_1a_volta_pct": 9.83,
+      "gouveia_e_melo_1a_volta_pct": 11.5,
+      "marques_mendes_1a_volta_pct": 16.78,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 36199,
+      "ventura_2a_volta_votos": 23290,
+      "seguro_2a_volta_pct": 60.85,
+      "ventura_2a_volta_pct": 39.15,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Castelo Branco",
+      "seguro_1a_volta_pct": 40.2,
+      "ventura_1a_volta_pct": 23.54,
+      "cotrim_figueiredo_1a_volta_pct": 11.19,
+      "gouveia_e_melo_1a_volta_pct": 11.87,
+      "marques_mendes_1a_volta_pct": 8.87,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 64131,
+      "ventura_2a_volta_votos": 29339,
+      "seguro_2a_volta_pct": 68.61,
+      "ventura_2a_volta_pct": 31.39,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Coimbra",
+      "seguro_1a_volta_pct": 35.47,
+      "ventura_1a_volta_pct": 19.54,
+      "cotrim_figueiredo_1a_volta_pct": 14.9,
+      "gouveia_e_melo_1a_volta_pct": 13.41,
+      "marques_mendes_1a_volta_pct": 11.23,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 146769,
+      "ventura_2a_volta_votos": 56582,
+      "seguro_2a_volta_pct": 72.18,
+      "ventura_2a_volta_pct": 27.82,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Évora",
+      "seguro_1a_volta_pct": 33.46,
+      "ventura_1a_volta_pct": 24.83,
+      "cotrim_figueiredo_1a_volta_pct": 13.21,
+      "gouveia_e_melo_1a_volta_pct": 13.01,
+      "marques_mendes_1a_volta_pct": 7.11,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 49607,
+      "ventura_2a_volta_votos": 25787,
+      "seguro_2a_volta_pct": 65.8,
+      "ventura_2a_volta_pct": 34.2,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Faro",
+      "seguro_1a_volta_pct": 26.93,
+      "ventura_1a_volta_pct": 33.02,
+      "cotrim_figueiredo_1a_volta_pct": 13.01,
+      "gouveia_e_melo_1a_volta_pct": 12.5,
+      "marques_mendes_1a_volta_pct": 8.33,
+      "mais_votado_1a_volta": "André Ventura",
+      "seguro_2a_volta_votos": 114728,
+      "ventura_2a_volta_votos": 86933,
+      "seguro_2a_volta_pct": 56.89,
+      "ventura_2a_volta_pct": 43.11,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Guarda",
+      "seguro_1a_volta_pct": 35.91,
+      "ventura_1a_volta_pct": 24.72,
+      "cotrim_figueiredo_1a_volta_pct": 10.47,
+      "gouveia_e_melo_1a_volta_pct": 11.66,
+      "marques_mendes_1a_volta_pct": 13.74,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 47633,
+      "ventura_2a_volta_votos": 24703,
+      "seguro_2a_volta_pct": 65.85,
+      "ventura_2a_volta_pct": 34.15,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Leiria",
+      "seguro_1a_volta_pct": 29.17,
+      "ventura_1a_volta_pct": 23.08,
+      "cotrim_figueiredo_1a_volta_pct": 17.25,
+      "gouveia_e_melo_1a_volta_pct": 12.84,
+      "marques_mendes_1a_volta_pct": 12.66,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 145305,
+      "ventura_2a_volta_votos": 71931,
+      "seguro_2a_volta_pct": 66.89,
+      "ventura_2a_volta_pct": 33.11,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Lisboa",
+      "seguro_1a_volta_pct": 32.45,
+      "ventura_1a_volta_pct": 20.06,
+      "cotrim_figueiredo_1a_volta_pct": 19.3,
+      "gouveia_e_melo_1a_volta_pct": 12.98,
+      "marques_mendes_1a_volta_pct": 8.66,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 770965,
+      "ventura_2a_volta_votos": 322540,
+      "seguro_2a_volta_pct": 70.5,
+      "ventura_2a_volta_pct": 29.5,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Portalegre",
+      "seguro_1a_volta_pct": 31.09,
+      "ventura_1a_volta_pct": 30.98,
+      "cotrim_figueiredo_1a_volta_pct": 11.37,
+      "gouveia_e_melo_1a_volta_pct": 12.78,
+      "marques_mendes_1a_volta_pct": 7.81,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 29900,
+      "ventura_2a_volta_votos": 20616,
+      "seguro_2a_volta_pct": 59.19,
+      "ventura_2a_volta_pct": 40.81,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Porto",
+      "seguro_1a_volta_pct": 31.77,
+      "ventura_1a_volta_pct": 20.87,
+      "cotrim_figueiredo_1a_volta_pct": 17.5,
+      "gouveia_e_melo_1a_volta_pct": 12.14,
+      "marques_mendes_1a_volta_pct": 12.33,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 657001,
+      "ventura_2a_volta_votos": 280224,
+      "seguro_2a_volta_pct": 70.1,
+      "ventura_2a_volta_pct": 29.9,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Santarém",
+      "seguro_1a_volta_pct": 28.58,
+      "ventura_1a_volta_pct": 28.04,
+      "cotrim_figueiredo_1a_volta_pct": 14.7,
+      "gouveia_e_melo_1a_volta_pct": 13.32,
+      "marques_mendes_1a_volta_pct": 9.6,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 127255,
+      "ventura_2a_volta_votos": 81076,
+      "seguro_2a_volta_pct": 61.08,
+      "ventura_2a_volta_pct": 39.82,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Setúbal",
+      "seguro_1a_volta_pct": 32.24,
+      "ventura_1a_volta_pct": 24.84,
+      "cotrim_figueiredo_1a_volta_pct": 14,
+      "gouveia_e_melo_1a_volta_pct": 13.66,
+      "marques_mendes_1a_volta_pct": 6.31,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 281051,
+      "ventura_2a_volta_votos": 142980,
+      "seguro_2a_volta_pct": 66.28,
+      "ventura_2a_volta_pct": 33.72,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Viana do Castelo",
+      "seguro_1a_volta_pct": 28.73,
+      "ventura_1a_volta_pct": 24.61,
+      "cotrim_figueiredo_1a_volta_pct": 13.96,
+      "gouveia_e_melo_1a_volta_pct": 12.93,
+      "marques_mendes_1a_volta_pct": 15.39,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 78264,
+      "ventura_2a_volta_votos": 42740,
+      "seguro_2a_volta_pct": 64.68,
+      "ventura_2a_volta_pct": 35.32,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Vila Real",
+      "seguro_1a_volta_pct": 30.75,
+      "ventura_1a_volta_pct": 25.96,
+      "cotrim_figueiredo_1a_volta_pct": 10.94,
+      "gouveia_e_melo_1a_volta_pct": 11.79,
+      "marques_mendes_1a_volta_pct": 16.87,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 61904,
+      "ventura_2a_volta_votos": 35612,
+      "seguro_2a_volta_pct": 63.48,
+      "ventura_2a_volta_pct": 36.52,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Viseu",
+      "seguro_1a_volta_pct": 30.03,
+      "ventura_1a_volta_pct": 25.77,
+      "cotrim_figueiredo_1a_volta_pct": 12.99,
+      "gouveia_e_melo_1a_volta_pct": 12.36,
+      "marques_mendes_1a_volta_pct": 15.32,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 114840,
+      "ventura_2a_volta_votos": 64445,
+      "seguro_2a_volta_pct": 64.05,
+      "ventura_2a_volta_pct": 35.95,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Açores",
+      "seguro_1a_volta_pct": 30.79,
+      "ventura_1a_volta_pct": 26.74,
+      "cotrim_figueiredo_1a_volta_pct": 12.91,
+      "gouveia_e_melo_1a_volta_pct": 10.47,
+      "marques_mendes_1a_volta_pct": 13.81,
+      "mais_votado_1a_volta": "António José Seguro",
+      "seguro_2a_volta_votos": 60900,
+      "ventura_2a_volta_votos": 30755,
+      "seguro_2a_volta_pct": 66.44,
+      "ventura_2a_volta_pct": 33.56,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Madeira",
+      "seguro_1a_volta_pct": 22.79,
+      "ventura_1a_volta_pct": 33.42,
+      "cotrim_figueiredo_1a_volta_pct": 14.37,
+      "gouveia_e_melo_1a_volta_pct": 8.1,
+      "marques_mendes_1a_volta_pct": 14.67,
+      "mais_votado_1a_volta": "André Ventura",
+      "seguro_2a_volta_votos": 76387,
+      "ventura_2a_volta_votos": 59600,
+      "seguro_2a_volta_pct": 56.17,
+      "ventura_2a_volta_pct": 43.83,
+      "vencedor_2a_volta": "António José Seguro"
+    },
+    {
+      "circulo": "Estrangeiro",
+      "seguro_1a_volta_pct": 23.69,
+      "ventura_1a_volta_pct": 40.93,
+      "cotrim_figueiredo_1a_volta_pct": 15.88,
+      "gouveia_e_melo_1a_volta_pct": 5.23,
+      "marques_mendes_1a_volta_pct": 7.97,
+      "mais_votado_1a_volta": "André Ventura",
+      "seguro_2a_volta_votos": 41422,
+      "ventura_2a_volta_votos": 42788,
+      "seguro_2a_volta_pct": 49.19,
+      "ventura_2a_volta_pct": 50.81,
+      "vencedor_2a_volta": "André Ventura"
+    }
+  ],
+  "meta": {
+    "title": "Eleições presidenciais portuguesas de 2026 – resultados por círculo - Free Download",
+    "description": "Resultados das eleições presidenciais de 2026 em Portugal por distrito, região autónoma e círculo da emigração: percentagens dos cinco candidatos mais votados na 1.ª volta e votos e percentagens de António José Seguro e André Ventura na 2.ª volta. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Eleições presidenciais portuguesas de 2026 – resultados por círculo | ListBase",
+    "seo_description": "Download Eleições presidenciais portuguesas de 2026 – resultados por círculo — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 12 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Eleições_presidenciais_portuguesas_de_2026"
+    ]
+  }
+}
