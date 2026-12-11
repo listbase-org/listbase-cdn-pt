@@ -1,0 +1,728 @@
+{
+  "id": "pt-br-campeas-carnaval-sao-paulo",
+  "name": "Escolas de samba campeãs do Carnaval de São Paulo",
+  "title": "Escolas de samba campeãs do Carnaval de São Paulo",
+  "description": "Escolas de samba campeãs do Carnaval de São Paulo desde 1950, com número do título, enredo e carnavalesco(s); indica carnavais oficiais (desde 1968) e não oficiais.",
+  "category": "culture",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_campeãs_do_carnaval_de_São_Paulo",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_campeãs_do_carnaval_de_São_Paulo",
+  "updated": "2026-12",
+  "record_count": 84,
+  "columns": [
+    {
+      "key": "ano",
+      "label": "Ano",
+      "type": "number"
+    },
+    {
+      "key": "campea",
+      "label": "Campea",
+      "type": "string"
+    },
+    {
+      "key": "titulo_n",
+      "label": "Titulo N",
+      "type": "number"
+    },
+    {
+      "key": "enredo",
+      "label": "Enredo",
+      "type": "string"
+    },
+    {
+      "key": "carnavalescos",
+      "label": "Carnavalescos",
+      "type": "string"
+    },
+    {
+      "key": "carnaval",
+      "label": "Carnaval",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ano": 1950,
+      "campea": "Lavapés Pirata Negro",
+      "titulo_n": 1,
+      "enredo": "Baianas",
+      "carnavalescos": "Deolinda Madre",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1951,
+      "campea": "Lavapés Pirata Negro",
+      "titulo_n": 2,
+      "enredo": "Pirapora",
+      "carnavalescos": "Deolinda Madre",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1952,
+      "campea": "Lavapés Pirata Negro",
+      "titulo_n": 3,
+      "enredo": "Tia Ciata",
+      "carnavalescos": "Deolinda Madre",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1953,
+      "campea": "Lavapés Pirata Negro",
+      "titulo_n": 4,
+      "enredo": "Rio de Janeiro",
+      "carnavalescos": "Deolinda Madre",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1954,
+      "campea": "Brasil de Santos",
+      "titulo_n": 1,
+      "enredo": "Brasil",
+      "carnavalescos": "Comissão de Carnaval",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1955,
+      "campea": "Garotos do Itaim",
+      "titulo_n": 1,
+      "enredo": "Inconfidência Mineira",
+      "carnavalescos": "Comissão de Carnaval",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1956,
+      "campea": "Lavapés Pirata Negro",
+      "titulo_n": 5,
+      "enredo": "Folclore",
+      "carnavalescos": "Deolinda Madre",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1956,
+      "campea": "Nenê de Vila Matilde",
+      "titulo_n": 1,
+      "enredo": "Casa Grande e a Senzala",
+      "carnavalescos": "Mário Protestato",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1957,
+      "campea": "Unidos do Peruche",
+      "titulo_n": 1,
+      "enredo": "Menção Honrosa",
+      "carnavalescos": "Carlos Alberto Caetano",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1958,
+      "campea": "Nenê de Vila Matilde",
+      "titulo_n": 2,
+      "enredo": "O Grito do Ipiranga",
+      "carnavalescos": "Mário Protestato",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1959,
+      "campea": "Nenê de Vila Matilde",
+      "titulo_n": 3,
+      "enredo": "Chica da Silva",
+      "carnavalescos": "Mário Protestato",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1960,
+      "campea": "Nenê de Vila Matilde",
+      "titulo_n": 4,
+      "enredo": "O Despertar de um Gigante",
+      "carnavalescos": "Mário Protestato",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1961,
+      "campea": "Lavapés Pirata Negro",
+      "titulo_n": 6,
+      "enredo": "Festa Popular",
+      "carnavalescos": "Deolinda Madre",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1962,
+      "campea": "Unidos do Peruche",
+      "titulo_n": 2,
+      "enredo": "Castro Alves",
+      "carnavalescos": "Geraldo Filme",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1963,
+      "campea": "Nenê de Vila Matilde",
+      "titulo_n": 5,
+      "enredo": "Enaltecendo uma raça",
+      "carnavalescos": "Antônio Alves Almeida",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1964,
+      "campea": "Lavapés Pirata Negro",
+      "titulo_n": 7,
+      "enredo": "Chico Rei",
+      "carnavalescos": "Deolinda Madre",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1965,
+      "campea": "Nenê de Vila Matilde",
+      "titulo_n": 6,
+      "enredo": "O Mundo Encantado de Monteiro Lobato",
+      "carnavalescos": "Antônio Alves Almeida",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1965,
+      "campea": "Unidos do Peruche",
+      "titulo_n": 3,
+      "enredo": "IV Centenário do Rio de Janeiro",
+      "carnavalescos": "B. Lobo",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1966,
+      "campea": "Unidos do Peruche",
+      "titulo_n": 4,
+      "enredo": "Exaltação a Carlos Gomes",
+      "carnavalescos": "Geraldo Filme",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1967,
+      "campea": "Unidos do Peruche",
+      "titulo_n": 5,
+      "enredo": "Exaltação a São Paulo",
+      "carnavalescos": "Geraldo Filme e B. Lobo",
+      "carnaval": "não oficial"
+    },
+    {
+      "ano": 1968,
+      "campea": "Nenê de Vila Matilde",
+      "titulo_n": 7,
+      "enredo": "Vendaval Maravilhoso",
+      "carnavalescos": "Antônio Alves Almeida",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1969,
+      "campea": "Nenê de Vila Matilde",
+      "titulo_n": 8,
+      "enredo": "Com Recife antigo no coração",
+      "carnavalescos": "Sinésio Serrano",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1970,
+      "campea": "Nenê de Vila Matilde",
+      "titulo_n": 9,
+      "enredo": "Paulicéia Desvairada",
+      "carnavalescos": "Francisco Lucrécio",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1971,
+      "campea": "Mocidade Alegre",
+      "titulo_n": 1,
+      "enredo": "São Paulo e seus carnavais",
+      "carnavalescos": "Álvaro Ribeiro e Ivo Rodrigues",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1972,
+      "campea": "Mocidade Alegre",
+      "titulo_n": 2,
+      "enredo": "São Paulo, trabalho, seresta e samba",
+      "carnavalescos": "J. Muniz Júnior",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1973,
+      "campea": "Mocidade Alegre",
+      "titulo_n": 3,
+      "enredo": "Odisséia de uma raça",
+      "carnavalescos": "Edson Machado",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1974,
+      "campea": "Camisa Verde e Branco",
+      "titulo_n": 1,
+      "enredo": "Uma certa nega Fulô",
+      "carnavalescos": "Ruben Confete",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1975,
+      "campea": "Camisa Verde e Branco",
+      "titulo_n": 2,
+      "enredo": "Tropicália",
+      "carnavalescos": "Comissão de Carnaval",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1976,
+      "campea": "Camisa Verde e Branco",
+      "titulo_n": 3,
+      "enredo": "Atlântida e suas chanchadas",
+      "carnavalescos": "Comissão de Carnaval",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1977,
+      "campea": "Camisa Verde e Branco",
+      "titulo_n": 4,
+      "enredo": "Narainã, a alvorada dos pássaros",
+      "carnavalescos": "Augusto Henrique",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1978,
+      "campea": "Vai-Vai",
+      "titulo_n": 1,
+      "enredo": "Na arca de Noel quem entrou não saiu mais",
+      "carnavalescos": "Namur Scaldaferre e Sérgio Edson",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1979,
+      "campea": "Camisa Verde e Branco",
+      "titulo_n": 5,
+      "enredo": "Almôndegas de Ouro",
+      "carnavalescos": "Augusto Henrique",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1980,
+      "campea": "Mocidade Alegre",
+      "titulo_n": 4,
+      "enredo": "Embaixada de sonho e bamba",
+      "carnavalescos": "J. Muniz Júnior e Teresa Santos",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1981,
+      "campea": "Vai-Vai",
+      "titulo_n": 2,
+      "enredo": "Acredita se quiser",
+      "carnavalescos": "Namur Scaldaferre",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1982,
+      "campea": "Vai-Vai",
+      "titulo_n": 3,
+      "enredo": "Orun-Ayê. O eterno amanhecer",
+      "carnavalescos": "Maria Argentina Ribas",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1983,
+      "campea": "Rosas de Ouro",
+      "titulo_n": 1,
+      "enredo": "Nostalgia",
+      "carnavalescos": "Augusto de Oliveira",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1984,
+      "campea": "Rosas de Ouro",
+      "titulo_n": 2,
+      "enredo": "A velha academia berço de heróis",
+      "carnavalescos": "Pedro Pinotti",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1985,
+      "campea": "Nenê de Vila Matilde",
+      "titulo_n": 10,
+      "enredo": "O dia em que o cacique rodou a baiana, ai ó!",
+      "carnavalescos": "Alberto Alves da Silva Filho",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1986,
+      "campea": "Vai-Vai",
+      "titulo_n": 4,
+      "enredo": "Do jeito que a gente gosta",
+      "carnavalescos": "Miguel Biondi Júnior",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1987,
+      "campea": "Vai-Vai",
+      "titulo_n": 5,
+      "enredo": "A volta ao Mundo em 80 minutos",
+      "carnavalescos": "Namur Scaldaferre e Miguel Biondi Júnior",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1988,
+      "campea": "Vai-Vai",
+      "titulo_n": 6,
+      "enredo": "Amado Jorge, a história de uma raça brasileira",
+      "carnavalescos": "Ulisses Cruz",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1989,
+      "campea": "Camisa Verde e Branco",
+      "titulo_n": 6,
+      "enredo": "Quem gasta tudo num dia, no outro assovia",
+      "carnavalescos": "Cláudio Quatrucci",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1990,
+      "campea": "Camisa Verde e Branco",
+      "titulo_n": 7,
+      "enredo": "Dos Barões do café a Sarney, onde foi que errei?",
+      "carnavalescos": "Cláudio Quatrucci",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1990,
+      "campea": "Rosas de Ouro",
+      "titulo_n": 3,
+      "enredo": "Até que enfim,...o sábado",
+      "carnavalescos": "Eduardo Basílio",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1991,
+      "campea": "Camisa Verde e Branco",
+      "titulo_n": 8,
+      "enredo": "Combustível da ilusão",
+      "carnavalescos": "Claúdio Quatrucci",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1991,
+      "campea": "Rosas de Ouro",
+      "titulo_n": 4,
+      "enredo": "De piloto de fogão a chefe da nação",
+      "carnavalescos": "Raul Diniz",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1992,
+      "campea": "Rosas de Ouro",
+      "titulo_n": 5,
+      "enredo": "Non Ducor Duco, Qual é a minha cara",
+      "carnavalescos": "Raul Diniz",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1993,
+      "campea": "Camisa Verde e Branco",
+      "titulo_n": 9,
+      "enredo": "Talismã",
+      "carnavalescos": "Augusto de Oliveira",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1993,
+      "campea": "Vai-Vai",
+      "titulo_n": 7,
+      "enredo": "Nem tudo que reluz é ouro",
+      "carnavalescos": "Miguel Biondi Júnior",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1994,
+      "campea": "Rosas de Ouro",
+      "titulo_n": 6,
+      "enredo": "Sapoti",
+      "carnavalescos": "Tito Arantes",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1995,
+      "campea": "Gaviões da Fiel",
+      "titulo_n": 1,
+      "enredo": "Coisa boa é pra sempre",
+      "carnavalescos": "Raul Diniz",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1996,
+      "campea": "Vai-Vai",
+      "titulo_n": 8,
+      "enredo": "A rainha, a noite tudo transforma",
+      "carnavalescos": "Sidinho Ramos",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1997,
+      "campea": "X-9 Paulistana",
+      "titulo_n": 1,
+      "enredo": "Amazônia - A Dama do Universo",
+      "carnavalescos": "Augusto de Oliveira",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1998,
+      "campea": "Vai-Vai",
+      "titulo_n": 9,
+      "enredo": "Banzai! Vai-Vai",
+      "carnavalescos": "Chico Spinoza",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1999,
+      "campea": "Gaviões da Fiel",
+      "titulo_n": 2,
+      "enredo": "O Príncipe Encoberto ou a Busca de Dom Sebastião na ilha de São Luis do Maranhão",
+      "carnavalescos": "Roberto Szaniecki",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 1999,
+      "campea": "Vai-Vai",
+      "titulo_n": 10,
+      "enredo": "Nostradamus",
+      "carnavalescos": "Chico Spinoza",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2000,
+      "campea": "Vai-Vai",
+      "titulo_n": 11,
+      "enredo": "Vai Vai Brasil",
+      "carnavalescos": "Flavio Tavares",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2000,
+      "campea": "X-9 Paulistana",
+      "titulo_n": 2,
+      "enredo": "Quem é você, Café?",
+      "carnavalescos": "Lucas Pinto",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2001,
+      "campea": "Nenê de Vila Matilde",
+      "titulo_n": 11,
+      "enredo": "Voei, voei, na Vila aportei, onde me deram uma coroa de rei",
+      "carnavalescos": "Augusto de Oliveira",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2001,
+      "campea": "Vai-Vai",
+      "titulo_n": 12,
+      "enredo": "O Caminho da Luz - A Paz Universal",
+      "carnavalescos": "Ilvamar Magalhães",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2002,
+      "campea": "Gaviões da Fiel",
+      "titulo_n": 3,
+      "enredo": "Xeque-Mate",
+      "carnavalescos": "Jorge Freitas",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2003,
+      "campea": "Gaviões da Fiel",
+      "titulo_n": 4,
+      "enredo": "As Cinco Deusas Encantadas Na Corte Do Rei Gavião",
+      "carnavalescos": "Jorge Freitas",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2004,
+      "campea": "Mocidade Alegre",
+      "titulo_n": 5,
+      "enredo": "Do Além-Mar à Terra da Garoa, Salve Esta Gente Boa",
+      "carnavalescos": "Nelson Ferreira e Zilkson Reis",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2005,
+      "campea": "Império de Casa Verde",
+      "titulo_n": 1,
+      "enredo": "Brasil - Se Deus É Por Nós, Quem Será Contra Nós?",
+      "carnavalescos": "Paulo Fuhro e Victor Santos",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2006,
+      "campea": "Império de Casa Verde",
+      "titulo_n": 2,
+      "enredo": "Do boi místico a o boi real. De Garcia D'Ávilla na Bahia ao nelore, O boi que come capim - A saga da pecuária no Brasil para o Mundo",
+      "carnavalescos": "Júnior Marques, Roberto Szaniecki, Delmo de Moraes e Carlos Lopes",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2007,
+      "campea": "Mocidade Alegre",
+      "titulo_n": 6,
+      "enredo": "Posso Ser Inocente, Debochado e Irreverente...Afinal, Sou o Riso Dessa Gente!",
+      "carnavalescos": "Zilkson Reis",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2008,
+      "campea": "Vai-Vai",
+      "titulo_n": 13,
+      "enredo": "Vai-Vai Acorda Brasil",
+      "carnavalescos": "Chico Spinoza",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2009,
+      "campea": "Mocidade Alegre",
+      "titulo_n": 7,
+      "enredo": "Da Chama da Razão ao Palco das Emoções... Sou Máquina, Sou Vida... Sou Coração Pulsando Forte na Avenida!!!",
+      "carnavalescos": "Fábio Lima, Flávio Campello, Márcio Gonçalves e Sidnei França",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2010,
+      "campea": "Rosas de Ouro",
+      "titulo_n": 7,
+      "enredo": "Cacau: um grão precioso que virou chocolate, e sem dúvida. se transformou no melhor presente!",
+      "carnavalescos": "Jorge Freitas",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2011,
+      "campea": "Vai-Vai",
+      "titulo_n": 14,
+      "enredo": "A música venceu!",
+      "carnavalescos": "Alexandre Louzada",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2012,
+      "campea": "Mocidade Alegre",
+      "titulo_n": 8,
+      "enredo": "Ojuobá - No Céu, os Olhos do Rei... Na Terra, a Morada dos Milagres... No Coração, Um Obá Muito Amado!",
+      "carnavalescos": "Márcio Gonçalves e Sidnei França",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2013,
+      "campea": "Mocidade Alegre",
+      "titulo_n": 9,
+      "enredo": "A Sedução me fez provar, me entregar a tentação...Da Versão Original, qual será o final?",
+      "carnavalescos": "Márcio Gonçalves e Sidnei França",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2014,
+      "campea": "Mocidade Alegre",
+      "titulo_n": 10,
+      "enredo": "Andar Com Fé Eu Vou...Que a Fé Não Costuma Falhar",
+      "carnavalescos": "Márcio Gonçalves e Sidnei França",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2015,
+      "campea": "Vai-Vai",
+      "titulo_n": 15,
+      "enredo": "Simplesmente Elis - A Fábula de Uma Voz na Transversal do Tempo",
+      "carnavalescos": "Alexandre Louzada, Eduardo Caetano e André Marins",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2016,
+      "campea": "Império de Casa Verde",
+      "titulo_n": 3,
+      "enredo": "Império dos Mistérios",
+      "carnavalescos": "Jorge Freitas",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2017,
+      "campea": "Acadêmicos do Tatuapé",
+      "titulo_n": 1,
+      "enredo": "Mãe África conta a sua história: do berço sagrado da humanidade à abençoada terra do grande Zimbábue",
+      "carnavalescos": "Flávio Campello",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2018,
+      "campea": "Acadêmicos do Tatuapé",
+      "titulo_n": 2,
+      "enredo": "Maranhão: os tambores vão ecoar na Terra da Encantaria",
+      "carnavalescos": "Wagner Santos",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2019,
+      "campea": "Mancha Verde",
+      "titulo_n": 1,
+      "enredo": "Oxalá, salve a princesa! A saga de uma guerreira negra",
+      "carnavalescos": "Jorge Freitas",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2020,
+      "campea": "Águia de Ouro",
+      "titulo_n": 1,
+      "enredo": "O Poder do Saber – Se saber é poder… Quem sabe faz a hora, não espera acontecer",
+      "carnavalescos": "Sidnei França",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2022,
+      "campea": "Mancha Verde",
+      "titulo_n": 2,
+      "enredo": "Planeta Água",
+      "carnavalescos": "Comissão de Carnaval",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2023,
+      "campea": "Mocidade Alegre",
+      "titulo_n": 11,
+      "enredo": "Yasuke",
+      "carnavalescos": "Jorge Silveira",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2024,
+      "campea": "Mocidade Alegre",
+      "titulo_n": 12,
+      "enredo": "Brasiléia Desvairada: a busca de Mário de Andrade por um país",
+      "carnavalescos": "Jorge Silveira",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2025,
+      "campea": "Rosas de Ouro",
+      "titulo_n": 8,
+      "enredo": "Rosas de Ouro em uma Grande Jogada",
+      "carnavalescos": "Fábio Ricardo",
+      "carnaval": "oficial"
+    },
+    {
+      "ano": 2026,
+      "campea": "Mocidade Alegre",
+      "titulo_n": 13,
+      "enredo": "Malunga Léa, Rapsódia de uma Deusa Negra",
+      "carnavalescos": "Caio Araújo",
+      "carnaval": "oficial"
+    }
+  ],
+  "meta": {
+    "title": "Escolas de samba campeãs do Carnaval de São Paulo - Free Download",
+    "description": "Escolas de samba campeãs do Carnaval de São Paulo desde 1950, com número do título, enredo e carnavalesco(s); indica carnavais oficiais (desde 1968) e não oficiais. Contains 84 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Escolas de samba campeãs do Carnaval de São Paulo | ListBase",
+    "seo_description": "Download Escolas de samba campeãs do Carnaval de São Paulo — 84 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 84 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_campeãs_do_carnaval_de_São_Paulo"
+    ]
+  }
+}

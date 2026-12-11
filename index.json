@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-11T02:24:54.659Z",
-  "total_datasets": 629,
-  "total_records": 764853,
+  "generated": "2026-12-11T02:25:04.196Z",
+  "total_datasets": 630,
+  "total_records": 764937,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "economy",
@@ -450,6 +450,33 @@
         "xlsx": {
           "name": "pt-br-campeas-carnaval-rio_PT.xlsx",
           "size": 14310
+        }
+      }
+    },
+    {
+      "id": "pt-br-campeas-carnaval-sao-paulo",
+      "name": "Escolas de samba campeãs do Carnaval de São Paulo",
+      "category": "culture",
+      "record_count": 84,
+      "columns": [
+        "ano",
+        "campea",
+        "titulo_n",
+        "enredo",
+        "carnavalescos",
+        "carnaval"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_campeãs_do_carnaval_de_São_Paulo",
+      "updated": "2026-12",
+      "size": 20415,
+      "files": {
+        "csv": {
+          "name": "pt-br-campeas-carnaval-sao-paulo_PT.csv",
+          "size": 8579
+        },
+        "xlsx": {
+          "name": "pt-br-campeas-carnaval-sao-paulo_PT.xlsx",
+          "size": 11644
         }
       }
     },
