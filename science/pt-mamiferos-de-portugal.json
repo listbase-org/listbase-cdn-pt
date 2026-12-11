@@ -1,0 +1,997 @@
+{
+  "id": "pt-mamiferos-de-portugal",
+  "name": "Mamíferos de Portugal",
+  "title": "Mamíferos de Portugal",
+  "description": "Espécies de mamíferos terrestres, morcegos e mamíferos marinhos registadas em Portugal, com nome comum, nome científico, ordem, família, habitat e observações.",
+  "category": "science",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_mamíferos_de_Portugal",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_mamíferos_de_Portugal",
+  "updated": "2026-12",
+  "record_count": 104,
+  "columns": [
+    {
+      "key": "nome_comum",
+      "label": "Nome Comum",
+      "type": "string"
+    },
+    {
+      "key": "nome_cientifico",
+      "label": "Nome Cientifico",
+      "type": "string"
+    },
+    {
+      "key": "ordem",
+      "label": "Ordem",
+      "type": "string"
+    },
+    {
+      "key": "familia",
+      "label": "Familia",
+      "type": "string"
+    },
+    {
+      "key": "grupo",
+      "label": "Grupo",
+      "type": "string"
+    },
+    {
+      "key": "habitat",
+      "label": "Habitat",
+      "type": "string"
+    },
+    {
+      "key": "observacoes",
+      "label": "Observacoes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nome_comum": "Esquilo-vermelho",
+      "nome_cientifico": "Sciurus vulgaris",
+      "ordem": "Rodentia",
+      "familia": "Sciuridae",
+      "grupo": "terrestre",
+      "habitat": "Florestas de coníferas, florestas mistas, parques e jardins.",
+      "observacoes": "Extinto em Portugal desde o século XVI, voltou a colonizar o norte do país a partir de populações espanholas. Foram tentadas algumas introduções no centro do país na década de 1990, existindo actualmente populações bem estabelecidas no Parque Florestal de Monsanto (Lisboa) e no Parque Natural da Serra da Estrela."
+    },
+    {
+      "nome_comum": "Leirão",
+      "nome_cientifico": "Eliomys quercinus",
+      "ordem": "Rodentia",
+      "familia": "Gliridae",
+      "grupo": "terrestre",
+      "habitat": "Florestas de coníferas ou caducifólias, pomares e jardins.",
+      "observacoes": "Também conhecido por leirão-dos-pomares ou rato-dos-pomares."
+    },
+    {
+      "nome_comum": "Rato-dos-lameiros",
+      "nome_cientifico": "Arvicola amphibius",
+      "ordem": "Rodentia",
+      "familia": "Cricetidae",
+      "grupo": "terrestre",
+      "habitat": "Cursos de água com margens íngremes e muito vegetadas, zonas pantanosas e prados.",
+      "observacoes": "Sinónimo: Arvicola terrestris. Presente no norte de Portugal e Espanha (mapa incorrecto nesse aspecto)."
+    },
+    {
+      "nome_comum": "Rato-de-água",
+      "nome_cientifico": "Arvicola sapidus",
+      "ordem": "Rodentia",
+      "familia": "Cricetidae",
+      "grupo": "terrestre",
+      "habitat": "Cursos de água de corrente fraca, com margens ricas em vegetação.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Rato-do-campo-de-cauda-curta",
+      "nome_cientifico": "Microtus agrestis",
+      "ordem": "Rodentia",
+      "familia": "Cricetidae",
+      "grupo": "terrestre",
+      "habitat": "Prados, charnecas, bosques abertos, dunas, preferindo zonas húmidas.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Rato-do-campo-comum",
+      "nome_cientifico": "Microtus arvalis",
+      "ordem": "Rodentia",
+      "familia": "Cricetidae",
+      "grupo": "terrestre",
+      "habitat": "Terrenos agrícolas, prados e bosques.",
+      "observacoes": "Em Portugal ocorre apenas a noroeste do território, na região de Trás-os-Montes."
+    },
+    {
+      "nome_comum": "Rato de Cabrera",
+      "nome_cientifico": "Microtus cabrerae",
+      "ordem": "Rodentia",
+      "familia": "Cricetidae",
+      "grupo": "terrestre",
+      "habitat": "Bosques abertos, campos e pastagens, geralmente perto de água ou húmidos.",
+      "observacoes": "Endemismo ibérico."
+    },
+    {
+      "nome_comum": "Rato-cego-mediterrânico",
+      "nome_cientifico": "Microtus duodecimcostatus",
+      "ordem": "Rodentia",
+      "familia": "Cricetidae",
+      "grupo": "terrestre",
+      "habitat": "Amplamente distribuído; atinge densidades elevadas especialmente em pomares e outras zonas agrícolas.",
+      "observacoes": "Também conhecido por rato-dos-prados-mediterrânico. Hábitos fossoriais."
+    },
+    {
+      "nome_comum": "Rato-cego",
+      "nome_cientifico": "Microtus lusitanicus",
+      "ordem": "Rodentia",
+      "familia": "Cricetidae",
+      "grupo": "terrestre",
+      "habitat": "Grande variedade de habitats, incluindo zonas naturais (galerias ripícolas e bosques) e zonas agrícolas (terras cultivadas, pomares e pastagens).",
+      "observacoes": "Também conhecido por rato-dos-prados-lusitânico. Hábitos fossoriais."
+    },
+    {
+      "nome_comum": "Rato-dos-bosques",
+      "nome_cientifico": "Apodemus sylvaticus",
+      "ordem": "Rodentia",
+      "familia": "Muridae",
+      "grupo": "terrestre",
+      "habitat": "Bosques, matagais, dunas, terrenos agrícolas e jardins.",
+      "observacoes": "Também conhecido por ratinho-do-campo."
+    },
+    {
+      "nome_comum": "Rato-caseiro",
+      "nome_cientifico": "Mus musculus",
+      "ordem": "Rodentia",
+      "familia": "Muridae",
+      "grupo": "terrestre",
+      "habitat": "Associado a habitats urbanos ou rurais, sempre junto a infraestruturas construídas; raramente em habitats naturais.",
+      "observacoes": "A distribuição mundial desta espécie é mais abrangente que a de qualquer outro mamífero (à excepção do Homem). Em Portugal ocorre a subespécie Mus musculus domesticus, elevada ao estatuto de espécie por alguns autores."
+    },
+    {
+      "nome_comum": "Rato-das-hortas",
+      "nome_cientifico": "Mus spretus",
+      "ordem": "Rodentia",
+      "familia": "Muridae",
+      "grupo": "terrestre",
+      "habitat": "Bosques abertos, matagais, prados, terrenos agrícolas e jardins; evita habitações.",
+      "observacoes": "Também conhecido por ratinho-ruivo."
+    },
+    {
+      "nome_comum": "Ratazana-castanha",
+      "nome_cientifico": "Rattus norvegicus",
+      "ordem": "Rodentia",
+      "familia": "Muridae",
+      "grupo": "terrestre",
+      "habitat": "Zonas urbanas, zonas agrícolas em locais perto de água e com vegetação densa.",
+      "observacoes": "Espécie introduzida (após 1500 d.C.). Originária do Extremo Oriente. Vector de diversas doenças; mostra alguma resistência a venenos. Mais agressiva que a ratazana-preta, substituindo-a em algumas zonas ou habitats. Também conhecida por ratazana-de-água."
+    },
+    {
+      "nome_comum": "Ratazana-preta",
+      "nome_cientifico": "Rattus rattus",
+      "ordem": "Rodentia",
+      "familia": "Muridae",
+      "grupo": "terrestre",
+      "habitat": "Zonas urbanas, especialmente em edifícios.",
+      "observacoes": "Espécie introduzida (introdução histórica). Originária do Sul da Ásia."
+    },
+    {
+      "nome_comum": "Lebre",
+      "nome_cientifico": "Lepus granatensis",
+      "ordem": "Lagomorpha",
+      "familia": "Leporidae",
+      "grupo": "terrestre",
+      "habitat": "Desde zonas agrícolas a bosques de montanha.",
+      "observacoes": "Espécie cinegética."
+    },
+    {
+      "nome_comum": "Coelho-bravo",
+      "nome_cientifico": "Oryctolagus cuniculus",
+      "ordem": "Lagomorpha",
+      "familia": "Leporidae",
+      "grupo": "terrestre",
+      "habitat": "Prados, matos e bosques mediterrânicos abertos.",
+      "observacoes": "Espécie cinegética. Originária da Península Ibérica, actualmente presente um pouco por o globo, resultado de inúmeras introduções. Acentuado declínio populacional recente, devido a mixomatose e doença hemorrágica viral."
+    },
+    {
+      "nome_comum": "Ouriço-cacheiro",
+      "nome_cientifico": "Erinaceus europaeus",
+      "ordem": "Erinaceomorpha",
+      "familia": "Erinaceidae",
+      "grupo": "terrestre",
+      "habitat": "Bosques de caducifólias, prados húmidos, jardins e dunas com estrato arbustivo.",
+      "observacoes": "Também conhecido por ouriço-terrestre."
+    },
+    {
+      "nome_comum": "Musaranho-de-dentes-brancos-grande",
+      "nome_cientifico": "Crocidura russula",
+      "ordem": "Soricomorpha",
+      "familia": "Soricidae",
+      "grupo": "terrestre",
+      "habitat": "Prados, bosques (principalmente na orla), matagal, jardins e junto a habitações.",
+      "observacoes": "Muito semelhante ao musaranho-de-dentes-brancos-pequeno, mas mais abundante que este."
+    },
+    {
+      "nome_comum": "Musaranho-de-dentes-brancos-pequeno",
+      "nome_cientifico": "Crocidura suaveolens",
+      "ordem": "Soricomorpha",
+      "familia": "Soricidae",
+      "grupo": "terrestre",
+      "habitat": "Terrenos agrícolas, matagais, dunas e áreas rochosas com boa cobertura vegetal; evita florestas densas.",
+      "observacoes": "Em Portugal, é mais raro que o musaranho-de-dentes-brancos-grande."
+    },
+    {
+      "nome_comum": "Musaranho-anão-de-dentes-brancos",
+      "nome_cientifico": "Suncus etruscus",
+      "ordem": "Soricomorpha",
+      "familia": "Soricidae",
+      "grupo": "terrestre",
+      "habitat": "Terrenos agrícolas (vinhas, olivais) com cobertura arbustiva, jardins, matagal e bosque mediterrânico.",
+      "observacoes": "Um dos mais pequenos mamíferos do mundo."
+    },
+    {
+      "nome_comum": "Musaranho-de-água",
+      "nome_cientifico": "Neomys anomalus",
+      "ordem": "Soricomorpha",
+      "familia": "Soricidae",
+      "grupo": "terrestre",
+      "habitat": "Vegetação abundante junto a cursos de água de corrente reduzida e zonas húmidas.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Musaranho-de-dentes-vermelhos",
+      "nome_cientifico": "Sorex granarius",
+      "ordem": "Soricomorpha",
+      "familia": "Soricidae",
+      "grupo": "terrestre",
+      "habitat": "Áreas com denso estrato arbustivo, bosques de folhosas e resinosas, perto de água ou zonas húmidas.",
+      "observacoes": "Endemismo ibérico. Também conhecido por musaranho-ibérico."
+    },
+    {
+      "nome_comum": "Musaranho-anão-de-dentes-vermelhos",
+      "nome_cientifico": "Sorex minutus",
+      "ordem": "Soricomorpha",
+      "familia": "Soricidae",
+      "grupo": "terrestre",
+      "habitat": "Áreas de densa cobertura ao nível do solo, como matagais, prados, dunas e orlas de bosques.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Toupeira-de-água",
+      "nome_cientifico": "Galemys pyrenaicus",
+      "ordem": "Soricomorpha",
+      "familia": "Talpidae",
+      "grupo": "terrestre",
+      "habitat": "Cursos de água rápidos, de montanha, com vegetação abundante nas margens.",
+      "observacoes": "Espécie muito sensível a perturbações, como poluição das águas e destruição das margens dos cursos de água."
+    },
+    {
+      "nome_comum": "Toupeira",
+      "nome_cientifico": "Talpa occidentalis",
+      "ordem": "Soricomorpha",
+      "familia": "Talpidae",
+      "grupo": "terrestre",
+      "habitat": "Zonas de solo profundo, que não seja rochoso, arenoso nem alagado.",
+      "observacoes": "Endemismo ibérico. Hábitos fossoriais."
+    },
+    {
+      "nome_comum": "Gato-bravo",
+      "nome_cientifico": "Felis silvestris",
+      "ordem": "Carnivora",
+      "familia": "Felidae",
+      "grupo": "terrestre",
+      "habitat": "Florestas de caducifólias.",
+      "observacoes": "Próximo do ancestral do gato-doméstico (Felis silvestris lybica, de origem africana), origina híbridos férteis quando se cruza com este, ameaçando o pool genético da espécie selvagem."
+    },
+    {
+      "nome_comum": "Lince-ibérico",
+      "nome_cientifico": "Lynx pardinus",
+      "ordem": "Carnivora",
+      "familia": "Felidae",
+      "grupo": "terrestre",
+      "habitat": "Bosques abertos de coníferas e matos densos.",
+      "observacoes": "o lince-ibérico já não está na unidade de cuidados intensivos da extinção; está numa fase sólida de \"conquista\" de novos territórios em Portugal."
+    },
+    {
+      "nome_comum": "Geneta",
+      "nome_cientifico": "Genetta genetta",
+      "ordem": "Carnivora",
+      "familia": "Viverridae",
+      "grupo": "terrestre",
+      "habitat": "Bosques com cursos de água, vegetação densa e zonas rochosas, longe de habitações humanas.",
+      "observacoes": "Introdução histórica, de origem africana."
+    },
+    {
+      "nome_comum": "Sacarrabos",
+      "nome_cientifico": "Herpestes ichneumon",
+      "ordem": "Carnivora",
+      "familia": "Herpestidae",
+      "grupo": "terrestre",
+      "habitat": "Matagais, terrenos agrícolas e zonas rochosas com vegetação abundante.",
+      "observacoes": "Introdução histórica, de origem africana.São feitas observações com alguma frequência no Parque Natural da Serra da Estrela."
+    },
+    {
+      "nome_comum": "Lobo",
+      "nome_cientifico": "Canis lupus",
+      "ordem": "Carnivora",
+      "familia": "Canidae",
+      "grupo": "terrestre",
+      "habitat": "Campos e bosques abertos com boa cobertura vegetal.",
+      "observacoes": "Ancestral do cão-doméstico, com o qual produz híbridos férteis. O lobo-ibérico corresponde à subespécie Canis lupus signatus."
+    },
+    {
+      "nome_comum": "Raposa",
+      "nome_cientifico": "Vulpes vulpes",
+      "ordem": "Carnivora",
+      "familia": "Canidae",
+      "grupo": "terrestre",
+      "habitat": "Adapta-se a quase todos os habitats: matagais, florestas, campos agrícolas, montanhas, zonas pantanosas, dunas e zonas urbanas.",
+      "observacoes": "É o carnívoro selvagem com maior distribuição e abundância no mundo."
+    },
+    {
+      "nome_comum": "Lontra",
+      "nome_cientifico": "Lutra lutra",
+      "ordem": "Carnivora",
+      "familia": "Mustelidae",
+      "grupo": "terrestre",
+      "habitat": "Zonas de água doce com vegetação adequada (rios, canais, lagos, pântanos e charcos).",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Fuinha",
+      "nome_cientifico": "Martes foina",
+      "ordem": "Carnivora",
+      "familia": "Mustelidae",
+      "grupo": "terrestre",
+      "habitat": "Bosques de caducifólias, orlas de florestas e zonas rochosas.",
+      "observacoes": "Pelagem castanho-acinzentada com uma mancha branca bipartida no peito."
+    },
+    {
+      "nome_comum": "Marta",
+      "nome_cientifico": "Martes martes",
+      "ordem": "Carnivora",
+      "familia": "Mustelidae",
+      "grupo": "terrestre",
+      "habitat": "Florestas maduras de coníferas, caducifólias ou mistas.",
+      "observacoes": "Pelagem castanha e mancha no peito de cor creme ou amarelada."
+    },
+    {
+      "nome_comum": "Texugo",
+      "nome_cientifico": "Meles meles",
+      "ordem": "Carnivora",
+      "familia": "Mustelidae",
+      "grupo": "terrestre",
+      "habitat": "Bosques mistos e de folha caduca, pastagens e jardins amplos.",
+      "observacoes": "Única espécie de mustelídeo em Portugal a exibir um forte comportamento social (alguns grupos podem ter até 25 indivíduos adultos)."
+    },
+    {
+      "nome_comum": "Arminho",
+      "nome_cientifico": "Mustela erminea",
+      "ordem": "Carnivora",
+      "familia": "Mustelidae",
+      "grupo": "terrestre",
+      "habitat": "Grande diversidade de habitats com boa cobertura vegetal, incluindo bosques, pântanos e terrenos agrícolas.",
+      "observacoes": "Nas regiões europeias mais frias, o arminho apresenta uma pelagem branca no Inverno (não acontecendo o mesmo em Portugal). A sua presença em território português só foi confirmada na década de 1980."
+    },
+    {
+      "nome_comum": "Doninha",
+      "nome_cientifico": "Mustela nivalis",
+      "ordem": "Carnivora",
+      "familia": "Mustelidae",
+      "grupo": "terrestre",
+      "habitat": "Florestas, matos, prados, dunas e zonas agrícolas.",
+      "observacoes": "Como o arminho, a doninha apresenta uma pelagem branca no Inverno, em algumas regiões."
+    },
+    {
+      "nome_comum": "Toirão",
+      "nome_cientifico": "Mustela putorius",
+      "ordem": "Carnivora",
+      "familia": "Mustelidae",
+      "grupo": "terrestre",
+      "habitat": "Bosques e florestas, margens de rios e pântanos e junto a terrenos agrícolas.",
+      "observacoes": "O furão, animal de estimação, é a forma domesticada desta espécie (Mustela putorius furo)"
+    },
+    {
+      "nome_comum": "Visão-americano",
+      "nome_cientifico": "Neovison vison",
+      "ordem": "Carnivora",
+      "familia": "Mustelidae",
+      "grupo": "terrestre",
+      "habitat": "Zonas de vegetação densa junto a cursos de água e lagos.",
+      "observacoes": "Espécie introduzida. Fuga de viveiros de criação para a indústria das peles. Sinónimo: Mustela vison."
+    },
+    {
+      "nome_comum": "Javali",
+      "nome_cientifico": "Sus scrofa",
+      "ordem": "Artiodactyla",
+      "familia": "Suidae",
+      "grupo": "terrestre",
+      "habitat": "Bosques, matos e zonas agrícolas com densa cobertura vegetal.",
+      "observacoes": "Espécie cinegética."
+    },
+    {
+      "nome_comum": "Veado",
+      "nome_cientifico": "Cervus elaphus",
+      "ordem": "Artiodactyla",
+      "familia": "Cervidae",
+      "grupo": "terrestre",
+      "habitat": "Bosques de caducifólias, matos e prados.",
+      "observacoes": "Espécie cinegética. Ampla distribuição mundial, estando presente na Europa, Ásia e América do Norte. Segundo maior cervídeo europeu."
+    },
+    {
+      "nome_comum": "Gamo",
+      "nome_cientifico": "Dama dama",
+      "ordem": "Artiodactyla",
+      "familia": "Cervidae",
+      "grupo": "terrestre",
+      "habitat": "Florestas, matagais, prados e zonas agrícolas.",
+      "observacoes": "Extinguiu-se na Europa após o último período glaciar. Foi reintroduzido no mediterrânico ocidental pelos Fenícios, a partir da região mediterrânica oriental. Espécie cinegética."
+    },
+    {
+      "nome_comum": "Corço",
+      "nome_cientifico": "Capreolus capreolus",
+      "ordem": "Artiodactyla",
+      "familia": "Cervidae",
+      "grupo": "terrestre",
+      "habitat": "Florestas de caducifólias, coníferas ou mistas e zonas agrícolas.",
+      "observacoes": "Espécie cinegética."
+    },
+    {
+      "nome_comum": "Cabra-montês",
+      "nome_cientifico": "Capra pyrenaica",
+      "ordem": "Artiodactyla",
+      "familia": "Bovidae",
+      "grupo": "terrestre",
+      "habitat": "Zonas montanhosas rochosas.",
+      "observacoes": "Um declínio acentuado das populações naturais levou à extinção de duas subespécies: no século XIX a C. p. lusitanica em Portugal e na Galiza e no ano 2000 a C. p. pyrenaica na região dos Pirenéus. No final da década de 1990, a subespécie C. p. victoriae foi reintroduzida na Serra do Xurês/Gerês."
+    },
+    {
+      "nome_comum": "Muflão",
+      "nome_cientifico": "Ovis orientalis musimon",
+      "ordem": "Artiodactyla",
+      "familia": "Bovidae",
+      "grupo": "terrestre",
+      "habitat": "Zonas montanhosas rochosas.",
+      "observacoes": "Espécie reintroduzida. Originária da Ásia Central e da Europa. Espécie cinegética."
+    },
+    {
+      "nome_comum": "Morcego-de-ferradura-mediterrânico",
+      "nome_cientifico": "Rhinolophus euryale",
+      "ordem": "Chiroptera",
+      "familia": "Rhinolophidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Áreas quentes cobertas de arbustos e árvores na base das colinas e montanhas.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-de-ferradura-grande",
+      "nome_cientifico": "Rhinolophus ferrumequinum",
+      "ordem": "Chiroptera",
+      "familia": "Rhinolophidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Vales com florestas densas, com zonas de matos, clareiras e água.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-de-ferradura-pequeno",
+      "nome_cientifico": "Rhinolophus hipposideros",
+      "ordem": "Chiroptera",
+      "familia": "Rhinolophidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Áreas calcárias e parcialmente arborizadas, em regiões quentes na base das colinas e terras altas.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-de-ferradura-mourisco",
+      "nome_cientifico": "Rhinolophus mehelyi",
+      "ordem": "Chiroptera",
+      "familia": "Rhinolophidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Áreas calcárias e próximas a água.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-rabudo",
+      "nome_cientifico": "Tadarida teniotis",
+      "ordem": "Chiroptera",
+      "familia": "Molossidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Zonas montanhosas acidentadas e áreas residenciais.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-hortelão",
+      "nome_cientifico": "Eptesicus serotinus",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Parques pouco arborizados e prados.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego dos Açores",
+      "nome_cientifico": "Nyctalus azoreum",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "",
+      "observacoes": "Endemismo dos Açores."
+    },
+    {
+      "nome_comum": "Morcego-arborícola-gigante",
+      "nome_cientifico": "Nyctalus lasiopterus",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Florestas de caducifólias.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-arborícola-pequeno",
+      "nome_cientifico": "Nyctalus leisleri",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Florestas e bosques.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-arborícola-grande",
+      "nome_cientifico": "Nyctalus noctula",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Bosques e grandes parques urbanos.",
+      "observacoes": "Possivelmente extinto em território português."
+    },
+    {
+      "nome_comum": "Morcego de Kuhl",
+      "nome_cientifico": "Pipistrellus kuhlii",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Zonas urbanas e áreas calcárias.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego da Madeira",
+      "nome_cientifico": "Pipistrellus maderensis",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-anão",
+      "nome_cientifico": "Pipistrellus pipistrellus",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Zonas urbanas e orlas das florestas.",
+      "observacoes": "É o morcego mais pequeno da Europa e um dos mais comuns."
+    },
+    {
+      "nome_comum": "Morcego-pigmeu",
+      "nome_cientifico": "Pipistrellus pygmaeus",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-negro",
+      "nome_cientifico": "Barbastella barbastellus",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Vales arborizados dos rios, regiões montanhosas, parques e áreas residenciais.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-orelhudo-castanho",
+      "nome_cientifico": "Plecotus auritus",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Florestas abertas de caducifólias e coníferas, parques e jardins muito arborizados.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-orelhudo-cinzento",
+      "nome_cientifico": "Plecotus austriacus",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Vales quentes em zonas montanhosas, zonas agrícolas; evita grandes florestas.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego de Savi",
+      "nome_cientifico": "Hypsugo savii",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Zonas rochosas, orla de prados e bosques, zonas urbanas.",
+      "observacoes": "Sinónimo: Pipistrellus savii"
+    },
+    {
+      "nome_comum": "Morcego de Bechstein",
+      "nome_cientifico": "Myotis bechsteinii",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Florestas mistas ou de coníferas, parques e jardins.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-rato-pequeno",
+      "nome_cientifico": "Myotis blythii",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Áreas quentes com cobertura pouco densa, áreas calcárias, parques e áreas urbanas",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-de-água",
+      "nome_cientifico": "Myotis daubentonii",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Campos planos com bosques abertos e zonas ribeirinhas.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-lanudo",
+      "nome_cientifico": "Myotis emarginatus",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Bosques, parques e jardins, frequentemente junto a água.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-rato-grande",
+      "nome_cientifico": "Myotis myotis",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Zonas rurais ligeiramente arborizadas e parques.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-de-bigodes",
+      "nome_cientifico": "Myotis mystacinus",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Campos abertos e zonas arborizadas, perto de água; parques jardins e povoações.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-de-franja",
+      "nome_cientifico": "Myotis nattereri",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Bosques abertos e campos agrícolas, perto de massas de água ou pântanos; zonas urbanas.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Morcego-de-peluche",
+      "nome_cientifico": "Miniopterus schreibersii",
+      "ordem": "Chiroptera",
+      "familia": "Vespertilionidae",
+      "grupo": "voador (morcego)",
+      "habitat": "Zonas rochosas e abertas.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Foca-de-capuz",
+      "nome_cientifico": "Cystophora cristata",
+      "ordem": "Carnivora",
+      "familia": "Phocidae",
+      "grupo": "marinho",
+      "habitat": "Gelo compacto e flutuante, em águas profundas.",
+      "observacoes": "Também conhecida por foca-de-crista."
+    },
+    {
+      "nome_comum": "Foca-barbuda",
+      "nome_cientifico": "Erignathus barbatus",
+      "ordem": "Carnivora",
+      "familia": "Phocidae",
+      "grupo": "marinho",
+      "habitat": "Águas costeiras pouco profundas e gelo flutuante dos litorais.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Foca-cinzenta",
+      "nome_cientifico": "Halichoerus grypus",
+      "ordem": "Carnivora",
+      "familia": "Phocidae",
+      "grupo": "marinho",
+      "habitat": "Costas rochosas ou escarpadas, estuários, zona intertidal e costas arenosas.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Foca-monge",
+      "nome_cientifico": "Monachus monachus",
+      "ordem": "Carnivora",
+      "familia": "Phocidae",
+      "grupo": "marinho",
+      "habitat": "Zonas litorais sub-tropicais, praias pequenas e abrigadas.",
+      "observacoes": "Em Portugal, existe uma população no arquipélago da Madeira. Também conhecida por lobo-marinho."
+    },
+    {
+      "nome_comum": "Foca-comum",
+      "nome_cientifico": "Phoca vitulina",
+      "ordem": "Carnivora",
+      "familia": "Phocidae",
+      "grupo": "marinho",
+      "habitat": "Bancos de areia em estuários e braços de mar e costas rochosas, no Atlântico Norte e Pacífico Norte.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Foca-anelada",
+      "nome_cientifico": "Pusa hispida",
+      "ordem": "Carnivora",
+      "familia": "Phocidae",
+      "grupo": "marinho",
+      "habitat": "No gelo ou perto da costa, em fiordes, lagos ou mares interiores, na zona circumpolar árctica ou próximo do Báltico.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Caldeirão",
+      "nome_cientifico": "Steno bredanensis",
+      "ordem": "Cetacea",
+      "familia": "Delphinidae",
+      "grupo": "marinho",
+      "habitat": "Águas tropicais e sub-tropicais.",
+      "observacoes": "Também conhecido por golfinho-de-bico-comprido."
+    },
+    {
+      "nome_comum": "Golfinho-riscado",
+      "nome_cientifico": "Stenella coeruleoalba",
+      "ordem": "Cetacea",
+      "familia": "Delphinidae",
+      "grupo": "marinho",
+      "habitat": "Mares de zonas temperadas e quentes.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Golfinho-malhado",
+      "nome_cientifico": "Stenella frontalis",
+      "ordem": "Cetacea",
+      "familia": "Delphinidae",
+      "grupo": "marinho",
+      "habitat": "Águas costeiras e águas profundas.",
+      "observacoes": "Comum ao largo dos Açores. Também conhecido por golfinho-pintado."
+    },
+    {
+      "nome_comum": "Golfinho-comum",
+      "nome_cientifico": "Delphinus delphis",
+      "ordem": "Cetacea",
+      "familia": "Delphinidae",
+      "grupo": "marinho",
+      "habitat": "Prefere águas temperadas, mas está amplamente distribuído.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Roaz-corvineiro",
+      "nome_cientifico": "Tursiops truncatus",
+      "ordem": "Cetacea",
+      "familia": "Delphinidae",
+      "grupo": "marinho",
+      "habitat": "Águas costeiras e estuários.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Orca-bastarda",
+      "nome_cientifico": "Pseudorca crassidens",
+      "ordem": "Cetacea",
+      "familia": "Delphinidae",
+      "grupo": "marinho",
+      "habitat": "Águas temperadas e tropicais.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Orca",
+      "nome_cientifico": "Orcinus orca",
+      "ordem": "Cetacea",
+      "familia": "Delphinidae",
+      "grupo": "marinho",
+      "habitat": "Diversos ambientes marinhos e estuarinos.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Grampo",
+      "nome_cientifico": "Grampus griseus",
+      "ordem": "Cetacea",
+      "familia": "Delphinidae",
+      "grupo": "marinho",
+      "habitat": "Mares temperados e tropicais.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Baleia-piloto",
+      "nome_cientifico": "Globicephala melas",
+      "ordem": "Cetacea",
+      "familia": "Delphinidae",
+      "grupo": "marinho",
+      "habitat": "Águas polares e temperadas-frias.",
+      "observacoes": "Alguns autores consideram que a espécie que ocorre no Atlântico Norte se trata de Globicephala melaena."
+    },
+    {
+      "nome_comum": "Baleia-piloto-tropical",
+      "nome_cientifico": "Globicephala macrorhynchus",
+      "ordem": "Cetacea",
+      "familia": "Delphinidae",
+      "grupo": "marinho",
+      "habitat": "Águas profundas, tropicais e temperadas.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Boto",
+      "nome_cientifico": "Phocoena phocoena",
+      "ordem": "Cetacea",
+      "familia": "Phocoenidae",
+      "grupo": "marinho",
+      "habitat": "Águas frias costeiras.",
+      "observacoes": "Também conhecida por toninha."
+    },
+    {
+      "nome_comum": "Cachalote-pigmeu",
+      "nome_cientifico": "Kogia breviceps",
+      "ordem": "Cetacea",
+      "familia": "Physeteridae",
+      "grupo": "marinho",
+      "habitat": "Águas profundas, em zonas temperadas e tropicais.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Cachalote-anão",
+      "nome_cientifico": "Kogia simus",
+      "ordem": "Cetacea",
+      "familia": "Physeteridae",
+      "grupo": "marinho",
+      "habitat": "Águas temperadas e tropicais.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Cachalote",
+      "nome_cientifico": "Physeter macrocephalus",
+      "ordem": "Cetacea",
+      "familia": "Physeteridae",
+      "grupo": "marinho",
+      "habitat": "Águas profundas.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Baleia-de-bico-de-Gervais",
+      "nome_cientifico": "Mesoplodon europaeus",
+      "ordem": "Cetacea",
+      "familia": "Ziphiidae",
+      "grupo": "marinho",
+      "habitat": "Águas profundas do Atlântico temperado, subtropical e quente.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Baleia-de-bico-de-Blainville",
+      "nome_cientifico": "Mesoplodon densirostris",
+      "ordem": "Cetacea",
+      "familia": "Ziphiidae",
+      "grupo": "marinho",
+      "habitat": "Águas profundas do Atlântico temperado, subtropical e quente.",
+      "observacoes": "Também conhecida por baleia-de-bico-grosso."
+    },
+    {
+      "nome_comum": "Baleia-de-bico-de-True",
+      "nome_cientifico": "Mesoplodon mirus",
+      "ordem": "Cetacea",
+      "familia": "Ziphiidae",
+      "grupo": "marinho",
+      "habitat": "Águas profundas do Atlântico temperado.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Baleia-de-bico-de-Sowerby",
+      "nome_cientifico": "Mesoplodon bidens",
+      "ordem": "Cetacea",
+      "familia": "Ziphiidae",
+      "grupo": "marinho",
+      "habitat": "Águas profundas.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Baleia-de-bico-comum",
+      "nome_cientifico": "Ziphius cavirostris",
+      "ordem": "Cetacea",
+      "familia": "Ziphiidae",
+      "grupo": "marinho",
+      "habitat": "Águas profundas.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Baleia-de-bico-de-garrafa",
+      "nome_cientifico": "Hyperoodon ampullatus",
+      "ordem": "Cetacea",
+      "familia": "Ziphiidae",
+      "grupo": "marinho",
+      "habitat": "Águas profundas frias e temperadas.",
+      "observacoes": "Também conhecido por botinhoso."
+    },
+    {
+      "nome_comum": "Baleia-azul",
+      "nome_cientifico": "Balaenoptera musculus",
+      "ordem": "Cetacea",
+      "familia": "Balaenopteridae",
+      "grupo": "marinho",
+      "habitat": "Águas profundas, desde regiões polares até regiões subtropicais.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Baleia-fina",
+      "nome_cientifico": "Balaenoptera physalus",
+      "ordem": "Cetacea",
+      "familia": "Balaenopteridae",
+      "grupo": "marinho",
+      "habitat": "Águas profundas, desde regiões polares até regiões subtropicais.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Baleia-boreal",
+      "nome_cientifico": "Balaenoptera borealis",
+      "ordem": "Cetacea",
+      "familia": "Balaenopteridae",
+      "grupo": "marinho",
+      "habitat": "Mares polares a subtropicais.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Baleia-anã",
+      "nome_cientifico": "Balaenoptera acutorostrata",
+      "ordem": "Cetacea",
+      "familia": "Balaenopteridae",
+      "grupo": "marinho",
+      "habitat": "Águas temperadas.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Baleia-de-Bryde",
+      "nome_cientifico": "Balaenoptera edeni",
+      "ordem": "Cetacea",
+      "familia": "Balaenopteridae",
+      "grupo": "marinho",
+      "habitat": "",
+      "observacoes": "Sinónimo: Balaenoptera brydei."
+    },
+    {
+      "nome_comum": "Baleia-de-bossa",
+      "nome_cientifico": "Megaptera novaeangliae",
+      "ordem": "Cetacea",
+      "familia": "Balaenopteridae",
+      "grupo": "marinho",
+      "habitat": "Águas costeiras ou pelágicas de regiões polares até tropicais.",
+      "observacoes": ""
+    },
+    {
+      "nome_comum": "Baleia-negra",
+      "nome_cientifico": "Eubalaena glacialis",
+      "ordem": "Cetacea",
+      "familia": "Balaenopteridae",
+      "grupo": "marinho",
+      "habitat": "Águas temperadas frias.",
+      "observacoes": ""
+    }
+  ],
+  "meta": {
+    "title": "Mamíferos de Portugal - Free Download",
+    "description": "Espécies de mamíferos terrestres, morcegos e mamíferos marinhos registadas em Portugal, com nome comum, nome científico, ordem, família, habitat e observações. Contains 104 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mamíferos de Portugal | ListBase",
+    "seo_description": "Download Mamíferos de Portugal — 104 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 104 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_mamíferos_de_Portugal"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-10T02:28:23.487Z",
-  "total_datasets": 628,
-  "total_records": 764749,
+  "generated": "2026-12-11T02:24:54.659Z",
+  "total_datasets": 629,
+  "total_records": 764853,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -17084,6 +17084,34 @@
         "xlsx": {
           "name": "pt-especies-perigosas-portugal_PT.xlsx",
           "size": 20725
+        }
+      }
+    },
+    {
+      "id": "pt-mamiferos-de-portugal",
+      "name": "Mamíferos de Portugal",
+      "category": "science",
+      "record_count": 104,
+      "columns": [
+        "nome_comum",
+        "nome_cientifico",
+        "ordem",
+        "familia",
+        "grupo",
+        "habitat",
+        "observacoes"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_mamíferos_de_Portugal",
+      "updated": "2026-12",
+      "size": 37149,
+      "files": {
+        "csv": {
+          "name": "pt-mamiferos-de-portugal_PT.csv",
+          "size": 19835
+        },
+        "xlsx": {
+          "name": "pt-mamiferos-de-portugal_PT.xlsx",
+          "size": 15768
         }
       }
     },
