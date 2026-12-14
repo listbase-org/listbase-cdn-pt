@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-14T02:37:23.612Z",
-  "total_datasets": 631,
-  "total_records": 764994,
+  "generated": "2026-12-14T02:37:34.776Z",
+  "total_datasets": 632,
+  "total_records": 765031,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -5779,6 +5779,30 @@
         "xlsx": {
           "name": "pt-musicos-recordistas-vendas-portugal_PT.xlsx",
           "size": 7832
+        }
+      }
+    },
+    {
+      "id": "pt-premio-jose-afonso-vencedores",
+      "name": "Prémio José Afonso – vencedores",
+      "category": "music",
+      "record_count": 37,
+      "columns": [
+        "ano",
+        "album",
+        "artista"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Prémio_José_Afonso",
+      "updated": "2026-12",
+      "size": 5267,
+      "files": {
+        "csv": {
+          "name": "pt-premio-jose-afonso-vencedores_PT.csv",
+          "size": 1542
+        },
+        "xlsx": {
+          "name": "pt-premio-jose-afonso-vencedores_PT.xlsx",
+          "size": 8069
         }
       }
     },

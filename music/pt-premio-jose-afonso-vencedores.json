@@ -1,0 +1,226 @@
+{
+  "id": "pt-premio-jose-afonso-vencedores",
+  "name": "Prémio José Afonso – vencedores",
+  "title": "Prémio José Afonso – vencedores",
+  "description": "Discos e artistas vencedores do Prémio José Afonso, atribuído pela Câmara Municipal da Amadora ao melhor trabalho discográfico de música portuguesa de inspiração popular/tradicional.",
+  "category": "music",
+  "source": "https://pt.wikipedia.org/wiki/Prémio_José_Afonso",
+  "source_url": "https://pt.wikipedia.org/wiki/Prémio_José_Afonso",
+  "updated": "2026-12",
+  "record_count": 37,
+  "columns": [
+    {
+      "key": "ano",
+      "label": "Ano",
+      "type": "number"
+    },
+    {
+      "key": "album",
+      "label": "Album",
+      "type": "string"
+    },
+    {
+      "key": "artista",
+      "label": "Artista",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ano": 1988,
+      "album": "Para além das Cordilheiras",
+      "artista": "Fausto"
+    },
+    {
+      "ano": 1989,
+      "album": "Negro Fado",
+      "artista": "Vitorino"
+    },
+    {
+      "ano": 1990,
+      "album": "Aos Amores",
+      "artista": "Sérgio Godinho"
+    },
+    {
+      "ano": 1991,
+      "album": "Janelas Verdes",
+      "artista": "Júlio Pereira"
+    },
+    {
+      "ano": 1992,
+      "album": "Correspondências",
+      "artista": "José Mário Branco"
+    },
+    {
+      "ano": 1993,
+      "album": "Eu Que Me Comovo Por Tudo E Por Nada",
+      "artista": "Vitorino"
+    },
+    {
+      "ano": 1994,
+      "album": "Tinta Permanente",
+      "artista": "Sérgio Godinho"
+    },
+    {
+      "ano": 1995,
+      "album": "Traz Os Montes",
+      "artista": "Né Ladeiras"
+    },
+    {
+      "ano": 1996,
+      "album": "Maio Maduro Maio",
+      "artista": "José Mário Branco, Amélia Muge e João Afonso"
+    },
+    {
+      "ano": 1997,
+      "album": "Polas Ondas",
+      "artista": "Vai de Roda"
+    },
+    {
+      "ano": 1998,
+      "album": "Bocas do Inferno",
+      "artista": "Gaiteiros de Lisboa"
+    },
+    {
+      "ano": 1999,
+      "album": "Taco A Taco",
+      "artista": "Amélia Muge"
+    },
+    {
+      "ano": 2000,
+      "album": "O Primeiro Canto",
+      "artista": "Dulce Pontes"
+    },
+    {
+      "ano": 2001,
+      "album": "Vozes do Sul",
+      "artista": "Vozes do Sul"
+    },
+    {
+      "ano": 2002,
+      "album": "Jorge Palma",
+      "artista": "Jorge Palma"
+    },
+    {
+      "ano": 2003,
+      "album": "Nove Fados E Uma Canção De Amor",
+      "artista": "Carlos do Carmo"
+    },
+    {
+      "ano": 2004,
+      "album": "À Porta Do Mundo",
+      "artista": "Filipa Pais"
+    },
+    {
+      "ano": 2005,
+      "album": "Torna Viagem",
+      "artista": "José Medeiros"
+    },
+    {
+      "ano": 2007,
+      "album": "Ceia Louca",
+      "artista": "Brigada Victor Jara"
+    },
+    {
+      "ano": 2008,
+      "album": "Senhor Poeta",
+      "artista": "Frei Fado d'El Rei"
+    },
+    {
+      "ano": 2009,
+      "album": "Chão",
+      "artista": "Mafalda Veiga"
+    },
+    {
+      "ano": 2010,
+      "album": "Solo II",
+      "artista": "António Pinho Vargas"
+    },
+    {
+      "ano": 2011,
+      "album": "Dois selos e um carimbo",
+      "artista": "Deolinda"
+    },
+    {
+      "ano": 2013,
+      "album": "Demudado em tudo",
+      "artista": "4uatro Ao Sul"
+    },
+    {
+      "ano": 2014,
+      "album": "Gisela João",
+      "artista": "Gisela João"
+    },
+    {
+      "ano": 2015,
+      "album": "Atlantic Beat / Mad\"in Portugal",
+      "artista": "OqueStrada"
+    },
+    {
+      "ano": 2016,
+      "album": "Mundo",
+      "artista": "Mariza"
+    },
+    {
+      "ano": 2017,
+      "album": "O Horizonte",
+      "artista": "Teresa Salgueiro"
+    },
+    {
+      "ano": 2018,
+      "album": "Praça Do Comércio",
+      "artista": "Júlio Pereira"
+    },
+    {
+      "ano": 2019,
+      "album": "Do Avesso",
+      "artista": "António Zambujo"
+    },
+    {
+      "ano": 2020,
+      "album": "Desalmadamente",
+      "artista": "Lena d'Água"
+    },
+    {
+      "ano": 2021,
+      "album": "Madrepérola",
+      "artista": "Capicua"
+    },
+    {
+      "ano": 2022,
+      "album": "Reservado",
+      "artista": "Eu.Clides"
+    },
+    {
+      "ano": 2023,
+      "album": "2 de Abril",
+      "artista": "A Garota Não"
+    },
+    {
+      "ano": 2024,
+      "album": "Hortelã",
+      "artista": "MARO"
+    },
+    {
+      "ano": 2025,
+      "album": "Pastoral",
+      "artista": "emmy Curl"
+    },
+    {
+      "ano": 2026,
+      "album": "Mulheres de Abril",
+      "artista": "Cristina Branco"
+    }
+  ],
+  "meta": {
+    "title": "Prémio José Afonso – vencedores - Free Download",
+    "description": "Discos e artistas vencedores do Prémio José Afonso, atribuído pela Câmara Municipal da Amadora ao melhor trabalho discográfico de música portuguesa de inspiração popular/tradicional. Contains 37 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Prémio José Afonso – vencedores | ListBase",
+    "seo_description": "Download Prémio José Afonso – vencedores — 37 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 37 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Prémio_José_Afonso"
+    ]
+  }
+}
