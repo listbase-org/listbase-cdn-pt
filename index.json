@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-11T02:25:04.196Z",
-  "total_datasets": 630,
-  "total_records": 764937,
+  "generated": "2026-12-14T02:37:23.612Z",
+  "total_datasets": 631,
+  "total_records": 764994,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -17521,6 +17521,31 @@
         "xlsx": {
           "name": "pt-br-artilheiros-campeonato-brasileiro-por-edicao_PT.xlsx",
           "size": 10619
+        }
+      }
+    },
+    {
+      "id": "pt-br-bola-de-ouro-placar-vencedores",
+      "name": "Bola de Ouro (Placar/ESPN) – vencedores",
+      "category": "sports",
+      "record_count": 57,
+      "columns": [
+        "ano",
+        "jogador",
+        "posicao",
+        "clube"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Bola_de_Ouro",
+      "updated": "2026-12",
+      "size": 8640,
+      "files": {
+        "csv": {
+          "name": "pt-br-bola-de-ouro-placar-vencedores_PT.csv",
+          "size": 2738
+        },
+        "xlsx": {
+          "name": "pt-br-bola-de-ouro-placar-vencedores_PT.xlsx",
+          "size": 8531
         }
       }
     },

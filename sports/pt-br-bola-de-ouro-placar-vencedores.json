@@ -1,0 +1,388 @@
+{
+  "id": "pt-br-bola-de-ouro-placar-vencedores",
+  "name": "Bola de Ouro (Placar/ESPN) – vencedores",
+  "title": "Bola de Ouro (Placar/ESPN) – vencedores",
+  "description": "Vencedores da Bola de Ouro, prêmio concedido ao melhor jogador do Campeonato Brasileiro (revista Placar, depois ESPN), com posição e clube.",
+  "category": "sports",
+  "source": "https://pt.wikipedia.org/wiki/Bola_de_Ouro",
+  "source_url": "https://pt.wikipedia.org/wiki/Bola_de_Ouro",
+  "updated": "2026-12",
+  "record_count": 57,
+  "columns": [
+    {
+      "key": "ano",
+      "label": "Ano",
+      "type": "number"
+    },
+    {
+      "key": "jogador",
+      "label": "Jogador",
+      "type": "string"
+    },
+    {
+      "key": "posicao",
+      "label": "Posicao",
+      "type": "string"
+    },
+    {
+      "key": "clube",
+      "label": "Clube",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ano": 2026,
+      "jogador": "Samuel Lino",
+      "posicao": "Atacante",
+      "clube": "Flamengo"
+    },
+    {
+      "ano": 2025,
+      "jogador": "Giorgian de Arrascaeta",
+      "posicao": "Meio-campista",
+      "clube": "Flamengo"
+    },
+    {
+      "ano": 2024,
+      "jogador": "Estêvão",
+      "posicao": "Atacante",
+      "clube": "Palmeiras"
+    },
+    {
+      "ano": 2023,
+      "jogador": "Luis Suárez",
+      "posicao": "Atacante",
+      "clube": "Grêmio"
+    },
+    {
+      "ano": 2022,
+      "jogador": "Gustavo Scarpa",
+      "posicao": "Meio-campista",
+      "clube": "Palmeiras"
+    },
+    {
+      "ano": 2021,
+      "jogador": "Hulk",
+      "posicao": "Atacante",
+      "clube": "Atlético Mineiro"
+    },
+    {
+      "ano": 2020,
+      "jogador": "Claudinho",
+      "posicao": "Atacante",
+      "clube": "Bragantino"
+    },
+    {
+      "ano": 2019,
+      "jogador": "Gabriel Barbosa",
+      "posicao": "Atacante",
+      "clube": "Flamengo"
+    },
+    {
+      "ano": 2018,
+      "jogador": "Dudu",
+      "posicao": "Atacante",
+      "clube": "Palmeiras"
+    },
+    {
+      "ano": 2017,
+      "jogador": "Jô",
+      "posicao": "Atacante",
+      "clube": "Corinthians"
+    },
+    {
+      "ano": 2016,
+      "jogador": "Gabriel Jesus",
+      "posicao": "Atacante",
+      "clube": "Palmeiras"
+    },
+    {
+      "ano": 2015,
+      "jogador": "Renato Augusto",
+      "posicao": "Meio-campista",
+      "clube": "Corinthians"
+    },
+    {
+      "ano": 2014,
+      "jogador": "Ricardo Goulart",
+      "posicao": "Meio-campista",
+      "clube": "Cruzeiro"
+    },
+    {
+      "ano": 2013,
+      "jogador": "Éverton Ribeiro",
+      "posicao": "Meio-campista",
+      "clube": "Cruzeiro"
+    },
+    {
+      "ano": 2012,
+      "jogador": "Ronaldinho Gaúcho",
+      "posicao": "Meio-campista",
+      "clube": "Atlético Mineiro"
+    },
+    {
+      "ano": 2011,
+      "jogador": "Neymar",
+      "posicao": "Atacante",
+      "clube": "Santos"
+    },
+    {
+      "ano": 2010,
+      "jogador": "Darío Conca",
+      "posicao": "Meio-campista",
+      "clube": "Fluminense"
+    },
+    {
+      "ano": 2009,
+      "jogador": "Adriano",
+      "posicao": "Atacante",
+      "clube": "Flamengo"
+    },
+    {
+      "ano": 2008,
+      "jogador": "Rogério Ceni",
+      "posicao": "Goleiro",
+      "clube": "São Paulo"
+    },
+    {
+      "ano": 2007,
+      "jogador": "Thiago Neves",
+      "posicao": "Meio-campista",
+      "clube": "Fluminense"
+    },
+    {
+      "ano": 2006,
+      "jogador": "Lucas Leiva",
+      "posicao": "Meio-campista",
+      "clube": "Grêmio"
+    },
+    {
+      "ano": 2005,
+      "jogador": "Carlos Tévez",
+      "posicao": "Atacante",
+      "clube": "Corinthians"
+    },
+    {
+      "ano": 2004,
+      "jogador": "Robinho",
+      "posicao": "Atacante",
+      "clube": "Santos"
+    },
+    {
+      "ano": 2003,
+      "jogador": "Alex",
+      "posicao": "Meio-campista",
+      "clube": "Cruzeiro"
+    },
+    {
+      "ano": 2002,
+      "jogador": "Kaká",
+      "posicao": "Meio-campista",
+      "clube": "São Paulo"
+    },
+    {
+      "ano": 2001,
+      "jogador": "Alex Mineiro",
+      "posicao": "Atacante",
+      "clube": "Atlético Paranaense"
+    },
+    {
+      "ano": 2000,
+      "jogador": "Romário",
+      "posicao": "Atacante",
+      "clube": "Vasco da Gama"
+    },
+    {
+      "ano": 1999,
+      "jogador": "Marcelinho Carioca",
+      "posicao": "Meio-campista",
+      "clube": "Corinthians"
+    },
+    {
+      "ano": 1998,
+      "jogador": "Edílson",
+      "posicao": "Atacante",
+      "clube": "Corinthians"
+    },
+    {
+      "ano": 1997,
+      "jogador": "Edmundo",
+      "posicao": "Atacante",
+      "clube": "Vasco da Gama"
+    },
+    {
+      "ano": 1996,
+      "jogador": "Djalminha",
+      "posicao": "Meio-campista",
+      "clube": "Palmeiras"
+    },
+    {
+      "ano": 1995,
+      "jogador": "Giovanni",
+      "posicao": "Atacante",
+      "clube": "Santos"
+    },
+    {
+      "ano": 1994,
+      "jogador": "Amoroso",
+      "posicao": "Atacante",
+      "clube": "Guarani"
+    },
+    {
+      "ano": 1993,
+      "jogador": "César Sampaio (2)",
+      "posicao": "Meio-campista",
+      "clube": "Palmeiras"
+    },
+    {
+      "ano": 1992,
+      "jogador": "Júnior",
+      "posicao": "Meio-campista",
+      "clube": "Flamengo"
+    },
+    {
+      "ano": 1991,
+      "jogador": "Mauro Silva",
+      "posicao": "Meio-campista",
+      "clube": "Bragantino"
+    },
+    {
+      "ano": 1990,
+      "jogador": "César Sampaio",
+      "posicao": "Meio-campista",
+      "clube": "Santos"
+    },
+    {
+      "ano": 1989,
+      "jogador": "Ricardo Rocha",
+      "posicao": "Zagueiro",
+      "clube": "São Paulo"
+    },
+    {
+      "ano": 1988,
+      "jogador": "Taffarel",
+      "posicao": "Goleiro",
+      "clube": "Internacional"
+    },
+    {
+      "ano": 1987,
+      "jogador": "Renato Gaúcho",
+      "posicao": "Atacante",
+      "clube": "Flamengo"
+    },
+    {
+      "ano": 1986,
+      "jogador": "Careca",
+      "posicao": "Atacante",
+      "clube": "São Paulo"
+    },
+    {
+      "ano": 1985,
+      "jogador": "Marinho",
+      "posicao": "Atacante",
+      "clube": "Bangu"
+    },
+    {
+      "ano": 1984,
+      "jogador": "Roberto Costa (2)",
+      "posicao": "Goleiro",
+      "clube": "Vasco da Gama"
+    },
+    {
+      "ano": 1983,
+      "jogador": "Roberto Costa",
+      "posicao": "Goleiro",
+      "clube": "Atlético Paranaense"
+    },
+    {
+      "ano": 1982,
+      "jogador": "Zico (2)",
+      "posicao": "Meio-campista",
+      "clube": "Flamengo"
+    },
+    {
+      "ano": 1981,
+      "jogador": "Paulo Isidoro",
+      "posicao": "Meio-campista",
+      "clube": "Grêmio"
+    },
+    {
+      "ano": 1980,
+      "jogador": "Toninho Cerezo (2)",
+      "posicao": "Meio-campista",
+      "clube": "Atlético Mineiro"
+    },
+    {
+      "ano": 1979,
+      "jogador": "Falcão (2)",
+      "posicao": "Meio-campista",
+      "clube": "Internacional"
+    },
+    {
+      "ano": 1978,
+      "jogador": "Falcão",
+      "posicao": "Meio-campista",
+      "clube": "Internacional"
+    },
+    {
+      "ano": 1977,
+      "jogador": "Toninho Cerezo",
+      "posicao": "Meio-campista",
+      "clube": "Atlético Mineiro"
+    },
+    {
+      "ano": 1976,
+      "jogador": "Elías Figueroa",
+      "posicao": "Zagueiro",
+      "clube": "Internacional"
+    },
+    {
+      "ano": 1975,
+      "jogador": "Valdir Peres",
+      "posicao": "Goleiro",
+      "clube": "São Paulo"
+    },
+    {
+      "ano": 1974,
+      "jogador": "Zico",
+      "posicao": "Meio-campista",
+      "clube": "Flamengo"
+    },
+    {
+      "ano": 1973,
+      "jogador": "Atílio Ancheta",
+      "posicao": "Zagueiro",
+      "clube": "Grêmio"
+    },
+    {
+      "ano": 1973,
+      "jogador": "Agustín Mario Cejas",
+      "posicao": "Goleiro",
+      "clube": "Santos"
+    },
+    {
+      "ano": 1972,
+      "jogador": "Elías Figueroa",
+      "posicao": "Zagueiro",
+      "clube": "Internacional"
+    },
+    {
+      "ano": 1971,
+      "jogador": "Dirceu Lopes",
+      "posicao": "Meio-campista",
+      "clube": "Cruzeiro"
+    }
+  ],
+  "meta": {
+    "title": "Bola de Ouro (Placar/ESPN) – vencedores - Free Download",
+    "description": "Vencedores da Bola de Ouro, prêmio concedido ao melhor jogador do Campeonato Brasileiro (revista Placar, depois ESPN), com posição e clube. Contains 57 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bola de Ouro (Placar/ESPN) – vencedores | ListBase",
+    "seo_description": "Download Bola de Ouro (Placar/ESPN) – vencedores — 57 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 57 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Bola_de_Ouro"
+    ]
+  }
+}
