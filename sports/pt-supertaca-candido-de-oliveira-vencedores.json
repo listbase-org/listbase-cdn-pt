@@ -1,0 +1,387 @@
+{
+  "id": "pt-supertaca-candido-de-oliveira-vencedores",
+  "name": "Supertaça Cândido de Oliveira – vencedores",
+  "title": "Supertaça Cândido de Oliveira – vencedores",
+  "description": "Vencedores da Supertaça Cândido de Oliveira (futebol, Portugal) por época desde 1979–80, com o número do título do clube, o capitão e o treinador.",
+  "category": "sports",
+  "source": "https://pt.wikipedia.org/wiki/Supertaça_Cândido_de_Oliveira",
+  "source_url": "https://pt.wikipedia.org/wiki/Supertaça_Cândido_de_Oliveira",
+  "updated": "2026-12",
+  "record_count": 48,
+  "columns": [
+    {
+      "key": "epoca",
+      "label": "Epoca",
+      "type": "string"
+    },
+    {
+      "key": "vencedor",
+      "label": "Vencedor",
+      "type": "string"
+    },
+    {
+      "key": "titulo_n",
+      "label": "Titulo N",
+      "type": "number"
+    },
+    {
+      "key": "capitao",
+      "label": "Capitao",
+      "type": "string"
+    },
+    {
+      "key": "treinador",
+      "label": "Treinador",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "epoca": "1979–80",
+      "vencedor": "Boavista",
+      "titulo_n": 1,
+      "capitao": "Manuel Barbosa",
+      "treinador": "Mário Lino"
+    },
+    {
+      "epoca": "1980–81",
+      "vencedor": "Benfica",
+      "titulo_n": 1,
+      "capitao": "Manuel Bento",
+      "treinador": "Lajos Baróti"
+    },
+    {
+      "epoca": "1981–82",
+      "vencedor": "FC Porto",
+      "titulo_n": 1,
+      "capitao": "Carlos Simões",
+      "treinador": "Hermann Stessl"
+    },
+    {
+      "epoca": "1982–83",
+      "vencedor": "Sporting",
+      "titulo_n": 1,
+      "capitao": "Manuel Fernandes",
+      "treinador": "António Oliveira"
+    },
+    {
+      "epoca": "1983–84",
+      "vencedor": "FC Porto",
+      "titulo_n": 2,
+      "capitao": "António Lima Pereira",
+      "treinador": "António Morais"
+    },
+    {
+      "epoca": "1984–85",
+      "vencedor": "FC Porto",
+      "titulo_n": 3,
+      "capitao": "Fernando Gomes",
+      "treinador": "Artur Jorge"
+    },
+    {
+      "epoca": "1985–86",
+      "vencedor": "Benfica",
+      "titulo_n": 2,
+      "capitao": "Shéu",
+      "treinador": "John Mortimore"
+    },
+    {
+      "epoca": "1986–87",
+      "vencedor": "FC Porto",
+      "titulo_n": 4,
+      "capitao": "Fernando Gomes",
+      "treinador": "Artur Jorge"
+    },
+    {
+      "epoca": "1987–88",
+      "vencedor": "Sporting",
+      "titulo_n": 2,
+      "capitao": "Virgílio Lopes",
+      "treinador": "Keith Burkinshaw"
+    },
+    {
+      "epoca": "1988–89",
+      "vencedor": "Vitória de Guimarães",
+      "titulo_n": 1,
+      "capitao": "Nando",
+      "treinador": "Geninho"
+    },
+    {
+      "epoca": "1989–90",
+      "vencedor": "Benfica",
+      "titulo_n": 3,
+      "capitao": "António Veloso",
+      "treinador": "Sven-Göran Eriksson"
+    },
+    {
+      "epoca": "1990–91",
+      "vencedor": "FC Porto",
+      "titulo_n": 5,
+      "capitao": "João Pinto",
+      "treinador": "Artur Jorge"
+    },
+    {
+      "epoca": "1991–92",
+      "vencedor": "FC Porto",
+      "titulo_n": 6,
+      "capitao": "António André",
+      "treinador": "Carlos Alberto Silva"
+    },
+    {
+      "epoca": "1992–93",
+      "vencedor": "Boavista",
+      "titulo_n": 2,
+      "capitao": "Paulo Sousa",
+      "treinador": "Manuel José"
+    },
+    {
+      "epoca": "1993–94",
+      "vencedor": "FC Porto",
+      "titulo_n": 7,
+      "capitao": "João Pinto",
+      "treinador": "Bobby Robson"
+    },
+    {
+      "epoca": "1994–95",
+      "vencedor": "FC Porto",
+      "titulo_n": 8,
+      "capitao": "João Pinto",
+      "treinador": "Bobby Robson"
+    },
+    {
+      "epoca": "1995–96",
+      "vencedor": "Sporting",
+      "titulo_n": 3,
+      "capitao": "Oceano",
+      "treinador": "Octávio Machado"
+    },
+    {
+      "epoca": "1996–97",
+      "vencedor": "FC Porto",
+      "titulo_n": 9,
+      "capitao": "Jorge Costa",
+      "treinador": "António Oliveira"
+    },
+    {
+      "epoca": "1997–98",
+      "vencedor": "Boavista",
+      "titulo_n": 3,
+      "capitao": "Paulo Sousa",
+      "treinador": "Mário Reis"
+    },
+    {
+      "epoca": "1998–99",
+      "vencedor": "FC Porto",
+      "titulo_n": 10,
+      "capitao": "Aloísio",
+      "treinador": "Fernando Santos"
+    },
+    {
+      "epoca": "1999–00",
+      "vencedor": "FC Porto",
+      "titulo_n": 11,
+      "capitao": "Jorge Costa",
+      "treinador": "Fernando Santos"
+    },
+    {
+      "epoca": "2000–01",
+      "vencedor": "Sporting",
+      "titulo_n": 4,
+      "capitao": "Pedro Barbosa",
+      "treinador": "Manuel Fernandes"
+    },
+    {
+      "epoca": "2001–02",
+      "vencedor": "FC Porto",
+      "titulo_n": 12,
+      "capitao": "Jorge Costa",
+      "treinador": "Octávio Machado"
+    },
+    {
+      "epoca": "2002–03",
+      "vencedor": "Sporting",
+      "titulo_n": 5,
+      "capitao": "Paulo Bento",
+      "treinador": "Laszlo Boloni"
+    },
+    {
+      "epoca": "2003–04",
+      "vencedor": "FC Porto",
+      "titulo_n": 13,
+      "capitao": "Vítor Baía",
+      "treinador": "José Mourinho"
+    },
+    {
+      "epoca": "2004–05",
+      "vencedor": "FC Porto",
+      "titulo_n": 14,
+      "capitao": "Vítor Baía",
+      "treinador": "Víctor Fernández"
+    },
+    {
+      "epoca": "2005–06",
+      "vencedor": "Benfica",
+      "titulo_n": 4,
+      "capitao": "Luisão",
+      "treinador": "Ronald Koeman"
+    },
+    {
+      "epoca": "2006–07",
+      "vencedor": "FC Porto",
+      "titulo_n": 15,
+      "capitao": "Vítor Baía",
+      "treinador": "Rui Barros"
+    },
+    {
+      "epoca": "2007–08",
+      "vencedor": "Sporting",
+      "titulo_n": 6,
+      "capitao": "João Moutinho",
+      "treinador": "Paulo Bento"
+    },
+    {
+      "epoca": "2008–09",
+      "vencedor": "Sporting",
+      "titulo_n": 7,
+      "capitao": "João Moutinho",
+      "treinador": "Paulo Bento"
+    },
+    {
+      "epoca": "2009–10",
+      "vencedor": "FC Porto",
+      "titulo_n": 16,
+      "capitao": "Bruno Alves",
+      "treinador": "Jesualdo Ferreira"
+    },
+    {
+      "epoca": "2010–11",
+      "vencedor": "FC Porto",
+      "titulo_n": 17,
+      "capitao": "Helton",
+      "treinador": "André Villas-Boas"
+    },
+    {
+      "epoca": "2011–12",
+      "vencedor": "FC Porto",
+      "titulo_n": 18,
+      "capitao": "Helton",
+      "treinador": "Vítor Pereira"
+    },
+    {
+      "epoca": "2012–13",
+      "vencedor": "FC Porto",
+      "titulo_n": 19,
+      "capitao": "Lucho González",
+      "treinador": "Vítor Pereira"
+    },
+    {
+      "epoca": "2013–14",
+      "vencedor": "FC Porto",
+      "titulo_n": 20,
+      "capitao": "Lucho González",
+      "treinador": "Paulo Fonseca"
+    },
+    {
+      "epoca": "2014–15",
+      "vencedor": "Benfica",
+      "titulo_n": 5,
+      "capitao": "Luisão",
+      "treinador": "Jorge Jesus"
+    },
+    {
+      "epoca": "2015–16",
+      "vencedor": "Sporting",
+      "titulo_n": 8,
+      "capitao": "Adrien Silva",
+      "treinador": "Jorge Jesus"
+    },
+    {
+      "epoca": "2016–17",
+      "vencedor": "Benfica",
+      "titulo_n": 6,
+      "capitao": "Luisão",
+      "treinador": "Rui Vitória"
+    },
+    {
+      "epoca": "2017–18",
+      "vencedor": "Benfica",
+      "titulo_n": 7,
+      "capitao": "Luisão",
+      "treinador": "Rui Vitória"
+    },
+    {
+      "epoca": "2018–19",
+      "vencedor": "FC Porto",
+      "titulo_n": 21,
+      "capitao": "Héctor Herrera",
+      "treinador": "Sérgio Conceição"
+    },
+    {
+      "epoca": "2019–20",
+      "vencedor": "Benfica",
+      "titulo_n": 8,
+      "capitao": "Jardel",
+      "treinador": "Bruno Lage"
+    },
+    {
+      "epoca": "2020–21",
+      "vencedor": "FC Porto",
+      "titulo_n": 22,
+      "capitao": "Pepe",
+      "treinador": "Sérgio Conceição"
+    },
+    {
+      "epoca": "2021–22",
+      "vencedor": "Sporting",
+      "titulo_n": 9,
+      "capitao": "Sebastián Coates",
+      "treinador": "Rúben Amorim"
+    },
+    {
+      "epoca": "2022–23",
+      "vencedor": "FC Porto",
+      "titulo_n": 23,
+      "capitao": "Pepe",
+      "treinador": "Sérgio Conceição"
+    },
+    {
+      "epoca": "2023–24",
+      "vencedor": "Benfica",
+      "titulo_n": 9,
+      "capitao": "Nicolás Otamendi",
+      "treinador": "Roger Schmidt"
+    },
+    {
+      "epoca": "2024–25",
+      "vencedor": "FC Porto",
+      "titulo_n": 24,
+      "capitao": "Diogo Costa",
+      "treinador": "Vítor Bruno"
+    },
+    {
+      "epoca": "2025–26",
+      "vencedor": "Benfica",
+      "titulo_n": 10,
+      "capitao": "Nicolás Otamendi",
+      "treinador": "Bruno Lage"
+    },
+    {
+      "epoca": "2026–27",
+      "vencedor": "FC Porto",
+      "titulo_n": 25,
+      "capitao": "Diogo Costa",
+      "treinador": "Francesco Farioli"
+    }
+  ],
+  "meta": {
+    "title": "Supertaça Cândido de Oliveira – vencedores - Free Download",
+    "description": "Vencedores da Supertaça Cândido de Oliveira (futebol, Portugal) por época desde 1979–80, com o número do título do clube, o capitão e o treinador. Contains 48 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Supertaça Cândido de Oliveira – vencedores | ListBase",
+    "seo_description": "Download Supertaça Cândido de Oliveira – vencedores — 48 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 48 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Supertaça_Cândido_de_Oliveira"
+    ]
+  }
+}

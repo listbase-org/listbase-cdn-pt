@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-14T02:37:34.776Z",
-  "total_datasets": 632,
-  "total_records": 765031,
+  "generated": "2026-12-14T02:37:44.799Z",
+  "total_datasets": 633,
+  "total_records": 765079,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -17776,6 +17776,32 @@
         "xlsx": {
           "name": "pt-primeira-liga-campeoes_PT.xlsx",
           "size": 10954
+        }
+      }
+    },
+    {
+      "id": "pt-supertaca-candido-de-oliveira-vencedores",
+      "name": "Supertaça Cândido de Oliveira – vencedores",
+      "category": "sports",
+      "record_count": 48,
+      "columns": [
+        "epoca",
+        "vencedor",
+        "titulo_n",
+        "capitao",
+        "treinador"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Supertaça_Cândido_de_Oliveira",
+      "updated": "2026-12",
+      "size": 9533,
+      "files": {
+        "csv": {
+          "name": "pt-supertaca-candido-de-oliveira-vencedores_PT.csv",
+          "size": 2870
+        },
+        "xlsx": {
+          "name": "pt-supertaca-candido-de-oliveira-vencedores_PT.xlsx",
+          "size": 8839
         }
       }
     },
