@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-15T02:21:50.455Z",
-  "total_datasets": 634,
-  "total_records": 765124,
+  "generated": "2026-12-15T02:23:36.229Z",
+  "total_datasets": 635,
+  "total_records": 765261,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -17771,6 +17771,32 @@
         "xlsx": {
           "name": "pt-canais-tv-desporto_PT.xlsx",
           "size": 7848
+        }
+      }
+    },
+    {
+      "id": "pt-estadios-de-futebol-portugal",
+      "name": "Estádios de futebol de Portugal",
+      "category": "sports",
+      "record_count": 137,
+      "columns": [
+        "estadio",
+        "capacidade",
+        "cidade",
+        "equipa",
+        "inauguracao"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_estádios_de_futebol_de_Portugal",
+      "updated": "2026-12",
+      "size": 27343,
+      "files": {
+        "csv": {
+          "name": "pt-estadios-de-futebol-portugal_PT.csv",
+          "size": 11320
+        },
+        "xlsx": {
+          "name": "pt-estadios-de-futebol-portugal_PT.xlsx",
+          "size": 13969
         }
       }
     },

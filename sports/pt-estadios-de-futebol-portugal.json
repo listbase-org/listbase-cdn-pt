@@ -1,0 +1,1010 @@
+{
+  "id": "pt-estadios-de-futebol-portugal",
+  "name": "Estádios de futebol de Portugal",
+  "title": "Estádios de futebol de Portugal",
+  "description": "Estádios de futebol portugueses ordenados por capacidade, com cidade, equipa residente e data de inauguração.",
+  "category": "sports",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_estádios_de_futebol_de_Portugal",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_estádios_de_futebol_de_Portugal",
+  "updated": "2026-12",
+  "record_count": 137,
+  "columns": [
+    {
+      "key": "estadio",
+      "label": "Estadio",
+      "type": "string"
+    },
+    {
+      "key": "capacidade",
+      "label": "Capacidade",
+      "type": "number"
+    },
+    {
+      "key": "cidade",
+      "label": "Cidade",
+      "type": "string"
+    },
+    {
+      "key": "equipa",
+      "label": "Equipa",
+      "type": "string"
+    },
+    {
+      "key": "inauguracao",
+      "label": "Inauguracao",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "estadio": "Estádio da Luz",
+      "capacidade": 68100,
+      "cidade": "Lisboa",
+      "equipa": "SL Benfica",
+      "inauguracao": "25 de outubro de 2003"
+    },
+    {
+      "estadio": "Estádio José Alvalade",
+      "capacidade": 52095,
+      "cidade": "Lisboa",
+      "equipa": "Sporting CP",
+      "inauguracao": "6 de agosto de 2003"
+    },
+    {
+      "estadio": "Estádio do Dragão",
+      "capacidade": 50033,
+      "cidade": "Porto",
+      "equipa": "FC Porto",
+      "inauguracao": "16 de novembro de 2003"
+    },
+    {
+      "estadio": "Estádio Nacional do Jamor",
+      "capacidade": 37593,
+      "cidade": "Oeiras",
+      "equipa": "Seleção Portuguesa de Futebol",
+      "inauguracao": "10 de junho de 1944"
+    },
+    {
+      "estadio": "Estádio Municipal de Aveiro",
+      "capacidade": 32830,
+      "cidade": "Aveiro",
+      "equipa": "SC Beira-Mar",
+      "inauguracao": "15 de novembro de 2003"
+    },
+    {
+      "estadio": "Estádio Algarve",
+      "capacidade": 30305,
+      "cidade": "Faro / Loulé",
+      "equipa": "Louletano DC & SC Farense Seleção Gibraltina e Jogos Internacionais dos Clubes",
+      "inauguracao": "23 de novembro de 2003"
+    },
+    {
+      "estadio": "Estádio Municipal de Braga",
+      "capacidade": 30286,
+      "cidade": "Braga",
+      "equipa": "SC Braga",
+      "inauguracao": "30 de dezembro de 2003"
+    },
+    {
+      "estadio": "Estádio D. Afonso Henriques",
+      "capacidade": 30029,
+      "cidade": "Guimarães",
+      "equipa": "Vitória SC",
+      "inauguracao": "25 de julho de 2003"
+    },
+    {
+      "estadio": "Estádio Cidade de Coimbra",
+      "capacidade": 29622,
+      "cidade": "Coimbra",
+      "equipa": "Académica de Coimbra",
+      "inauguracao": "27 de setembro de 2003"
+    },
+    {
+      "estadio": "Estádio do Bessa Século XXI",
+      "capacidade": 28263,
+      "cidade": "Porto",
+      "equipa": "Boavista FC",
+      "inauguracao": "30 de dezembro de 2003"
+    },
+    {
+      "estadio": "Estádio 1.º de Maio",
+      "capacidade": 28000,
+      "cidade": "Braga",
+      "equipa": "Sem inquilino",
+      "inauguracao": "28 de maio de 1950"
+    },
+    {
+      "estadio": "Estádio Dr. Magalhães Pessoa",
+      "capacidade": 23888,
+      "cidade": "Leiria",
+      "equipa": "UD Leiria",
+      "inauguracao": "19 de novembro de 2003"
+    },
+    {
+      "estadio": "Estádio Alfredo da Silva",
+      "capacidade": 21498,
+      "cidade": "Barreiro",
+      "equipa": "CUF Barreiro",
+      "inauguracao": "30 de junho de 1965"
+    },
+    {
+      "estadio": "Estádio do Restelo",
+      "capacidade": 19856,
+      "cidade": "Lisboa",
+      "equipa": "CF \"Os Belenenses\"",
+      "inauguracao": "23 de setembro de 1956"
+    },
+    {
+      "estadio": "Estádio do Bonfim",
+      "capacidade": 15497,
+      "cidade": "Setúbal",
+      "equipa": "Vitória FC",
+      "inauguracao": "16 de setembro de 1962"
+    },
+    {
+      "estadio": "Estádio de São Miguel",
+      "capacidade": 12500,
+      "cidade": "Ponta Delgada",
+      "equipa": "CD Santa Clara",
+      "inauguracao": "18 de abril de 1976"
+    },
+    {
+      "estadio": "Estádio Cidade de Barcelos",
+      "capacidade": 12046,
+      "cidade": "Barcelos",
+      "equipa": "Gil Vicente FC",
+      "inauguracao": "30 de maio de 2004"
+    },
+    {
+      "estadio": "Estádio Municipal Dr. José Vieira de Carvalho",
+      "capacidade": 12000,
+      "cidade": "Maia",
+      "equipa": "FC Maia",
+      "inauguracao": "1930"
+    },
+    {
+      "estadio": "Estádio Municipal Dr. Alves Vieira",
+      "capacidade": 11500,
+      "cidade": "Torres Novas",
+      "equipa": "CD Torres Novas",
+      "inauguracao": "7 de dezembro de 1969"
+    },
+    {
+      "estadio": "Estádio do Marítimo",
+      "capacidade": 10600,
+      "cidade": "Funchal",
+      "equipa": "CS Marítimo",
+      "inauguracao": "2 de dezembro de 2016"
+    },
+    {
+      "estadio": "Estádio Municipal de Águeda",
+      "capacidade": 10000,
+      "cidade": "Águeda",
+      "equipa": "RD Águeda",
+      "inauguracao": "10 de abril de 1974"
+    },
+    {
+      "estadio": "Estádio do Mar",
+      "capacidade": 9730,
+      "cidade": "Matosinhos",
+      "equipa": "Leixões SC",
+      "inauguracao": "1 de janeiro de 1964"
+    },
+    {
+      "estadio": "Estádio José Gomes",
+      "capacidade": 9288,
+      "cidade": "Amadora",
+      "equipa": "CF Estrela da Amadora",
+      "inauguracao": "1957"
+    },
+    {
+      "estadio": "Estádio Capital do Móvel",
+      "capacidade": 9076,
+      "cidade": "Paços de Ferreira",
+      "equipa": "FC Paços de Ferreira",
+      "inauguracao": "7 de outubro de 1973"
+    },
+    {
+      "estadio": "Estádio Municipal José Bento Pessoa",
+      "capacidade": 9000,
+      "cidade": "Figueira da Foz",
+      "equipa": "Naval 1º Maio",
+      "inauguracao": "1953"
+    },
+    {
+      "estadio": "Estádio Manuel Moreira",
+      "capacidade": 9000,
+      "cidade": "Rebordosa",
+      "equipa": "Rebordosa AC",
+      "inauguracao": "2001"
+    },
+    {
+      "estadio": "Estádio Comendador Henrique Amorim",
+      "capacidade": 9000,
+      "cidade": "Santa Maria de Lamas",
+      "equipa": "CF União de Lamas",
+      "inauguracao": "1932"
+    },
+    {
+      "estadio": "Estádio Municipal Jorge Sampaio",
+      "capacidade": 8500,
+      "cidade": "Pedroso, Vila Nova de Gaia",
+      "equipa": "GD Juventus de Pedroso",
+      "inauguracao": "2003"
+    },
+    {
+      "estadio": "Estádio Conde Dias Garcia",
+      "capacidade": 8500,
+      "cidade": "São João da Madeira",
+      "equipa": "AD Sanjoanense",
+      "inauguracao": "1935"
+    },
+    {
+      "estadio": "Estádio Municipal Eng.º Manuel Branco Teixeira",
+      "capacidade": 8400,
+      "cidade": "Chaves",
+      "equipa": "GD Chaves",
+      "inauguracao": "1949"
+    },
+    {
+      "estadio": "Estádio António Coimbra da Mota",
+      "capacidade": 8000,
+      "cidade": "Estoril",
+      "equipa": "GD Estoril Praia",
+      "inauguracao": "1 de janeiro de 1939"
+    },
+    {
+      "estadio": "Estádio Abel Alves de Figueiredo",
+      "capacidade": 8000,
+      "cidade": "Santo Tirso",
+      "equipa": "FC Tirsense",
+      "inauguracao": "1958"
+    },
+    {
+      "estadio": "Estádio Dr. Machado de Matos",
+      "capacidade": 7540,
+      "cidade": "Felgueiras",
+      "equipa": "FC Felgueiras",
+      "inauguracao": "1930"
+    },
+    {
+      "estadio": "Estádio Capitão César Correia",
+      "capacidade": 7500,
+      "cidade": "Campo Maior",
+      "equipa": "SC Campomaiorense",
+      "inauguracao": "1926"
+    },
+    {
+      "estadio": "Estádio do Varzim Sport Club",
+      "capacidade": 7280,
+      "cidade": "Póvoa de Varzim",
+      "equipa": "Varzim SC",
+      "inauguracao": "13 de setembro de 1932"
+    },
+    {
+      "estadio": "Estádio de São Luís",
+      "capacidade": 7000,
+      "cidade": "Faro",
+      "equipa": "SC Farense",
+      "inauguracao": "1 de dezembro de 1923"
+    },
+    {
+      "estadio": "Estádio Municipal de Alpendorada",
+      "capacidade": 7000,
+      "cidade": "Alpendorada",
+      "equipa": "FC Alpendorada",
+      "inauguracao": "–"
+    },
+    {
+      "estadio": "Estádio Municipal de Rio Maior",
+      "capacidade": 7000,
+      "cidade": "Rio Maior",
+      "equipa": "UD Rio Maior & Casa Pia AC",
+      "inauguracao": "2003"
+    },
+    {
+      "estadio": "Estádio João Paulo II",
+      "capacidade": 7000,
+      "cidade": "Angra do Heroísmo",
+      "equipa": "SC Lusitânia",
+      "inauguracao": "1924"
+    },
+    {
+      "estadio": "Estádio Municipal de Bragança",
+      "capacidade": 7000,
+      "cidade": "Bragança",
+      "equipa": "GD Bragança",
+      "inauguracao": "1977"
+    },
+    {
+      "estadio": "Estádio do Canelas",
+      "capacidade": 7000,
+      "cidade": "Canelas, Vila Nova de Gaia",
+      "equipa": "CF Canelas 2010",
+      "inauguracao": "1966"
+    },
+    {
+      "estadio": "Complexo Desportivo FC Alverca",
+      "capacidade": 6932,
+      "cidade": "Alverca do Ribatejo",
+      "equipa": "FC Alverca",
+      "inauguracao": "1992"
+    },
+    {
+      "estadio": "Estádio Municipal do Fontelo",
+      "capacidade": 6912,
+      "cidade": "Viseu",
+      "equipa": "Académico de Viseu",
+      "inauguracao": "12 de junho de 1928"
+    },
+    {
+      "estadio": "Estádio Municipal Eng.º Sílvio Henriques Cerveira",
+      "capacidade": 6500,
+      "cidade": "Anadia",
+      "equipa": "Anadia FC",
+      "inauguracao": "1980"
+    },
+    {
+      "estadio": "Estádio Municipal da Lavandeira",
+      "capacidade": 6500,
+      "cidade": "Oliveira do Douro, Vila Nova de Gaia",
+      "equipa": "AC Gervide & CD Torrão",
+      "inauguracao": "11 de julho de 2009"
+    },
+    {
+      "estadio": "Estádio do Clube Desportivo das Aves",
+      "capacidade": 6230,
+      "cidade": "Vila das Aves, Santo Tirso",
+      "equipa": "CD Aves & AVS Futebol SAD",
+      "inauguracao": "8 de dezembro de 1981"
+    },
+    {
+      "estadio": "Estádio Patalino",
+      "capacidade": 6200,
+      "cidade": "Elvas",
+      "equipa": "O Elvas CAD",
+      "inauguracao": "5 de janeiro de 1930"
+    },
+    {
+      "estadio": "Estádio Municipal de Seia",
+      "capacidade": 6177,
+      "cidade": "Seia",
+      "equipa": "Seia FC",
+      "inauguracao": "26 de julho de 2003"
+    },
+    {
+      "estadio": "Estádio Comendador Joaquim de Almeida Freitas",
+      "capacidade": 6150,
+      "cidade": "Moreira de Cónegos, Guimarães",
+      "equipa": "Moreirense FC",
+      "inauguracao": "2002"
+    },
+    {
+      "estadio": "Estádio do Futebol Clube de Vizela",
+      "capacidade": 6000,
+      "cidade": "Vizela",
+      "equipa": "FC Vizela",
+      "inauguracao": "12 de novembro de 1989"
+    },
+    {
+      "estadio": "Estádio Municipal do Marco de Canaveses",
+      "capacidade": 6000,
+      "cidade": "Marco de Canaveses",
+      "equipa": "AD Marco 09",
+      "inauguracao": "1988"
+    },
+    {
+      "estadio": "Estádio do Grupo Desportivo de Peniche",
+      "capacidade": 6000,
+      "cidade": "Peniche",
+      "equipa": "GD Peniche",
+      "inauguracao": "1992"
+    },
+    {
+      "estadio": "Campo da Mata",
+      "capacidade": 5700,
+      "cidade": "Caldas da Raínha",
+      "equipa": "Caldas SC",
+      "inauguracao": "1934"
+    },
+    {
+      "estadio": "Estádio do Bolhão",
+      "capacidade": 5700,
+      "cidade": "Fiães",
+      "equipa": "Fiães SC",
+      "inauguracao": "1973"
+    },
+    {
+      "estadio": "Estádio José Arcanjo",
+      "capacidade": 5661,
+      "cidade": "Olhão",
+      "equipa": "SC Olhanense",
+      "inauguracao": "9 de setembro de 1984"
+    },
+    {
+      "estadio": "Estádio Municipal de Arouca",
+      "capacidade": 5600,
+      "cidade": "Arouca",
+      "equipa": "FC Arouca",
+      "inauguracao": "2006"
+    },
+    {
+      "estadio": "Estádio do Montinho",
+      "capacidade": 5500,
+      "cidade": "Caldelas, Guimarães",
+      "equipa": "Caçadores das Taipas",
+      "inauguracao": "1994"
+    },
+    {
+      "estadio": "Estádio Marcolino de Castro",
+      "capacidade": 5401,
+      "cidade": "Santa Maria da Feira",
+      "equipa": "CD Feirense",
+      "inauguracao": "1 de janeiro de 1962"
+    },
+    {
+      "estadio": "Estádio do Rio Ave FC",
+      "capacidade": 5300,
+      "cidade": "Vila do Conde",
+      "equipa": "Rio Ave FC",
+      "inauguracao": "13 de outubro de 1984"
+    },
+    {
+      "estadio": "Estádio Municipal 25 de Abril",
+      "capacidade": 5230,
+      "cidade": "Penafiel",
+      "equipa": "FC Penafiel",
+      "inauguracao": "1930"
+    },
+    {
+      "estadio": "Estádio da Madeira",
+      "capacidade": 5200,
+      "cidade": "Funchal",
+      "equipa": "CD Nacional",
+      "inauguracao": "13 de fevereiro de 1999"
+    },
+    {
+      "estadio": "Estádio Municipal da Marinha Grande",
+      "capacidade": 5200,
+      "cidade": "Marinha Grande",
+      "equipa": "AC Marinhense",
+      "inauguracao": "1992"
+    },
+    {
+      "estadio": "Estádio Municipal 22 de Junho",
+      "capacidade": 5186,
+      "cidade": "Vila Nova de Famalicão",
+      "equipa": "FC Famalicão",
+      "inauguracao": "21 de setembro de 1952"
+    },
+    {
+      "estadio": "Estádio Municipal Mário Wilson",
+      "capacidade": 5097,
+      "cidade": "Oeiras",
+      "equipa": "AD Oeiras",
+      "inauguracao": "2002"
+    },
+    {
+      "estadio": "Estádio do Clube Desportivo Trofense",
+      "capacidade": 5017,
+      "cidade": "Trofa",
+      "equipa": "CD Trofense",
+      "inauguracao": "1950"
+    },
+    {
+      "estadio": "Estádio João Cardoso",
+      "capacidade": 5000,
+      "cidade": "Tondela",
+      "equipa": "CD Tondela",
+      "inauguracao": "27 de maio de 2008"
+    },
+    {
+      "estadio": "Estádio Municipal de Amarante",
+      "capacidade": 5000,
+      "cidade": "Amarante",
+      "equipa": "Amarante FC",
+      "inauguracao": "1978"
+    },
+    {
+      "estadio": "Estádio SC São João de Ver",
+      "capacidade": 5000,
+      "cidade": "São João de Ver",
+      "equipa": "SC São João de Ver",
+      "inauguracao": "–"
+    },
+    {
+      "estadio": "Estádio Municipal Monte da Forca",
+      "capacidade": 5000,
+      "cidade": "Vila Real",
+      "equipa": "SC Vila Real",
+      "inauguracao": "1989"
+    },
+    {
+      "estadio": "Estádio Municipal Prof. Cerveira Pinto",
+      "capacidade": 5000,
+      "cidade": "Cinfães",
+      "equipa": "CD Cinfães",
+      "inauguracao": "1982"
+    },
+    {
+      "estadio": "Estádio Engenheiro José Carlos Macedo",
+      "capacidade": 5000,
+      "cidade": "Amares",
+      "equipa": "FC Amares",
+      "inauguracao": "1945"
+    },
+    {
+      "estadio": "Estádio do Mergulhão",
+      "capacidade": 5000,
+      "cidade": "Cesar",
+      "equipa": "FC Cesarense",
+      "inauguracao": "2000"
+    },
+    {
+      "estadio": "Estádio Municipal Joaquim Maria Baptista",
+      "capacidade": 5000,
+      "cidade": "Alcanena",
+      "equipa": "AC Alcanenense",
+      "inauguracao": "–"
+    },
+    {
+      "estadio": "Estádio Municipal de Portalegre",
+      "capacidade": 5000,
+      "cidade": "Portalegre",
+      "equipa": "CD Portalegrense & SC Estrela",
+      "inauguracao": "1978"
+    },
+    {
+      "estadio": "Estádio Municipal Eduardo de Sousa Lima",
+      "capacidade": 5000,
+      "cidade": "Portalegre",
+      "equipa": "Associação dos Covões",
+      "inauguracao": "2006"
+    },
+    {
+      "estadio": "Estádio Municipal de Portimão",
+      "capacidade": 4961,
+      "cidade": "Portimão",
+      "equipa": "Portimonense SC",
+      "inauguracao": "1937"
+    },
+    {
+      "estadio": "Estádio do Lusitânia de Lourosa FC",
+      "capacidade": 4900,
+      "cidade": "Lourosa",
+      "equipa": "Lusitânia de Lourosa FC",
+      "inauguracao": "–"
+    },
+    {
+      "estadio": "Estádio do Leça Futebol Clube",
+      "capacidade": 4529,
+      "cidade": "Leça da Palmeira",
+      "equipa": "Leça FC",
+      "inauguracao": "15 de agosto de 1986"
+    },
+    {
+      "estadio": "Estádio Vale d`Abelha",
+      "capacidade": 4500,
+      "cidade": "Paio Pires",
+      "equipa": "Paio Pires FC",
+      "inauguracao": "1963"
+    },
+    {
+      "estadio": "Complexo Desportivo Fernando Mamede",
+      "capacidade": 4200,
+      "cidade": "Beja",
+      "equipa": "Desportivo de Beja",
+      "inauguracao": "1982"
+    },
+    {
+      "estadio": "Estádio da Tapadinha",
+      "capacidade": 4000,
+      "cidade": "Alcântara",
+      "equipa": "Atlético CP",
+      "inauguracao": "1926"
+    },
+    {
+      "estadio": "Campo Estrela",
+      "capacidade": 4000,
+      "cidade": "Évora",
+      "equipa": "Lusitano de Évora",
+      "inauguracao": "15 de junho de 1914"
+    },
+    {
+      "estadio": "Estádio Municipal de Fafe",
+      "capacidade": 4000,
+      "cidade": "Fafe",
+      "equipa": "AD Fafe",
+      "inauguracao": "1968"
+    },
+    {
+      "estadio": "Estádio Engenheiro Carlos Salema",
+      "capacidade": 4000,
+      "cidade": "Marvila",
+      "equipa": "Clube Oriental de Lisboa",
+      "inauguracao": "1949"
+    },
+    {
+      "estadio": "Estádio das Seixas",
+      "capacidade": 4000,
+      "cidade": "Malveira",
+      "equipa": "AC Malveira",
+      "inauguracao": "1940"
+    },
+    {
+      "estadio": "Estádio Municipal da Guarda",
+      "capacidade": 4000,
+      "cidade": "Guarda",
+      "equipa": "AD Guarda",
+      "inauguracao": "1996"
+    },
+    {
+      "estadio": "Estádio Quinta da Pena",
+      "capacidade": 4000,
+      "cidade": "Perosinho",
+      "equipa": "CF Perosinho",
+      "inauguracao": "–"
+    },
+    {
+      "estadio": "Complexo Desportivo do SC Freamunde",
+      "capacidade": 3919,
+      "cidade": "Freamunde",
+      "equipa": "SC Freamunde",
+      "inauguracao": "1990"
+    },
+    {
+      "estadio": "Estádio Luís Filipe Menezes",
+      "capacidade": 3800,
+      "cidade": "Olival, Vila Nova de Gaia",
+      "equipa": "FC Porto B",
+      "inauguracao": "5 de agosto de 2002"
+    },
+    {
+      "estadio": "Estádio de São Sebastião",
+      "capacidade": 3500,
+      "cidade": "Mirandela",
+      "equipa": "SC Mirandela",
+      "inauguracao": "2002"
+    },
+    {
+      "estadio": "Estádio da Portelinha",
+      "capacidade": 3500,
+      "cidade": "Pedras Salgadas",
+      "equipa": "Juventude de Pedras Salgadas",
+      "inauguracao": "1976"
+    },
+    {
+      "estadio": "Estádio Municipal José dos Santos Pinto",
+      "capacidade": 3500,
+      "cidade": "Covilhã",
+      "equipa": "SC Covilhã",
+      "inauguracao": "1935"
+    },
+    {
+      "estadio": "Estádio Municipal de Tábua",
+      "capacidade": 3500,
+      "cidade": "Tábua",
+      "equipa": "FC Oliveira do Hospital",
+      "inauguracao": "8 de dezembro de 2001"
+    },
+    {
+      "estadio": "Estádio dos Trambelos",
+      "capacidade": 3300,
+      "cidade": "Viseu",
+      "equipa": "Lusitano FC Vildemoinhos",
+      "inauguracao": "1972"
+    },
+    {
+      "estadio": "Estádio Marques da Silva",
+      "capacidade": 3200,
+      "cidade": "Ovar",
+      "equipa": "AD Ovarense",
+      "inauguracao": "1954"
+    },
+    {
+      "estadio": "Estádio Municipal da Coutada",
+      "capacidade": 3100,
+      "cidade": "Arcos de Valdevez",
+      "equipa": "Atlético dos Arcos",
+      "inauguracao": "1945"
+    },
+    {
+      "estadio": "Estádio Juventude SC",
+      "capacidade": 3000,
+      "cidade": "Évora",
+      "equipa": "Juventude de Évora",
+      "inauguracao": "4 de outubro de 2025"
+    },
+    {
+      "estadio": "Estádio do Moura Atlético Clube",
+      "capacidade": 3000,
+      "cidade": "Moura",
+      "equipa": "Moura AC",
+      "inauguracao": "2000"
+    },
+    {
+      "estadio": "Estádio Dr. José de Matos",
+      "capacidade": 3000,
+      "cidade": "Viana de Castelo",
+      "equipa": "SC Vianense",
+      "inauguracao": "1920"
+    },
+    {
+      "estadio": "Complexo Desportivo de Canhas de Senhorim",
+      "capacidade": 3000,
+      "cidade": "Nelas",
+      "equipa": "GDR Canas de Senhorim",
+      "inauguracao": "–"
+    },
+    {
+      "estadio": "Estádio Dr. Estevão de Faria",
+      "capacidade": 3000,
+      "cidade": "Santa Comba Dão",
+      "equipa": "GD Santacombadense",
+      "inauguracao": "–"
+    },
+    {
+      "estadio": "Complexo Desportivo da Covilhã",
+      "capacidade": 3000,
+      "cidade": "Covilhã",
+      "equipa": "Sem inquilino",
+      "inauguracao": "27 de julho de 2003"
+    },
+    {
+      "estadio": "Estádio Municipal de Vila Real de Santo António",
+      "capacidade": 2896,
+      "cidade": "Vila Real de Santo António",
+      "equipa": "Lusitano VRSA",
+      "inauguracao": "1989"
+    },
+    {
+      "estadio": "Estádio Vila Amália",
+      "capacidade": 2850,
+      "cidade": "Sesimbra",
+      "equipa": "GD Sesimbra",
+      "inauguracao": "1987"
+    },
+    {
+      "estadio": "Estádio Municipal de Nelas",
+      "capacidade": 2750,
+      "cidade": "Nelas",
+      "equipa": "SL Nelas",
+      "inauguracao": "–"
+    },
+    {
+      "estadio": "Estádio Alfredo Marques Augusto",
+      "capacidade": 2730,
+      "cidade": "Lisboa",
+      "equipa": "CD Olivais e Moscavide",
+      "inauguracao": "1959"
+    },
+    {
+      "estadio": "Benfica Campus",
+      "capacidade": 2644,
+      "cidade": "Seixal",
+      "equipa": "SL Benfica B",
+      "inauguracao": "22 de setembro de 2006"
+    },
+    {
+      "estadio": "Estádio Municipal das Laranjeiras",
+      "capacidade": 2612,
+      "cidade": "Paredes",
+      "equipa": "USC Paredes",
+      "inauguracao": "16 de dezembro de 2022"
+    },
+    {
+      "estadio": "Estádio Pina Manique",
+      "capacidade": 2574,
+      "cidade": "Lisboa",
+      "equipa": "Casa Pia AC",
+      "inauguracao": "29 de agosto de 1954"
+    },
+    {
+      "estadio": "Academia Vitória SC",
+      "capacidade": 2500,
+      "cidade": "Guimarães",
+      "equipa": "Vitória SC B",
+      "inauguracao": "1997"
+    },
+    {
+      "estadio": "Estádio Amélia Morais",
+      "capacidade": 2500,
+      "cidade": "Braga",
+      "equipa": "SC Braga B",
+      "inauguracao": "11 de fevereiro de 2025"
+    },
+    {
+      "estadio": "Estádio Municipal Sérgio Conceição",
+      "capacidade": 2500,
+      "cidade": "Taveiro",
+      "equipa": "UD Taveirense & União de Coimbra",
+      "inauguracao": "2002"
+    },
+    {
+      "estadio": "Estádio Municipal Rafael Pedreira",
+      "capacidade": 2500,
+      "cidade": "Vila Nova de Cerveira",
+      "equipa": "CD Cerveira",
+      "inauguracao": "1945"
+    },
+    {
+      "estadio": "Estádio Municipal de Quarteira",
+      "capacidade": 2500,
+      "cidade": "Quarteira",
+      "equipa": "CDR Quarteirense",
+      "inauguracao": "2003"
+    },
+    {
+      "estadio": "Estádio Municipal do Cruzeiro",
+      "capacidade": 2500,
+      "cidade": "Ponte de Lima",
+      "equipa": "AD Limianos",
+      "inauguracao": "–"
+    },
+    {
+      "estadio": "Estádio Municipal Vale do Romeiro",
+      "capacidade": 2500,
+      "cidade": "Castelo Branco",
+      "equipa": "Sport Benfica e Castelo Branco",
+      "inauguracao": "1956"
+    },
+    {
+      "estadio": "Campo Coronel Mário Cunha",
+      "capacidade": 2500,
+      "cidade": "Riachos",
+      "equipa": "CA Riachense",
+      "inauguracao": "–"
+    },
+    {
+      "estadio": "Campo da Verderena",
+      "capacidade": 2480,
+      "cidade": "Barreiro",
+      "equipa": "FC Barreirense",
+      "inauguracao": "2011"
+    },
+    {
+      "estadio": "Estádio de São Miguel",
+      "capacidade": 2450,
+      "cidade": "Gondomar",
+      "equipa": "Gondomar SC",
+      "inauguracao": "1970"
+    },
+    {
+      "estadio": "Estádio Manuel Marques",
+      "capacidade": 2431,
+      "cidade": "Torres Vedras",
+      "equipa": "SCU Torreense",
+      "inauguracao": "1926"
+    },
+    {
+      "estadio": "Estádio Municipal de Vagos",
+      "capacidade": 2250,
+      "cidade": "Vagos",
+      "equipa": "FC Vaguense",
+      "inauguracao": "2012"
+    },
+    {
+      "estadio": "Campo Chã das Padeiras",
+      "capacidade": 2167,
+      "cidade": "Santarém",
+      "equipa": "UD Santarém",
+      "inauguracao": "1950"
+    },
+    {
+      "estadio": "Estádio 1º de Maio",
+      "capacidade": 2000,
+      "cidade": "Montemor-o-Novo",
+      "equipa": "União Montemor",
+      "inauguracao": "1956"
+    },
+    {
+      "estadio": "Estádio Municipal da Lourinhã",
+      "capacidade": 2000,
+      "cidade": "Lourinhã",
+      "equipa": "SC Lourinhanense",
+      "inauguracao": "–"
+    },
+    {
+      "estadio": "Estádio Municipal do Sabugal",
+      "capacidade": 2000,
+      "cidade": "Sabugal",
+      "equipa": "SC Sabugal",
+      "inauguracao": "–"
+    },
+    {
+      "estadio": "Estádio Dr. Diogo Alves Vaz Pereira",
+      "capacidade": 2000,
+      "cidade": "Montalegre",
+      "equipa": "CDC Montalegre",
+      "inauguracao": "1989"
+    },
+    {
+      "estadio": "Estádio Eng. José Aires",
+      "capacidade": 2000,
+      "cidade": "Torre de Moncorvo",
+      "equipa": "GD Torre Moncorvo",
+      "inauguracao": "1998"
+    },
+    {
+      "estadio": "Estádio Carlos Osório",
+      "capacidade": 1750,
+      "cidade": "Oliveira de Azeméis",
+      "equipa": "UD Oliveirense",
+      "inauguracao": "1932"
+    },
+    {
+      "estadio": "Campo de Jogos António Coelho Trigueiros de Aragão",
+      "capacidade": 1750,
+      "cidade": "Alcains",
+      "equipa": "CD Alcains",
+      "inauguracao": "1963"
+    },
+    {
+      "estadio": "Estádio Municipal Papa Francisco",
+      "capacidade": 1545,
+      "cidade": "Fátima",
+      "equipa": "CD Fátima",
+      "inauguracao": "2005"
+    },
+    {
+      "estadio": "Estádio da Medideira",
+      "capacidade": 1500,
+      "cidade": "Amora",
+      "equipa": "Amora FC",
+      "inauguracao": "1926"
+    },
+    {
+      "estadio": "Estádio Municipal de Oliveira do Bairro",
+      "capacidade": 1500,
+      "cidade": "Oliveira do Bairro",
+      "equipa": "Oliveira do Bairro SC",
+      "inauguracao": "1980"
+    },
+    {
+      "estadio": "Parque Desportivo da AA Avanca",
+      "capacidade": 1500,
+      "cidade": "Avanca",
+      "equipa": "AA Avanca",
+      "inauguracao": "1937"
+    },
+    {
+      "estadio": "Estádio Municipal de Abrantes",
+      "capacidade": 1400,
+      "cidade": "Abrantes",
+      "equipa": "Sport Abrantes e Benfica",
+      "inauguracao": "2001"
+    },
+    {
+      "estadio": "Estádio Municipal de Mafra",
+      "capacidade": 1249,
+      "cidade": "Mafra",
+      "equipa": "CD Mafra",
+      "inauguracao": "1998"
+    },
+    {
+      "estadio": "Estádio Aurélio Pereira",
+      "capacidade": 1180,
+      "cidade": "Alcochete",
+      "equipa": "Sporting CP B",
+      "inauguracao": "21 de junho de 2002"
+    },
+    {
+      "estadio": "Campo da Cruz do Reguengo",
+      "capacidade": 1000,
+      "cidade": "Vila Verde",
+      "equipa": "Vilaverdense FC",
+      "inauguracao": "2005"
+    }
+  ],
+  "meta": {
+    "title": "Estádios de futebol de Portugal - Free Download",
+    "description": "Estádios de futebol portugueses ordenados por capacidade, com cidade, equipa residente e data de inauguração. Contains 137 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Estádios de futebol de Portugal | ListBase",
+    "seo_description": "Download Estádios de futebol de Portugal — 137 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 137 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_estádios_de_futebol_de_Portugal"
+    ]
+  }
+}
