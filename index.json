@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-14T02:37:44.799Z",
-  "total_datasets": 633,
-  "total_records": 765079,
+  "generated": "2026-12-15T02:21:50.455Z",
+  "total_datasets": 634,
+  "total_records": 765124,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -3016,6 +3016,31 @@
         "xlsx": {
           "name": "pt-docaria-conventual-por-regiao_PT.xlsx",
           "size": 9767
+        }
+      }
+    },
+    {
+      "id": "pt-pratos-e-doces-tipicos-portugueses",
+      "name": "Pratos, pães e doces típicos portugueses",
+      "category": "food",
+      "record_count": 45,
+      "columns": [
+        "nome",
+        "tipo",
+        "descricao",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/",
+      "updated": "2026-12",
+      "size": 9270,
+      "files": {
+        "csv": {
+          "name": "pt-pratos-e-doces-tipicos-portugueses_PT.csv",
+          "size": 4001
+        },
+        "xlsx": {
+          "name": "pt-pratos-e-doces-tipicos-portugueses_PT.xlsx",
+          "size": 9147
         }
       }
     },

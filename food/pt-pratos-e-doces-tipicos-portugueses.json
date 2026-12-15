@@ -1,0 +1,316 @@
+{
+  "id": "pt-pratos-e-doces-tipicos-portugueses",
+  "name": "Pratos, pães e doces típicos portugueses",
+  "title": "Pratos, pães e doces típicos portugueses",
+  "description": "Pratos de bacalhau, pães regionais, doçaria conventual e outras especialidades com Portugal como país de origem, segundo o Wikidata, com tipo de prato e breve descrição em português.",
+  "category": "food",
+  "source": "https://query.wikidata.org/",
+  "source_url": "https://query.wikidata.org/",
+  "updated": "2026-12",
+  "record_count": 45,
+  "columns": [
+    {
+      "key": "nome",
+      "label": "Nome",
+      "type": "string"
+    },
+    {
+      "key": "tipo",
+      "label": "Tipo",
+      "type": "string"
+    },
+    {
+      "key": "descricao",
+      "label": "Descricao",
+      "type": "string"
+    },
+    {
+      "key": "wikidata",
+      "label": "Wikidata",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nome": "Aletria",
+      "tipo": "sobremesa",
+      "descricao": "Sobremesa Portuguesa",
+      "wikidata": "Q9601457"
+    },
+    {
+      "nome": "Amêijoas à Bulhão Pato",
+      "tipo": "prato de amêijoas",
+      "descricao": "prato de amêijoas português",
+      "wikidata": "Q9611817"
+    },
+    {
+      "nome": "Arroz de marisco",
+      "tipo": "prato de marisco",
+      "descricao": "",
+      "wikidata": "Q703832"
+    },
+    {
+      "nome": "Arroz de Polvo",
+      "tipo": "prato",
+      "descricao": "prato da culinária portuguesa preparado com arroz e polvo",
+      "wikidata": "Q124435328"
+    },
+    {
+      "nome": "Açorda",
+      "tipo": "prato",
+      "descricao": "",
+      "wikidata": "Q7309432"
+    },
+    {
+      "nome": "Baba de camelo",
+      "tipo": "mousse",
+      "descricao": "Sobremesa portuguesa",
+      "wikidata": "Q84564532"
+    },
+    {
+      "nome": "Bacalhau com natas",
+      "tipo": "prato de peixe; prato de batata",
+      "descricao": "prato português de bacalhau",
+      "wikidata": "Q4838579"
+    },
+    {
+      "nome": "Bacalhau à Brás",
+      "tipo": "bacalhau; prato de peixe; prato de batata",
+      "descricao": "prato português de bacalhau",
+      "wikidata": "Q541392"
+    },
+    {
+      "nome": "Bacalhau à Gomes de Sá",
+      "tipo": "bacalhau; prato de peixe; prato de batata",
+      "descricao": "prato típico de bacalhau do Porto, Portugal",
+      "wikidata": "Q4838584"
+    },
+    {
+      "nome": "Bacalhau à Narcisa",
+      "tipo": "bacalhau; prato de peixe; prato de batata",
+      "descricao": "prato de bacalhau típico de Braga, Portugal",
+      "wikidata": "Q16496019"
+    },
+    {
+      "nome": "Bacalhau à Zé do Pipo",
+      "tipo": "bacalhau; prato de peixe; prato de batata",
+      "descricao": "prato português de bacalhau",
+      "wikidata": "Q4838586"
+    },
+    {
+      "nome": "Bica d'azeite",
+      "tipo": "pão",
+      "descricao": "pão tradicional português",
+      "wikidata": "Q18500460"
+    },
+    {
+      "nome": "Bolo de arroz",
+      "tipo": "queque",
+      "descricao": "Um clássico da pastelaria portuguesa",
+      "wikidata": "Q19903564"
+    },
+    {
+      "nome": "Bolo de Milho de Paraduça, Vale de Cambra",
+      "tipo": "pão",
+      "descricao": "Bolo de Milho de Paraduça, Vale de Cambra, registada no Festival do Pão de Albergaria-à-velha, Junho de 2025",
+      "wikidata": "Q134837243"
+    },
+    {
+      "nome": "Bolo do caco",
+      "tipo": "pão",
+      "descricao": "pão de trigo típico da Madeira, Portugal",
+      "wikidata": "Q3565924"
+    },
+    {
+      "nome": "Bolo-rainha",
+      "tipo": "bolo",
+      "descricao": "bolo-rei sem fruta cristalizada",
+      "wikidata": "Q137800680"
+    },
+    {
+      "nome": "Broa baixada da Mealhada",
+      "tipo": "pão",
+      "descricao": "broa típica confecionada com milho e trigo",
+      "wikidata": "Q139820043"
+    },
+    {
+      "nome": "Chouriço à bombeiro",
+      "tipo": "prato",
+      "descricao": "prato português de chouriço assado sobre uma chama de álcool num assador de mesa",
+      "wikidata": "Q142423387"
+    },
+    {
+      "nome": "Colo de freira",
+      "tipo": "doçaria",
+      "descricao": "doce tradicional de Portugal",
+      "wikidata": "Q139819495"
+    },
+    {
+      "nome": "Espetada",
+      "tipo": "prato",
+      "descricao": "",
+      "wikidata": "Q3097864"
+    },
+    {
+      "nome": "Espetada em pau de louro",
+      "tipo": "prato",
+      "descricao": "prato típico no Estreito de Câmara de Lobos, Madeira, Portugal",
+      "wikidata": "Q25429699"
+    },
+    {
+      "nome": "Fatias de Tomar",
+      "tipo": "sobremesa",
+      "descricao": "",
+      "wikidata": "Q10280270"
+    },
+    {
+      "nome": "Favas com chouriço",
+      "tipo": "prato",
+      "descricao": "",
+      "wikidata": "Q10280348"
+    },
+    {
+      "nome": "Fiambre",
+      "tipo": "fiambre",
+      "descricao": "",
+      "wikidata": "Q41521988"
+    },
+    {
+      "nome": "Fogaça da Feira",
+      "tipo": "pão doce",
+      "descricao": "pão doce português",
+      "wikidata": "Q10283147"
+    },
+    {
+      "nome": "Iscas",
+      "tipo": "prato",
+      "descricao": "prato português de fígado",
+      "wikidata": "Q10303883"
+    },
+    {
+      "nome": "Lapas grelhadas",
+      "tipo": "prato",
+      "descricao": "típico da culinária dos arquipélagos dos Açores e da Madeira",
+      "wikidata": "Q10316276"
+    },
+    {
+      "nome": "Manjar branco",
+      "tipo": "doçaria conventual",
+      "descricao": "doce tradicional de Coimbra, Portugal",
+      "wikidata": "Q139819775"
+    },
+    {
+      "nome": "Migas à alentejana",
+      "tipo": "prato",
+      "descricao": "",
+      "wikidata": "Q9032613"
+    },
+    {
+      "nome": "Natas do Céu",
+      "tipo": "sobremesa",
+      "descricao": "sobremesa portuguesa",
+      "wikidata": "Q2135193"
+    },
+    {
+      "nome": "Ovos moles de Aveiro",
+      "tipo": "prato à base de ovo",
+      "descricao": "doce típico de Aveiro, Portugal",
+      "wikidata": "Q983032"
+    },
+    {
+      "nome": "Pada de Vale de Ílhavo",
+      "tipo": "pão",
+      "descricao": "Pada de Vale de Ílhavo, registada no Festival do Pão de Albergaria-à-velha, Junho de 2025",
+      "wikidata": "Q134704040"
+    },
+    {
+      "nome": "Papo de anjo",
+      "tipo": "doçaria conventual",
+      "descricao": "doce de gemas de ovos cozidas em calda de açúcar de origem conventual portuguesa",
+      "wikidata": "Q7133047"
+    },
+    {
+      "nome": "Pastel de feijão",
+      "tipo": "confeito",
+      "descricao": "",
+      "wikidata": "Q10345990"
+    },
+    {
+      "nome": "Pataniscas de bacalhau",
+      "tipo": "bacalhau; prato de peixe; prato de batata",
+      "descricao": "prato típico português",
+      "wikidata": "Q5402844"
+    },
+    {
+      "nome": "Polvo à lagareiro",
+      "tipo": "prato de polvo; prato de batata",
+      "descricao": "prato português de polvo",
+      "wikidata": "Q10350921"
+    },
+    {
+      "nome": "Pudim das Clarissas",
+      "tipo": "doçaria",
+      "descricao": "pudim conventual de Coimbra, Portugal",
+      "wikidata": "Q139819866"
+    },
+    {
+      "nome": "Pão da Lagoinha",
+      "tipo": "pão",
+      "descricao": "pão tradicional em forno de lenha, da localidade da Lagoinha no concelho de Palmela",
+      "wikidata": "Q107525592"
+    },
+    {
+      "nome": "Pão de Mistura de Seia",
+      "tipo": "pão",
+      "descricao": "Pão de Mistura de Seia, registado na Quintal do Forno em Paços da Serra",
+      "wikidata": "Q134621732"
+    },
+    {
+      "nome": "Queijada de Sintra",
+      "tipo": "prato",
+      "descricao": "Doce tradicional português",
+      "wikidata": "Q124301857"
+    },
+    {
+      "nome": "Rosas da rainha",
+      "tipo": "doçaria conventual",
+      "descricao": "Doce português, tradicional de Coimbra, feito com massa quebrada, farinha de amêndoa e aromatizado com casca de laranja.",
+      "wikidata": "Q139819619"
+    },
+    {
+      "nome": "Tigelada",
+      "tipo": "sobremesa",
+      "descricao": "",
+      "wikidata": "Q104829802"
+    },
+    {
+      "nome": "Torta de Guimarães",
+      "tipo": "pastelaria",
+      "descricao": "Doce típico de Guimarães, Portugal",
+      "wikidata": "Q124971399"
+    },
+    {
+      "nome": "Tripas à moda do Porto",
+      "tipo": "prato de carne",
+      "descricao": "prato tradicional português",
+      "wikidata": "Q10384855"
+    },
+    {
+      "nome": "Xerém",
+      "tipo": "prato",
+      "descricao": "prato de milho triturado cozido em caldo originário de Portugal e tradicional no Nordeste brasileiro",
+      "wikidata": "Q10394334"
+    }
+  ],
+  "meta": {
+    "title": "Pratos, pães e doces típicos portugueses - Free Download",
+    "description": "Pratos de bacalhau, pães regionais, doçaria conventual e outras especialidades com Portugal como país de origem, segundo o Wikidata, com tipo de prato e breve descrição em português. Contains 45 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Pratos, pães e doces típicos portugueses | ListBase",
+    "seo_description": "Download Pratos, pães e doces típicos portugueses — 45 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 45 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://query.wikidata.org/"
+    ]
+  }
+}
