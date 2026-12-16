@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-16T02:15:03.485Z",
-  "total_datasets": 636,
-  "total_records": 765283,
+  "generated": "2026-12-16T02:19:16.572Z",
+  "total_datasets": 637,
+  "total_records": 765305,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "health",
@@ -3211,6 +3211,32 @@
         "xlsx": {
           "name": "pt-apelidos-portugal_PT.xlsx",
           "size": 8825
+        }
+      }
+    },
+    {
+      "id": "pt-br-maiores-ilhas-do-brasil",
+      "name": "Maiores ilhas do Brasil",
+      "category": "geography",
+      "record_count": 22,
+      "columns": [
+        "posicao",
+        "nome",
+        "area_km2",
+        "populacao",
+        "estado"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_ilhas_do_Brasil",
+      "updated": "2026-12",
+      "size": 4777,
+      "files": {
+        "csv": {
+          "name": "pt-br-maiores-ilhas-do-brasil_PT.csv",
+          "size": 1204
+        },
+        "xlsx": {
+          "name": "pt-br-maiores-ilhas-do-brasil_PT.xlsx",
+          "size": 7672
         }
       }
     },

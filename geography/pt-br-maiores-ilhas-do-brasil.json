@@ -1,0 +1,205 @@
+{
+  "id": "pt-br-maiores-ilhas-do-brasil",
+  "name": "Maiores ilhas do Brasil",
+  "title": "Maiores ilhas do Brasil",
+  "description": "As maiores ilhas do Brasil por área (km²), com população e estado (Wikipédia).",
+  "category": "geography",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_ilhas_do_Brasil",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_ilhas_do_Brasil",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "posicao",
+      "label": "Posicao",
+      "type": "number"
+    },
+    {
+      "key": "nome",
+      "label": "Nome",
+      "type": "string"
+    },
+    {
+      "key": "area_km2",
+      "label": "Area Km2",
+      "type": "number"
+    },
+    {
+      "key": "populacao",
+      "label": "Populacao",
+      "type": "number"
+    },
+    {
+      "key": "estado",
+      "label": "Estado",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "posicao": 1,
+      "nome": "Ilha do Marajó",
+      "area_km2": 40100,
+      "populacao": 533397,
+      "estado": "Pará"
+    },
+    {
+      "posicao": 2,
+      "nome": "Ilha do Bananal",
+      "area_km2": 20000,
+      "populacao": 15000,
+      "estado": "Tocantins"
+    },
+    {
+      "posicao": 3,
+      "nome": "Upaon-Açu",
+      "area_km2": 1410.015,
+      "populacao": 1408397,
+      "estado": "Maranhão"
+    },
+    {
+      "posicao": 4,
+      "nome": "Ilha de Santa Catarina",
+      "area_km2": 424.4,
+      "populacao": 461524,
+      "estado": "Santa Catarina"
+    },
+    {
+      "posicao": 5,
+      "nome": "Ilha de Tinharé",
+      "area_km2": 400,
+      "populacao": "",
+      "estado": "Bahia"
+    },
+    {
+      "posicao": 6,
+      "nome": "Ilha de São Sebastião",
+      "area_km2": 346,
+      "populacao": 26011,
+      "estado": "São Paulo"
+    },
+    {
+      "posicao": 7,
+      "nome": "Ilha de São Francisco do Sul",
+      "area_km2": 327,
+      "populacao": 40030,
+      "estado": "Santa Catarina"
+    },
+    {
+      "posicao": 8,
+      "nome": "Ilha Grande",
+      "area_km2": 193,
+      "populacao": 5000,
+      "estado": "Rio de Janeiro"
+    },
+    {
+      "posicao": 9,
+      "nome": "Ilha Comprida",
+      "area_km2": 188,
+      "populacao": 10090,
+      "estado": "São Paulo"
+    },
+    {
+      "posicao": 10,
+      "nome": "Ilha de Itaparica",
+      "area_km2": 146,
+      "populacao": 58000,
+      "estado": "Bahia"
+    },
+    {
+      "posicao": 11,
+      "nome": "Ilha de Santo Amaro",
+      "area_km2": 143,
+      "populacao": 304274,
+      "estado": "São Paulo"
+    },
+    {
+      "posicao": 12,
+      "nome": "Ilha do Cardoso",
+      "area_km2": 135,
+      "populacao": 470,
+      "estado": "São Paulo"
+    },
+    {
+      "posicao": 13,
+      "nome": "Ilha de Itamaracá",
+      "area_km2": 67,
+      "populacao": 25789,
+      "estado": "Pernambuco"
+    },
+    {
+      "posicao": 14,
+      "nome": "Ilha de São Vicente (Brasil)",
+      "area_km2": 57.4,
+      "populacao": 700000,
+      "estado": "São Paulo"
+    },
+    {
+      "posicao": 15,
+      "nome": "Ilha de Vitória",
+      "area_km2": 43,
+      "populacao": 322869,
+      "estado": "Espírito Santo"
+    },
+    {
+      "posicao": 16,
+      "nome": "Ilha do Governador",
+      "area_km2": 43,
+      "populacao": 450000,
+      "estado": "Rio de Janeiro"
+    },
+    {
+      "posicao": 17,
+      "nome": "Ilha dos Marinheiros",
+      "area_km2": 39.28,
+      "populacao": 1400,
+      "estado": "Rio Grande do Sul"
+    },
+    {
+      "posicao": 18,
+      "nome": "Ilha de Maracá",
+      "area_km2": 30,
+      "populacao": "",
+      "estado": "Amapá"
+    },
+    {
+      "posicao": 19,
+      "nome": "Fernando de Noronha",
+      "area_km2": 17,
+      "populacao": 3108,
+      "estado": "Pernambuco"
+    },
+    {
+      "posicao": 20,
+      "nome": "Trindade e Martim Vaz",
+      "area_km2": 9.2,
+      "populacao": "",
+      "estado": "Espírito Santo"
+    },
+    {
+      "posicao": 21,
+      "nome": "Ilha da Restinga",
+      "area_km2": 5,
+      "populacao": "",
+      "estado": "Paraíba"
+    },
+    {
+      "posicao": 22,
+      "nome": "Ilha dos Valadares",
+      "area_km2": 2.8,
+      "populacao": 22000,
+      "estado": "Paraná"
+    }
+  ],
+  "meta": {
+    "title": "Maiores ilhas do Brasil - Free Download",
+    "description": "As maiores ilhas do Brasil por área (km²), com população e estado (Wikipédia). Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Maiores ilhas do Brasil | ListBase",
+    "seo_description": "Download Maiores ilhas do Brasil — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_ilhas_do_Brasil"
+    ]
+  }
+}
