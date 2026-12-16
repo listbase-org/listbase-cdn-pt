@@ -1,0 +1,151 @@
+{
+  "id": "pt-br-maiores-rios-do-brasil",
+  "name": "Maiores rios do Brasil",
+  "title": "Maiores rios do Brasil",
+  "description": "Os rios mais longos do Brasil com a respetiva foz e comprimento em quilómetros (Wikipédia).",
+  "category": "geography",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_rios_do_Brasil",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_rios_do_Brasil",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "rio",
+      "label": "Rio",
+      "type": "string"
+    },
+    {
+      "key": "foz",
+      "label": "Foz",
+      "type": "string"
+    },
+    {
+      "key": "comprimento_km",
+      "label": "Comprimento Km",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rio": "Rio Amazonas",
+      "foz": "Oceano Atlântico",
+      "comprimento_km": 6992
+    },
+    {
+      "rio": "Rio Paraná",
+      "foz": "Rio da Prata",
+      "comprimento_km": 3998
+    },
+    {
+      "rio": "Rio Purus",
+      "foz": "",
+      "comprimento_km": 3400
+    },
+    {
+      "rio": "Rio Madeira",
+      "foz": "Rio Amazonas",
+      "comprimento_km": 3315
+    },
+    {
+      "rio": "Rio São Francisco",
+      "foz": "Oceano Atlântico",
+      "comprimento_km": 2863
+    },
+    {
+      "rio": "Rio Paraguai",
+      "foz": "Rio Paraná",
+      "comprimento_km": 2695
+    },
+    {
+      "rio": "Rio Tocantins",
+      "foz": "Oceano Atlântico",
+      "comprimento_km": 2460
+    },
+    {
+      "rio": "Rio Juruá",
+      "foz": "Rio Amazonas",
+      "comprimento_km": 2410
+    },
+    {
+      "rio": "Rio Araguaia",
+      "foz": "Rio Tocantins",
+      "comprimento_km": 2115
+    },
+    {
+      "rio": "Rio Xingu",
+      "foz": "Rio Amazonas",
+      "comprimento_km": 1870
+    },
+    {
+      "rio": "Rio Parnaíba",
+      "foz": "Oceano Atlântico",
+      "comprimento_km": 1850
+    },
+    {
+      "rio": "Rio Tapajós",
+      "foz": "Rio Amazonas",
+      "comprimento_km": 1784
+    },
+    {
+      "rio": "Rio Uruguai",
+      "foz": "Rio da Prata",
+      "comprimento_km": 1770
+    },
+    {
+      "rio": "Rio Negro",
+      "foz": "Rio Amazonas",
+      "comprimento_km": 1700
+    },
+    {
+      "rio": "Rio Guaporé",
+      "foz": "Rio Mamoré",
+      "comprimento_km": 1749
+    },
+    {
+      "rio": "Rio Içá",
+      "foz": "Rio Amazonas",
+      "comprimento_km": 1645
+    },
+    {
+      "rio": "Rio Grande",
+      "foz": "Rio Paraná",
+      "comprimento_km": 1360
+    },
+    {
+      "rio": "Rio Iguaçu",
+      "foz": "Rio Paraná",
+      "comprimento_km": 1320
+    },
+    {
+      "rio": "Rio Iriri",
+      "foz": "Rio Xingu",
+      "comprimento_km": 1300
+    },
+    {
+      "rio": "Rio Juruena",
+      "foz": "Rio Tapajós",
+      "comprimento_km": 1240
+    },
+    {
+      "rio": "Rio Paraíba do Sul",
+      "foz": "Oceano Atlântico",
+      "comprimento_km": 1137
+    },
+    {
+      "rio": "Rio Tietê",
+      "foz": "Rio Paraná",
+      "comprimento_km": 1136
+    }
+  ],
+  "meta": {
+    "title": "Maiores rios do Brasil - Free Download",
+    "description": "Os rios mais longos do Brasil com a respetiva foz e comprimento em quilómetros (Wikipédia). Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Maiores rios do Brasil | ListBase",
+    "seo_description": "Download Maiores rios do Brasil — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_rios_do_Brasil"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-15T02:23:36.229Z",
-  "total_datasets": 635,
-  "total_records": 765261,
+  "generated": "2026-12-16T02:15:03.485Z",
+  "total_datasets": 636,
+  "total_records": 765283,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "health",
@@ -3211,6 +3211,30 @@
         "xlsx": {
           "name": "pt-apelidos-portugal_PT.xlsx",
           "size": 8825
+        }
+      }
+    },
+    {
+      "id": "pt-br-maiores-rios-do-brasil",
+      "name": "Maiores rios do Brasil",
+      "category": "geography",
+      "record_count": 22,
+      "columns": [
+        "rio",
+        "foz",
+        "comprimento_km"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_rios_do_Brasil",
+      "updated": "2026-12",
+      "size": 3560,
+      "files": {
+        "csv": {
+          "name": "pt-br-maiores-rios-do-brasil_PT.csv",
+          "size": 840
+        },
+        "xlsx": {
+          "name": "pt-br-maiores-rios-do-brasil_PT.xlsx",
+          "size": 7297
         }
       }
     },
