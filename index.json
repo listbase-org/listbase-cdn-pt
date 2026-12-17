@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-17T02:12:57.134Z",
-  "total_datasets": 638,
-  "total_records": 765349,
+  "generated": "2026-12-17T02:21:21.090Z",
+  "total_datasets": 639,
+  "total_records": 765467,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -17183,6 +17183,36 @@
         "xlsx": {
           "name": "pt-br-satelites-brasileiros_PT.xlsx",
           "size": 9787
+        }
+      }
+    },
+    {
+      "id": "pt-elementos-quimicos",
+      "name": "Lista de elementos químicos",
+      "category": "science",
+      "record_count": 118,
+      "columns": [
+        "z",
+        "simbolo",
+        "nome",
+        "origem_do_nome",
+        "massa_atomica_relativa",
+        "grupo",
+        "periodo",
+        "ano_de_descoberta",
+        "descobridor"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_elementos_qu%C3%ADmicos",
+      "updated": "2026-12",
+      "size": 38868,
+      "files": {
+        "csv": {
+          "name": "pt-elementos-quimicos_PT.csv",
+          "size": 13638
+        },
+        "xlsx": {
+          "name": "pt-elementos-quimicos_PT.xlsx",
+          "size": 16894
         }
       }
     },
