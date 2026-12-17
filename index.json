@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-16T02:19:16.572Z",
-  "total_datasets": 637,
-  "total_records": 765305,
+  "generated": "2026-12-17T02:12:57.134Z",
+  "total_datasets": 638,
+  "total_records": 765349,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 21
+      "dataset_count": 22
     }
   ],
   "datasets": [
@@ -21685,6 +21685,32 @@
         "xlsx": {
           "name": "pt-unlocode-portugal_PT.xlsx",
           "size": 94466
+        }
+      }
+    },
+    {
+      "id": "pt-antigas-unidades-de-medida",
+      "name": "Antigas unidades de medida portuguesas",
+      "category": "units",
+      "record_count": 44,
+      "columns": [
+        "nome",
+        "grandeza",
+        "subdivide_se_em",
+        "valor_relativo",
+        "equivalencia_metrica"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Antigas_unidades_de_medida_portuguesas",
+      "updated": "2026-12",
+      "size": 10767,
+      "files": {
+        "csv": {
+          "name": "pt-antigas-unidades-de-medida_PT.csv",
+          "size": 3384
+        },
+        "xlsx": {
+          "name": "pt-antigas-unidades-de-medida_PT.xlsx",
+          "size": 8740
         }
       }
     },

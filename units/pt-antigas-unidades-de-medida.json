@@ -1,0 +1,359 @@
+{
+  "id": "pt-antigas-unidades-de-medida",
+  "name": "Antigas unidades de medida portuguesas",
+  "title": "Antigas unidades de medida portuguesas",
+  "description": "Unidades tradicionais de comprimento, área, capacidade e peso usadas em Portugal antes do sistema métrico, com subdivisões e equivalência métrica.",
+  "category": "units",
+  "source": "https://pt.wikipedia.org/wiki/Antigas_unidades_de_medida_portuguesas",
+  "source_url": "https://pt.wikipedia.org/wiki/Antigas_unidades_de_medida_portuguesas",
+  "updated": "2026-12",
+  "record_count": 44,
+  "columns": [
+    {
+      "key": "nome",
+      "label": "Nome",
+      "type": "string"
+    },
+    {
+      "key": "grandeza",
+      "label": "Grandeza",
+      "type": "string"
+    },
+    {
+      "key": "subdivide_se_em",
+      "label": "Subdivide Se Em",
+      "type": "string"
+    },
+    {
+      "key": "valor_relativo",
+      "label": "Valor Relativo",
+      "type": "string"
+    },
+    {
+      "key": "equivalencia_metrica",
+      "label": "Equivalencia Metrica",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nome": "Légua de 18 ao grau",
+      "grandeza": "Medidas itinerárias",
+      "subdivide_se_em": "",
+      "valor_relativo": "10/9",
+      "equivalencia_metrica": "6 173 m"
+    },
+    {
+      "nome": "Légua de 20 ao grau",
+      "grandeza": "Medidas itinerárias",
+      "subdivide_se_em": "3 milhas geográficas",
+      "valor_relativo": "1",
+      "equivalencia_metrica": "5 555 m"
+    },
+    {
+      "nome": "Milha geográfica",
+      "grandeza": "Medidas itinerárias",
+      "subdivide_se_em": "",
+      "valor_relativo": "1/3",
+      "equivalencia_metrica": "1 851 m"
+    },
+    {
+      "nome": "Braça",
+      "grandeza": "Medidas lineares",
+      "subdivide_se_em": "2 varas",
+      "valor_relativo": "2",
+      "equivalencia_metrica": "2,2 m"
+    },
+    {
+      "nome": "Toesa",
+      "grandeza": "Medidas lineares",
+      "subdivide_se_em": "6 pés",
+      "valor_relativo": "1 4/5",
+      "equivalencia_metrica": "1,98 m"
+    },
+    {
+      "nome": "Passo geométrico",
+      "grandeza": "Medidas lineares",
+      "subdivide_se_em": "5 pés",
+      "valor_relativo": "1 1/2",
+      "equivalencia_metrica": "1,65 m"
+    },
+    {
+      "nome": "Vara",
+      "grandeza": "Medidas lineares",
+      "subdivide_se_em": "5 palmos",
+      "valor_relativo": "1",
+      "equivalencia_metrica": "1,1 m"
+    },
+    {
+      "nome": "Côvado",
+      "grandeza": "Medidas lineares",
+      "subdivide_se_em": "3 palmos de côvado",
+      "valor_relativo": "34/55",
+      "equivalencia_metrica": "0,68 m"
+    },
+    {
+      "nome": "Pé",
+      "grandeza": "Medidas lineares",
+      "subdivide_se_em": "12 polegadas",
+      "valor_relativo": "3/10",
+      "equivalencia_metrica": "0,33 m"
+    },
+    {
+      "nome": "Palmo de côvado",
+      "grandeza": "Medidas lineares",
+      "subdivide_se_em": "8 polegadas de côvado",
+      "valor_relativo": "34/165",
+      "equivalencia_metrica": "0,227 m"
+    },
+    {
+      "nome": "Palmo de craveira",
+      "grandeza": "Medidas lineares",
+      "subdivide_se_em": "8 polegadas",
+      "valor_relativo": "1/5",
+      "equivalencia_metrica": "0,22 m"
+    },
+    {
+      "nome": "Palmo da Junta do Comércio",
+      "grandeza": "Medidas lineares",
+      "subdivide_se_em": "10 polegadas da Junta",
+      "valor_relativo": "91/500",
+      "equivalencia_metrica": "0,20 m"
+    },
+    {
+      "nome": "Polegada de côvado",
+      "grandeza": "Medidas lineares",
+      "subdivide_se_em": "",
+      "valor_relativo": "34/1 320",
+      "equivalencia_metrica": "28,33 mm"
+    },
+    {
+      "nome": "Polegada",
+      "grandeza": "Medidas lineares",
+      "subdivide_se_em": "12 linhas",
+      "valor_relativo": "1/40",
+      "equivalencia_metrica": "27,5 mm"
+    },
+    {
+      "nome": "Polegada da Junta do Comércio",
+      "grandeza": "Medidas lineares",
+      "subdivide_se_em": "",
+      "valor_relativo": "91/5 000",
+      "equivalencia_metrica": "20 mm"
+    },
+    {
+      "nome": "Linha",
+      "grandeza": "Medidas lineares",
+      "subdivide_se_em": "12 pontos",
+      "valor_relativo": "1/480",
+      "equivalencia_metrica": "2,29 mm"
+    },
+    {
+      "nome": "Ponto",
+      "grandeza": "Medidas lineares",
+      "subdivide_se_em": "",
+      "valor_relativo": "1/5 760",
+      "equivalencia_metrica": "0,19 mm"
+    },
+    {
+      "nome": "Braça quadrada",
+      "grandeza": "Medidas de superfície",
+      "subdivide_se_em": "100 palmos quadrados",
+      "valor_relativo": "4",
+      "equivalencia_metrica": "4,84 m²"
+    },
+    {
+      "nome": "Vara quadrada",
+      "grandeza": "Medidas de superfície",
+      "subdivide_se_em": "25 palmos quadrados",
+      "valor_relativo": "1",
+      "equivalencia_metrica": "1,21 m²"
+    },
+    {
+      "nome": "Palmo quadrado",
+      "grandeza": "Medidas de superfície",
+      "subdivide_se_em": "64 polegadas quadradas",
+      "valor_relativo": "1/25",
+      "equivalencia_metrica": "484 cm²"
+    },
+    {
+      "nome": "Polegada quadrada",
+      "grandeza": "Medidas de superfície",
+      "subdivide_se_em": "144 linhas quadradas",
+      "valor_relativo": "1/1 600",
+      "equivalencia_metrica": "7,5625 cm²"
+    },
+    {
+      "nome": "Moio",
+      "grandeza": "Medidas de capacidade para secos de Lisboa",
+      "subdivide_se_em": "15 fangas",
+      "valor_relativo": "1",
+      "equivalencia_metrica": "828 l"
+    },
+    {
+      "nome": "Fanga",
+      "grandeza": "Medidas de capacidade para secos de Lisboa",
+      "subdivide_se_em": "4 alqueires",
+      "valor_relativo": "1/15",
+      "equivalencia_metrica": "55,2 l"
+    },
+    {
+      "nome": "Alqueire",
+      "grandeza": "Medidas de capacidade para secos de Lisboa",
+      "subdivide_se_em": "4 quartas",
+      "valor_relativo": "1/60",
+      "equivalencia_metrica": "13,8 l"
+    },
+    {
+      "nome": "Quarta",
+      "grandeza": "Medidas de capacidade para secos de Lisboa",
+      "subdivide_se_em": "2 oitavas",
+      "valor_relativo": "1/240",
+      "equivalencia_metrica": "3,45 l"
+    },
+    {
+      "nome": "Oitava",
+      "grandeza": "Medidas de capacidade para secos de Lisboa",
+      "subdivide_se_em": "2 maquias",
+      "valor_relativo": "1/480",
+      "equivalencia_metrica": "1,725 l"
+    },
+    {
+      "nome": "Maquia",
+      "grandeza": "Medidas de capacidade para secos de Lisboa",
+      "subdivide_se_em": "2 selamins",
+      "valor_relativo": "1/960",
+      "equivalencia_metrica": "0,8625 l"
+    },
+    {
+      "nome": "Selamim",
+      "grandeza": "Medidas de capacidade para secos de Lisboa",
+      "subdivide_se_em": "2 meios-selamins",
+      "valor_relativo": "1/1 920",
+      "equivalencia_metrica": "0,43125 l"
+    },
+    {
+      "nome": "meio-selamim",
+      "grandeza": "Medidas de capacidade para secos de Lisboa",
+      "subdivide_se_em": "2 quartos de selamim",
+      "valor_relativo": "1/3 840",
+      "equivalencia_metrica": "0,215625 l"
+    },
+    {
+      "nome": "quarto de selamim",
+      "grandeza": "Medidas de capacidade para secos de Lisboa",
+      "subdivide_se_em": "",
+      "valor_relativo": "1/7 680",
+      "equivalencia_metrica": "0,1078125 l"
+    },
+    {
+      "nome": "Tonel",
+      "grandeza": "Medidas de capacidade para líquidos de Lisboa",
+      "subdivide_se_em": "2 pipas",
+      "valor_relativo": "600",
+      "equivalencia_metrica": "840 l"
+    },
+    {
+      "nome": "Pipa",
+      "grandeza": "Medidas de capacidade para líquidos de Lisboa",
+      "subdivide_se_em": "25 almudes",
+      "valor_relativo": "300",
+      "equivalencia_metrica": "420 l"
+    },
+    {
+      "nome": "Almude",
+      "grandeza": "Medidas de capacidade para líquidos de Lisboa",
+      "subdivide_se_em": "2 potes",
+      "valor_relativo": "12",
+      "equivalencia_metrica": "16,8 l"
+    },
+    {
+      "nome": "Pote (1)",
+      "grandeza": "Medidas de capacidade para líquidos de Lisboa",
+      "subdivide_se_em": "6 canadas",
+      "valor_relativo": "6",
+      "equivalencia_metrica": "8,4 l"
+    },
+    {
+      "nome": "Canada",
+      "grandeza": "Medidas de capacidade para líquidos de Lisboa",
+      "subdivide_se_em": "4 quartilhos",
+      "valor_relativo": "1",
+      "equivalencia_metrica": "1,4 l"
+    },
+    {
+      "nome": "Quartilho",
+      "grandeza": "Medidas de capacidade para líquidos de Lisboa",
+      "subdivide_se_em": "2 meios-quartilhos",
+      "valor_relativo": "1/4",
+      "equivalencia_metrica": "0,35 l"
+    },
+    {
+      "nome": "Meio-quartilho",
+      "grandeza": "Medidas de capacidade para líquidos de Lisboa",
+      "subdivide_se_em": "2 quartos de quartilho",
+      "valor_relativo": "1/8",
+      "equivalencia_metrica": "0,175 l"
+    },
+    {
+      "nome": "Quarto de quartilho",
+      "grandeza": "Medidas de capacidade para líquidos de Lisboa",
+      "subdivide_se_em": "",
+      "valor_relativo": "1/16",
+      "equivalencia_metrica": "0,0875 l"
+    },
+    {
+      "nome": "Quilate",
+      "grandeza": "Toque de Ouro",
+      "subdivide_se_em": "4 grãos",
+      "valor_relativo": "",
+      "equivalencia_metrica": "41,66 milésimas (1/24)"
+    },
+    {
+      "nome": "Grão",
+      "grandeza": "Toque de Ouro",
+      "subdivide_se_em": "8 oitavas",
+      "valor_relativo": "",
+      "equivalencia_metrica": "10,42 milésimas (1/96)"
+    },
+    {
+      "nome": "Oitava",
+      "grandeza": "Toque de Ouro",
+      "subdivide_se_em": "",
+      "valor_relativo": "",
+      "equivalencia_metrica": "1,3 milésimas (1/768)"
+    },
+    {
+      "nome": "Dinheiro",
+      "grandeza": "Toque de Prata",
+      "subdivide_se_em": "24 grãos",
+      "valor_relativo": "",
+      "equivalencia_metrica": "83,33 milésimas"
+    },
+    {
+      "nome": "Grão do dinheiro",
+      "grandeza": "Toque de Prata",
+      "subdivide_se_em": "4 quartas",
+      "valor_relativo": "",
+      "equivalencia_metrica": "3,47 milésimas"
+    },
+    {
+      "nome": "Quarta",
+      "grandeza": "Toque de Prata",
+      "subdivide_se_em": "",
+      "valor_relativo": "",
+      "equivalencia_metrica": "0,87 milésimas"
+    }
+  ],
+  "meta": {
+    "title": "Antigas unidades de medida portuguesas - Free Download",
+    "description": "Unidades tradicionais de comprimento, área, capacidade e peso usadas em Portugal antes do sistema métrico, com subdivisões e equivalência métrica. Contains 44 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Antigas unidades de medida portuguesas | ListBase",
+    "seo_description": "Download Antigas unidades de medida portuguesas — 44 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 44 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Antigas_unidades_de_medida_portuguesas"
+    ]
+  }
+}
