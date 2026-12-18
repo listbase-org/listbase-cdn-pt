@@ -1,0 +1,331 @@
+{
+  "id": "pt-autoestradas-portugal",
+  "name": "Autoestradas de Portugal",
+  "title": "Autoestradas de Portugal",
+  "description": "Lista das autoestradas de Portugal com número, designação, percurso, extensão em quilómetros e situação atual.",
+  "category": "transport",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 40,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "string"
+    },
+    {
+      "key": "designation",
+      "label": "Designation",
+      "type": "string"
+    },
+    {
+      "key": "route",
+      "label": "Route",
+      "type": "string"
+    },
+    {
+      "key": "length_km",
+      "label": "Length Km",
+      "type": "number"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "A 1",
+      "designation": "Autoestrada do Norte",
+      "route": "Lisboa – Vila Franca de Xira – Santarém – Fátima – Leiria – Pombal – Coimbra – Mealhada – Aveiro – Albergaria-a-Velha – Estarreja – Santa Maria da Feira – Vila Nova de Gaia – Porto",
+      "length_km": 302,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 2",
+      "designation": "Autoestrada do Sul",
+      "route": "Lisboa – Almada – Seixal – Barreiro – Palmela – Setúbal – Alcácer do Sal – Grândola – Aljustrel – Ourique – Castro Verde – Almodôvar – Paderne",
+      "length_km": 241,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 3",
+      "designation": "Autoestrada Entre-Douro-e-Minho",
+      "route": "Porto – Santo Tirso – Trofa – Vila Nova de Famalicão – Braga – Valença – Espanha",
+      "length_km": 112,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 4",
+      "designation": "Autoestrada Transmontana",
+      "route": "Matosinhos – Porto – Maia – Ermesinde – Valongo – Paredes – Penafiel – Amarante – Vila Real – Mirandela – Macedo de Cavaleiros – Bragança – Espanha",
+      "length_km": 223,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 5",
+      "designation": "Autoestrada da Costa do Estoril",
+      "route": "Lisboa – Oeiras – Cascais",
+      "length_km": 25,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 6",
+      "designation": "Autoestrada do Alentejo",
+      "route": "Marateca – Vendas Novas – Montemor-o-Novo – Évora – Estremoz – Borba – Elvas – Espanha",
+      "length_km": 158,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 7",
+      "designation": "Autoestrada do Gerês",
+      "route": "Póvoa de Varzim – Vila Nova de Famalicão – Guimarães – Fafe – Vila Pouca de Aguiar",
+      "length_km": 104,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 8",
+      "designation": "Autoestrada do Oeste",
+      "route": "Lisboa – Odivelas – Loures – Torres Vedras – Caldas da Rainha – Alcobaça – Marinha Grande – Leiria",
+      "length_km": 136,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 8-1",
+      "designation": "Circular Oriental de Leiria",
+      "route": "Leiria Norte – Pousos",
+      "length_km": 3,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 9",
+      "designation": "Circular Regional Exterior de Lisboa",
+      "route": "Lisboa – Oeiras – Queluz – Amadora – Loures – Alverca do Ribatejo",
+      "length_km": 34,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 10",
+      "designation": "Autoestrada do Ribatejo",
+      "route": "Alverca do Ribatejo – Arruda dos Vinhos – Benavente – Samora Correia – Santo Estêvão",
+      "length_km": 40,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 11",
+      "designation": "Autoestrada do Baixo Minho",
+      "route": "Apúlia – Barcelos – Braga – Guimarães – Lousada – Felgueiras – Amarante",
+      "length_km": 71,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 12",
+      "designation": "Autoestrada do Sul do Tejo",
+      "route": "Lisboa – Montijo – Setúbal",
+      "length_km": 43,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 13",
+      "designation": "Autoestrada do Pinhal Interior",
+      "route": "Marateca – Salvaterra de Magos – Almeirim – Santarém Atalaia – Tomar – Coimbra",
+      "length_km": 163,
+      "status": "Parcialmente em serviço Almeirim – Atalaia (44 km) Coimbra – Souselas (13 km)"
+    },
+    {
+      "number": "A 13-1",
+      "designation": "Radial de Coimbra",
+      "route": "Almalaguês – Condeixa-a-Nova",
+      "length_km": 9,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 14",
+      "designation": "Autoestrada do Baixo Mondego",
+      "route": "Coimbra – Cantanhede – Figueira da Foz",
+      "length_km": 40,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 15",
+      "designation": "Autoestrada do Atlântico",
+      "route": "Santarém – Rio Maior – Caldas da Rainha",
+      "length_km": 40,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 16",
+      "designation": "Circular Exterior da Área Metropolitana de Lisboa",
+      "route": "Cascais – Sintra – Agualva-Cacém – Belas",
+      "length_km": 23,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 17",
+      "designation": "Autoestrada do Litoral Centro",
+      "route": "Marinha Grande – Leiria – Figueira da Foz – Ílhavo – Aveiro",
+      "length_km": 117,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 18",
+      "designation": "Autoestrada de Lisboa Norte",
+      "route": "Torres Vedras – Carregado",
+      "length_km": "",
+      "status": "Em projeto"
+    },
+    {
+      "number": "A 19",
+      "designation": "Variante da Batalha",
+      "route": "Batalha – Leiria",
+      "length_km": 16,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 20",
+      "designation": "Circular Regional Interior do Porto",
+      "route": "Vila Nova de Gaia – Porto",
+      "length_km": 17,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 21",
+      "designation": "Autoestrada de Mafra",
+      "route": "Ericeira – Mafra – Venda do Pinheiro",
+      "length_km": 21,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 22",
+      "designation": "Via do Infante de Sagres",
+      "route": "Bensafrim – Lagos – Portimão – Lagoa – Silves – Albufeira – Loulé – Faro – Olhão – Tavira – Vila Real de Santo António – Espanha",
+      "length_km": 132,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 23",
+      "designation": "Autoestrada da Beira Interior",
+      "route": "Zibreira – Torres Novas – Entroncamento – Abrantes – Castelo Branco – Fundão – Covilhã – Guarda",
+      "length_km": 215,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 24",
+      "designation": "Autoestrada do Interior Norte",
+      "route": "Viseu – Lamego – Peso da Régua – Vila Real – Vila Pouca de Aguiar – Chaves – Vila Verde da Raia – Espanha",
+      "length_km": 161,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 25",
+      "designation": "Autoestrada das Beiras Litoral e Alta",
+      "route": "Barra – Ílhavo – Aveiro – Albergaria-a-Velha – Vouzela – Viseu – Mangualde – Guarda – Vilar Formoso – Espanha",
+      "length_km": 196,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 26",
+      "designation": "Autoestrada do Baixo Alentejo",
+      "route": "Sines – Santiago do Cacém Grândola – Ferreira do Alentejo",
+      "length_km": 22,
+      "status": "Parcialmente em serviço S. do Cacém – Grândola (39 km) Ferreira do Alentejo – Beja (37 km)"
+    },
+    {
+      "number": "A 26-1",
+      "designation": "Variante de Sines",
+      "route": "Sines – Vila Nova de Santo André",
+      "length_km": 8,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 27",
+      "designation": "Autoestrada do Vale do Lima",
+      "route": "Viana do Castelo – Ponte de Lima",
+      "length_km": 25,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 28",
+      "designation": "Autoestrada do Litoral Norte",
+      "route": "Porto – Matosinhos – Vila do Conde – Póvoa de Varzim – Esposende – Viana do Castelo – Caminha",
+      "length_km": 94,
+      "status": "Parcialmente em serviço Vilar de Mouros – Valença (~18 km)"
+    },
+    {
+      "number": "A 29",
+      "designation": "Autoestrada da Costa da Prata",
+      "route": "Angeja – Aveiro – Estarreja – Ovar – Esmoriz – Espinho – Vila Nova de Gaia",
+      "length_km": 54,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 32",
+      "designation": "Autoestrada Entre-Douro-e-Vouga",
+      "route": "Oliveira de Azeméis – São João da Madeira – Vila Nova de Gaia",
+      "length_km": 33,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 33",
+      "designation": "Circular Regional Interior da Península de Setúbal",
+      "route": "Costa da Caparica – Almada – Seixal – Barreiro – Moita – Montijo",
+      "length_km": 37,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 35",
+      "designation": "Autoestrada da Beira Alta",
+      "route": "Santa Comba Dão – Carregal do Sal – Canas de Senhorim",
+      "length_km": 22,
+      "status": "Parcialmente em serviço Canas de Senhorim – Mangualde (22 km)"
+    },
+    {
+      "number": "A 41",
+      "designation": "Circular Regional Exterior do Porto",
+      "route": "Freixieiro – Matosinhos – Maia – Alfena – Valongo – Gandra – Vila Nova de Gaia – Argoncilhe – Espinho",
+      "length_km": 62,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 42",
+      "designation": "Autoestrada do Douro Litoral",
+      "route": "Seroa – Lordelo – Paços de Ferreira – Freamunde – Lousada – Felgueiras",
+      "length_km": 24,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 43",
+      "designation": "Via Rápida de Gondomar",
+      "route": "Porto – Gondomar – Valbom",
+      "length_km": 16,
+      "status": "Em serviço"
+    },
+    {
+      "number": "A 44",
+      "designation": "Radial de Vila Nova de Gaia",
+      "route": "Vila Nova de Gaia – Freixo Sul",
+      "length_km": 8,
+      "status": "Em serviço"
+    },
+    {
+      "number": "VRI",
+      "designation": "Via Regional Interior",
+      "route": "Custoais – Aeroporto Francisco Sá Carneiro",
+      "length_km": 3,
+      "status": "Em serviço"
+    }
+  ],
+  "meta": {
+    "title": "Autoestradas de Portugal - Free Download",
+    "description": "Lista das autoestradas de Portugal com número, designação, percurso, extensão em quilómetros e situação atual. Contains 40 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Autoestradas de Portugal | ListBase",
+    "seo_description": "Download Autoestradas de Portugal — 40 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 40 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

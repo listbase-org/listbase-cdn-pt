@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-17T02:21:21.090Z",
-  "total_datasets": 639,
-  "total_records": 765467,
+  "generated": "2026-12-18T02:23:40.212Z",
+  "total_datasets": 640,
+  "total_records": 765507,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "units",
@@ -21341,6 +21341,32 @@
         "xlsx": {
           "name": "pt-turistas-estrangeiros-em-portugal-por-pais-2019_PT.xlsx",
           "size": 6941
+        }
+      }
+    },
+    {
+      "id": "pt-autoestradas-portugal",
+      "name": "Autoestradas de Portugal",
+      "category": "transport",
+      "record_count": 40,
+      "columns": [
+        "number",
+        "designation",
+        "route",
+        "length_km",
+        "status"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11229,
+      "files": {
+        "csv": {
+          "name": "pt-autoestradas-portugal_PT.csv",
+          "size": 5754
+        },
+        "xlsx": {
+          "name": "pt-autoestradas-portugal_PT.xlsx",
+          "size": 9615
         }
       }
     },
