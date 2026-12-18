@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-18T02:23:40.212Z",
-  "total_datasets": 640,
-  "total_records": 765507,
+  "generated": "2026-12-18T02:23:49.000Z",
+  "total_datasets": 641,
+  "total_records": 765528,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "units",
@@ -21367,6 +21367,35 @@
         "xlsx": {
           "name": "pt-autoestradas-portugal_PT.xlsx",
           "size": 9615
+        }
+      }
+    },
+    {
+      "id": "pt-br-sistemas-ferroviarios-urbanos",
+      "name": "Sistemas ferroviários urbanos no Brasil",
+      "category": "transport",
+      "record_count": 21,
+      "columns": [
+        "system",
+        "state",
+        "main_municipality",
+        "opening_year",
+        "length_km",
+        "energy",
+        "gauge_mm",
+        "stations"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 7308,
+      "files": {
+        "csv": {
+          "name": "pt-br-sistemas-ferroviarios-urbanos_PT.csv",
+          "size": 1992
+        },
+        "xlsx": {
+          "name": "pt-br-sistemas-ferroviarios-urbanos_PT.xlsx",
+          "size": 8030
         }
       }
     },

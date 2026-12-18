@@ -1,0 +1,276 @@
+{
+  "id": "pt-br-sistemas-ferroviarios-urbanos",
+  "name": "Sistemas ferroviários urbanos no Brasil",
+  "title": "Sistemas ferroviários urbanos no Brasil",
+  "description": "Lista dos sistemas de metrô, trem urbano e VLT em operação no Brasil, com estado, município atendido, ano de abertura, extensão em km, energia, bitola e número de estações.",
+  "category": "transport",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "system",
+      "label": "System",
+      "type": "string"
+    },
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "main_municipality",
+      "label": "Main Municipality",
+      "type": "string"
+    },
+    {
+      "key": "opening_year",
+      "label": "Opening Year",
+      "type": "number"
+    },
+    {
+      "key": "length_km",
+      "label": "Length Km",
+      "type": "number"
+    },
+    {
+      "key": "energy",
+      "label": "Energy",
+      "type": "string"
+    },
+    {
+      "key": "gauge_mm",
+      "label": "Gauge Mm",
+      "type": "string"
+    },
+    {
+      "key": "stations",
+      "label": "Stations",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "system": "Trens Urbanos do Rio de Janeiro",
+      "state": "Rio de Janeiro",
+      "main_municipality": "Rio de Janeiro",
+      "opening_year": 1866,
+      "length_km": 270,
+      "energy": "Elétrico e diesel",
+      "gauge_mm": "",
+      "stations": 104
+    },
+    {
+      "system": "Trem Metropolitano de São Paulo",
+      "state": "São Paulo",
+      "main_municipality": "São Paulo",
+      "opening_year": 1934,
+      "length_km": 273,
+      "energy": "Elétrico",
+      "gauge_mm": "1 600",
+      "stations": 94
+    },
+    {
+      "system": "Estrada de Ferro Campos do Jordão",
+      "state": "São Paulo",
+      "main_municipality": "Pindamonhangaba",
+      "opening_year": 1914,
+      "length_km": 47,
+      "energy": "Elétrico",
+      "gauge_mm": "1 000",
+      "stations": 30
+    },
+    {
+      "system": "Metrô de São Paulo",
+      "state": "São Paulo",
+      "main_municipality": "São Paulo",
+      "opening_year": 1974,
+      "length_km": 116.3,
+      "energy": "Elétrico",
+      "gauge_mm": "variadas",
+      "stations": 98
+    },
+    {
+      "system": "Metrô do Rio de Janeiro",
+      "state": "Rio de Janeiro",
+      "main_municipality": "Rio de Janeiro",
+      "opening_year": 1979,
+      "length_km": 58,
+      "energy": "Elétrico",
+      "gauge_mm": "1 600",
+      "stations": 41
+    },
+    {
+      "system": "Sistema de Trens Urbanos de Natal",
+      "state": "Rio Grande do Norte",
+      "main_municipality": "Natal",
+      "opening_year": 1984,
+      "length_km": 56.2,
+      "energy": "Diesel",
+      "gauge_mm": "1 000",
+      "stations": 23
+    },
+    {
+      "system": "Sistema de Trens Urbanos de João Pessoa",
+      "state": "Paraíba",
+      "main_municipality": "João Pessoa",
+      "opening_year": 1984,
+      "length_km": 30,
+      "energy": "Diesel",
+      "gauge_mm": "1 000",
+      "stations": 13
+    },
+    {
+      "system": "Sistema de Trens Urbanos de Maceió",
+      "state": "Alagoas",
+      "main_municipality": "Maceió",
+      "opening_year": 1984,
+      "length_km": 32.1,
+      "energy": "Diesel",
+      "gauge_mm": "1 000",
+      "stations": 15
+    },
+    {
+      "system": "Metrô do Recife",
+      "state": "Pernambuco",
+      "main_municipality": "Recife",
+      "opening_year": 1985,
+      "length_km": 37.8,
+      "energy": "Elétrico",
+      "gauge_mm": "1 600",
+      "stations": 29
+    },
+    {
+      "system": "Metrô de Porto Alegre",
+      "state": "Rio Grande do Sul",
+      "main_municipality": "Porto Alegre",
+      "opening_year": 1985,
+      "length_km": 44.6,
+      "energy": "Elétrico",
+      "gauge_mm": "1 600",
+      "stations": 22
+    },
+    {
+      "system": "Metrô de Belo Horizonte",
+      "state": "Minas Gerais",
+      "main_municipality": "Belo Horizonte",
+      "opening_year": 1986,
+      "length_km": 40.5,
+      "energy": "Elétrico",
+      "gauge_mm": "1 600",
+      "stations": 27
+    },
+    {
+      "system": "Metrô de Teresina",
+      "state": "Piauí",
+      "main_municipality": "Teresina",
+      "opening_year": 1989,
+      "length_km": 13.5,
+      "energy": "Diesel",
+      "gauge_mm": "",
+      "stations": 9
+    },
+    {
+      "system": "Metrô do Distrito Federal",
+      "state": "Distrito Federal",
+      "main_municipality": "Distrito Federal",
+      "opening_year": 2001,
+      "length_km": 42.38,
+      "energy": "Elétrico",
+      "gauge_mm": "1 600",
+      "stations": 27
+    },
+    {
+      "system": "VLT do Cariri",
+      "state": "Ceará",
+      "main_municipality": "Juazeiro do Norte",
+      "opening_year": 2009,
+      "length_km": 13.6,
+      "energy": "Diesel",
+      "gauge_mm": "1 000",
+      "stations": 9
+    },
+    {
+      "system": "Metrô de Fortaleza",
+      "state": "Ceará",
+      "main_municipality": "Fortaleza",
+      "opening_year": 2012,
+      "length_km": 59.3,
+      "energy": "Elétrico e diesel",
+      "gauge_mm": "1 000",
+      "stations": 42
+    },
+    {
+      "system": "VLT do Recife",
+      "state": "Pernambuco",
+      "main_municipality": "Recife",
+      "opening_year": 2012,
+      "length_km": 31,
+      "energy": "Diesel",
+      "gauge_mm": "1 000",
+      "stations": 8
+    },
+    {
+      "system": "Metrô de Salvador",
+      "state": "Bahia",
+      "main_municipality": "Salvador",
+      "opening_year": 2014,
+      "length_km": 39,
+      "energy": "Elétrico",
+      "gauge_mm": "1 435",
+      "stations": 22
+    },
+    {
+      "system": "VLT de Sobral",
+      "state": "Ceará",
+      "main_municipality": "Sobral",
+      "opening_year": 2014,
+      "length_km": 13.9,
+      "energy": "Diesel",
+      "gauge_mm": "",
+      "stations": 12
+    },
+    {
+      "system": "VLT do Rio de Janeiro",
+      "state": "Rio de Janeiro",
+      "main_municipality": "Rio de Janeiro",
+      "opening_year": 2016,
+      "length_km": 14,
+      "energy": "Elétrico",
+      "gauge_mm": "",
+      "stations": 30
+    },
+    {
+      "system": "VLT da Baixada Santista",
+      "state": "São Paulo",
+      "main_municipality": "Santos",
+      "opening_year": 2016,
+      "length_km": 19.5,
+      "energy": "Elétrico",
+      "gauge_mm": "1 435",
+      "stations": 27
+    },
+    {
+      "system": "VLT de Salvador",
+      "state": "Bahia",
+      "main_municipality": "Salvador",
+      "opening_year": 2026,
+      "length_km": 8.7,
+      "energy": "Elétrico",
+      "gauge_mm": "1 435",
+      "stations": 12
+    }
+  ],
+  "meta": {
+    "title": "Sistemas ferroviários urbanos no Brasil - Free Download",
+    "description": "Lista dos sistemas de metrô, trem urbano e VLT em operação no Brasil, com estado, município atendido, ano de abertura, extensão em km, energia, bitola e número de estações. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sistemas ferroviários urbanos no Brasil | ListBase",
+    "seo_description": "Download Sistemas ferroviários urbanos no Brasil — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
