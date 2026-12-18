@@ -1,0 +1,388 @@
+{
+  "id": "pt-br-presidentes-tse",
+  "name": "Presidentes do Tribunal Superior Eleitoral (TSE) do Brasil",
+  "title": "Presidentes do Tribunal Superior Eleitoral (TSE) do Brasil",
+  "description": "Lista cronológica dos presidentes do Tribunal Superior Eleitoral do Brasil desde 1945 até a atualidade, com datas de início e término de mandato.",
+  "category": "law",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 57,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "term_start",
+      "label": "Term Start",
+      "type": "string"
+    },
+    {
+      "key": "term_end",
+      "label": "Term End",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "name": "José Linhares",
+      "term_start": "1 de junho de 1945",
+      "term_end": "29 de outubro de 1945"
+    },
+    {
+      "number": "2",
+      "name": "Waldemar Falcão (interino)",
+      "term_start": "30 de outubro de 1945",
+      "term_end": "25 de maio de 1946"
+    },
+    {
+      "number": "3",
+      "name": "José Linhares",
+      "term_start": "25 de maio de 1946",
+      "term_end": "2 de julho de 1947"
+    },
+    {
+      "number": "4",
+      "name": "Lafayette de Andrada",
+      "term_start": "3 de julho de 1947",
+      "term_end": "12 de outubro de 1950"
+    },
+    {
+      "number": "5",
+      "name": "Álvaro da Costa",
+      "term_start": "19 de outubro de 1950",
+      "term_end": "3 de julho de 1951"
+    },
+    {
+      "number": "6",
+      "name": "Edgard Costa",
+      "term_start": "5 de julho de 1951",
+      "term_end": "5 de setembro de 1955"
+    },
+    {
+      "number": "7",
+      "name": "Luís Gallotti",
+      "term_start": "6 de setembro de 1955",
+      "term_end": "22 de janeiro de 1957"
+    },
+    {
+      "number": "8",
+      "name": "Rocha Lagoa",
+      "term_start": "23 de janeiro de 1957",
+      "term_end": "5 de setembro de 1959"
+    },
+    {
+      "number": "9",
+      "name": "Nelson Hungria",
+      "term_start": "9 de setembro de 1959",
+      "term_end": "22 de janeiro de 1961"
+    },
+    {
+      "number": "10",
+      "name": "Ary de Azevedo Franco",
+      "term_start": "23 de janeiro de 1961",
+      "term_end": "17 de julho de 1963"
+    },
+    {
+      "number": "11",
+      "name": "Cândido Mota Filho",
+      "term_start": "30 de julho de 1963",
+      "term_end": "22 de janeiro de 1965"
+    },
+    {
+      "number": "12",
+      "name": "Antônio Martins Vilas Boas",
+      "term_start": "9 de março de 1965",
+      "term_end": "14 de novembro de 1966"
+    },
+    {
+      "number": "13",
+      "name": "Antônio Gonçalves de Oliveira",
+      "term_start": "17 de novembro de 1966",
+      "term_end": "3 de fevereiro de 1969"
+    },
+    {
+      "number": "14",
+      "name": "Elói Rocha",
+      "term_start": "11 de fevereiro de 1969",
+      "term_end": "11 de fevereiro de 1971"
+    },
+    {
+      "number": "15",
+      "name": "Djaci Falcão",
+      "term_start": "11 de fevereiro de 1971",
+      "term_end": "11 de fevereiro de 1973"
+    },
+    {
+      "number": "16",
+      "name": "Raphael de Barros Monteiro",
+      "term_start": "12 de fevereiro de 1973",
+      "term_end": "23 de outubro de 1973"
+    },
+    {
+      "number": "17",
+      "name": "Carlos Thompson Flores",
+      "term_start": "12 de novembro de 1973",
+      "term_end": "12 de novembro de 1975"
+    },
+    {
+      "number": "18",
+      "name": "Francisco Xavier de Albuquerque",
+      "term_start": "12 de novembro de 1975",
+      "term_end": "7 de novembro de 1977"
+    },
+    {
+      "number": "19",
+      "name": "José Geraldo Rodrigues de Alckmin",
+      "term_start": "7 de novembro de 1977",
+      "term_end": "7 de novembro de 1978"
+    },
+    {
+      "number": "20",
+      "name": "João Leitão de Abreu",
+      "term_start": "9 de novembro de 1978",
+      "term_end": "19 de agosto de 1980"
+    },
+    {
+      "number": "21",
+      "name": "João Baptista Cordeiro Guerra",
+      "term_start": "26 de agosto de 1980",
+      "term_end": "18 de agosto de 1981"
+    },
+    {
+      "number": "22",
+      "name": "Moreira Alves",
+      "term_start": "15 de setembro de 1981",
+      "term_end": "9 de novembro de 1982"
+    },
+    {
+      "number": "23",
+      "name": "Pedro Soares Muñoz",
+      "term_start": "12 de novembro de 1982",
+      "term_end": "15 de agosto de 1984"
+    },
+    {
+      "number": "24",
+      "name": "Décio Miranda",
+      "term_start": "28 de agosto de 1984",
+      "term_end": "11 de dezembro de 1984"
+    },
+    {
+      "number": "25",
+      "name": "Luís Rafael Mayer",
+      "term_start": "17 de dezembro de 1984",
+      "term_end": "5 de setembro de 1985"
+    },
+    {
+      "number": "26",
+      "name": "Néri da Silveira",
+      "term_start": "1 de outubro de 1985",
+      "term_end": "6 de março de 1987"
+    },
+    {
+      "number": "27",
+      "name": "Oscar Dias Correia",
+      "term_start": "31 de março de 1987",
+      "term_end": "17 de janeiro de 1989"
+    },
+    {
+      "number": "28",
+      "name": "Aldir Passarinho",
+      "term_start": "14 de fevereiro de 1989",
+      "term_end": "13 de março de 1989"
+    },
+    {
+      "number": "29",
+      "name": "Francisco Rezek",
+      "term_start": "4 de abril de 1989",
+      "term_end": "15 de março de 1990"
+    },
+    {
+      "number": "30",
+      "name": "Sydney Sanches",
+      "term_start": "5 de abril de 1990",
+      "term_end": "13 de março de 1991"
+    },
+    {
+      "number": "31",
+      "name": "Octavio Gallotti",
+      "term_start": "21 de março de 1991",
+      "term_end": "9 de maio de 1991"
+    },
+    {
+      "number": "32",
+      "name": "Célio Borja",
+      "term_start": "21 de maio de 1991",
+      "term_end": "31 de março de 1992"
+    },
+    {
+      "number": "33",
+      "name": "Paulo Brossard",
+      "term_start": "4 de junho de 1992",
+      "term_end": "12 de maio de 1993"
+    },
+    {
+      "number": "34",
+      "name": "Sepúlveda Pertence",
+      "term_start": "15 de junho de 1993",
+      "term_end": "22 de novembro de 1994"
+    },
+    {
+      "number": "35",
+      "name": "Carlos Velloso",
+      "term_start": "6 de dezembro de 1994",
+      "term_end": "19 de maio de 1996"
+    },
+    {
+      "number": "36",
+      "name": "Marco Aurélio Mello",
+      "term_start": "13 de junho de 1996",
+      "term_end": "1 de junho de 1997"
+    },
+    {
+      "number": "37",
+      "name": "Ilmar Galvão",
+      "term_start": "19 de junho de 1997",
+      "term_end": "3 de fevereiro de 1999"
+    },
+    {
+      "number": "38",
+      "name": "Néri da Silveira",
+      "term_start": "2 de março de 1999",
+      "term_end": "6 de março de 2001"
+    },
+    {
+      "number": "39",
+      "name": "Maurício Corrêa",
+      "term_start": "6 de março de 2001",
+      "term_end": "11 de junho de 2001"
+    },
+    {
+      "number": "40",
+      "name": "Nelson Jobim",
+      "term_start": "11 de junho de 2001",
+      "term_end": "9 de fevereiro de 2003"
+    },
+    {
+      "number": "41",
+      "name": "Sepúlveda Pertence",
+      "term_start": "20 de fevereiro de 2003",
+      "term_end": "21 de fevereiro de 2005"
+    },
+    {
+      "number": "42",
+      "name": "Carlos Velloso",
+      "term_start": "15 de março de 2005",
+      "term_end": "19 de janeiro de 2006"
+    },
+    {
+      "number": "43",
+      "name": "Gilmar Mendes",
+      "term_start": "21 de fevereiro de 2006",
+      "term_end": "25 de abril de 2006"
+    },
+    {
+      "number": "44",
+      "name": "Marco Aurélio Mello",
+      "term_start": "4 de maio de 2006",
+      "term_end": "6 de maio de 2008"
+    },
+    {
+      "number": "45",
+      "name": "Ayres Britto",
+      "term_start": "6 de maio de 2008",
+      "term_end": "22 de abril de 2010"
+    },
+    {
+      "number": "46",
+      "name": "Ricardo Lewandowski",
+      "term_start": "22 de abril de 2010",
+      "term_end": "18 de abril de 2012"
+    },
+    {
+      "number": "47",
+      "name": "Cármen Lúcia",
+      "term_start": "18 de abril de 2012",
+      "term_end": "19 de novembro de 2013"
+    },
+    {
+      "number": "48",
+      "name": "Marco Aurélio Mello",
+      "term_start": "19 de novembro de 2013",
+      "term_end": "13 de maio de 2014"
+    },
+    {
+      "number": "49",
+      "name": "Dias Toffoli",
+      "term_start": "13 de maio de 2014",
+      "term_end": "12 de maio de 2016"
+    },
+    {
+      "number": "50",
+      "name": "Gilmar Mendes",
+      "term_start": "12 de maio de 2016",
+      "term_end": "6 de fevereiro de 2018"
+    },
+    {
+      "number": "51",
+      "name": "Luiz Fux",
+      "term_start": "6 de fevereiro de 2018",
+      "term_end": "14 de agosto de 2018"
+    },
+    {
+      "number": "52",
+      "name": "Rosa Weber",
+      "term_start": "14 de agosto de 2018",
+      "term_end": "25 de maio de 2020"
+    },
+    {
+      "number": "53",
+      "name": "Luís Roberto Barroso",
+      "term_start": "25 de maio de 2020",
+      "term_end": "22 de fevereiro de 2022"
+    },
+    {
+      "number": "54",
+      "name": "Edson Fachin",
+      "term_start": "22 de fevereiro de 2022",
+      "term_end": "16 de agosto de 2022"
+    },
+    {
+      "number": "55",
+      "name": "Alexandre de Moraes",
+      "term_start": "16 de agosto de 2022",
+      "term_end": "3 de junho de 2024"
+    },
+    {
+      "number": "56",
+      "name": "Cármen Lúcia",
+      "term_start": "3 de junho de 2024",
+      "term_end": "12 de maio de 2026"
+    },
+    {
+      "number": "57",
+      "name": "Nunes Marques",
+      "term_start": "12 de maio de 2026",
+      "term_end": "em exercício"
+    }
+  ],
+  "meta": {
+    "title": "Presidentes do Tribunal Superior Eleitoral (TSE) do Brasil - Free Download",
+    "description": "Lista cronológica dos presidentes do Tribunal Superior Eleitoral do Brasil desde 1945 até a atualidade, com datas de início e término de mandato. Contains 57 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Presidentes do Tribunal Superior Eleitoral (TSE) do Brasil | ListBase",
+    "seo_description": "Download Presidentes do Tribunal Superior Eleitoral (TSE) do Brasil — 57 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 57 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

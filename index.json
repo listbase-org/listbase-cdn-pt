@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-18T02:23:49.000Z",
-  "total_datasets": 641,
-  "total_records": 765528,
+  "generated": "2026-12-18T02:23:57.906Z",
+  "total_datasets": 642,
+  "total_records": 765585,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -5483,6 +5483,31 @@
         "xlsx": {
           "name": "pt-br-ministros-stf_PT.xlsx",
           "size": 20404
+        }
+      }
+    },
+    {
+      "id": "pt-br-presidentes-tse",
+      "name": "Presidentes do Tribunal Superior Eleitoral (TSE) do Brasil",
+      "category": "law",
+      "record_count": 57,
+      "columns": [
+        "number",
+        "name",
+        "term_start",
+        "term_end"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10425,
+      "files": {
+        "csv": {
+          "name": "pt-br-presidentes-tse_PT.csv",
+          "size": 4097
+        },
+        "xlsx": {
+          "name": "pt-br-presidentes-tse_PT.xlsx",
+          "size": 9206
         }
       }
     },
