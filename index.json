@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-19T02:15:35.677Z",
-  "total_datasets": 644,
-  "total_records": 765606,
+  "generated": "2026-12-19T02:15:44.109Z",
+  "total_datasets": 645,
+  "total_records": 765646,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -21393,6 +21393,28 @@
         },
         "xlsx": {
           "name": "pt-sete-maravilhas_PT.xlsx",
+          "size": 7380
+        }
+      }
+    },
+    {
+      "id": "pt-termas-de-portugal",
+      "name": "Termas de Portugal",
+      "category": "tourism",
+      "record_count": 40,
+      "columns": [
+        "termas"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Categoria:Termas_de_Portugal",
+      "updated": "2026-12",
+      "size": 3343,
+      "files": {
+        "csv": {
+          "name": "pt-termas-de-portugal_PT.csv",
+          "size": 983
+        },
+        "xlsx": {
+          "name": "pt-termas-de-portugal_PT.xlsx",
           "size": 7380
         }
       }

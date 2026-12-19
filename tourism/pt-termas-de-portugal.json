@@ -1,0 +1,151 @@
+{
+  "id": "pt-termas-de-portugal",
+  "name": "Termas de Portugal",
+  "title": "Termas de Portugal",
+  "description": "Estâncias termais, caldas e termas localizadas em Portugal, segundo a categoria da Wikipédia em português.",
+  "category": "tourism",
+  "source": "https://pt.wikipedia.org/wiki/Categoria:Termas_de_Portugal",
+  "source_url": "https://pt.wikipedia.org/wiki/Categoria:Termas_de_Portugal",
+  "updated": "2026-12",
+  "record_count": 40,
+  "columns": [
+    {
+      "key": "termas",
+      "label": "Termas",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "termas": "Termas da Felgueira"
+    },
+    {
+      "termas": "Termas de Sangemil"
+    },
+    {
+      "termas": "Termas de São Pedro do Sul"
+    },
+    {
+      "termas": "Termas do Carvalhal"
+    },
+    {
+      "termas": "Termas da Água Santa"
+    },
+    {
+      "termas": "Termas de Alcafache"
+    },
+    {
+      "termas": "Aldeia de Caldas da Felgueira"
+    },
+    {
+      "termas": "Balneário Pré-Romano de Bracara"
+    },
+    {
+      "termas": "Caldas de Aregos"
+    },
+    {
+      "termas": "Caldas da Cavaca"
+    },
+    {
+      "termas": "Caldas de Chaves"
+    },
+    {
+      "termas": "Caldas de Manteigas"
+    },
+    {
+      "termas": "Caldas de Monchique"
+    },
+    {
+      "termas": "Termas das Caldas de São Jorge"
+    },
+    {
+      "termas": "Termas das Caldeiras da Ribeira Grande"
+    },
+    {
+      "termas": "Termas de Caldelas"
+    },
+    {
+      "termas": "Termas do Carapacho"
+    },
+    {
+      "termas": "Caldas de Carlão"
+    },
+    {
+      "termas": "Termas de Carvalhelhos"
+    },
+    {
+      "termas": "Curia"
+    },
+    {
+      "termas": "Termas do Eirogo"
+    },
+    {
+      "termas": "Fonte Santa de Quarteira"
+    },
+    {
+      "termas": "Termas do Gerês"
+    },
+    {
+      "termas": "Água Santa da Herdade de Santa Maria"
+    },
+    {
+      "termas": "Termas do Luso"
+    },
+    {
+      "termas": "Termas romanas de Maximinos"
+    },
+    {
+      "termas": "Caldas de Moledo"
+    },
+    {
+      "termas": "Termas de Monção"
+    },
+    {
+      "termas": "Termas de Monte da Pedra"
+    },
+    {
+      "termas": "Termas de Pedras Salgadas"
+    },
+    {
+      "termas": "Parque Termal do Peso"
+    },
+    {
+      "termas": "Termas da Piedade"
+    },
+    {
+      "termas": "Termas de São Vicente (freguesia)"
+    },
+    {
+      "termas": "Caldas da Saúde"
+    },
+    {
+      "termas": "Termas do Cró"
+    },
+    {
+      "termas": "Termas de Monfortinho"
+    },
+    {
+      "termas": "Termas da Fonte Santa da Fornalha"
+    },
+    {
+      "termas": "Termas de São João do Deserto"
+    },
+    {
+      "termas": "Vale da Mó"
+    },
+    {
+      "termas": "Termas de Vidago"
+    }
+  ],
+  "meta": {
+    "title": "Termas de Portugal - Free Download",
+    "description": "Estâncias termais, caldas e termas localizadas em Portugal, segundo a categoria da Wikipédia em português. Contains 40 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Termas de Portugal | ListBase",
+    "seo_description": "Download Termas de Portugal — 40 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 40 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Categoria:Termas_de_Portugal"
+    ]
+  }
+}
