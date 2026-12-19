@@ -1,0 +1,120 @@
+{
+  "id": "pt-religiao-censos-portugal",
+  "name": "Religião em Portugal segundo os censos (1900–2011)",
+  "title": "Religião em Portugal segundo os censos (1900–2011)",
+  "description": "População residente em Portugal por religião (católicos, outras religiões, sem religião e não sabe/não responde) nos censos de 1900 a 2011.",
+  "category": "society",
+  "source": "https://pt.wikipedia.org/wiki/Religião_em_Portugal",
+  "source_url": "https://pt.wikipedia.org/wiki/Religião_em_Portugal",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "censos",
+      "label": "Censos",
+      "type": "number"
+    },
+    {
+      "key": "total",
+      "label": "Total",
+      "type": "number"
+    },
+    {
+      "key": "catolicos",
+      "label": "Catolicos",
+      "type": "number"
+    },
+    {
+      "key": "outras_religioes",
+      "label": "Outras Religioes",
+      "type": "number"
+    },
+    {
+      "key": "sem_religiao",
+      "label": "Sem Religiao",
+      "type": "number"
+    },
+    {
+      "key": "nao_sabe_nao_responde",
+      "label": "Nao Sabe Nao Responde",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "censos": 1900,
+      "total": 5423132,
+      "catolicos": 5416204,
+      "outras_religioes": 5012,
+      "sem_religiao": 1454,
+      "nao_sabe_nao_responde": 462
+    },
+    {
+      "censos": 1940,
+      "total": 7722152,
+      "catolicos": 7191913,
+      "outras_religioes": 63060,
+      "sem_religiao": 347284,
+      "nao_sabe_nao_responde": 119895
+    },
+    {
+      "censos": 1950,
+      "total": 8510240,
+      "catolicos": 8167457,
+      "outras_religioes": "",
+      "sem_religiao": 342783,
+      "nao_sabe_nao_responde": ""
+    },
+    {
+      "censos": 1960,
+      "total": 8889392,
+      "catolicos": 8701898,
+      "outras_religioes": 39747,
+      "sem_religiao": 147774,
+      "nao_sabe_nao_responde": ""
+    },
+    {
+      "censos": 1981,
+      "total": 7836504,
+      "catolicos": 6352705,
+      "outras_religioes": 115398,
+      "sem_religiao": 253786,
+      "nao_sabe_nao_responde": 1114615
+    },
+    {
+      "censos": 1991,
+      "total": 8376840,
+      "catolicos": 6524908,
+      "outras_religioes": 149850,
+      "sem_religiao": 225334,
+      "nao_sabe_nao_responde": 1476748
+    },
+    {
+      "censos": 2001,
+      "total": 8748605,
+      "catolicos": 7353548,
+      "outras_religioes": 265248,
+      "sem_religiao": 342987,
+      "nao_sabe_nao_responde": 786822
+    },
+    {
+      "censos": 2011,
+      "total": 8989849,
+      "catolicos": 7281887,
+      "outras_religioes": 347756,
+      "sem_religiao": 615332,
+      "nao_sabe_nao_responde": 744874
+    }
+  ],
+  "meta": {
+    "title": "Religião em Portugal segundo os censos (1900–2011) - Free Download",
+    "description": "População residente em Portugal por religião (católicos, outras religiões, sem religião e não sabe/não responde) nos censos de 1900 a 2011. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Religião em Portugal segundo os censos (1900–2011) | ListBase",
+    "seo_description": "Download Religião em Portugal segundo os censos (1900–2011) — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Religião_em_Portugal"
+    ]
+  }
+}
