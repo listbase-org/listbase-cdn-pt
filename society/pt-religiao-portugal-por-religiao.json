@@ -1,0 +1,106 @@
+{
+  "id": "pt-religiao-portugal-por-religiao",
+  "name": "Religião em Portugal por religião (Censos 2021)",
+  "title": "Religião em Portugal por religião (Censos 2021)",
+  "description": "População residente em Portugal com 15 ou mais anos por religião, em número e percentagem, segundo os Censos 2021.",
+  "category": "society",
+  "source": "https://pt.wikipedia.org/wiki/Religião_em_Portugal",
+  "source_url": "https://pt.wikipedia.org/wiki/Religião_em_Portugal",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "religiao",
+      "label": "Religiao",
+      "type": "string"
+    },
+    {
+      "key": "numero",
+      "label": "Numero",
+      "type": "number"
+    },
+    {
+      "key": "percentagem",
+      "label": "Percentagem",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "religiao": "Cristianismo",
+      "numero": 7444786,
+      "percentagem": "84,77%"
+    },
+    {
+      "religiao": "Catolicismo",
+      "numero": 7043016,
+      "percentagem": "80,20%"
+    },
+    {
+      "religiao": "Ortodoxia",
+      "numero": 60381,
+      "percentagem": "0,69%"
+    },
+    {
+      "religiao": "Protestantismo",
+      "numero": 186832,
+      "percentagem": "2,13%"
+    },
+    {
+      "religiao": "Testemunhas de Jeová",
+      "numero": 63609,
+      "percentagem": "0,72%"
+    },
+    {
+      "religiao": "Outro cristão",
+      "numero": 90948,
+      "percentagem": "1,04%"
+    },
+    {
+      "religiao": "Religiões não-cristãs",
+      "numero": 99984,
+      "percentagem": "1,14%"
+    },
+    {
+      "religiao": "Budismo",
+      "numero": 16757,
+      "percentagem": "0,19%"
+    },
+    {
+      "religiao": "Hinduísmo",
+      "numero": 19471,
+      "percentagem": "0,22%"
+    },
+    {
+      "religiao": "Judaísmo",
+      "numero": 2910,
+      "percentagem": "0,03%"
+    },
+    {
+      "religiao": "Islamismo",
+      "numero": 36480,
+      "percentagem": "0,42%"
+    },
+    {
+      "religiao": "Outros não-cristãos",
+      "numero": 24366,
+      "percentagem": "0,28%"
+    },
+    {
+      "religiao": "Sem religião",
+      "numero": 1237130,
+      "percentagem": "14,09%"
+    }
+  ],
+  "meta": {
+    "title": "Religião em Portugal por religião (Censos 2021) - Free Download",
+    "description": "População residente em Portugal com 15 ou mais anos por religião, em número e percentagem, segundo os Censos 2021. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Religião em Portugal por religião (Censos 2021) | ListBase",
+    "seo_description": "Download Religião em Portugal por religião (Censos 2021) — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Religião_em_Portugal"
+    ]
+  }
+}

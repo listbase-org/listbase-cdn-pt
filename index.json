@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-19T02:15:27.018Z",
-  "total_datasets": 643,
-  "total_records": 765593,
+  "generated": "2026-12-19T02:15:35.677Z",
+  "total_datasets": 644,
+  "total_records": 765606,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -17674,6 +17674,30 @@
         "xlsx": {
           "name": "pt-religiao-censos-portugal_PT.xlsx",
           "size": 7120
+        }
+      }
+    },
+    {
+      "id": "pt-religiao-portugal-por-religiao",
+      "name": "Religião em Portugal por religião (Censos 2021)",
+      "category": "society",
+      "record_count": 13,
+      "columns": [
+        "religiao",
+        "numero",
+        "percentagem"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Religião_em_Portugal",
+      "updated": "2026-12",
+      "size": 2871,
+      "files": {
+        "csv": {
+          "name": "pt-religiao-portugal-por-religiao_PT.csv",
+          "size": 466
+        },
+        "xlsx": {
+          "name": "pt-religiao-portugal-por-religiao_PT.xlsx",
+          "size": 7141
         }
       }
     },
