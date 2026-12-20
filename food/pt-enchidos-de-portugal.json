@@ -1,0 +1,160 @@
+{
+  "id": "pt-enchidos-de-portugal",
+  "name": "Enchidos de Portugal",
+  "title": "Enchidos de Portugal",
+  "description": "Lista de enchidos e enchidos tradicionais portugueses, como chouriços, linguiças, alheiras, morcelas e farinheiras.",
+  "category": "food",
+  "source": "https://pt.wikipedia.org/wiki/Categoria:Enchidos_de_Portugal",
+  "source_url": "https://pt.wikipedia.org/wiki/Categoria:Enchidos_de_Portugal",
+  "updated": "2026-12",
+  "record_count": 43,
+  "columns": [
+    {
+      "key": "sausage",
+      "label": "Sausage",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sausage": "Alheira"
+    },
+    {
+      "sausage": "Alheira de Barroso-Montalegre"
+    },
+    {
+      "sausage": "Alheira de Vinhais"
+    },
+    {
+      "sausage": "Cacholeira branca de Portalegre"
+    },
+    {
+      "sausage": "Chouriça de Carne de Barroso-Montalegre"
+    },
+    {
+      "sausage": "Chouriça de Carne de Vinhais"
+    },
+    {
+      "sausage": "Chouriça Doce de Vinhais"
+    },
+    {
+      "sausage": "Chouriço Azedo de Vinhais"
+    },
+    {
+      "sausage": "Chouriço de Abóbora de Barroso-Montalegre"
+    },
+    {
+      "sausage": "Chouriço de Carne de Estremoz e Borba"
+    },
+    {
+      "sausage": "Chouriço de ossos de Vinhais"
+    },
+    {
+      "sausage": "Chouriço de Portalegre"
+    },
+    {
+      "sausage": "Chouriço grosso de Estremoz e Borba"
+    },
+    {
+      "sausage": "Chouriço Mouro de Portalegre"
+    },
+    {
+      "sausage": "Cozido"
+    },
+    {
+      "sausage": "Farinheira"
+    },
+    {
+      "sausage": "Farinheira de Estremoz e Borba"
+    },
+    {
+      "sausage": "Farinheira de Portalegre"
+    },
+    {
+      "sausage": "Fumeiro de Vinhais"
+    },
+    {
+      "sausage": "Linguiça"
+    },
+    {
+      "sausage": "Linguiça de Portalegre"
+    },
+    {
+      "sausage": "Linguiça do Baixo Alentejo"
+    },
+    {
+      "sausage": "Lombo branco de Portalegre"
+    },
+    {
+      "sausage": "Lombo Enguitado de Portalegre"
+    },
+    {
+      "sausage": "Maranho"
+    },
+    {
+      "sausage": "Momas"
+    },
+    {
+      "sausage": "Morcela"
+    },
+    {
+      "sausage": "Morcela de Assar de Portalegre"
+    },
+    {
+      "sausage": "Morcela de Cozer de Portalegre"
+    },
+    {
+      "sausage": "Morcela de Estremoz e Borba"
+    },
+    {
+      "sausage": "Paia"
+    },
+    {
+      "sausage": "Paia de Estremoz e Borba"
+    },
+    {
+      "sausage": "Paia de Lombo de Estremoz e Borba"
+    },
+    {
+      "sausage": "Paia de Toucinho de Estremoz e Borba"
+    },
+    {
+      "sausage": "Painho de Portalegre"
+    },
+    {
+      "sausage": "Paio"
+    },
+    {
+      "sausage": "Paiola"
+    },
+    {
+      "sausage": "Presunto de Barrancos"
+    },
+    {
+      "sausage": "Salpicão"
+    },
+    {
+      "sausage": "Salpicão de Barroso-Montalegre"
+    },
+    {
+      "sausage": "Salpicão de Vinhais"
+    },
+    {
+      "sausage": "Sangueira de Barroso-Montalegre"
+    },
+    {
+      "sausage": "Tripa enfarinhada"
+    }
+  ],
+  "meta": {
+    "title": "Enchidos de Portugal - Free Download",
+    "description": "Lista de enchidos e enchidos tradicionais portugueses, como chouriços, linguiças, alheiras, morcelas e farinheiras. Contains 43 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Enchidos de Portugal | ListBase",
+    "seo_description": "Download Enchidos de Portugal — 43 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 43 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Categoria:Enchidos_de_Portugal"
+    ]
+  }
+}

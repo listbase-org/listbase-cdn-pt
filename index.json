@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-20T02:19:57.552Z",
-  "total_datasets": 646,
-  "total_records": 765663,
+  "generated": "2026-12-20T02:20:07.752Z",
+  "total_datasets": 647,
+  "total_records": 765706,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -3039,6 +3039,28 @@
         "xlsx": {
           "name": "pt-docaria-conventual-por-regiao_PT.xlsx",
           "size": 9767
+        }
+      }
+    },
+    {
+      "id": "pt-enchidos-de-portugal",
+      "name": "Enchidos de Portugal",
+      "category": "food",
+      "record_count": 43,
+      "columns": [
+        "sausage"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Categoria:Enchidos_de_Portugal",
+      "updated": "2026-12",
+      "size": 3630,
+      "files": {
+        "csv": {
+          "name": "pt-enchidos-de-portugal_PT.csv",
+          "size": 1108
+        },
+        "xlsx": {
+          "name": "pt-enchidos-de-portugal_PT.xlsx",
+          "size": 7338
         }
       }
     },
