@@ -1,0 +1,104 @@
+{
+  "id": "pt-racas-autoctones-portuguesas",
+  "name": "Raças autóctones portuguesas de animais domésticos",
+  "title": "Raças autóctones portuguesas de animais domésticos",
+  "description": "Raças autóctones de Portugal: bovinos, cavalos, suínos e pombos originários de Portugal.",
+  "category": "agriculture",
+  "source": "https://pt.wikipedia.org/wiki/Categoria:Ra%C3%A7as_de_animais_origin%C3%A1rias_de_Portugal",
+  "source_url": "https://pt.wikipedia.org/wiki/Categoria:Ra%C3%A7as_de_animais_origin%C3%A1rias_de_Portugal",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "breed",
+      "label": "Breed",
+      "type": "string"
+    },
+    {
+      "key": "animal",
+      "label": "Animal",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "breed": "Alentejana (raça bovina)",
+      "animal": "Bovinos"
+    },
+    {
+      "breed": "Arouquesa (raça bovina)",
+      "animal": "Bovinos"
+    },
+    {
+      "breed": "Barrosã (raça bovina)",
+      "animal": "Bovinos"
+    },
+    {
+      "breed": "Cachena (raça bovina)",
+      "animal": "Bovinos"
+    },
+    {
+      "breed": "Jarmelista (raça bovina)",
+      "animal": "Bovinos"
+    },
+    {
+      "breed": "Marinhoa (raça bovina)",
+      "animal": "Bovinos"
+    },
+    {
+      "breed": "Maronesa (raça bovina)",
+      "animal": "Bovinos"
+    },
+    {
+      "breed": "Minhota (raça bovina)",
+      "animal": "Bovinos"
+    },
+    {
+      "breed": "Mirandesa (raça bovina)",
+      "animal": "Bovinos"
+    },
+    {
+      "breed": "Ramo Grande (raça bovina)",
+      "animal": "Bovinos"
+    },
+    {
+      "breed": "Alter-Real",
+      "animal": "Cavalos"
+    },
+    {
+      "breed": "Garrano",
+      "animal": "Cavalos"
+    },
+    {
+      "breed": "Puro sangue lusitano",
+      "animal": "Cavalos"
+    },
+    {
+      "breed": "Sorraia",
+      "animal": "Cavalos"
+    },
+    {
+      "breed": "Mariola (pombo)",
+      "animal": "Pombos"
+    },
+    {
+      "breed": "Mariolinha",
+      "animal": "Pombos"
+    },
+    {
+      "breed": "Bísaro",
+      "animal": "Suínos"
+    }
+  ],
+  "meta": {
+    "title": "Raças autóctones portuguesas de animais domésticos - Free Download",
+    "description": "Raças autóctones de Portugal: bovinos, cavalos, suínos e pombos originários de Portugal. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Raças autóctones portuguesas de animais domésticos | ListBase",
+    "seo_description": "Download Raças autóctones portuguesas de animais domésticos — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Categoria:Ra%C3%A7as_de_animais_origin%C3%A1rias_de_Portugal"
+    ]
+  }
+}

@@ -1,12 +1,12 @@
 {
   "lang": "pt",
-  "generated": "2026-12-19T02:15:44.109Z",
-  "total_datasets": 645,
-  "total_records": 765646,
+  "generated": "2026-12-20T02:19:57.552Z",
+  "total_datasets": 646,
+  "total_records": 765663,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -397,6 +397,29 @@
         "xlsx": {
           "name": "pt-produtos-dop_PT.xlsx",
           "size": 8296
+        }
+      }
+    },
+    {
+      "id": "pt-racas-autoctones-portuguesas",
+      "name": "Raças autóctones portuguesas de animais domésticos",
+      "category": "agriculture",
+      "record_count": 17,
+      "columns": [
+        "breed",
+        "animal"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Categoria:Ra%C3%A7as_de_animais_origin%C3%A1rias_de_Portugal",
+      "updated": "2026-12",
+      "size": 2841,
+      "files": {
+        "csv": {
+          "name": "pt-racas-autoctones-portuguesas_PT.csv",
+          "size": 551
+        },
+        "xlsx": {
+          "name": "pt-racas-autoctones-portuguesas_PT.xlsx",
+          "size": 7038
         }
       }
     },
