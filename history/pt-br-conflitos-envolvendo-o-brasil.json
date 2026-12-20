@@ -1,0 +1,934 @@
+{
+  "id": "pt-br-conflitos-envolvendo-o-brasil",
+  "name": "Conflitos envolvendo o Brasil",
+  "title": "Conflitos envolvendo o Brasil",
+  "description": "Guerras, revoltas e conflitos armados envolvendo o Brasil, do período colonial à atualidade, com os combatentes e o resultado.",
+  "category": "history",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_conflitos_envolvendo_o_Brasil",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_conflitos_envolvendo_o_Brasil",
+  "updated": "2026-12",
+  "record_count": 148,
+  "columns": [
+    {
+      "key": "conflict",
+      "label": "Conflict",
+      "type": "string"
+    },
+    {
+      "key": "side_1",
+      "label": "Side 1",
+      "type": "string"
+    },
+    {
+      "key": "side_2",
+      "label": "Side 2",
+      "type": "string"
+    },
+    {
+      "key": "result",
+      "label": "Result",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "conflict": "Guerra de Iguape (1534–1536)",
+      "side_1": "Império Português Capitania de São Vicente",
+      "side_2": "Invasores Espanhóis",
+      "result": "Fuga dos espanhóis para Buenos Aires ."
+    },
+    {
+      "conflict": "Cerco de Iguarassu (1548)",
+      "side_1": "Império Português Capitania de Pernambuco",
+      "side_2": "Caetés Reino da França",
+      "result": "Cerco levantado Extermínio e perseguição do Povo Caeté pelos Portugueses"
+    },
+    {
+      "conflict": "Confederação dos Tamoios (1554–1567)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Tupinambás",
+      "result": "Resistência nativa aniquilada."
+    },
+    {
+      "conflict": "Guerra dos Aimorés (1555–1673)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Aimorés",
+      "result": "Resistência botocuda derrotada."
+    },
+    {
+      "conflict": "Invasões francesas no Brasil (1555–1736)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Reino da França",
+      "result": "Expulsão das tropas francesas."
+    },
+    {
+      "conflict": "Cerco de Piratininga (1562)",
+      "side_1": "Império Português Estado do Brasil Tupiniquins Pro-Portugal",
+      "side_2": "Guarulhos Guaianás Carijós Tupiniquins rebeldes",
+      "result": "Expulsão dos invasores."
+    },
+    {
+      "conflict": "Saque do Recife (1595)",
+      "side_1": "Império Português Estado do Brasil Capitania de Pernambuco",
+      "side_2": "Reino da Inglaterra",
+      "result": "Pilhagem do Porto do Recife."
+    },
+    {
+      "conflict": "Guerra dos Palmares (início do século XVII–1695)",
+      "side_1": "Império Português Estado do Brasil Capitania de Pernambuco Bandeirantes",
+      "side_2": "Quilombo dos Palmares",
+      "result": "Destruição dos mocambos."
+    },
+    {
+      "conflict": "Revolta de Cumã (1617-1621)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Tupinambás",
+      "result": "Rebelião controlada."
+    },
+    {
+      "conflict": "Levante dos Tupinambás (1618)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Tupinambás",
+      "result": "Massacre dos nativos."
+    },
+    {
+      "conflict": "Invasões holandesas no Brasil (1624–1654)",
+      "side_1": "Império Português Estado do Brasil Capitania de Pernambuco",
+      "side_2": "República Holandesa Nova Holanda",
+      "result": "Tratado de Haia (1661)"
+    },
+    {
+      "conflict": "Aclamação de Amador Bueno (1641)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Nativistas",
+      "result": "Falha na formação de um reino. Amador Bueno jura lealdade ao rei D. João IV."
+    },
+    {
+      "conflict": "Revolta da Cachaça (1660–1661)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Rebeldes Cariocas",
+      "result": "Rebelião derrotada."
+    },
+    {
+      "conflict": "Conjuração de Nosso Pai (1666)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Rebeldes Pernambucanos",
+      "result": "Jerônimo de Mendonça Furtado é retirado do cargo de governador. André Vidal de Negreiros é nomeado governador provisório."
+    },
+    {
+      "conflict": "Guerra dos Bárbaros (1682–1713)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Confederação dos Cariris",
+      "result": "Resistência reprimida."
+    },
+    {
+      "conflict": "Revolta de Beckman (1684)",
+      "side_1": "Império Português Estado do Maranhão e Grão-Pará",
+      "side_2": "Rebeldes do Maranhão",
+      "result": "Rebeldes derrotados."
+    },
+    {
+      "conflict": "Guerrilha dos Muras (Todo século XVIII)",
+      "side_1": "Império Português Estado do Maranhão e Grão-Pará",
+      "side_2": "Muras",
+      "result": "Derrota da resistência indígena."
+    },
+    {
+      "conflict": "Guerra dos Emboabas (1707–1709)",
+      "side_1": "\" Emboabas \" da metrópole (reinóis ou \"europeus\")",
+      "side_2": "Bandeirantes",
+      "result": "Expulsão dos bandeirantes paulistas — em minoria numérica — das Minas Gerais."
+    },
+    {
+      "conflict": "Guerra dos Mascates (1710–1711)",
+      "side_1": "Império Português Estado do Brasil Capitania de Pernambuco Vila do Recife",
+      "side_2": "Vila de Olinda",
+      "result": "Reconstituição do Pelourinho do Recife . Reabertura da Câmara Municipal do Recife."
+    },
+    {
+      "conflict": "Revolta do Sal (1710–1720)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Rebeldes Paulistas",
+      "result": "Rebelião derrotada."
+    },
+    {
+      "conflict": "Revolta de Mandu Ladino (1712–1719)",
+      "side_1": "Império Português Estado do Maranhão e Grão-Pará",
+      "side_2": "Indigenas comandados por Mandu Ladino.",
+      "result": "Derrota dos indígenas revoltosos."
+    },
+    {
+      "conflict": "Revolta de Vila Rica (1720)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Apoiadores de Filipe dos Santos",
+      "result": "Rebelião derrotada."
+    },
+    {
+      "conflict": "Expedição de Cabinda (1723)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Reino da Grã-Bretanha Inglaterra",
+      "result": "Expulsão dos ingleses da região de Cabinda . Portugal assume o controle da Fortaleza de Cabinda ."
+    },
+    {
+      "conflict": "Guerra dos Manaus (1723–1728)",
+      "side_1": "Império Português Estado do Maranhão e Grão-Pará",
+      "side_2": "Manaós",
+      "result": "Manaós derrotados."
+    },
+    {
+      "conflict": "Motim do Terço Velho (1728)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Soldados Amotinados",
+      "result": "Rebelião derrotada."
+    },
+    {
+      "conflict": "Guerra Luso-Espanhola (1735–1737)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Império Espanhol",
+      "result": "Retirada espanhola."
+    },
+    {
+      "conflict": "Guerra Guaranítica (1753–1756)",
+      "side_1": "Império Português Estado do Brasil Império Espanhol",
+      "side_2": "Guaranis",
+      "result": "Tratado de El Pardo (1761)"
+    },
+    {
+      "conflict": "Primeira Conspiração do Curvelo (1760-1763)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Conspiradores",
+      "result": "Revolta sufocada."
+    },
+    {
+      "conflict": "Guerra Fantástica (1762–1763)",
+      "side_1": "Império Português Estado do Brasil Reino da Grã-Bretanha",
+      "side_2": "Império Espanhol Reino da França",
+      "result": "Expulsão dos espanhóis no Mato Grosso e do centro do Brasil. Ocupação espanhola temporária do Rio Grande do Sul."
+    },
+    {
+      "conflict": "Guerra Mojeña (1763-1766)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Império Espanhol",
+      "result": "Prevaleceu a tese do Império Português de que o Rio Guaporé deveria servir de fronteira entre os dois Impérios naquela parte da Floresta Amazônica ."
+    },
+    {
+      "conflict": "Inconfidência de Mariana (1769)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Inconfidentes",
+      "result": "Revolta sufocada."
+    },
+    {
+      "conflict": "Inconfidência de Sabará (1775)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Inconfidentes",
+      "result": "Revolta sufocada."
+    },
+    {
+      "conflict": "Segunda Conspiração do Curvelo (1776)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Conspiradores",
+      "result": "Revolta sufocada."
+    },
+    {
+      "conflict": "Guerra Hispano-Portuguesa de 1776 à 1777 (1776-1777)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Império Espanhol",
+      "result": "Ocupação espanhola de Santa Catarina Reconquista do Rio Grande do Sul Perda da Colônia do Sacramento"
+    },
+    {
+      "conflict": "Inconfidência Mineira (1789)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Inconfidentes",
+      "result": "Revolta sufocada. Exílio e execução dos líderes. Falha no processo de independência de Minas Gerais."
+    },
+    {
+      "conflict": "Revolta da Praia de Sangue (1790)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Povos Indígenas",
+      "result": "Matança de povos originários habitantes da região de Roraima ."
+    },
+    {
+      "conflict": "Conjuração Carioca (1794–1795)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Conjurados Cariocas",
+      "result": "Revolta sufocada. Falha na independência do Rio de Janeiro."
+    },
+    {
+      "conflict": "Conjuração Baiana (1796–1799)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Conjurados Baianos",
+      "result": "Revolta destruída. Falha no processo de independência da Bahia."
+    },
+    {
+      "conflict": "Conspiração dos Suassunas (1800–1801)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Rebeldes Pernambucanos",
+      "result": "Rebelião sufocada. Falha da independência de Pernambuco."
+    },
+    {
+      "conflict": "Guerra das Laranjas (1801)",
+      "side_1": "Império Português Estado do Brasil",
+      "side_2": "Império Espanhol República Francesa",
+      "result": "Conquista de territórios ao sul do Brasil. Perda de territórios na Guiana."
+    },
+    {
+      "conflict": "Guerra aos índios Botocudos (1808)",
+      "side_1": "Império Português Portugueses colonos militares ( com Carta Régia de 13 de maio de 1808 )",
+      "side_2": "Índios Botocudos do sul da Bahia ao sul do Espírito Santo.",
+      "result": "Extermínio dos Botocudos, exceto os Krenak ."
+    },
+    {
+      "conflict": "Invasão da Guiana Francesa (1809)",
+      "side_1": "Império Português Estado do Grão-Pará e Maranhão Reino Unido da Grã-Bretanha e Irlanda",
+      "side_2": "Império da França",
+      "result": "Guiana Francesa ocupada por Portugal até 1817."
+    },
+    {
+      "conflict": "Primeira Campanha da Cisplatina (1811–1812)",
+      "side_1": "Império Português Estado do Brasil Império Espanhol Vice-Reino do Rio da Prata",
+      "side_2": "Províncias Unidas",
+      "result": "Tratado de Pacificação. Tropas de José Artigas retornam à Salto e as tropas de José Rondeau retornam a Buenos Aires . Falha da anexação Banda Oriental ."
+    },
+    {
+      "conflict": "Guerra contra Artigas (1816–1820)",
+      "side_1": "Império Português Reino do Brasil Apoiados por: Províncias Unidas do Rio da Prata",
+      "side_2": "Liga Federal Banda Oriental Entre Ríos Corrientes Misiones Santa Fé Córdoba",
+      "result": "Anexação da Banda Oriental ."
+    },
+    {
+      "conflict": "Revolução Pernambucana (1817)",
+      "side_1": "Império Português Reino do Brasil",
+      "side_2": "Capitania de Pernambuco Rebeldes Paraibanos Rebeldes Potiguares",
+      "result": "Revolta derrotada. Falha no processo de independência de Pernambuco. Desligamento da Comarca das Alagoas do território pernambucano. Passo importante no processo de independência do Brasil."
+    },
+    {
+      "conflict": "Revolta Liberal da Bahia e Grão-Pará de 1821 (1821)",
+      "side_1": "Império Português Reino do Brasil",
+      "side_2": "Capitania da Baía de Todos os Santos Capitania do Grão-Pará",
+      "result": "Revolta derrotada. Fortalecimento do movimento liberal no Rio de Janeiro."
+    },
+    {
+      "conflict": "Revolta de Escravos Constitucionalistas (1821-1822)",
+      "side_1": "Império Português Reino do Brasil",
+      "side_2": "Escravos Mineiros",
+      "result": "Dispersaram-se os revoltosos com a proclamação da independência."
+    },
+    {
+      "conflict": "Guerra da Independência do Brasil (1821–1825)",
+      "side_1": "Império do Brasil",
+      "side_2": "Império Português",
+      "result": "Independência Brasileira de Portugal."
+    },
+    {
+      "conflict": "Confederação do Equador (1824)",
+      "side_1": "Império do Brasil",
+      "side_2": "Confederados Província de Pernambuco (líder) Província do Ceará Província da Paraíba Província do Rio Grande do Norte",
+      "result": "Rebelião suprimida, vitória legalista. Desligamento da Comarca do Rio de São Francisco (atual Oeste da Bahia) do território pernambucano."
+    },
+    {
+      "conflict": "Invasão de Chiquitos (1825)",
+      "side_1": "Império do Brasil",
+      "side_2": "República de Bolívar Grã-Colômbia Apoiados por: Províncias Unidas do Rio da Prata",
+      "result": "Brasil ocupa temporariamente a região de Chiquitos e Moxos . Simón Bolívar se compromete a não apoiar os argentinos."
+    },
+    {
+      "conflict": "Guerra da Cisplatina (1825–1828)",
+      "side_1": "Império do Brasil",
+      "side_2": "Províncias Unidas do Rio da Prata Trinta e Três Orientais",
+      "result": "Brasil perde o controle sobre o Uruguai e o acesso direto ao Rio da Prata. Termos favoráveis ao Brasil a respeito da soberania sobre as Misiones Orientales e a região oriental do Rio Paraná . Tratado de paz assegura a independência do Uruguai em relação a Brasil, mas também em relação à Argentina."
+    },
+    {
+      "conflict": "Revolta dos Mercenários (1828)",
+      "side_1": "Império do Brasil Reino Unido Reino da França",
+      "side_2": "Mercenários Alemães Mercenários Irlandeses Apoiados por: Províncias Unidas do Rio da Prata",
+      "result": "Revolta reprimida."
+    },
+    {
+      "conflict": "Sedição de 1830 (1830)",
+      "side_1": "Império do Brasil",
+      "side_2": "Rebeldes Gaúchos Rebeldes Alemães",
+      "result": "Rebelião derrotada."
+    },
+    {
+      "conflict": "Motins em Pernambuco (1831–1834)",
+      "side_1": "Império do Brasil",
+      "side_2": "Rebeldes Pernambucanos Rebeldes Maranhenses",
+      "result": "Rebeldes derrotados."
+    },
+    {
+      "conflict": "Razia de Bella Unión (1831)",
+      "side_1": "Império do Brasil",
+      "side_2": "Bando de Bella Unión",
+      "result": "Bandoleiros derrotados. Fim da ação do Bando de Bella Unión no Brasil."
+    },
+    {
+      "conflict": "Insurreição do Crato (1832)",
+      "side_1": "Império do Brasil",
+      "side_2": "Restauradores",
+      "result": "Rebelião derrotada."
+    },
+    {
+      "conflict": "Sedição do Major Frias (1832)",
+      "side_1": "Império do Brasil",
+      "side_2": "Soldados Amotinados",
+      "result": "Rebelião derrotada."
+    },
+    {
+      "conflict": "Federação do Guanais (1832)",
+      "side_1": "Império do Brasil",
+      "side_2": "Rebeldes Baianos",
+      "result": "Rebelião derrotada."
+    },
+    {
+      "conflict": "Cabanada (1832–1835)",
+      "side_1": "Império do Brasil",
+      "side_2": "Cabanos Rebeldes Paraenses Rebeldes Alagoanos Rebeldes Pernambucanos",
+      "result": "Rebelião reprimida."
+    },
+    {
+      "conflict": "Revolta do Ano da Fumaça (1833)",
+      "side_1": "Império do Brasil",
+      "side_2": "Rebeldes Mineiros",
+      "result": "Revolta derrotada."
+    },
+    {
+      "conflict": "Revolta de Carrancas (1833)",
+      "side_1": "Império do Brasil",
+      "side_2": "Rebeldes Mineiros",
+      "result": "Revolta derrotada."
+    },
+    {
+      "conflict": "Carneiradas (1834–1835)",
+      "side_1": "Império do Brasil",
+      "side_2": "Rebeldes Pernambucanos",
+      "result": "Rebeliões sufocadas."
+    },
+    {
+      "conflict": "Rusga (1834)",
+      "side_1": "Império do Brasil",
+      "side_2": "Rebeldes Mato-grossenses",
+      "result": "Revolta derrotada."
+    },
+    {
+      "conflict": "Revolta dos Malês (1835)",
+      "side_1": "Império do Brasil",
+      "side_2": "Insurgentes Islâmicos",
+      "result": "Derrota da revolta."
+    },
+    {
+      "conflict": "Cabanagem (1835–1840)",
+      "side_1": "Império do Brasil Comarca do Rio Negro Resistência Cametaense Apoiados por: Reino Unido da Grã-Bretanha e Irlanda Reino de Portugal",
+      "side_2": "Cabanos Apoiado por: Reino da França",
+      "result": "Revolta reprimida."
+    },
+    {
+      "conflict": "Guerra dos Farrapos (1835–1845)",
+      "side_1": "Império do Brasil",
+      "side_2": "República Rio-Grandense República Juliana Camisas-vermelhas Apoiados por: Uruguai Partido Colorado Blancos (até 1839) Argentina (até 1839) Federalistas (até 1839) Unitários Coalición del Norte",
+      "result": "Revolucionários e imperiais entram em comum acordo. Integridade territorial do Império mantida."
+    },
+    {
+      "conflict": "Sabinada (1837–1838)",
+      "side_1": "Império do Brasil",
+      "side_2": "Sabinos Baianos",
+      "result": "Revolta derrotada."
+    },
+    {
+      "conflict": "Rebelião de Manuel Congo (1838)",
+      "side_1": "Império do Brasil",
+      "side_2": "Escravos Rebeldes",
+      "result": "Revolta derrotada. Prisão e execução dos rebeldes."
+    },
+    {
+      "conflict": "Balaiada (1838–1841)",
+      "side_1": "Império do Brasil",
+      "side_2": "Rebeldes Balaios Escravos Africanos",
+      "result": "Revolta reprimida."
+    },
+    {
+      "conflict": "Revoltas liberais de 1842 (1842)",
+      "side_1": "Império do Brasil",
+      "side_2": "Partido Liberal",
+      "result": "Rebeldes derrotados."
+    },
+    {
+      "conflict": "Revolução Praieira (1848–1850)",
+      "side_1": "Império do Brasil",
+      "side_2": "Praieiros",
+      "result": "Derrota da revolta na província de Pernambuco."
+    },
+    {
+      "conflict": "Insurreição do Queimado (1849)",
+      "side_1": "Império do Brasil",
+      "side_2": "Escravizados sublevados",
+      "result": "Revoltosos dispersos. Prisão de líderes e apoiadores."
+    },
+    {
+      "conflict": "Califórnias do Chico Pedro (1849–1850)",
+      "side_1": "Império do Brasil",
+      "side_2": "Uruguai Blancos Apoiados por: Argentina",
+      "result": "Expulsão das tropas uruguaias do território brasileiro."
+    },
+    {
+      "conflict": "Incidente de Paranaguá (1850)",
+      "side_1": "Império do Brasil",
+      "side_2": "Reino Unido da Grã-Bretanha e Irlanda",
+      "result": "Declínio entre as relações do Brasil e o Reino Unido. Lei Eusébio de Queirós. HMS Cormorant avariado. Expulsão do navio britânico do litoral brasileiro. Incêndio dos brigues Donna Ana e Sereia. Confisco da galera Campeadora."
+    },
+    {
+      "conflict": "Incidente de Fecho dos Morros (1850)",
+      "side_1": "Império do Brasil",
+      "side_2": "Paraguai",
+      "result": "Vitória brasileira Resolvido por via diplomática"
+    },
+    {
+      "conflict": "Guerra do Prata (1851–1852)",
+      "side_1": "Império do Brasil Gobierno de la Defesa Uruguai Colorados Rebeldes Argentinos Entre Ríos Corrientes Santa Fé Unitários Argentinos exilados Apoiados por: Paraguai Bolívia",
+      "side_2": "Argentina Federalistas Gobierno del Cerrito Blancos",
+      "result": "Hegemonia Brasileira na região norte-oriental do Prata. Contínuo da guerra civil no Uruguai."
+    },
+    {
+      "conflict": "Revolta do Ronco da Abelha (1851–1852)",
+      "side_1": "Império do Brasil",
+      "side_2": "Rebeldes Pernambucanos Rebeldes Paraibanos Rebeldes Alagoanos Rebeldes Cearenses Rebeldes Sergipanos",
+      "result": "Rebelião reprimida."
+    },
+    {
+      "conflict": "Levante dos Marimbondos (1851 - 1852)",
+      "side_1": "Império do Brasil",
+      "side_2": "Rebeldes Pernambucanos Rebeldes Alagoanos Rebeldes Cearenses Rebeldes Potiguares",
+      "result": "Rebelião reprimida."
+    },
+    {
+      "conflict": "Missão Pedro Ferreira de Oliveira (1855)",
+      "side_1": "Império do Brasil",
+      "side_2": "Paraguai",
+      "result": "Início das negociações sobre a livre navegação do Rio Paraná e do Rio Paraguai . Tratado assinado em 1856 garantindo o tráfego de navios brasileiros por tais rios."
+    },
+    {
+      "conflict": "Revolta de Ibicaba (1856–1857)",
+      "side_1": "Império do Brasil",
+      "side_2": "Estrangeiros Rebeldes",
+      "result": "Rebelião reprimida."
+    },
+    {
+      "conflict": "Questão Christie (1862-1865)",
+      "side_1": "Império do Brasil",
+      "side_2": "Reino Unido da Grã-Bretanha e Irlanda",
+      "result": "Resolução pacífica do conflito: Liberação dos oficiais marinheiros britânicos. Pagamento da indenização requerida pelos britânicos. Relações diplomáticas reatadas em 1865. Retratação formal ao governo brasileiro."
+    },
+    {
+      "conflict": "Guerra do Uruguai (1864–1865)",
+      "side_1": "Império do Brasil Colorados Partido Unitário Apoiados por: Argentina",
+      "side_2": "Uruguai Blancos Partido Federal Apoiados por: Paraguai",
+      "result": "Mudança de Regime no Uruguai, os Colorados tomam o poder no país."
+    },
+    {
+      "conflict": "Incidente da Bahia (1864)",
+      "side_1": "Império do Brasil",
+      "side_2": "Estados Unidos",
+      "result": "Americanos se retiram de Salvador ."
+    },
+    {
+      "conflict": "Guerra do Paraguai (1864–1870)",
+      "side_1": "Império do Brasil Argentina Uruguai",
+      "side_2": "Paraguai",
+      "result": "Ocupação aliada do Paraguai. Anexação de terras paraguaias por parte do Brasil e da Argentina."
+    },
+    {
+      "conflict": "Revolta do Quebra-Quilos (1872–1877)",
+      "side_1": "Império do Brasil",
+      "side_2": "Revoltosos",
+      "result": "Rebelião derrotada."
+    },
+    {
+      "conflict": "Revolta dos Muckers (1873–1874)",
+      "side_1": "Império do Brasil",
+      "side_2": "Muckers",
+      "result": "Rebelião derrotada."
+    },
+    {
+      "conflict": "Conflito de Alvear (1874)",
+      "side_1": "Império do Brasil",
+      "side_2": "Argentina",
+      "result": "Bombardeio de Alvear . Exoneração de Estanisláo Przewodowski ."
+    },
+    {
+      "conflict": "Motim das Mulheres (1875)",
+      "side_1": "Império do Brasil",
+      "side_2": "Mulheres revoltosas",
+      "result": "Pacificação da revolta."
+    },
+    {
+      "conflict": "Revolta do Vintém (Rio de Janeiro) (1879–1880)",
+      "side_1": "Império do Brasil",
+      "side_2": "Revoltosos",
+      "result": "Aumento tributário revogado. Substituição no Ministério da Fazenda."
+    },
+    {
+      "conflict": "Revolta do Vintém (Paraná) (1883)",
+      "side_1": "Império do Brasil",
+      "side_2": "Revoltosos",
+      "result": "Pacificação da revolta."
+    },
+    {
+      "conflict": "Primeiro Conflito de Cunani (1886–1891)",
+      "side_1": "Império do Brasil Apoiado por: França",
+      "side_2": "Primeira República de Cunani Segunda República de Cunani",
+      "result": "Rebelião derrotada. Acordo entre o governo brasileiro e francês com os rebeldes."
+    },
+    {
+      "conflict": "Golpe Republicano (1889)",
+      "side_1": "Império do Brasil",
+      "side_2": "Republicanos",
+      "result": "Fim do Império do Brasil. Início da Primeira República."
+    },
+    {
+      "conflict": "Revolta do Cacaolinho (1891)",
+      "side_1": "Brasil Governo do Estado do Pará",
+      "side_2": "Rebeldes Paraenses",
+      "result": "Rebeldes derrotados."
+    },
+    {
+      "conflict": "Primeira Revolta da Armada (1891)",
+      "side_1": "Brasil",
+      "side_2": "Marinha do Brasil",
+      "result": "Motim controlado. Renúncia do Marechal Deodoro da Fonseca ."
+    },
+    {
+      "conflict": "Revolta dos Colonos (1891–1893)",
+      "side_1": "Brasil",
+      "side_2": "Colonos Italianos",
+      "result": "Pacificação da revolta."
+    },
+    {
+      "conflict": "Primeira revolta de Boa Vista (1892–1894)",
+      "side_1": "Brasil",
+      "side_2": "Rebeldes de Boa Vista",
+      "result": "Revolta controlada."
+    },
+    {
+      "conflict": "Conflito de Trinidad (1893–1895)",
+      "side_1": "Brasil Reino de Portugal",
+      "side_2": "Principado de Trinidad Reino Unido da Grã-Bretanha e Irlanda",
+      "result": "Falha da independência de Trinidad . Falha na anexação britânica de Trinidad . Soberania brasileira sobre Trinidad ."
+    },
+    {
+      "conflict": "Segunda Revolta da Armada (1893–1894)",
+      "side_1": "Brasil",
+      "side_2": "Marinha do Brasil",
+      "result": "Motim controlado."
+    },
+    {
+      "conflict": "Revolução Federalista (1893–1895)",
+      "side_1": "Brasil Ximangos",
+      "side_2": "Maragatos Voluntários Castelhanos Apoiados por: Argentina Uruguai",
+      "result": "Rebelião derrotada."
+    },
+    {
+      "conflict": "Intrusão Francesa no Amapá (1895)",
+      "side_1": "Brasil",
+      "side_2": "França Guiana Francesa",
+      "result": "Expulsão das tropas francesas."
+    },
+    {
+      "conflict": "Revolta de Manhuassu (1896)",
+      "side_1": "Brasil",
+      "side_2": "República de Manhuassu",
+      "result": "Derrota da revolta e reconquista do município pelo Exército Brasileiro ."
+    },
+    {
+      "conflict": "Guerra de Canudos (1896–1897)",
+      "side_1": "Brasil",
+      "side_2": "Canudos",
+      "result": "Povoamento destruído e habitantes reassentados."
+    },
+    {
+      "conflict": "Guerra do Acre (1899–1903)",
+      "side_1": "Brasil Acre",
+      "side_2": "Bolívia Apoiado por: Estados Unidos",
+      "result": "Anexação brasileira do Acre. Capitulação das tropas bolivianas no Acre."
+    },
+    {
+      "conflict": "Guerra do Pinheirinho (1902)",
+      "side_1": "Brasil",
+      "side_2": "Monges do Pinheirinho",
+      "result": "Derrota do grupo."
+    },
+    {
+      "conflict": "Revolta de Ribeirãozinho (1902)",
+      "side_1": "Brasil",
+      "side_2": "Monarquistas",
+      "result": "Falha da revolta."
+    },
+    {
+      "conflict": "Segundo Conflito de Cunani (1904-1912)",
+      "side_1": "Brasil Apoiado por: França",
+      "side_2": "Estado Livre de Cunani",
+      "result": "Rebelião reprimida."
+    },
+    {
+      "conflict": "Revolta da Vacina (1904)",
+      "side_1": "Brasil",
+      "side_2": "Revoltosos cariocas",
+      "result": "Revoltosos derrotados. Processo de vacinação continua; erradicação da varíola na capital carioca."
+    },
+    {
+      "conflict": "Caso do cruzador Panther (1905–1906)",
+      "side_1": "Brasil",
+      "side_2": "Império Alemão",
+      "result": "Vitória diplomática brasileira. Relações entre Brasil e Alemanha continuam."
+    },
+    {
+      "conflict": "Segunda revolta de Boa Vista (1907–1909)",
+      "side_1": "Brasil",
+      "side_2": "Rebeldes de Boa Vista",
+      "result": "Revolta controlada. Morte de Leão Leda ."
+    },
+    {
+      "conflict": "Revolução de 1909 (1909)",
+      "side_1": "Brasil Partido Democrata",
+      "side_2": "Governo de Goiás Família Xavier de Almeida",
+      "result": "Posse de Urbano de Gouveia como Presidente do Estado de Goiás."
+    },
+    {
+      "conflict": "Revolta da Chibata (1910)",
+      "side_1": "Brasil",
+      "side_2": "Marinha do Brasil",
+      "result": "Motim controlado. Revoltosos anistiados e depois reprimidos. Prisão e demissão de militares da marinha brasileira. Fim do castigo corporal na Marinha do Brasil ."
+    },
+    {
+      "conflict": "Guerra do Contestado (1912–1916)",
+      "side_1": "Brasil",
+      "side_2": "Rebeldes",
+      "result": "Rebelião destruída."
+    },
+    {
+      "conflict": "Sedição de Juazeiro (1914)",
+      "side_1": "Brasil",
+      "side_2": "Oligarcas Cearenses",
+      "result": "Revolta parcialmente reprimida. Mas os oligarcas conseguem derrubar apenas o governo estadual cearense de Franco Rabelo."
+    },
+    {
+      "conflict": "Primeira Guerra Mundial (1914–1918)",
+      "side_1": "Reino Unido França Rússia Reino da Itália Estados Unidos Brasil Outros Aliados: Aliados da Primeira Guerra Mundial",
+      "side_2": "Império Alemão Áustria-Hungria Império Otomano Reino da Bulgária Outros Aliados: Impérios Centrais",
+      "result": "Fim do Império Alemão , Império Russo , Império Otomano , e Áustria-Hungria . Formação de novos países na Europa e no Oriente-médio Transferência das colônias alemães e das províncias do Império Otomano para outros países. Criação da Liga das Nações ."
+    },
+    {
+      "conflict": "Insurreição anarquista de 1918 (1918)",
+      "side_1": "Brasil",
+      "side_2": "Anarquistas",
+      "result": "Rebeldes derrotados. Perseguição de organizações anarquistas."
+    },
+    {
+      "conflict": "Tenentismo (1922–1927)",
+      "side_1": "Brasil",
+      "side_2": "Tenentismo",
+      "result": "Rebelião reprimida."
+    },
+    {
+      "conflict": "Revolução de 1923 (1923)",
+      "side_1": "Brasil Ximangos",
+      "side_2": "Maragatos",
+      "result": "Pacto de Pedras Altas"
+    },
+    {
+      "conflict": "Guerra de Princesa (1930)",
+      "side_1": "Brasil",
+      "side_2": "Território de Princesa",
+      "result": "Perda de força do movimento rebelde após o assassinato de João Pessoa . Acordo entre o governo e os revoltosos."
+    },
+    {
+      "conflict": "Revolução de 1930 (1930)",
+      "side_1": "Primeira República Brasileira",
+      "side_2": "Aliança Liberal Rio Grande do Sul Minas Gerais Paraíba",
+      "result": "Fim da República Velha. Início da Era Vargas."
+    },
+    {
+      "conflict": "Revolução Constitucionalista (1932)",
+      "side_1": "Brasil",
+      "side_2": "São Paulo Estado de Maracaju Frente Única Gaúcha",
+      "result": "Derrota das forças Revolucionárias. Constituição brasileira de 1934 ."
+    },
+    {
+      "conflict": "Intentona Comunista (1935)",
+      "side_1": "Brasil",
+      "side_2": "PCB Militares Rebeldes",
+      "result": "Revolta derrotada."
+    },
+    {
+      "conflict": "Levante Integralista (1938)",
+      "side_1": "Brasil",
+      "side_2": "Ação Integralista Brasileira",
+      "result": "Rebeldes derrotados. Fuzilamento e exílio de membros da AIB."
+    },
+    {
+      "conflict": "Caldeirão de Santa Cruz do Deserto (1938)",
+      "side_1": "Brasil",
+      "side_2": "Messianistas",
+      "result": "Rebeldes derrotados. Massacre dos revoltosos."
+    },
+    {
+      "conflict": "Segunda Guerra Mundial (1942–1945)",
+      "side_1": "Estados Unidos Reino Unido União Soviética França China Brasil Outros Aliados: Aliados da Segunda Guerra Mundial",
+      "side_2": "Alemanha Nazista Japão Itália Fascista (até 1943) República Social Italiana (a partir de 1943) Outros Aliados: Potências do Eixo",
+      "result": "Dissolução da Alemanha Nazista. Criação das Nações Unidas . Emergência dos Estados Unidos e da União Soviética como superpotências. Começo da Guerra Fria."
+    },
+    {
+      "conflict": "Revolta do Quebra Milho (1947-1951)",
+      "side_1": "Brasil",
+      "side_2": "Posseiros",
+      "result": "Fim dos conflitos."
+    },
+    {
+      "conflict": "Revolta de Jacareacanga (1956)",
+      "side_1": "Brasil",
+      "side_2": "Militares Rebeldes",
+      "result": "Rebelião sufocada."
+    },
+    {
+      "conflict": "Revolta dos Posseiros (1957)",
+      "side_1": "Brasil",
+      "side_2": "Colonos e Posseiros revoltados.",
+      "result": "Pacificação da revolta."
+    },
+    {
+      "conflict": "Revolta das Barcas (1959)",
+      "side_1": "Brasil",
+      "side_2": "Revoltosos de Niterói",
+      "result": "Rebelião acabada. Estatização das barcas."
+    },
+    {
+      "conflict": "Revolta de Aragarças (1959)",
+      "side_1": "Brasil",
+      "side_2": "Militares Rebeldes do EB Militares Rebeldes da FAB",
+      "result": "Rebelião sufocada. Fuga dos rebeldes."
+    },
+    {
+      "conflict": "Guerra da Lagosta (1961–1963)",
+      "side_1": "Brasil",
+      "side_2": "França",
+      "result": "Retirada de navios franceses. Resolução pacífica do conflito."
+    },
+    {
+      "conflict": "Rebelião da Base Aérea de Canoas (1961)",
+      "side_1": "Brasil",
+      "side_2": "Militares Rebeldes da FAB",
+      "result": "Fim da rebelião. O bombardeio ao Palácio Piratini não ocorre."
+    },
+    {
+      "conflict": "Revolta dos Sargentos (1963)",
+      "side_1": "Brasil",
+      "side_2": "Marinheiros Sublevados Militares Rebeldes da FAB",
+      "result": "Vitória dos legalistas. Intensificação da crise política no Brasil."
+    },
+    {
+      "conflict": "Revolta dos Marinheiros de 1964 (1964)",
+      "side_1": "Brasil",
+      "side_2": "Marinheiros Sublevados",
+      "result": "Motim controlado. Anistia aos participantes. Troca do ministro da Marinha."
+    },
+    {
+      "conflict": "Golpe de Estado no Brasil em 1964 (1964)",
+      "side_1": "Brasil",
+      "side_2": "Militares rebeldes Reserva militar Polícia Militar Apoiados por: Estados Unidos",
+      "result": "Vitória das tropas rebeldes. Fim da Quarta República. Início da ditadura militar brasileira ."
+    },
+    {
+      "conflict": "Guerrilha de Três Passos (1965)",
+      "side_1": "Brasil",
+      "side_2": "MR-26",
+      "result": "Guerrilheiros derrotados."
+    },
+    {
+      "conflict": "Guerra da República Dominicana (1965–1966)",
+      "side_1": "Estados Unidos Brasil Honduras Paraguai Nicarágua Costa Rica El Salvador",
+      "side_2": "República Dominicana",
+      "result": "Juan Bosch excluído da Presidência, eleição de Joaquín Balaguer ."
+    },
+    {
+      "conflict": "Guerrilha do Caparaó (1966–1967)",
+      "side_1": "Brasil",
+      "side_2": "Movimento Nacionalista Revolucionário",
+      "result": "Guerrilheiros derrotados."
+    },
+    {
+      "conflict": "Guerrilha do Araguaia (1967-1974)",
+      "side_1": "Brasil Exército Brasileiro Força Aérea Brasileira Marinha do Brasil",
+      "side_2": "Partido Comunista do Brasil Apoiados por: República Popular Socialista da Albânia",
+      "result": "Guerrilheiros derrotados."
+    },
+    {
+      "conflict": "Batalha da Maria Antônia (1968)",
+      "side_1": "Movimento Estudantil(UEE e UNE)",
+      "side_2": "Integrantes do CCC",
+      "result": "Guerrilhas derrotadas."
+    },
+    {
+      "conflict": "Revolta dos Perdidos (1976)",
+      "side_1": "Brasil",
+      "side_2": "Posseiros revoltados",
+      "result": "Rebeldes derrotados."
+    },
+    {
+      "conflict": "Operação Traíra (1991)",
+      "side_1": "Brasil Colômbia",
+      "side_2": "FARC",
+      "result": "Operação bem sucedida contra FARC."
+    },
+    {
+      "conflict": "Incidente do Japurá (2002)",
+      "side_1": "Brasil",
+      "side_2": "FARC",
+      "result": "Morte dos guerrilheiros das FARC. Afundamento da embarcação dos guerrilheiros."
+    },
+    {
+      "conflict": "Operação Guisu (2002)",
+      "side_1": "Brasil Guiana Suriname",
+      "side_2": "Crime organizado",
+      "result": "Destruição das bases aéreas dos criminosos. Redução da entrada de cocaína no Brasil."
+    },
+    {
+      "conflict": "Atos de violência organizada no Rio de Janeiro em 2010 (2010)",
+      "side_1": "Brasil",
+      "side_2": "Narcotraficantes",
+      "result": "Pacificação da Região Metropolitana do Rio de Janeiro ."
+    },
+    {
+      "conflict": "Crise da segurança pública no Espírito Santo em 2017 (2017)",
+      "side_1": "Brasil",
+      "side_2": "Criminosos",
+      "result": "Pacificação do estado do Espírito Santo . Fim da greve."
+    },
+    {
+      "conflict": "Conflito armado na Rocinha em 2017 (2017–Presente)",
+      "side_1": "Brasil",
+      "side_2": "Narcotraficantes",
+      "result": "Em andamento"
+    },
+    {
+      "conflict": "Intentona Bolsonarista (2023)",
+      "side_1": "Brasil",
+      "side_2": "Apoiadores de Jair Bolsonaro ( Bolsonaristas )",
+      "result": "Falha da tentativa de golpe de estado. Prisão dos lideres do movimento pelo governo Federal. Prisão do ex-presidente Jair Bolsonaro . (22 de novembro de 2025)"
+    },
+    {
+      "conflict": "Crise da Guiana Essequiba (2023–2024)",
+      "side_1": "Guiana Apoiado por: Brasil Reino Unido Estados Unidos",
+      "side_2": "Venezuela Apoiado por: Nicarágua",
+      "result": "Exploração de hidrocarbonetos na região de Essequibo pelo governo da Guiana , Referendo consultivo da Venezuela em 2023 Conferência diplomática em São Vicente e Granadinas entre os governos de Guiana e Venezuela, moderada pelo governo brasileiro. (14 de dezembro de 2023)"
+    }
+  ],
+  "meta": {
+    "title": "Conflitos envolvendo o Brasil - Free Download",
+    "description": "Guerras, revoltas e conflitos armados envolvendo o Brasil, do período colonial à atualidade, com os combatentes e o resultado. Contains 148 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Conflitos envolvendo o Brasil | ListBase",
+    "seo_description": "Download Conflitos envolvendo o Brasil — 148 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 148 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_conflitos_envolvendo_o_Brasil"
+    ]
+  }
+}

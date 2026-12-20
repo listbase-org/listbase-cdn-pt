@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-20T02:20:07.752Z",
-  "total_datasets": 647,
-  "total_records": 765706,
+  "generated": "2026-12-20T02:20:17.330Z",
+  "total_datasets": 648,
+  "total_records": 765854,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -4940,6 +4940,31 @@
         "xlsx": {
           "name": "pt-br-capitanias-hereditarias_PT.xlsx",
           "size": 7574
+        }
+      }
+    },
+    {
+      "id": "pt-br-conflitos-envolvendo-o-brasil",
+      "name": "Conflitos envolvendo o Brasil",
+      "category": "history",
+      "record_count": 148,
+      "columns": [
+        "conflict",
+        "side_1",
+        "side_2",
+        "result"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_conflitos_envolvendo_o_Brasil",
+      "updated": "2026-12",
+      "size": 37830,
+      "files": {
+        "csv": {
+          "name": "pt-br-conflitos-envolvendo-o-brasil_PT.csv",
+          "size": 24126
+        },
+        "xlsx": {
+          "name": "pt-br-conflitos-envolvendo-o-brasil_PT.xlsx",
+          "size": 17137
         }
       }
     },
