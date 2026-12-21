@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-21T02:34:43.477Z",
-  "total_datasets": 650,
-  "total_records": 765995,
+  "generated": "2026-12-21T02:34:53.863Z",
+  "total_datasets": 651,
+  "total_records": 766012,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -5250,6 +5250,29 @@
         "xlsx": {
           "name": "pt-alfabeto-portugues-letras_PT.xlsx",
           "size": 8368
+        }
+      }
+    },
+    {
+      "id": "pt-br-dialetos-do-portugues-brasileiro",
+      "name": "Dialetos do Português Brasileiro e suas Regiões",
+      "category": "language",
+      "record_count": 17,
+      "columns": [
+        "dialect",
+        "region"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Portugu%C3%AAs_brasileiro",
+      "updated": "2026-12",
+      "size": 5298,
+      "files": {
+        "csv": {
+          "name": "pt-br-dialetos-do-portugues-brasileiro_PT.csv",
+          "size": 3089
+        },
+        "xlsx": {
+          "name": "pt-br-dialetos-do-portugues-brasileiro_PT.xlsx",
+          "size": 8215
         }
       }
     },

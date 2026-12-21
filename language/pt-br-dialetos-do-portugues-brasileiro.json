@@ -1,0 +1,104 @@
+{
+  "id": "pt-br-dialetos-do-portugues-brasileiro",
+  "name": "Dialetos do Português Brasileiro e suas Regiões",
+  "title": "Dialetos do Português Brasileiro e suas Regiões",
+  "description": "Os principais dialetos do português falado no Brasil e as regiões onde cada um é utilizado.",
+  "category": "language",
+  "source": "https://pt.wikipedia.org/wiki/Portugu%C3%AAs_brasileiro",
+  "source_url": "https://pt.wikipedia.org/wiki/Portugu%C3%AAs_brasileiro",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "dialect",
+      "label": "Dialect",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "dialect": "Baiano",
+      "region": "Predominantemente na Bahia , mas utilizado em regiões de Sergipe e de Minas Gerais . Possui duas variantes principais, que são a soteropolitana-litorânea (mais ao leste, norte e oeste) e a catingueira (mais ao centro e sul)"
+    },
+    {
+      "dialect": "Brasiliense",
+      "region": "Brasília e em sua área metropolitana , Candango."
+    },
+    {
+      "dialect": "Caipira",
+      "region": "Interior de São Paulo , sul de Goiás , o extremo norte do Paraná , parte do Mato Grosso e Mato Grosso do Sul , sul de Minas Gerais e Triângulo Mineiro ."
+    },
+    {
+      "dialect": "Costa Norte ou cearenses",
+      "region": "Basicamente no Ceará , no Piauí e em partes do Maranhão ."
+    },
+    {
+      "dialect": "Carioca",
+      "region": "Rio de Janeiro e sua região metropolitana ."
+    },
+    {
+      "dialect": "Florianopolitano ou manezês",
+      "region": "Dialeto, derivado do sulista e do gaúcho e com características do dialeto açoriano , utilizado na Região Metropolitana de Florianópolis e em regiões do litoral catarinense."
+    },
+    {
+      "dialect": "Fluminense ou sudestino",
+      "region": "Principalmente no Espírito Santo, na região serrana e no norte do estado do Rio de Janeiro, com falantes no sudeste de Minas Gerais."
+    },
+    {
+      "dialect": "Gaúcho ou guasca",
+      "region": "Rio Grande do Sul , contudo falado em regiões de Santa Catarina ."
+    },
+    {
+      "dialect": "Mineiro ou montanhês",
+      "region": "Principalmente nas regiões central e leste de Minas Gerais ."
+    },
+    {
+      "dialect": "Neutro",
+      "region": "Geralmente usado nos meios de comunicação em massa pelos seus profissionais, mas também usado em algumas regiões urbanas brasileiras e em cursos de português para estrangeiros."
+    },
+    {
+      "dialect": "Nordestino",
+      "region": "Interiores da Região Nordeste do Brasil , como em Pernambuco , Alagoas , Paraíba , Rio Grande do Norte , parte de Sergipe , parte do Piauí , parte do Maranhão , sul do Ceará e norte da Bahia . Possui diferenças linguísticas - subdialetos, sendo os três principais: litorâneo, ou oriental, se estendendo desde Aracaju até Natal ; do interior, falado nas regiões do agreste e da caatinga; e dos cocais (ocidental), falado em partes do Piauí e do Maranhão."
+    },
+    {
+      "dialect": "Nortista",
+      "region": "Bacia do rio Amazonas (excetuando-se somente a região do arco do desflorestamento ). Considera-se que tenha até seis subdialetos: o cametaês, utilizado na região de Cametá e em algumas regiões da Ilha do Marajó ; o bragantinês, falado na região de Bragança ; o metropolitano amazônico, falado nas capitais Belém e Manaus ; e as três zonas de contato fronteiriço oiapoquês, roraimês e acreanês ."
+    },
+    {
+      "dialect": "Paulistano",
+      "region": "Basicamente na Macrometrópole de São Paulo (com exceção dos municípios falantes do dialeto caipira)."
+    },
+    {
+      "dialect": "Recifense ou mateiro",
+      "region": "Região Metropolitana do Recife , e em áreas próximas."
+    },
+    {
+      "dialect": "Serra amazônica ou do arco do desflorestamento",
+      "region": "Sul e leste da região Amazônica (nas regiões montanhosas, por isso Serra Amazônica): centro e sul de Rondônia , norte de Mato Grosso, oeste, centro e norte do Tocantins , sudoeste do Maranhão e sudeste do Pará . São marcantes as diferenças entre o dialeto desta região e o da bacia amazônica."
+    },
+    {
+      "dialect": "Sertanejo",
+      "region": "Goiás , sul de Mato Grosso , em parte do Tocantins, e em parte do Mato Grosso do Sul ."
+    },
+    {
+      "dialect": "Sulista",
+      "region": "Paraná , com exceção da região norte, praticamente todo o estado de Santa Catarina e no sul do estado de São Paulo ."
+    }
+  ],
+  "meta": {
+    "title": "Dialetos do Português Brasileiro e suas Regiões - Free Download",
+    "description": "Os principais dialetos do português falado no Brasil e as regiões onde cada um é utilizado. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Dialetos do Português Brasileiro e suas Regiões | ListBase",
+    "seo_description": "Download Dialetos do Português Brasileiro e suas Regiões — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Portugu%C3%AAs_brasileiro"
+    ]
+  }
+}
