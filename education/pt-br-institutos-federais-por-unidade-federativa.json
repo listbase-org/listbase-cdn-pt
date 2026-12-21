@@ -1,0 +1,144 @@
+{
+  "id": "pt-br-institutos-federais-por-unidade-federativa",
+  "name": "Institutos Federais de Educação, Ciência e Tecnologia por Unidade Federativa",
+  "title": "Institutos Federais de Educação, Ciência e Tecnologia por Unidade Federativa",
+  "description": "Os Institutos Federais de Educação, Ciência e Tecnologia do Brasil e a unidade federativa de cada um.",
+  "category": "education",
+  "source": "https://pt.wikipedia.org/wiki/Instituto_Federal_de_Educa%C3%A7%C3%A3o%2C_Ci%C3%AAncia_e_Tecnologia",
+  "source_url": "https://pt.wikipedia.org/wiki/Instituto_Federal_de_Educa%C3%A7%C3%A3o%2C_Ci%C3%AAncia_e_Tecnologia",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "institute",
+      "label": "Institute",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "state": "Acre",
+      "institute": "Instituto Federal do Acre"
+    },
+    {
+      "state": "Alagoas",
+      "institute": "Instituto Federal de Alagoas"
+    },
+    {
+      "state": "Amapá",
+      "institute": "Instituto Federal do Amapá"
+    },
+    {
+      "state": "Amazonas",
+      "institute": "Instituto Federal do Amazonas"
+    },
+    {
+      "state": "Bahia",
+      "institute": "Instituto Federal da Bahia Instituto Federal Baiano"
+    },
+    {
+      "state": "Ceará",
+      "institute": "Instituto Federal do Ceará"
+    },
+    {
+      "state": "Distrito Federal",
+      "institute": "Instituto Federal de Brasília"
+    },
+    {
+      "state": "Espírito Santo",
+      "institute": "Instituto Federal do Espírito Santo"
+    },
+    {
+      "state": "Goiás",
+      "institute": "Instituto Federal de Goiás Instituto Federal Goiano"
+    },
+    {
+      "state": "Maranhão",
+      "institute": "Instituto Federal do Maranhão"
+    },
+    {
+      "state": "Mato Grosso",
+      "institute": "Instituto Federal de Mato Grosso"
+    },
+    {
+      "state": "Mato Grosso do Sul",
+      "institute": "Instituto Federal de Mato Grosso do Sul"
+    },
+    {
+      "state": "Minas Gerais",
+      "institute": "Instituto Federal de Minas Gerais Instituto Federal do Norte de Minas Gerais Instituto Federal do Sudeste de Minas Gerais Instituto Federal do Sul de Minas Gerais Instituto Federal do Triângulo Mineiro"
+    },
+    {
+      "state": "Pará",
+      "institute": "Instituto Federal do Pará"
+    },
+    {
+      "state": "Paraíba",
+      "institute": "Instituto Federal da Paraíba"
+    },
+    {
+      "state": "Paraná",
+      "institute": "Instituto Federal do Paraná"
+    },
+    {
+      "state": "Pernambuco",
+      "institute": "Instituto Federal de Pernambuco Instituto Federal do Sertão Pernambucano"
+    },
+    {
+      "state": "Piauí",
+      "institute": "Instituto Federal do Piauí"
+    },
+    {
+      "state": "Rio de Janeiro",
+      "institute": "Instituto Federal Fluminense Instituto Federal do Rio de Janeiro Colégio Pedro II"
+    },
+    {
+      "state": "Rio Grande do Norte",
+      "institute": "Instituto Federal do Rio Grande do Norte"
+    },
+    {
+      "state": "Rio Grande do Sul",
+      "institute": "Instituto Federal Farroupilha Instituto Federal do Rio Grande do Sul Instituto Federal Sul-rio-grandense"
+    },
+    {
+      "state": "Rondônia",
+      "institute": "Instituto Federal de Rondônia"
+    },
+    {
+      "state": "Roraima",
+      "institute": "Instituto Federal de Roraima"
+    },
+    {
+      "state": "Santa Catarina",
+      "institute": "Instituto Federal Catarinense Instituto Federal de Santa Catarina"
+    },
+    {
+      "state": "São Paulo",
+      "institute": "Instituto Federal de São Paulo"
+    },
+    {
+      "state": "Sergipe",
+      "institute": "Instituto Federal de Sergipe"
+    },
+    {
+      "state": "Tocantins",
+      "institute": "Instituto Federal do Tocantins"
+    }
+  ],
+  "meta": {
+    "title": "Institutos Federais de Educação, Ciência e Tecnologia por Unidade Federativa - Free Download",
+    "description": "Os Institutos Federais de Educação, Ciência e Tecnologia do Brasil e a unidade federativa de cada um. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Institutos Federais de Educação, Ciência e Tecnologia por Unidade Federativa | ListBase",
+    "seo_description": "Download Institutos Federais de Educação, Ciência e Tecnologia por Unidade Federativa — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Instituto_Federal_de_Educa%C3%A7%C3%A3o%2C_Ci%C3%AAncia_e_Tecnologia"
+    ]
+  }
+}

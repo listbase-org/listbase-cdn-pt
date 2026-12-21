@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-21T02:34:31.126Z",
-  "total_datasets": 649,
-  "total_records": 765968,
+  "generated": "2026-12-21T02:34:43.477Z",
+  "total_datasets": 650,
+  "total_records": 765995,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -1154,6 +1154,29 @@
         "xlsx": {
           "name": "pt-br-ideb-por-estado_PT.xlsx",
           "size": 11129
+        }
+      }
+    },
+    {
+      "id": "pt-br-institutos-federais-por-unidade-federativa",
+      "name": "Institutos Federais de Educação, Ciência e Tecnologia por Unidade Federativa",
+      "category": "education",
+      "record_count": 27,
+      "columns": [
+        "state",
+        "institute"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Instituto_Federal_de_Educa%C3%A7%C3%A3o%2C_Ci%C3%AAncia_e_Tecnologia",
+      "updated": "2026-12",
+      "size": 4695,
+      "files": {
+        "csv": {
+          "name": "pt-br-institutos-federais-por-unidade-federativa_PT.csv",
+          "size": 1678
+        },
+        "xlsx": {
+          "name": "pt-br-institutos-federais-por-unidade-federativa_PT.xlsx",
+          "size": 7411
         }
       }
     },
