@@ -1,0 +1,849 @@
+{
+  "id": "pt-empresas-estatais-de-portugal",
+  "name": "Lista de Empresas Estatais de Portugal",
+  "title": "Lista de Empresas Estatais de Portugal",
+  "description": "Empresas do setor empresarial do Estado português, por setor, com capital social e participação do Estado (valor nominal e percentagem).",
+  "category": "economy",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_empresas_estatais_de_Portugal",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_empresas_estatais_de_Portugal",
+  "updated": "2026-12",
+  "record_count": 114,
+  "columns": [
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "string"
+    },
+    {
+      "key": "share_capital",
+      "label": "Share Capital",
+      "type": "string"
+    },
+    {
+      "key": "state_share_nominal",
+      "label": "State Share Nominal",
+      "type": "string"
+    },
+    {
+      "key": "state_share_percent",
+      "label": "State Share Percent",
+      "type": "string"
+    },
+    {
+      "key": "sector",
+      "label": "Sector",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "company": "Lusa - Agência de Notícias de Portugal, S.A",
+      "share_capital": "5 324 225,00",
+      "state_share_nominal": "5 103 710,00",
+      "state_share_percent": "95,86",
+      "sector": "Comunicação Social"
+    },
+    {
+      "company": "RTP - Rádio e Televisão de Portugal, S.A.",
+      "share_capital": "1 434 773 340,00",
+      "state_share_nominal": "1 434 773 340,00",
+      "state_share_percent": "100,00",
+      "sector": "Comunicação Social"
+    },
+    {
+      "company": "Museus e Monumentos de Portugal, E.P.E.",
+      "share_capital": "6 980 000,00",
+      "state_share_nominal": "6 980 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Cultura"
+    },
+    {
+      "company": "OPART - Organismo de Produção Artística, E.P.E.",
+      "share_capital": "4 935 890,50",
+      "state_share_nominal": "4 935 890,50",
+      "state_share_percent": "100,00",
+      "sector": "Cultura"
+    },
+    {
+      "company": "Parques de Sintra - Monte da Lua, S.A.",
+      "share_capital": "2 500 000,00",
+      "state_share_nominal": "875 000,00",
+      "state_share_percent": "35,00",
+      "sector": "Cultura"
+    },
+    {
+      "company": "Teatro Nacional D. Maria II, E.P.E.",
+      "share_capital": "1 000 000,00",
+      "state_share_nominal": "1 000 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Cultura"
+    },
+    {
+      "company": "Teatro Nacional S. João, E.P.E.",
+      "share_capital": "2 500 000,00",
+      "state_share_nominal": "2 500 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Cultura"
+    },
+    {
+      "company": "Navegação Aérea de Portugal - NAV Portugal, E.P.E.",
+      "share_capital": "25 000 000,00",
+      "state_share_nominal": "25 000 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Gestão de Infra-estruturas"
+    },
+    {
+      "company": "Infraestuturas de Portugal, S.A.",
+      "share_capital": "13 634 545 000,00",
+      "state_share_nominal": "13 634 545 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Gestão de Infra-estruturas"
+    },
+    {
+      "company": "APA - Admnistração do Porto Aveiro, S.A.",
+      "share_capital": "30 000 000,00",
+      "state_share_nominal": "30 000 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Gestão de Infra-estruturas"
+    },
+    {
+      "company": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, S.A",
+      "share_capital": "51 035 000,00",
+      "state_share_nominal": "51 035 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Gestão de Infra-estruturas"
+    },
+    {
+      "company": "APL - Administração do Porto de Lisboa, S.A.",
+      "share_capital": "60 000 000,00",
+      "state_share_nominal": "60 000 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Gestão de Infra-estruturas"
+    },
+    {
+      "company": "APS - Administração do Porto de Sines e do Algarve, S.A.",
+      "share_capital": "80 000 000,00",
+      "state_share_nominal": "80 000 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Gestão de Infra-estruturas"
+    },
+    {
+      "company": "APSS - Administração dos Portos de Setúbal e Sesimbra, S.A.",
+      "share_capital": "15 100 000,00",
+      "state_share_nominal": "15 100 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Gestão de Infra-estruturas"
+    },
+    {
+      "company": "Construção Pública, E.P.E.",
+      "share_capital": "551 400 921,20",
+      "state_share_nominal": "551 400 921,20",
+      "state_share_percent": "100,00",
+      "sector": "Gestão de Infra-estruturas"
+    },
+    {
+      "company": "Docapesca - Portos e Lotas, S.A.",
+      "share_capital": "9 028 400,00",
+      "state_share_nominal": "9 028 400,00",
+      "state_share_percent": "100,00",
+      "sector": "Gestão de Infra-estruturas"
+    },
+    {
+      "company": "EDIA - Empresa Desenvolvimento Infra-estruturas Alqueva, S.A",
+      "share_capital": "995 793 985,00",
+      "state_share_nominal": "995 793 985,00",
+      "state_share_percent": "100,00",
+      "sector": "Gestão de Infra-estruturas"
+    },
+    {
+      "company": "Marina do Parque das Nações - Soc. Concessionária da Marina do Parque das Nações, S.A",
+      "share_capital": "984 052,32",
+      "state_share_nominal": "979 839,12",
+      "state_share_percent": "99,57",
+      "sector": "Gestão de Infra-estruturas"
+    },
+    {
+      "company": "Instituto Português de Oncologia de Coimbra, E.P.E",
+      "share_capital": "31 005 611,00",
+      "state_share_nominal": "31 005 611,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Instituto Português de Oncologia de Lisboa, E.P.E.",
+      "share_capital": "77 422 639,00",
+      "state_share_nominal": "77 422 639,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Instituto Português de Oncologia do Porto, E.P.E.",
+      "share_capital": "62 047 629,00",
+      "state_share_nominal": "62 047 629,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde da Arrábida, E.P.E.",
+      "share_capital": "248 974 406,00",
+      "state_share_nominal": "248 974 406,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde da Cova da Beira, E.P.E.",
+      "share_capital": "59 197 204,00",
+      "state_share_nominal": "59 197 204,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde da Guarda, E.P.E.",
+      "share_capital": "47 949 759,00",
+      "state_share_nominal": "47 949 759,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde da Lezíria, E.P.E.",
+      "share_capital": "72 314 252,00",
+      "state_share_nominal": "72 314 252,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde da Região de Aveiro, E.P.E.",
+      "share_capital": "12 363 257,00",
+      "state_share_nominal": "12 363 257,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde da Região de Leiria, E.P.E.",
+      "share_capital": "45 035 604,00",
+      "state_share_nominal": "45 035 604,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Entre Douro e Vouga, E.P.E.",
+      "share_capital": "32 926 574,00",
+      "state_share_nominal": "32 926 574,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Almada/Seixal, E.P.E.",
+      "share_capital": "160 682 718,00",
+      "state_share_nominal": "160 682 718,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Amadora/Sintra, E.P.E.",
+      "share_capital": "66 049 560,00",
+      "state_share_nominal": "66 049 560,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Barcelos/Esposende, E.P.E.",
+      "share_capital": "25 358 430,00",
+      "state_share_nominal": "25 358 430,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Braga, E.P.E.",
+      "share_capital": "4 423 861,00",
+      "state_share_nominal": "4 423 861,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Castelo Branco, E.P.E.",
+      "share_capital": "20 687 241,00",
+      "state_share_nominal": "20 687 241,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Coimbra, E.P.E.",
+      "share_capital": "176 781 481,00",
+      "state_share_nominal": "176 781 481,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Gaia/Espinho, E.P.E.",
+      "share_capital": "95 443 268,00",
+      "state_share_nominal": "95 443 268,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Lisboa Ocidental, E.P.E.",
+      "share_capital": "217 144 727,00",
+      "state_share_nominal": "217 144 727,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Loures-Odivelas, E.P.E.",
+      "share_capital": "4 381 479,00",
+      "state_share_nominal": "4 381 479,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Matosinhos, E.P.E.",
+      "share_capital": "60 583 046,00",
+      "state_share_nominal": "60 583 046,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Santa Maria, E.P.E.",
+      "share_capital": "351 092 428,00",
+      "state_share_nominal": "351 092 428,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Santo António, E.P.E.",
+      "share_capital": "203 281 082,00",
+      "state_share_nominal": "203 281 082,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de São João, E.P.E.",
+      "share_capital": "171 028 757,00",
+      "state_share_nominal": "171 028 757,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de São José, E.P.E.",
+      "share_capital": "335 920 621,00",
+      "state_share_nominal": "335 920 621,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E.P.E.",
+      "share_capital": "99 588 011,00",
+      "state_share_nominal": "99 588 011,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde de Viseu Dão-Lafões, E.P.E.",
+      "share_capital": "59 701 825,00",
+      "state_share_nominal": "59 701 825,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Alentejo Central, E.P.E.",
+      "share_capital": "44 994 919,00",
+      "state_share_nominal": "44 994 919,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Algarve, E.P.E.",
+      "share_capital": "184 243 553,00",
+      "state_share_nominal": "184 243 553,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Alto Alentejo, E.P.E.",
+      "share_capital": "41 825 535,00",
+      "state_share_nominal": "41 825 535,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Alto Ave, E.P.E.",
+      "share_capital": "84 618 215,00",
+      "state_share_nominal": "84 618 215,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Alto Minho, E.P.E.",
+      "share_capital": "85 785 848,00",
+      "state_share_nominal": "85 785 848,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Arco Ribeirinho, E.P.E.",
+      "share_capital": "112 733 480,00",
+      "state_share_nominal": "112 733 480,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Baixo Alentejo, E.P.E.",
+      "share_capital": "90 025 968,00",
+      "state_share_nominal": "90 025 968,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Baixo Mondego, E.P.E.",
+      "share_capital": "30 507 577,00",
+      "state_share_nominal": "30 507 577,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Estuário do Tejo, E.P.E.",
+      "share_capital": "5 218 360,00",
+      "state_share_nominal": "5 218 360,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Litoral Alentejano, E.P.E.",
+      "share_capital": "33 244 027,00",
+      "state_share_nominal": "33 244 027,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Médio Ave, E.P.E.",
+      "share_capital": "50 960 834,00",
+      "state_share_nominal": "50 960 834,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Médio Tejo, E.P.E.",
+      "share_capital": "102 285 021,00",
+      "state_share_nominal": "102 285 021,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Nordeste, E.P.E.",
+      "share_capital": "79 563 246,00",
+      "state_share_nominal": "79 563 246,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Oeste, E.P.E.",
+      "share_capital": "8 686 666,00",
+      "state_share_nominal": "8 686 666,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde do Tâmega e Sousa, E.P.E.",
+      "share_capital": "82 148 242,00",
+      "state_share_nominal": "82 148 242,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "Unidade Local de Saúde da Póvoa do Varzim/Vila do Conde, E.P.E.",
+      "share_capital": "43 285 197,00",
+      "state_share_nominal": "43 285 197,00",
+      "state_share_percent": "100,00",
+      "sector": "Saúde"
+    },
+    {
+      "company": "CP - Comboios de Portugal, E.P.E.",
+      "share_capital": "212 635 680,46",
+      "state_share_nominal": "212 635 680,46",
+      "state_share_percent": "100,00",
+      "sector": "Transportes"
+    },
+    {
+      "company": "Metro do Mondego, S.A.",
+      "share_capital": "1 075 000,00",
+      "state_share_nominal": "569 750,00",
+      "state_share_percent": "53,00",
+      "sector": "Transportes"
+    },
+    {
+      "company": "Metro do Porto, S.A.",
+      "share_capital": "497 006 899,49",
+      "state_share_nominal": "496 457 899,49",
+      "state_share_percent": "99,89",
+      "sector": "Transportes"
+    },
+    {
+      "company": "Metro - Metropolitano de Lisboa, E.P.E.",
+      "share_capital": "4 220 219 352,02",
+      "state_share_nominal": "4 220 219 352,02",
+      "state_share_percent": "100,00",
+      "sector": "Transportes"
+    },
+    {
+      "company": "SIAVILO - SGPS, S.A.",
+      "share_capital": "10 000 000,00",
+      "state_share_nominal": "9 900 000,00",
+      "state_share_percent": "99,00",
+      "sector": "Transportes"
+    },
+    {
+      "company": "Transportes Aéreos Portugueses, S.A.",
+      "share_capital": "980 000 000,00",
+      "state_share_nominal": "980 000 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Transportes"
+    },
+    {
+      "company": "Transtejo Soflusa, S.A.",
+      "share_capital": "208 025 085,00",
+      "state_share_nominal": "208 025 085,00",
+      "state_share_percent": "100,00",
+      "sector": "Transportes"
+    },
+    {
+      "company": "Parpública - Participações Públicas, SGPS, S.A.",
+      "share_capital": "2 000 000 000,0",
+      "state_share_nominal": "2 000 000 000,0",
+      "state_share_percent": "100,00",
+      "sector": "Parpública"
+    },
+    {
+      "company": "SIRESP - Gestão de Redes Digitais de Segurança e Emergência, S.A.",
+      "share_capital": "1 614 500,00",
+      "state_share_nominal": "1 614 500,00",
+      "state_share_percent": "100,00",
+      "sector": "Comunicações"
+    },
+    {
+      "company": "Fundínio, S.A",
+      "share_capital": "2 867 789,10",
+      "state_share_nominal": "9 266,40",
+      "state_share_percent": "0,32",
+      "sector": "Defesa"
+    },
+    {
+      "company": "idD - Portugal Defence, S.A.",
+      "share_capital": "104 500 000,00",
+      "state_share_nominal": "104 500 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Defesa"
+    },
+    {
+      "company": "Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E.P.E.",
+      "share_capital": "50 000,00",
+      "state_share_nominal": "50 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "AICEP - Agência para Investimento Comércio Externo de Portugal, E.P.E.",
+      "share_capital": "114 927 979,87",
+      "state_share_nominal": "114 927 979,87",
+      "state_share_percent": "100,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Almonda, S.A.",
+      "share_capital": "20 000 000,00",
+      "state_share_nominal": "38 485,00",
+      "state_share_percent": "0,19",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "ClimaEspaço - Sociedade de Produção e Distribuição Urbana de Energia Térmica, S.A.",
+      "share_capital": "8 206 550,00",
+      "state_share_nominal": "299 114,00",
+      "state_share_percent": "3,64",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "CNEMA - Centro Nacion. Expos. Mercados Agrícolas, S.A.",
+      "share_capital": "3 300 000,00",
+      "state_share_nominal": "30 000,00",
+      "state_share_percent": "0,91",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Cooperativa Cultural Recreativa Gafanha da Nazaré, CRL",
+      "share_capital": "2 500,00",
+      "state_share_nominal": "5,00",
+      "state_share_percent": "0,20",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "EDM - Empresa de Desenvolvimento Mineiro, S.A.",
+      "share_capital": "30 000 000,00",
+      "state_share_nominal": "30 000 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "ENSE - Entidade Nacional para o Setor Energético, E.P.E.",
+      "share_capital": "250 000,00",
+      "state_share_nominal": "250 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Fosforeira Portuguesa, S.A.",
+      "share_capital": "816 000,00",
+      "state_share_nominal": "49,90",
+      "state_share_percent": "0,01",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Fundo de Apoio Municipal - FAM",
+      "share_capital": "417 857 142,00",
+      "state_share_nominal": "208 928 571,00",
+      "state_share_percent": "50,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Fundo de Fundos para a Internacionalização",
+      "share_capital": "100 000 000,00",
+      "state_share_nominal": "100 000 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Fundo de Reabilitação e Conservação Patrimonial",
+      "share_capital": "10 000 000,00",
+      "state_share_nominal": "10 000 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Fundo de Salvaguarda do Património Cultural",
+      "share_capital": "5 000 000,00",
+      "state_share_nominal": "4 000 000,00",
+      "state_share_percent": "80,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Fundo Jessica Portugal",
+      "share_capital": "117 741 293,36",
+      "state_share_nominal": "26 856 112,30",
+      "state_share_percent": "22,81",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Fundo Português de Apoio ao Investimento em Moçambique",
+      "share_capital": "93 670 000,00",
+      "state_share_nominal": "93 670 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Fundo Revive Natureza",
+      "share_capital": "9 894 500,00",
+      "state_share_nominal": "4 302 800,00",
+      "state_share_percent": "43,49",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "IHRU - Instituto da Habitação e da Reabilitação Urbana, IP",
+      "share_capital": "79 103 037,68",
+      "state_share_nominal": "75 327 137,60",
+      "state_share_percent": "95,23",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "ImoAveiro",
+      "share_capital": "507 928,57",
+      "state_share_nominal": "355 550,00",
+      "state_share_percent": "70,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Imobiliária Construtora Grão-Pará, S.A.",
+      "share_capital": "12 500 000,00",
+      "state_share_nominal": "115,00",
+      "state_share_percent": "0,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Intercement Portugal, S.A.",
+      "share_capital": "903 185 297,42",
+      "state_share_nominal": "3 555,00",
+      "state_share_percent": "0,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Lisnave - Estaleiros Navais de Lisboa, S.A.",
+      "share_capital": "5 000 000,00",
+      "state_share_nominal": "30,00",
+      "state_share_percent": "0,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Matadouro Regional do Barroso e Alto Tâmega, S.A.",
+      "share_capital": "465 000,00",
+      "state_share_nominal": "36 450,00",
+      "state_share_percent": "7,84",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Matur - Sociedade de Empreendimentos Turísticos da Madeira, S.A.",
+      "share_capital": "2 918 970,00",
+      "state_share_nominal": "20,00",
+      "state_share_percent": "0,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "MOBI.E.,SA",
+      "share_capital": "50 000,00",
+      "state_share_nominal": "50 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Norvalor - Investimentos e Gestão de Valores, S.A.",
+      "share_capital": "2 750 000,00",
+      "state_share_nominal": "25,00",
+      "state_share_percent": "0,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Parvalorem, S.A.",
+      "share_capital": "50 000,00",
+      "state_share_nominal": "50 000,00",
+      "state_share_percent": "100,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Portugal Ventures Grow and Expand - FCR Fechado",
+      "share_capital": "27 560 012,09",
+      "state_share_nominal": "2 185 149,19",
+      "state_share_percent": "7,81",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Portugal Ventures Valor 2 - FCR Fechado",
+      "share_capital": "99 165 860,56",
+      "state_share_nominal": "913,87",
+      "state_share_percent": "12,88",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "RiaViva e Litoral da Região de Aveiro, S.A.",
+      "share_capital": "33 334 000,00",
+      "state_share_nominal": "18 667 000,00",
+      "state_share_percent": "56,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Sociedade Águas da Curia, S.A.",
+      "share_capital": "2 000 000,00",
+      "state_share_nominal": "1 010,00",
+      "state_share_percent": "0,05",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Sonagi - Sociedade Nacional Gestão Investimento, SGPS, S.A",
+      "share_capital": "10 000 000,00",
+      "state_share_nominal": "11 281,00",
+      "state_share_percent": "0,11",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "SPIDOURO - Sociedade Prom. Inv. Douro Trás-os-Montes, S.A.",
+      "share_capital": "901 942,50",
+      "state_share_nominal": "74 850,00",
+      "state_share_percent": "8,30",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "SPMS - Serviços Partilhados do Ministério da Saúde, E.P.E.",
+      "share_capital": "26 260 689,00",
+      "state_share_nominal": "26 260 689,00",
+      "state_share_percent": "100,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Tapada Nacional de Mafra",
+      "share_capital": "80 000,00",
+      "state_share_nominal": "2 400,00",
+      "state_share_percent": "3,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "The Navigator Company, S.A.",
+      "share_capital": "717 500 000,00",
+      "state_share_nominal": "1 170,73",
+      "state_share_percent": "0,00",
+      "sector": "Outros Setores"
+    },
+    {
+      "company": "Banco Português de Fomento, S.A.",
+      "share_capital": "505 000 000,00",
+      "state_share_nominal": "105 278 919,00",
+      "state_share_percent": "20,846",
+      "sector": "Empresas Públicas Financeiras"
+    },
+    {
+      "company": "Caixa Geral de Depósitos, S.A.",
+      "share_capital": "4 525 714 495,00",
+      "state_share_nominal": "4 525 714 495,00",
+      "state_share_percent": "100,00",
+      "sector": "Empresas Públicas Financeiras"
+    },
+    {
+      "company": "SOFID - Soc. P. Financiamento Desenvolvimento Instituição Financeira de Crédito, S.A.",
+      "share_capital": "18 723 110,40",
+      "state_share_nominal": "15 078 666,40",
+      "state_share_percent": "80,54",
+      "sector": "Empresas Públicas Financeiras"
+    },
+    {
+      "company": "Novo Banco, S.A.",
+      "share_capital": "3 345 000 000,30",
+      "state_share_nominal": "0,00",
+      "state_share_percent": "11,46",
+      "sector": "Empresas Privadas Financeiras"
+    },
+    {
+      "company": "Fundo de Estabilização da Zona Euro, S.A.",
+      "share_capital": "28 513 396,92",
+      "state_share_nominal": "713 298,46",
+      "state_share_percent": "2,50",
+      "sector": "Empresas Sediadas no Estrangeiro"
+    },
+    {
+      "company": "IPE Macau - Investimentos e Participações Empresarias, S.A.R.L.",
+      "share_capital": "111 680,68",
+      "state_share_nominal": "111 680,68",
+      "state_share_percent": "100,00",
+      "sector": "Empresas Sediadas no Estrangeiro"
+    },
+    {
+      "company": "WTC Macau - World Trade Center Macau, S.A.R.L.",
+      "share_capital": "3 350 420,48",
+      "state_share_nominal": "83 760,51",
+      "state_share_percent": "2,50",
+      "sector": "Empresas Sediadas no Estrangeiro"
+    },
+    {
+      "company": "Mecanismo Europeu de Estabilidade - MEE",
+      "share_capital": "704 798 700 000,00",
+      "state_share_nominal": "17 511 400 000,00",
+      "state_share_percent": "2,48",
+      "sector": "Organismos Internacionais"
+    }
+  ],
+  "meta": {
+    "title": "Lista de Empresas Estatais de Portugal - Free Download",
+    "description": "Empresas do setor empresarial do Estado português, por setor, com capital social e participação do Estado (valor nominal e percentagem). Contains 114 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Lista de Empresas Estatais de Portugal | ListBase",
+    "seo_description": "Download Lista de Empresas Estatais de Portugal — 114 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 114 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_empresas_estatais_de_Portugal"
+    ]
+  }
+}

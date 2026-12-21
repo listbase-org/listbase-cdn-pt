@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-20T02:20:17.330Z",
-  "total_datasets": 648,
-  "total_records": 765854,
+  "generated": "2026-12-21T02:34:31.126Z",
+  "total_datasets": 649,
+  "total_records": 765968,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -960,6 +960,32 @@
         "xlsx": {
           "name": "pt-br-rendimento-domiciliar-per-capita-por-estado_PT.xlsx",
           "size": 9091
+        }
+      }
+    },
+    {
+      "id": "pt-empresas-estatais-de-portugal",
+      "name": "Lista de Empresas Estatais de Portugal",
+      "category": "economy",
+      "record_count": 114,
+      "columns": [
+        "company",
+        "share_capital",
+        "state_share_nominal",
+        "state_share_percent",
+        "sector"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_empresas_estatais_de_Portugal",
+      "updated": "2026-12",
+      "size": 28507,
+      "files": {
+        "csv": {
+          "name": "pt-empresas-estatais-de-portugal_PT.csv",
+          "size": 11834
+        },
+        "xlsx": {
+          "name": "pt-empresas-estatais-de-portugal_PT.xlsx",
+          "size": 12498
         }
       }
     },
