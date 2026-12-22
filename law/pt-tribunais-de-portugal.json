@@ -1,0 +1,4286 @@
+{
+  "id": "pt-tribunais-de-portugal",
+  "name": "Tribunais de Portugal",
+  "title": "Tribunais de Portugal",
+  "description": "Juízos e tribunais judiciais de Portugal, com o tribunal de comarca a que pertencem, freguesia, município e coordenadas.",
+  "category": "law",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_tribunais_de_Portugal",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_tribunais_de_Portugal",
+  "updated": "2026-12",
+  "record_count": 605,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "part_of",
+      "label": "Part Of",
+      "type": "string"
+    },
+    {
+      "key": "parish",
+      "label": "Parish",
+      "type": "string"
+    },
+    {
+      "key": "municipality",
+      "label": "Municipality",
+      "type": "string"
+    },
+    {
+      "key": "coordinates",
+      "label": "Coordinates",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Juízo Central Criminal de Almada",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Almada, Cova da Piedade, Pragal e Cacilhas",
+      "municipality": "Almada",
+      "coordinates": "38° 40′ 14″ N, 9° 10′ 10″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Aveiro",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Glória e Vera Cruz",
+      "municipality": "Aveiro",
+      "coordinates": "40° 38′ 20″ N, 8° 39′ 14″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Braga",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Braga (São Vítor)",
+      "municipality": "Braga",
+      "coordinates": "41° 32′ 55″ N, 8° 24′ 45″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Cascais",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Cascais e Estoril",
+      "municipality": "Cascais",
+      "coordinates": "38° 42′ 04″ N, 9° 25′ 40″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Castelo Branco",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Castelo Branco",
+      "municipality": "Castelo Branco",
+      "coordinates": "39° 49′ 26″ N, 7° 29′ 34″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Coimbra",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+      "municipality": "Coimbra",
+      "coordinates": "40° 12′ 52″ N, 8° 25′ 55″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Faro",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Faro (Sé e São Pedro)",
+      "municipality": "Faro",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo Central Criminal de Guimarães",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Creixomil",
+      "municipality": "Guimarães",
+      "coordinates": "41° 26′ 15″ N, 8° 18′ 57″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Leiria",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Leiria, Pousos, Barreira e Cortes",
+      "municipality": "Leiria",
+      "coordinates": "39° 44′ 26″ N, 8° 48′ 34″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Lisboa",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Campus de Justiça de Lisboa",
+      "parish": "Parque das Nações",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 46′ 22″ N, 9° 05′ 49″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Loures",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Loures",
+      "municipality": "Loures",
+      "coordinates": "38° 49′ 33″ N, 9° 09′ 47″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Penafiel",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Penafiel",
+      "municipality": "Penafiel",
+      "coordinates": "41° 12′ 07″ N, 8° 17′ 18″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Portimão",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Portimão",
+      "municipality": "Portimão",
+      "coordinates": "37° 08′ 01″ N, 8° 32′ 17″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Santa Maria da Feira",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Santa Maria da Feira, Travanca, Sanfins e Espargo",
+      "municipality": "Santa Maria da Feira",
+      "coordinates": "40° 55′ 44″ N, 8° 32′ 47″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Santarém",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "União de Freguesias da Cidade de Santarém",
+      "municipality": "Santarém",
+      "coordinates": "39° 14′ 15″ N, 8° 41′ 15″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Setúbal",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)",
+      "municipality": "Setúbal",
+      "coordinates": "38° 31′ 19″ N, 8° 53′ 32″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Sintra",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+      "municipality": "Sintra",
+      "coordinates": "38° 48′ 19″ N, 9° 22′ 14″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Viana do Castelo",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+      "municipality": "Viana do Castelo",
+      "coordinates": "41° 41′ 39″ N, 8° 49′ 50″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Vila do Conde",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Matosinhos e Leça da Palmeira",
+      "municipality": "Matosinhos",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo Central Criminal de Vila Nova de Gaia",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Santa Marinha e São Pedro da Afurada",
+      "municipality": "Vila Nova de Gaia",
+      "coordinates": "41° 07′ 45″ N, 8° 36′ 37″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Vila Real",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Vila Real",
+      "municipality": "Vila Real",
+      "coordinates": "41° 17′ 52″ N, 7° 44′ 45″ O"
+    },
+    {
+      "name": "Juízo Central Criminal de Viseu",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Viseu",
+      "municipality": "Viseu",
+      "coordinates": "40° 39′ 59″ N, 7° 55′ 04″ O"
+    },
+    {
+      "name": "Juízo Central Criminal do Funchal",
+      "part_of": "Tribunal Judicial da Comarca da Madeira",
+      "parish": "Sé",
+      "municipality": "Funchal",
+      "coordinates": "32° 38′ 51″ N, 16° 54′ 56″ O"
+    },
+    {
+      "name": "Juízo Central Criminal do Porto",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+      "municipality": "Porto",
+      "coordinates": "41° 08′ 31″ N, 8° 37′ 03″ O"
+    },
+    {
+      "name": "Juízo Central Cível da Póvoa de Varzim",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Póvoa de Varzim, Beiriz e Argivai",
+      "municipality": "Póvoa de Varzim",
+      "coordinates": "41° 22′ 59″ N, 8° 45′ 37″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Almada",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Almada, Cova da Piedade, Pragal e Cacilhas",
+      "municipality": "Almada",
+      "coordinates": "38° 40′ 14″ N, 9° 10′ 10″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Aveiro",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Glória e Vera Cruz",
+      "municipality": "Aveiro",
+      "coordinates": "40° 38′ 20″ N, 8° 39′ 14″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Braga",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Braga (São Vítor)",
+      "municipality": "Braga",
+      "coordinates": "41° 32′ 55″ N, 8° 24′ 45″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Cascais",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Cascais e Estoril",
+      "municipality": "Cascais",
+      "coordinates": "38° 42′ 04″ N, 9° 25′ 40″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Castelo Branco",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Castelo Branco",
+      "municipality": "Castelo Branco",
+      "coordinates": "39° 49′ 26″ N, 7° 29′ 34″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Coimbra",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+      "municipality": "Coimbra",
+      "coordinates": "40° 12′ 46″ N, 8° 25′ 54″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Faro",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Faro (Sé e São Pedro)",
+      "municipality": "Faro",
+      "coordinates": "37° 01′ 01″ N, 7° 55′ 33″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Guimarães",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Creixomil",
+      "municipality": "Guimarães",
+      "coordinates": "41° 26′ 15″ N, 8° 18′ 57″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Leiria",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Leiria, Pousos, Barreira e Cortes",
+      "municipality": "Leiria",
+      "coordinates": "39° 44′ 32″ N, 8° 48′ 14″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Lisboa",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Campolide",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 43′ 57″ N, 9° 09′ 27″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Loures",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Loures",
+      "municipality": "Loures",
+      "coordinates": "38° 49′ 33″ N, 9° 09′ 47″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Penafiel",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Penafiel",
+      "municipality": "Penafiel",
+      "coordinates": "41° 12′ 07″ N, 8° 17′ 18″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Portimão",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Portimão",
+      "municipality": "Portimão",
+      "coordinates": "37° 08′ 01″ N, 8° 32′ 17″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Santa Maria da Feira",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Santa Maria da Feira, Travanca, Sanfins e Espargo",
+      "municipality": "Santa Maria da Feira",
+      "coordinates": "40° 55′ 44″ N, 8° 32′ 47″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Santarém",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "União de Freguesias da Cidade de Santarém",
+      "municipality": "Santarém",
+      "coordinates": "39° 14′ 20″ N, 8° 41′ 09″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Setúbal",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)",
+      "municipality": "Setúbal",
+      "coordinates": "38° 31′ 19″ N, 8° 53′ 32″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Sintra",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+      "municipality": "Sintra",
+      "coordinates": "38° 48′ 19″ N, 9° 22′ 14″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Viana do Castelo",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+      "municipality": "Viana do Castelo",
+      "coordinates": "41° 41′ 47″ N, 8° 49′ 28″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Vila Nova de Gaia",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Santa Marinha e São Pedro da Afurada",
+      "municipality": "Vila Nova de Gaia",
+      "coordinates": "41° 07′ 45″ N, 8° 36′ 37″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Vila Real",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Vila Real",
+      "municipality": "Vila Real",
+      "coordinates": "41° 18′ 02″ N, 7° 44′ 28″ O"
+    },
+    {
+      "name": "Juízo Central Cível de Viseu",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Viseu",
+      "municipality": "Viseu",
+      "coordinates": "40° 39′ 59″ N, 7° 55′ 04″ O"
+    },
+    {
+      "name": "Juízo Central Cível do Funchal",
+      "part_of": "Tribunal Judicial da Comarca da Madeira",
+      "parish": "Sé",
+      "municipality": "Funchal",
+      "coordinates": "32° 38′ 51″ N, 16° 54′ 56″ O"
+    },
+    {
+      "name": "Juízo Central Cível do Porto",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+      "municipality": "Porto",
+      "coordinates": "41° 08′ 43″ N, 8° 37′ 04″ O"
+    },
+    {
+      "name": "Juízo Central Cível e Criminal da Guarda",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Guarda",
+      "municipality": "Guarda",
+      "coordinates": "40° 32′ 12″ N, 7° 15′ 58″ O"
+    },
+    {
+      "name": "Juízo Central Cível e Criminal de Angra do Heroísmo",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Angra (Nossa Senhora da Conceição)",
+      "municipality": "Angra do Heroísmo",
+      "coordinates": "38° 39′ 22″ N, 27° 12′ 50″ O"
+    },
+    {
+      "name": "Juízo Central Cível e Criminal de Beja",
+      "part_of": "Tribunal Judicial da Comarca de Beja",
+      "parish": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+      "municipality": "Beja",
+      "coordinates": "38° 00′ 50″ N, 7° 51′ 40″ O"
+    },
+    {
+      "name": "Juízo Central Cível e Criminal de Bragança",
+      "part_of": "Tribunal Judicial da Comarca de Bragança",
+      "parish": "Sé, Santa Maria e Meixedo",
+      "municipality": "Bragança",
+      "coordinates": "41° 48′ 27″ N, 6° 45′ 33″ O"
+    },
+    {
+      "name": "Juízo Central Cível e Criminal de Ponta Delgada",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Ponta Delgada (São José)",
+      "municipality": "Ponta Delgada",
+      "coordinates": "37° 44′ 22″ N, 25° 40′ 16″ O"
+    },
+    {
+      "name": "Juízo Central Cível e Criminal de Portalegre",
+      "part_of": "Tribunal Judicial da Comarca de Portalegre",
+      "parish": "Sé e São Lourenço",
+      "municipality": "Portalegre",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo Central Cível e Criminal de Évora",
+      "part_of": "Tribunal Judicial da Comarca de Évora",
+      "parish": "Évora (São Mamede, Sé, São Pedro e Santo Antão)",
+      "municipality": "Évora",
+      "coordinates": "38° 34′ 15″ N, 7° 54′ 20″ O"
+    },
+    {
+      "name": "Juízo Competência Genérica da Praia da Vitória",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Santa Cruz",
+      "municipality": "Praia da Vitória",
+      "coordinates": "38° 43′ 48″ N, 27° 03′ 56″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica da Horta",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Conceição",
+      "municipality": "Horta",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Competência Genérica da Lourinhã",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Lourinhã e Atalaia",
+      "municipality": "Lourinhã",
+      "coordinates": "39° 14′ 35″ N, 9° 18′ 47″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica da Lousã",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Lousã e Vilarinho",
+      "municipality": "Lousã",
+      "coordinates": "40° 06′ 44″ N, 8° 14′ 39″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica da Marinha Grande",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Marinha Grande",
+      "municipality": "Marinha Grande",
+      "coordinates": "39° 45′ 13″ N, 8° 55′ 57″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica da Mealhada",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Mealhada, Ventosa do Bairro e Antes",
+      "municipality": "Mealhada",
+      "coordinates": "40° 22′ 40″ N, 8° 27′ 06″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica da Nazaré",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Nazaré",
+      "municipality": "Nazaré",
+      "coordinates": "39° 36′ 05″ N, 9° 04′ 06″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica da Sertã",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Sertã",
+      "municipality": "Sertã",
+      "coordinates": "39° 48′ 05″ N, 8° 05′ 57″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Alijó",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Alijó",
+      "municipality": "Alijó",
+      "coordinates": "41° 16′ 34″ N, 7° 28′ 26″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Almeida",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Almeida",
+      "municipality": "Almeida",
+      "coordinates": "40° 43′ 28″ N, 6° 54′ 24″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Almeirim",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Almeirim",
+      "municipality": "Almeirim",
+      "coordinates": "39° 12′ 29″ N, 8° 37′ 35″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Almodôvar",
+      "part_of": "Tribunal Judicial da Comarca de Beja",
+      "parish": "Almodôvar e Graça dos Padrões",
+      "municipality": "Almodôvar",
+      "coordinates": "37° 30′ 34″ N, 8° 03′ 48″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Arganil",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Arganil",
+      "municipality": "Arganil",
+      "coordinates": "40° 13′ 06″ N, 8° 03′ 19″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Baião",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Baião (Santa Leocádia) e Mesquinhata",
+      "municipality": "Baião",
+      "coordinates": "41° 09′ 49″ N, 8° 02′ 02″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Cabeceiras de Basto",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Cabeceiras de Basto",
+      "municipality": "Cabeceiras de Basto",
+      "coordinates": "41° 30′ 42″ N, 7° 59′ 27″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Caminha",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Caminha (Matriz) e Vilarelho",
+      "municipality": "Caminha",
+      "coordinates": "41° 52′ 35″ N, 8° 50′ 13″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Castelo de Paiva",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Sobrado e Bairros",
+      "municipality": "Castelo de Paiva",
+      "coordinates": "41° 02′ 30″ N, 8° 16′ 13″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Castro Daire",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Castro Daire",
+      "municipality": "Castro Daire",
+      "coordinates": "40° 53′ 57″ N, 7° 56′ 01″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Celorico da Beira",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Celorico (São Pedro e Santa Maria) e Vila Boa do Mondego",
+      "municipality": "Celorico da Beira",
+      "coordinates": "40° 38′ 18″ N, 7° 23′ 24″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Cinfães",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Cinfães",
+      "municipality": "Cinfães",
+      "coordinates": "41° 04′ 31″ N, 8° 05′ 41″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Condeixa-a-Nova",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Condeixa-a-Velha e Condeixa-a-Nova",
+      "municipality": "Condeixa-a-Nova",
+      "coordinates": "40° 06′ 44″ N, 8° 29′ 51″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Coruche",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Coruche, Fajarda e Erra",
+      "municipality": "Coruche",
+      "coordinates": "38° 57′ 44″ N, 8° 31′ 43″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Cuba",
+      "part_of": "Tribunal Judicial da Comarca de Beja",
+      "parish": "Cuba",
+      "municipality": "Cuba",
+      "coordinates": "38° 09′ 57″ N, 7° 53′ 30″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Espinho",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Espinho",
+      "municipality": "Espinho",
+      "coordinates": "41° 00′ 28″ N, 8° 38′ 15″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Esposende",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Esposende, Marinhas e Gandra",
+      "municipality": "Esposende",
+      "coordinates": "41° 31′ 55″ N, 8° 46′ 58″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Estarreja",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Beduído e Veiros",
+      "municipality": "Estarreja",
+      "coordinates": "40° 45′ 12″ N, 8° 34′ 06″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Estremoz",
+      "part_of": "Tribunal Judicial da Comarca de Évora",
+      "parish": "Estremoz (Santa Maria e Santo André)",
+      "municipality": "Estremoz",
+      "coordinates": "38° 50′ 32″ N, 7° 35′ 16″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Ferreira do Alentejo",
+      "part_of": "Tribunal Judicial da Comarca de Beja",
+      "parish": "Ferreira do Alentejo e Canhestros",
+      "municipality": "Ferreira do Alentejo",
+      "coordinates": "38° 03′ 21″ N, 8° 06′ 52″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Figueira de Castelo Rodrigo",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Figueira de Castelo Rodrigo",
+      "municipality": "Figueira de Castelo Rodrigo",
+      "coordinates": "40° 53′ 36″ N, 6° 57′ 40″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Figueiró dos Vinhos",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Figueiró dos Vinhos e Bairradas",
+      "municipality": "Figueiró dos Vinhos",
+      "coordinates": "39° 54′ 15″ N, 8° 16′ 26″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Fronteira",
+      "part_of": "Tribunal Judicial da Comarca de Portalegre",
+      "parish": "Fronteira",
+      "municipality": "Fronteira",
+      "coordinates": "39° 03′ 14″ N, 7° 38′ 45″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Gouveia",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Gouveia",
+      "municipality": "Gouveia",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Competência Genérica de Idanha-a-Nova",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Idanha-a-Nova e Alcafozes",
+      "municipality": "Idanha-a-Nova",
+      "coordinates": "39° 55′ 24″ N, 7° 14′ 30″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Lagos",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "São Gonçalo de Lagos",
+      "municipality": "Lagos",
+      "coordinates": "37° 06′ 10″ N, 8° 40′ 19″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Macedo de Cavaleiros",
+      "part_of": "Tribunal Judicial da Comarca de Bragança",
+      "parish": "Macedo de Cavaleiros",
+      "municipality": "Macedo de Cavaleiros",
+      "coordinates": "41° 32′ 24″ N, 6° 57′ 52″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Mangualde",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Mangualde, Mesquitela e Cunha Alta",
+      "municipality": "Mangualde",
+      "coordinates": "40° 36′ 18″ N, 7° 45′ 38″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Melgaço",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Vila e Roussas",
+      "municipality": "Melgaço",
+      "coordinates": "42° 06′ 47″ N, 8° 15′ 31″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Miranda do Douro",
+      "part_of": "Tribunal Judicial da Comarca de Bragança",
+      "parish": "Miranda do Douro",
+      "municipality": "Miranda do Douro",
+      "coordinates": "41° 29′ 34″ N, 6° 16′ 27″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Mirandela",
+      "part_of": "Tribunal Judicial da Comarca de Bragança",
+      "parish": "Mirandela",
+      "municipality": "Mirandela",
+      "coordinates": "41° 29′ 08″ N, 7° 10′ 53″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Mogadouro",
+      "part_of": "Tribunal Judicial da Comarca de Bragança",
+      "parish": "Mogadouro, Valverde, Vale de Porco e Vilar de Rei",
+      "municipality": "Mogadouro",
+      "coordinates": "41° 20′ 29″ N, 6° 42′ 51″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Moimenta da Beira",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Moimenta da Beira",
+      "municipality": "Moimenta da Beira",
+      "coordinates": "40° 58′ 46″ N, 7° 36′ 49″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Montalegre",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Montalegre e Padroso",
+      "municipality": "Montalegre",
+      "coordinates": "41° 49′ 25″ N, 7° 47′ 32″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Montemor-o-Novo",
+      "part_of": "Tribunal Judicial da Comarca de Évora",
+      "parish": "Nossa Senhora da Vila, Nossa Senhora do Bispo e Silveiras",
+      "municipality": "Montemor-o-Novo",
+      "coordinates": "38° 38′ 56″ N, 8° 12′ 48″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Monção",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Monção e Troviscoso",
+      "municipality": "Monção",
+      "coordinates": "42° 04′ 41″ N, 8° 28′ 56″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Moura",
+      "part_of": "Tribunal Judicial da Comarca de Beja",
+      "parish": "Moura (Santo Agostinho e São João Baptista) e Santo Amador",
+      "municipality": "Moura",
+      "coordinates": "38° 08′ 21″ N, 7° 27′ 00″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Nelas",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Nelas",
+      "municipality": "Nelas",
+      "coordinates": "40° 32′ 01″ N, 7° 51′ 07″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Nisa",
+      "part_of": "Tribunal Judicial da Comarca de Portalegre",
+      "parish": "Espírito Santo, Nossa Senhora da Graça e São Simão",
+      "municipality": "Nisa",
+      "coordinates": "39° 30′ 54″ N, 7° 38′ 57″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Odemira",
+      "part_of": "Tribunal Judicial da Comarca de Beja",
+      "parish": "São Salvador e Santa Maria",
+      "municipality": "Odemira",
+      "coordinates": "37° 35′ 56″ N, 8° 38′ 36″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Oleiros",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Oleiros-Amieira",
+      "municipality": "Oleiros",
+      "coordinates": "39° 55′ 12″ N, 7° 54′ 47″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Olhão",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Olhão",
+      "municipality": "Olhão",
+      "coordinates": "37° 01′ 48″ N, 7° 50′ 20″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Oliveira de Frades",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Oliveira de Frades, Souto de Lafões e Sejães",
+      "municipality": "Oliveira de Frades",
+      "coordinates": "40° 44′ 01″ N, 8° 10′ 25″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Oliveira do Hospital",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Oliveira do Hospital e São Paio de Gramaços",
+      "municipality": "Oliveira do Hospital",
+      "coordinates": "40° 21′ 33″ N, 7° 51′ 45″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Ourique",
+      "part_of": "Tribunal Judicial da Comarca de Beja",
+      "parish": "Ourique",
+      "municipality": "Ourique",
+      "coordinates": "37° 39′ 10″ N, 8° 13′ 35″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Paredes de Coura",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Paredes de Coura e Resende",
+      "municipality": "Paredes de Coura",
+      "coordinates": "41° 54′ 48″ N, 8° 33′ 45″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Penacova",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Penacova",
+      "municipality": "Penacova",
+      "coordinates": "40° 16′ 25″ N, 8° 17′ 02″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Peniche",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Peniche",
+      "municipality": "Peniche",
+      "coordinates": "39° 21′ 42″ N, 9° 22′ 47″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Peso da Régua",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Peso da Régua e Godim",
+      "municipality": "Peso da Régua",
+      "coordinates": "41° 09′ 58″ N, 7° 47′ 29″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Pinhel",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Pinhel",
+      "municipality": "Pinhel",
+      "coordinates": "40° 46′ 22″ N, 7° 04′ 04″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Ponta do Sol",
+      "part_of": "Tribunal Judicial da Comarca da Madeira",
+      "parish": "Ponta do Sol",
+      "municipality": "Ponta do Sol",
+      "coordinates": "32° 40′ 49″ N, 17° 06′ 19″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Ponte de Lima",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Arca e Ponte de Lima",
+      "municipality": "Ponte de Lima",
+      "coordinates": "41° 45′ 56″ N, 8° 34′ 44″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Ponte de Sor",
+      "part_of": "Tribunal Judicial da Comarca de Portalegre",
+      "parish": "Ponte de Sor, Tramaga e Vale de Açor",
+      "municipality": "Ponte de Sor",
+      "coordinates": "39° 14′ 54″ N, 8° 00′ 47″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Porto Santo",
+      "part_of": "Tribunal Judicial da Comarca da Madeira",
+      "parish": "Porto Santo",
+      "municipality": "Porto Santo",
+      "coordinates": "33° 03′ 32″ N, 16° 20′ 07″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Póvoa de Lanhoso",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Póvoa de Lanhoso",
+      "municipality": "Póvoa de Lanhoso",
+      "coordinates": "41° 34′ 36″ N, 8° 16′ 22″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Reguengos de Monsaraz",
+      "part_of": "Tribunal Judicial da Comarca de Évora",
+      "parish": "Reguengos de Monsaraz",
+      "municipality": "Reguengos de Monsaraz",
+      "coordinates": "38° 25′ 24″ N, 7° 32′ 15″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Rio Maior",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Rio Maior",
+      "municipality": "Rio Maior",
+      "coordinates": "39° 20′ 07″ N, 8° 56′ 00″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Santa Comba Dão",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Santa Comba Dão e Couto do Mosteiro",
+      "municipality": "Santa Comba Dão",
+      "coordinates": "40° 23′ 44″ N, 8° 07′ 49″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Santa Cruz",
+      "part_of": "Tribunal Judicial da Comarca da Madeira",
+      "parish": "Santa Cruz",
+      "municipality": "Santa Cruz",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Competência Genérica de Santa Cruz da Graciosa",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Santa Cruz da Graciosa",
+      "municipality": "Santa Cruz da Graciosa",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Competência Genérica de Santa Cruz das Flores",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Santa Cruz das Flores",
+      "municipality": "Santa Cruz das Flores",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Competência Genérica de Seia",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Seia, São Romão e Lapa dos Dinheiros",
+      "municipality": "Seia",
+      "coordinates": "40° 25′ 17″ N, 7° 42′ 15″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Serpa",
+      "part_of": "Tribunal Judicial da Comarca de Beja",
+      "parish": "União das freguesias de Serpa (Salvador e Santa Maria)",
+      "municipality": "Serpa",
+      "coordinates": "37° 56′ 20″ N, 7° 35′ 55″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Sesimbra",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Santiago",
+      "municipality": "Sesimbra",
+      "coordinates": "38° 26′ 30″ N, 9° 05′ 32″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Silves",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Silves",
+      "municipality": "Silves",
+      "coordinates": "37° 11′ 42″ N, 8° 25′ 58″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Soure",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Soure",
+      "municipality": "Soure",
+      "coordinates": "40° 03′ 34″ N, 8° 37′ 26″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Sátão",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Sátão",
+      "municipality": "Sátão",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Competência Genérica de São João da Madeira",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "São João da Madeira",
+      "municipality": "São João da Madeira",
+      "coordinates": "40° 53′ 52″ N, 8° 29′ 26″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de São Pedro do Sul",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Santa Cruz da Trapa e São Cristóvão de Lafões",
+      "municipality": "São Pedro do Sul",
+      "coordinates": "40° 45′ 43″ N, 8° 03′ 46″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de São Roque do Pico",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "São Roque do Pico",
+      "municipality": "São Roque do Pico",
+      "coordinates": "38° 31′ 33″ N, 28° 19′ 09″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Tavira",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Tavira (Santa Maria e Santiago)",
+      "municipality": "Tavira",
+      "coordinates": "37° 07′ 28″ N, 7° 38′ 59″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Tondela",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Tondela e Nandufe",
+      "municipality": "Tondela",
+      "coordinates": "40° 30′ 56″ N, 8° 04′ 49″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Torre de Moncorvo",
+      "part_of": "Tribunal Judicial da Comarca de Bragança",
+      "parish": "Torre de Moncorvo",
+      "municipality": "Torre de Moncorvo",
+      "coordinates": "41° 10′ 29″ N, 7° 03′ 08″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Trancoso",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Trancoso (São Pedro e Santa Maria) e Souto Maior",
+      "municipality": "Trancoso",
+      "coordinates": "40° 46′ 48″ N, 7° 21′ 03″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Tábua",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Tábua",
+      "municipality": "Tábua",
+      "coordinates": "40° 21′ 42″ N, 8° 01′ 50″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Vagos",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Vagos e Santo António",
+      "municipality": "Vagos",
+      "coordinates": "40° 33′ 12″ N, 8° 40′ 49″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Vale de Cambra",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Vila Chã, Codal e Vila Cova de Perrinho",
+      "municipality": "Vale de Cambra",
+      "coordinates": "40° 50′ 57″ N, 8° 23′ 32″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Valença",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Valença, Cristelo Covo e Arão",
+      "municipality": "Valença",
+      "coordinates": "42° 01′ 51″ N, 8° 38′ 39″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Valpaços",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Valpaços e Sanfins",
+      "municipality": "Valpaços",
+      "coordinates": "41° 36′ 33″ N, 7° 18′ 45″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Velas",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Velas",
+      "municipality": "Velas",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Competência Genérica de Vieira do Minho",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Vieira do Minho",
+      "municipality": "Vieira do Minho",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Competência Genérica de Vila do Porto",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Vila do Porto",
+      "municipality": "Vila do Porto",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Competência Genérica de Vila Flôr",
+      "part_of": "Tribunal Judicial da Comarca de Bragança",
+      "parish": "Vila Flor e Nabo",
+      "municipality": "Vila Flor",
+      "coordinates": "41° 18′ 33″ N, 7° 09′ 14″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Vila Franca do Campo",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Vila Franca do Campo (São Miguel)",
+      "municipality": "Vila Franca do Campo",
+      "coordinates": "37° 43′ 02″ N, 25° 26′ 31″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Vila Nova de Cerveira",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Vila Nova de Cerveira e Lovelhe",
+      "municipality": "Vila Nova de Cerveira",
+      "coordinates": "41° 56′ 38″ N, 8° 44′ 38″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Vila Nova de Foz Côa",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Vila Nova de Foz Côa",
+      "municipality": "Vila Nova de Foz Côa",
+      "coordinates": "41° 05′ 00″ N, 7° 08′ 11″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Vila Pouca de Aguiar",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Vila Pouca de Aguiar",
+      "municipality": "Vila Pouca de Aguiar",
+      "coordinates": "41° 29′ 55″ N, 7° 38′ 38″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Vila Real de Santo António",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Vila Real de Santo António",
+      "municipality": "Vila Real de Santo António",
+      "coordinates": "37° 11′ 37″ N, 7° 25′ 22″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Vila Viçosa",
+      "part_of": "Tribunal Judicial da Comarca de Évora",
+      "parish": "Nossa Senhora da Conceição e São Bartolomeu",
+      "municipality": "Vila Viçosa",
+      "coordinates": "38° 46′ 39″ N, 7° 25′ 15″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica de Ílhavo",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Ílhavo (São Salvador)",
+      "municipality": "Ílhavo",
+      "coordinates": "40° 35′ 50″ N, 8° 39′ 59″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica do Cartaxo",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Cartaxo e Vale da Pinta",
+      "municipality": "Cartaxo",
+      "coordinates": "39° 09′ 30″ N, 8° 47′ 12″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica do Entroncamento",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "São João Baptista",
+      "municipality": "Entroncamento",
+      "coordinates": "39° 27′ 39″ N, 8° 27′ 55″ O"
+    },
+    {
+      "name": "Juízo de Competência Genérica do Redondo",
+      "part_of": "Tribunal Judicial da Comarca de Évora",
+      "parish": "Redondo",
+      "municipality": "Redondo",
+      "coordinates": "38° 38′ 48″ N, 7° 32′ 50″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Alcobaça",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Alcobaça e Vestiaria",
+      "municipality": "Alcobaça",
+      "coordinates": "39° 33′ 08″ N, 8° 58′ 29″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Amarante",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Amarante (São Gonçalo), Madalena, Cepelos e Gatão",
+      "municipality": "Amarante",
+      "coordinates": "41° 16′ 15″ N, 8° 04′ 36″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Coimbra",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra Tribunal Judicial de Montemor-o-Velho",
+      "parish": "Montemor-o-Velho e Gatões",
+      "municipality": "Montemor-o-Velho",
+      "coordinates": "40° 10′ 39″ N, 8° 40′ 52″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Guimarães",
+      "part_of": "",
+      "parish": "Oliveira, São Paio e São Sebastião",
+      "municipality": "Guimarães",
+      "coordinates": "41° 26′ 40″ N, 8° 17′ 26″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Leiria",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Leiria, Pousos, Barreira e Cortes",
+      "municipality": "Leiria",
+      "coordinates": "39° 44′ 32″ N, 8° 48′ 14″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Lisboa",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Parque das Nações",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 46′ 26″ N, 9° 05′ 48″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Olhão",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Olhão",
+      "municipality": "Olhão",
+      "coordinates": "37° 01′ 48″ N, 7° 50′ 20″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Oliveira de Azemeis",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Oliveira de Azeméis, Santiago de Riba-Ul, Ul, Macinhata da Seixa e Madail",
+      "municipality": "Oliveira de Azeméis",
+      "coordinates": "40° 50′ 20″ N, 8° 28′ 38″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Santarém",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "União de Freguesias da Cidade de Santarém",
+      "municipality": "Santarém",
+      "coordinates": "39° 14′ 20″ N, 8° 41′ 09″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Setúbal",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)",
+      "municipality": "Setúbal",
+      "coordinates": "38° 31′ 33″ N, 8° 53′ 17″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Sintra",
+      "part_of": "",
+      "parish": "Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+      "municipality": "Sintra",
+      "coordinates": "38° 48′ 19″ N, 9° 22′ 14″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Vila Franca de Xira",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Vila Franca de Xira",
+      "municipality": "Vila Franca de Xira",
+      "coordinates": "38° 49′ 42″ N, 9° 10′ 15″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Vila Nova de Famalicão",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Vila Nova de Famalicão e Calendário",
+      "municipality": "Vila Nova de Famalicão",
+      "coordinates": "41° 25′ 09″ N, 8° 31′ 01″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Vila Nova de Gaia",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Santa Marinha e São Pedro da Afurada",
+      "municipality": "Vila Nova de Gaia",
+      "coordinates": "41° 08′ 02″ N, 8° 36′ 26″ O"
+    },
+    {
+      "name": "Juízo de Comércio de Viseu",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Viseu",
+      "municipality": "Viseu",
+      "coordinates": "40° 39′ 59″ N, 7° 55′ 04″ O"
+    },
+    {
+      "name": "Juízo de Comércio do Barreiro",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Barreiro e Lavradio",
+      "municipality": "Barreiro",
+      "coordinates": "38° 39′ 25″ N, 9° 04′ 01″ O"
+    },
+    {
+      "name": "Juízo de Comércio do Funchal",
+      "part_of": "Tribunal Judicial da Comarca da Madeira",
+      "parish": "São Pedro",
+      "municipality": "Funchal",
+      "coordinates": "32° 39′ 02″ N, 16° 54′ 32″ O"
+    },
+    {
+      "name": "Juízo de Comércio do Fundão",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo",
+      "municipality": "Fundão",
+      "coordinates": "40° 08′ 21″ N, 7° 30′ 14″ O"
+    },
+    {
+      "name": "Juízo de Comércio do Tribunal do Núcleo de Santo Tirso",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Santo Tirso, Couto (Santa Cristina e São Miguel) e Burgães",
+      "municipality": "Santo Tirso",
+      "coordinates": "41° 20′ 26″ N, 8° 28′ 26″ O"
+    },
+    {
+      "name": "Juízo de Execução da Maia",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Cidade da Maia",
+      "municipality": "Maia",
+      "coordinates": "41° 14′ 06″ N, 8° 37′ 23″ O"
+    },
+    {
+      "name": "Juízo de Execução de Alcobaça",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Alcobaça e Vestiaria",
+      "municipality": "Alcobaça",
+      "coordinates": "39° 33′ 08″ N, 8° 58′ 29″ O"
+    },
+    {
+      "name": "Juízo de Execução de Almada",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Almada, Cova da Piedade, Pragal e Cacilhas",
+      "municipality": "Almada",
+      "coordinates": "38° 40′ 53″ N, 9° 09′ 27″ O"
+    },
+    {
+      "name": "Juízo de Execução de Chaves",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Santa Maria Maior",
+      "municipality": "Chaves",
+      "coordinates": "41° 44′ 22″ N, 7° 28′ 04″ O"
+    },
+    {
+      "name": "Juízo de Execução de Guimarães",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Creixomil",
+      "municipality": "Guimarães",
+      "coordinates": "41° 26′ 15″ N, 8° 18′ 57″ O"
+    },
+    {
+      "name": "Juízo de Execução de Lisboa",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Parque das Nações",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 46′ 27″ N, 9° 05′ 45″ O"
+    },
+    {
+      "name": "Juízo de Execução de Loulé",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Loulé (São Clemente)",
+      "municipality": "Loulé",
+      "coordinates": "37° 08′ 16″ N, 8° 01′ 04″ O"
+    },
+    {
+      "name": "Juízo de Execução de Loures",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Loures",
+      "municipality": "Loures",
+      "coordinates": "38° 49′ 33″ N, 9° 09′ 47″ O"
+    },
+    {
+      "name": "Juízo de Execução de Lousada",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Cernadelo e Lousada (São Miguel e Santa Margarida)",
+      "municipality": "Lousada",
+      "coordinates": "41° 16′ 40″ N, 8° 16′ 55″ O"
+    },
+    {
+      "name": "Juízo de Execução de Montemor-o-Novo",
+      "part_of": "Tribunal Judicial da Comarca de Évora",
+      "parish": "Nossa Senhora da Vila, Nossa Senhora do Bispo e Silveiras",
+      "municipality": "Montemor-o-Novo",
+      "coordinates": "38° 38′ 56″ N, 8° 12′ 48″ O"
+    },
+    {
+      "name": "Juízo de Execução de Oeiras",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Oeiras e São Julião da Barra, Paço de Arcos e Caxias",
+      "municipality": "Oeiras",
+      "coordinates": "38° 41′ 03″ N, 9° 19′ 07″ O"
+    },
+    {
+      "name": "Juízo de Execução de Oliveira de Azeméis",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Oliveira de Azeméis, Santiago de Riba-Ul, Ul, Macinhata da Seixa e Madail",
+      "municipality": "Oliveira de Azeméis",
+      "coordinates": "40° 50′ 20″ N, 8° 28′ 38″ O"
+    },
+    {
+      "name": "Juízo de Execução de Ovar",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Ovar, São João, Arada e São Vicente de Pereira Jusã",
+      "municipality": "Ovar",
+      "coordinates": "40° 51′ 35″ N, 8° 37′ 27″ O"
+    },
+    {
+      "name": "Juízo de Execução de Pombal",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Ansião",
+      "municipality": "Ansião",
+      "coordinates": "39° 54′ 30″ N, 8° 26′ 15″ O"
+    },
+    {
+      "name": "Juízo de Execução de Setúbal",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)",
+      "municipality": "Setúbal",
+      "coordinates": "38° 31′ 33″ N, 8° 53′ 17″ O"
+    },
+    {
+      "name": "Juízo de Execução de Silves",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Silves",
+      "municipality": "Faro Algarve",
+      "coordinates": "37° 11′ 42″ N, 8° 25′ 58″ O"
+    },
+    {
+      "name": "Juízo de Execução de Sintra",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Sintra",
+      "municipality": "Lisboa Grande Lisboa",
+      "coordinates": "38° 48′ 19″ N, 9° 22′ 14″ O"
+    },
+    {
+      "name": "Juízo de Execução de Soure",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Soure",
+      "municipality": "Soure",
+      "coordinates": "40° 03′ 34″ N, 8° 37′ 26″ O"
+    },
+    {
+      "name": "Juízo de Execução de Vila Nova de Famalicão",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Vila Nova de Famalicão e Calendário",
+      "municipality": "Vila Nova de Famalicão",
+      "coordinates": "41° 25′ 09″ N, 8° 31′ 01″ O"
+    },
+    {
+      "name": "Juízo de Execução de Viseu",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Viseu",
+      "municipality": "Viseu",
+      "coordinates": "40° 39′ 59″ N, 7° 55′ 04″ O"
+    },
+    {
+      "name": "Juízo de Execução de Águeda",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Águeda e Borralha",
+      "municipality": "Águeda",
+      "coordinates": "40° 34′ 24″ N, 8° 26′ 45″ O"
+    },
+    {
+      "name": "Juízo de Execução do Entroncamento",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "São João Baptista",
+      "municipality": "Entroncamento",
+      "coordinates": "39° 27′ 39″ N, 8° 27′ 55″ O"
+    },
+    {
+      "name": "Juízo de Execução do Funchal",
+      "part_of": "Tribunal Judicial da Comarca da Madeira",
+      "parish": "São Pedro",
+      "municipality": "Funchal",
+      "coordinates": "32° 39′ 02″ N, 16° 54′ 32″ O"
+    },
+    {
+      "name": "Juízo de Execução do Porto",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+      "municipality": "Porto",
+      "coordinates": "41° 08′ 43″ N, 8° 37′ 04″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores da Amadora",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Alfragide",
+      "municipality": "Amadora",
+      "coordinates": "38° 44′ 21″ N, 9° 13′ 32″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores da Covilhã",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Covilhã e Canhoso",
+      "municipality": "Covilhã",
+      "coordinates": "40° 16′ 37″ N, 7° 29′ 53″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores da Figueira da Foz",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Buarcos e São Julião",
+      "municipality": "Figueira da Foz",
+      "coordinates": "40° 08′ 58″ N, 8° 51′ 38″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Abrantes",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Abrantes (São Vicente e São João) e Alferrarede",
+      "municipality": "Abrantes",
+      "coordinates": "39° 27′ 34″ N, 8° 11′ 59″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Almada",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Almada, Cova da Piedade, Pragal e Cacilhas",
+      "municipality": "Almada",
+      "coordinates": "38° 40′ 14″ N, 9° 10′ 10″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Aveiro",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Glória e Vera Cruz",
+      "municipality": "Aveiro",
+      "coordinates": "40° 38′ 18″ N, 8° 39′ 04″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Barcelos",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Barcelos, Vila Boa e Vila Frescainha (São Martinho e São Pedro)",
+      "municipality": "Barcelos",
+      "coordinates": "41° 31′ 49″ N, 8° 37′ 03″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Beja",
+      "part_of": "Tribunal Judicial da Comarca de Beja",
+      "parish": "Ferreira do Alentejo e Canhestros",
+      "municipality": "Ferreira do Alentejo",
+      "coordinates": "38° 03′ 21″ N, 8° 06′ 52″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Braga",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "União das freguesias de Braga (São José de São Lázaro e São João do Souto)",
+      "municipality": "Braga",
+      "coordinates": "41° 33′ 08″ N, 8° 25′ 32″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Caldas da Rainha",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório",
+      "municipality": "Caldas da Rainha",
+      "coordinates": "39° 24′ 26″ N, 9° 08′ 11″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Cascais",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Cascais e Estoril",
+      "municipality": "Cascais",
+      "coordinates": "38° 42′ 04″ N, 9° 25′ 40″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Castelo Branco",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Castelo Branco",
+      "municipality": "Castelo Branco",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Família e Menores de Coimbra",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+      "municipality": "Coimbra",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Família e Menores de Fafe",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Fafe",
+      "municipality": "Fafe",
+      "coordinates": "41° 27′ 02″ N, 8° 10′ 08″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Faro",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Faro (Sé e São Pedro)",
+      "municipality": "Faro",
+      "coordinates": "37° 01′ 00″ N, 7° 55′ 33″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Gondomar",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Gondomar (São Cosme), Valbom e Jovim",
+      "municipality": "Gondomar",
+      "coordinates": "41° 08′ 26″ N, 8° 32′ 13″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Guimarães",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Creixomil",
+      "municipality": "Guimarães",
+      "coordinates": "41° 26′ 15″ N, 8° 18′ 57″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Lamego",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Lamego (Almacave e Sé)",
+      "municipality": "Lamego",
+      "coordinates": "41° 05′ 53″ N, 7° 48′ 24″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Lisboa",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Parque das Nações",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 46′ 27″ N, 9° 05′ 45″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Loures",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Loures",
+      "municipality": "Loures",
+      "coordinates": "38° 49′ 33″ N, 9° 09′ 47″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Mafra",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Mafra",
+      "municipality": "Mafra",
+      "coordinates": "38° 56′ 22″ N, 9° 19′ 41″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Matosinhos",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Matosinhos e Leça da Palmeira",
+      "municipality": "Matosinhos",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Família e Menores de Paredes",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Paredes",
+      "municipality": "Paredes",
+      "coordinates": "41° 12′ 26″ N, 8° 19′ 57″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Pombal",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Pombal",
+      "municipality": "Pombal",
+      "coordinates": "39° 54′ 58″ N, 8° 37′ 38″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Ponta Delgada",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Ponta Delgada (São José)",
+      "municipality": "Ponta Delgada",
+      "coordinates": "37° 44′ 20″ N, 25° 40′ 18″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Portimão",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Portimão",
+      "municipality": "Portimão",
+      "coordinates": "37° 08′ 01″ N, 8° 32′ 17″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Santa Maria da Feira",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Santa Maria da Feira, Travanca, Sanfins e Espargo",
+      "municipality": "Santa Maria da Feira",
+      "coordinates": "40° 55′ 44″ N, 8° 32′ 47″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Santarém",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "União de Freguesias da Cidade de Santarém",
+      "municipality": "Santarém",
+      "coordinates": "39° 14′ 20″ N, 8° 41′ 09″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Santiago do Cacém",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Santiago do Cacém, Santa Cruz e São Bartolomeu da Serra",
+      "municipality": "Santiago do Cacém",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Família e Menores de Santo Tirso",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Santo Tirso, Couto (Santa Cristina e São Miguel) e Burgães",
+      "municipality": "Santo Tirso",
+      "coordinates": "41° 20′ 27″ N, 8° 28′ 39″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Setúbal",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)",
+      "municipality": "Setúbal",
+      "coordinates": "38° 31′ 19″ N, 8° 53′ 32″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Sintra",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+      "municipality": "Sintra",
+      "coordinates": "38° 48′ 19″ N, 9° 22′ 14″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de São João da Madeira",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "São João da Madeira",
+      "municipality": "São João da Madeira",
+      "coordinates": "40° 53′ 52″ N, 8° 29′ 26″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Tomar",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Tomar (São João Baptista) e Santa Maria dos Olivais",
+      "municipality": "Tomar",
+      "coordinates": "39° 36′ 03″ N, 8° 24′ 50″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Torres Vedras",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Santa Maria, São Pedro e Matacães",
+      "municipality": "Torres Vedras",
+      "coordinates": "39° 05′ 25″ N, 9° 15′ 42″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Viana do Castelo",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+      "municipality": "Viana do Castelo",
+      "coordinates": "41° 41′ 27″ N, 8° 49′ 39″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Vila do Conde",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Vila do Conde",
+      "municipality": "Vila do Conde",
+      "coordinates": "41° 21′ 09″ N, 8° 44′ 48″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Vila Franca de Xira",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Vila Franca de Xira",
+      "municipality": "Vila Franca de Xira",
+      "coordinates": "38° 57′ 22″ N, 8° 59′ 20″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Vila Nova de Famalicão",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Vila Nova de Famalicão e Calendário",
+      "municipality": "Vila Nova de Famalicão",
+      "coordinates": "41° 25′ 09″ N, 8° 31′ 01″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Vila Nova de Gaia",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Santa Marinha e São Pedro da Afurada",
+      "municipality": "Vila Nova de Gaia",
+      "coordinates": "41° 07′ 45″ N, 8° 36′ 37″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Viseu",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Viseu",
+      "municipality": "Viseu",
+      "coordinates": "40° 39′ 59″ N, 7° 55′ 04″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores de Évora",
+      "part_of": "Tribunal Judicial da Comarca de Évora",
+      "parish": "Évora (São Mamede, Sé, São Pedro e Santo Antão)",
+      "municipality": "Évora",
+      "coordinates": "38° 34′ 15″ N, 7° 54′ 19″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores do Barreiro",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Barreiro e Lavradio",
+      "municipality": "Barreiro",
+      "coordinates": "38° 39′ 25″ N, 9° 04′ 01″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores do Funchal",
+      "part_of": "Tribunal Judicial da Comarca da Madeira",
+      "parish": "São Pedro",
+      "municipality": "Funchal",
+      "coordinates": "32° 39′ 02″ N, 16° 54′ 32″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores do Porto",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+      "municipality": "Porto",
+      "coordinates": "41° 09′ 33″ N, 8° 37′ 11″ O"
+    },
+    {
+      "name": "Juízo de Família e Menores do Seixal",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Seixal, Arrentela e Aldeia de Paio Pires",
+      "municipality": "Seixal",
+      "coordinates": "38° 38′ 20″ N, 9° 06′ 06″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Almada",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Almada, Cova da Piedade, Pragal e Cacilhas",
+      "municipality": "Almada",
+      "coordinates": "38° 40′ 14″ N, 9° 10′ 10″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Aveiro",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Glória e Vera Cruz",
+      "municipality": "Aveiro",
+      "coordinates": "40° 38′ 23″ N, 8° 39′ 08″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Braga",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Braga (São Vítor)",
+      "municipality": "Braga",
+      "coordinates": "41° 32′ 55″ N, 8° 24′ 45″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Cascais",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Cascais e Estoril",
+      "municipality": "Cascais",
+      "coordinates": "38° 42′ 04″ N, 9° 25′ 40″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Coimbra",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+      "municipality": "Coimbra",
+      "coordinates": "40° 12′ 52″ N, 8° 25′ 55″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Faro",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Faro (Sé e São Pedro)",
+      "municipality": "Faro",
+      "coordinates": "37° 01′ 00″ N, 7° 55′ 33″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Guimarães",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Oliveira, São Paio e São Sebastião",
+      "municipality": "Guimarães",
+      "coordinates": "41° 26′ 40″ N, 8° 17′ 26″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Leiria",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Leiria, Pousos, Barreira e Cortes",
+      "municipality": "Leiria",
+      "coordinates": "39° 44′ 26″ N, 8° 48′ 34″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Lisboa",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Parque das Nações",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 46′ 24″ N, 9° 05′ 48″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Loures",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Loures",
+      "municipality": "Loures",
+      "coordinates": "38° 49′ 33″ N, 9° 09′ 47″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Marco de Canaveses",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Marco",
+      "municipality": "Marco de Canaveses",
+      "coordinates": "41° 11′ 02″ N, 8° 08′ 58″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Matosinhos",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Matosinhos e Leça da Palmeira",
+      "municipality": "Matosinhos",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Ponta Delgada",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Ponta Delgada (São José)",
+      "municipality": "Ponta Delgada",
+      "coordinates": "37° 44′ 22″ N, 25° 40′ 16″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Portimão",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Portimão",
+      "municipality": "Portimão",
+      "coordinates": "37° 08′ 01″ N, 8° 32′ 17″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Santa Maria da Feira",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Santa Maria da Feira, Travanca, Sanfins e Espargo",
+      "municipality": "Santa Maria da Feira",
+      "coordinates": "40° 55′ 44″ N, 8° 32′ 47″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Setúbal",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "",
+      "municipality": "",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Sintra",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+      "municipality": "Sintra",
+      "coordinates": "38° 48′ 19″ N, 9° 22′ 14″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Viana do Castelo",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+      "municipality": "Viana do Castelo",
+      "coordinates": "41° 41′ 39″ N, 8° 49′ 50″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Viseu",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Viseu",
+      "municipality": "Viseu",
+      "coordinates": "40° 39′ 59″ N, 7° 55′ 04″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Águeda",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Águeda e Borralha",
+      "municipality": "Águeda",
+      "coordinates": "40° 34′ 24″ N, 8° 26′ 45″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal de Évora",
+      "part_of": "Tribunal Judicial da Comarca de Évora",
+      "parish": "Évora (São Mamede, Sé, São Pedro e Santo Antão)",
+      "municipality": "Évora",
+      "coordinates": "38° 34′ 32″ N, 7° 54′ 20″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal do Barreiro",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Barreiro e Lavradio",
+      "municipality": "Barreiro",
+      "coordinates": "38° 39′ 25″ N, 9° 04′ 01″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal do Funchal",
+      "part_of": "Tribunal Judicial da Comarca da Madeira",
+      "parish": "São Pedro",
+      "municipality": "Funchal",
+      "coordinates": "32° 39′ 02″ N, 16° 54′ 32″ O"
+    },
+    {
+      "name": "Juízo de Instrução Criminal do Porto",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+      "municipality": "Porto",
+      "coordinates": "41° 09′ 12″ N, 8° 36′ 37″ O"
+    },
+    {
+      "name": "Juízo de Proximidade da Golegã",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Golegã",
+      "municipality": "Golegã",
+      "coordinates": "39° 24′ 08″ N, 8° 29′ 22″ O"
+    },
+    {
+      "name": "Juízo de Proximidade da Meda",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Mêda, Outeiro de Gatos e Fonte Longa",
+      "municipality": "Mêda",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Proximidade da Povoação",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Povoação",
+      "municipality": "Povoação",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Proximidade de Alcanena",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Alcanena",
+      "municipality": "Alcanena",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Proximidade de Alcácer do Sal",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Alcácer do Sal (Santa Maria do Castelo e Santiago) e Santa Susana",
+      "municipality": "Alcácer do Sal",
+      "coordinates": "38° 22′ 13″ N, 8° 30′ 07″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Alfândega da Fé",
+      "part_of": "Tribunal Judicial da Comarca de Bragança",
+      "parish": "Alfândega da Fé",
+      "municipality": "Alfândega da Fé",
+      "coordinates": "41° 20′ 31″ N, 6° 57′ 42″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Alvaiázere",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Alvaiázere",
+      "municipality": "Alvaiázere",
+      "coordinates": "39° 49′ 20″ N, 8° 22′ 44″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Ansião",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Ansião",
+      "municipality": "Ansião",
+      "coordinates": "39° 54′ 30″ N, 8° 26′ 15″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Armamar",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Armamar",
+      "municipality": "Armamar",
+      "coordinates": "41° 06′ 33″ N, 7° 41′ 27″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Arraiolos",
+      "part_of": "Tribunal Judicial da Comarca de Évora",
+      "parish": "Arraiolos",
+      "municipality": "Arraiolos",
+      "coordinates": "38° 43′ 31″ N, 7° 59′ 06″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Avis",
+      "part_of": "Tribunal Judicial da Comarca de Portalegre",
+      "parish": "Avis",
+      "municipality": "Avis",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Proximidade de Boticas",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Boticas e Granja",
+      "municipality": "Boticas",
+      "coordinates": "41° 41′ 15″ N, 7° 40′ 06″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Carrazeda de Ansiães",
+      "part_of": "Tribunal Judicial da Comarca de Bragança",
+      "parish": "Carrazeda de Ansiães",
+      "municipality": "Carrazeda de Ansiães",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Proximidade de Castelo de Vide",
+      "part_of": "Tribunal Judicial da Comarca de Portalegre",
+      "parish": "Santa Maria da Devesa",
+      "municipality": "Castelo de Vide",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Proximidade de Ferreira do Zêzere",
+      "part_of": "Tribunal Judicial da Comarca de Santarém Tribunal Judicial de Ferreira do Zêzere",
+      "parish": "Ferreira do Zêzere",
+      "municipality": "Ferreira do Zêzere",
+      "coordinates": "39° 41′ 36″ N, 8° 17′ 31″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Fornos de Algodres",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Fornos de Algodres",
+      "municipality": "Fornos de Algodres",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Proximidade de Mação",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Mação, Penhascoso e Aboboreira",
+      "municipality": "Mação",
+      "coordinates": "39° 33′ 27″ N, 7° 59′ 57″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Mesão Frio",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Mesão Frio (Santo André)",
+      "municipality": "Mesão Frio",
+      "coordinates": "41° 09′ 32″ N, 7° 53′ 29″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Mira",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Mira",
+      "municipality": "Mira",
+      "coordinates": "40° 25′ 41″ N, 8° 44′ 12″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Monchique",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Monchique",
+      "municipality": "Monchique",
+      "coordinates": "37° 19′ 12″ N, 8° 33′ 23″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Mondim de Basto",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "São Cristóvão de Mondim de Basto",
+      "municipality": "Mondim de Basto",
+      "coordinates": "41° 24′ 39″ N, 7° 57′ 08″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Murça",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Murça",
+      "municipality": "Murça",
+      "coordinates": "41° 24′ 24″ N, 7° 27′ 07″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Mértola",
+      "part_of": "Tribunal Judicial da Comarca de Beja",
+      "parish": "Mértola",
+      "municipality": "Mértola",
+      "coordinates": "37° 38′ 27″ N, 7° 39′ 44″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Penamacor",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Penamacor",
+      "municipality": "Penamacor",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Proximidade de Penela",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "São Miguel, Santa Eufémia e Rabaçal",
+      "municipality": "Penela",
+      "coordinates": "40° 01′ 47″ N, 8° 23′ 24″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Portel",
+      "part_of": "",
+      "parish": "Portel",
+      "municipality": "Portel",
+      "coordinates": "38° 18′ 23″ N, 7° 42′ 29″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Resende",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Resende",
+      "municipality": "Resende",
+      "coordinates": "41° 06′ 23″ N, 7° 57′ 57″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Sabrosa",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Sabrosa",
+      "municipality": "Sabrosa",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Proximidade de Sever do Vouga",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Sever do Vouga",
+      "municipality": "Sever do Vouga",
+      "coordinates": "40° 43′ 59″ N, 8° 22′ 07″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Sines",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Sines",
+      "municipality": "Sines",
+      "coordinates": "37° 57′ 30″ N, 8° 52′ 02″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de São João da Pesqueira",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "São João da Pesqueira e Várzea de Trevões",
+      "municipality": "São João da Pesqueira",
+      "coordinates": "41° 08′ 45″ N, 7° 24′ 08″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de São Vicente",
+      "part_of": "Tribunal Judicial da Comarca da Madeira",
+      "parish": "São Vicente",
+      "municipality": "São Vicente",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Proximidade de Tabuaço",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Tabuaço",
+      "municipality": "Tabuaço",
+      "coordinates": "41° 06′ 59″ N, 7° 34′ 06″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Vimioso",
+      "part_of": "Tribunal Judicial da Comarca de Bragança",
+      "parish": "Vimioso",
+      "municipality": "Vimioso",
+      "coordinates": "41° 35′ 02″ N, 6° 31′ 50″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Vinhais",
+      "part_of": "Tribunal Judicial da Comarca de Bragança",
+      "parish": "Vinhais",
+      "municipality": "Vinhais",
+      "coordinates": "41° 50′ 11″ N, 7° 00′ 01″ O"
+    },
+    {
+      "name": "Juízo de Proximidade de Vouzela",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Vouzela e Paços de Vilharigues",
+      "municipality": "Vouzela",
+      "coordinates": "40° 43′ 26″ N, 8° 06′ 48″ O"
+    },
+    {
+      "name": "Juízo de Proximidade do Bombarral",
+      "part_of": "Tribunal Judicial da Comarca de Leiria Tribunal Judicial do Bombarral",
+      "parish": "Bombarral e Vale Covo",
+      "municipality": "Bombarral",
+      "coordinates": "39° 16′ 05″ N, 9° 09′ 19″ O"
+    },
+    {
+      "name": "Juízo de Proximidade do Cadaval",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Cadaval e Pêro Moniz",
+      "municipality": "Cadaval",
+      "coordinates": "39° 14′ 19″ N, 9° 06′ 05″ O"
+    },
+    {
+      "name": "Juízo de Proximidade do Nordeste",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Nordeste",
+      "municipality": "Nordeste",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Proximidade do Sabugal",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Sabugal e Aldeia de Santo António",
+      "municipality": "Sabugal",
+      "coordinates": "40° 21′ 00″ N, 7° 05′ 25″ O"
+    },
+    {
+      "name": "Juízo de Trabalho de Castelo Branco",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Castelo Branco",
+      "municipality": "Castelo Branco",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo de Trabalho de Viseu",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Viseu",
+      "municipality": "Viseu",
+      "coordinates": "40° 39′ 25″ N, 7° 54′ 54″ O"
+    },
+    {
+      "name": "Juízo do Trabalho da Covilhã",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Covilhã e Canhoso",
+      "municipality": "Covilhã",
+      "coordinates": "40° 16′ 37″ N, 7° 29′ 53″ O"
+    },
+    {
+      "name": "Juízo do Trabalho da Figueira da Foz",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Buarcos e São Julião",
+      "municipality": "Figueira da Foz",
+      "coordinates": "40° 08′ 58″ N, 8° 51′ 38″ O"
+    },
+    {
+      "name": "Juízo do Trabalho da Guarda",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Guarda",
+      "municipality": "Guarda",
+      "coordinates": "40° 32′ 12″ N, 7° 15′ 58″ O"
+    },
+    {
+      "name": "Juízo do Trabalho da Maia",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Cidade da Maia",
+      "municipality": "Maia",
+      "coordinates": "41° 14′ 06″ N, 8° 37′ 23″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Aveiro",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Glória e Vera Cruz",
+      "municipality": "Aveiro",
+      "coordinates": "40° 38′ 31″ N, 8° 39′ 04″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Barcelos",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Barcelos, Vila Boa e Vila Frescainha (São Martinho e São Pedro)",
+      "municipality": "Barcelos",
+      "coordinates": "41° 31′ 49″ N, 8° 37′ 03″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Beja",
+      "part_of": "Tribunal Judicial da Comarca de Beja",
+      "parish": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+      "municipality": "Beja",
+      "coordinates": "38° 00′ 49″ N, 7° 51′ 37″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Braga",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "União das freguesias de Braga (Maximinos, Sé e Cividade)",
+      "municipality": "Braga",
+      "coordinates": "41° 32′ 58″ N, 8° 25′ 37″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Bragança",
+      "part_of": "Tribunal Judicial da Comarca de Bragança",
+      "parish": "Sé, Santa Maria e Meixedo",
+      "municipality": "Bragança",
+      "coordinates": "41° 48′ 24″ N, 6° 45′ 33″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Caldas da Rainha",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório",
+      "municipality": "Caldas da Rainha",
+      "coordinates": "39° 24′ 26″ N, 9° 08′ 11″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Cascais",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Cascais e Estoril",
+      "municipality": "Cascais",
+      "coordinates": "38° 42′ 04″ N, 9° 25′ 40″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Coimbra",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+      "municipality": "Coimbra",
+      "coordinates": "40° 12′ 48″ N, 8° 24′ 51″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Faro",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Faro (Sé e São Pedro)",
+      "municipality": "Faro",
+      "coordinates": "37° 01′ 01″ N, 7° 55′ 33″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Guimarães",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Creixomil",
+      "municipality": "Guimarães",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo do Trabalho de Lamego",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Lamego (Almacave e Sé)",
+      "municipality": "Lamego",
+      "coordinates": "41° 05′ 41″ N, 7° 48′ 22″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Leiria",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Leiria, Pousos, Barreira e Cortes",
+      "municipality": "Leiria",
+      "coordinates": "39° 44′ 24″ N, 8° 48′ 31″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Lisboa",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Campolide",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 43′ 57″ N, 9° 09′ 27″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Loures",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Loures",
+      "municipality": "Loures",
+      "coordinates": "38° 49′ 33″ N, 9° 09′ 47″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Matosinhos",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Matosinhos e Leça da Palmeira",
+      "municipality": "Matosinhos",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo do Trabalho de Oliveira de Azeméis",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Oliveira de Azeméis, Santiago de Riba-Ul, Ul, Macinhata da Seixa e Madail",
+      "municipality": "Oliveira de Azeméis",
+      "coordinates": "40° 50′ 16″ N, 8° 28′ 38″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Penafiel",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Penafiel",
+      "municipality": "Penafiel",
+      "coordinates": "41° 12′ 07″ N, 8° 17′ 18″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Ponta Delgada",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Ponta Delgada (São José)",
+      "municipality": "Ponta Delgada",
+      "coordinates": "37° 44′ 20″ N, 25° 40′ 18″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Portalegre",
+      "part_of": "Tribunal Judicial da Comarca de Portalegre",
+      "parish": "Sé e São Lourenço",
+      "municipality": "Portalegre",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo do Trabalho de Portimão",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Portimão",
+      "municipality": "Portimão",
+      "coordinates": "37° 08′ 01″ N, 8° 32′ 17″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Santa Maria da Feira",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Santa Maria da Feira, Travanca, Sanfins e Espargo",
+      "municipality": "Santa Maria da Feira",
+      "coordinates": "40° 55′ 44″ N, 8° 32′ 47″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Santarém",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "União de Freguesias da Cidade de Santarém",
+      "municipality": "Santarém",
+      "coordinates": "39° 14′ 20″ N, 8° 41′ 09″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Setúbal",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)",
+      "municipality": "Setúbal",
+      "coordinates": "38° 31′ 19″ N, 8° 53′ 32″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Sines",
+      "part_of": "",
+      "parish": "Sines",
+      "municipality": "Setúbal Alentejo Litoral",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo do Trabalho de Sintra",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+      "municipality": "Sintra",
+      "coordinates": "38° 48′ 19″ N, 9° 22′ 14″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Tomar",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Tomar (São João Baptista) e Santa Maria dos Olivais",
+      "municipality": "Tomar",
+      "coordinates": "39° 36′ 03″ N, 8° 24′ 50″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Torres Vedras",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Cadaval e Pêro Moniz",
+      "municipality": "Cadaval",
+      "coordinates": "39° 14′ 19″ N, 9° 06′ 05″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Valongo",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Valongo",
+      "municipality": "Valongo",
+      "coordinates": "41° 11′ 35″ N, 8° 29′ 42″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Viana do Castelo",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+      "municipality": "Viana do Castelo",
+      "coordinates": "41° 41′ 27″ N, 8° 49′ 39″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Vila Franca de Xira",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Vila Franca de Xira",
+      "municipality": "Vila Franca de Xira",
+      "coordinates": "38° 57′ 22″ N, 8° 59′ 20″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Vila Nova de Famalicão",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Vila Nova de Famalicão e Calendário",
+      "municipality": "Vila Nova de Famalicão",
+      "coordinates": "41° 25′ 09″ N, 8° 31′ 01″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Vila Nova de Gaia",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Santa Marinha e São Pedro da Afurada",
+      "municipality": "Vila Nova de Gaia",
+      "coordinates": "41° 07′ 45″ N, 8° 36′ 37″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Vila Real",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Vila Real",
+      "municipality": "Vila Real",
+      "coordinates": "41° 18′ 02″ N, 7° 44′ 28″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Águeda",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Águeda e Borralha",
+      "municipality": "Águeda",
+      "coordinates": "40° 34′ 24″ N, 8° 26′ 43″ O"
+    },
+    {
+      "name": "Juízo do Trabalho de Évora",
+      "part_of": "Tribunal Judicial da Comarca de Évora",
+      "parish": "Évora (São Mamede, Sé, São Pedro e Santo Antão)",
+      "municipality": "Évora",
+      "coordinates": "38° 34′ 14″ N, 7° 54′ 51″ O"
+    },
+    {
+      "name": "Juízo do Trabalho do Barreiro",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Barreiro e Lavradio",
+      "municipality": "Barreiro",
+      "coordinates": "38° 39′ 25″ N, 9° 04′ 01″ O"
+    },
+    {
+      "name": "Juízo do Trabalho do Funchal",
+      "part_of": "Tribunal Judicial da Comarca da Madeira",
+      "parish": "Sé",
+      "municipality": "Funchal",
+      "coordinates": "32° 38′ 51″ N, 16° 54′ 56″ O"
+    },
+    {
+      "name": "Juízo do Trabalho do Porto",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+      "municipality": "Porto",
+      "coordinates": "41° 08′ 43″ N, 8° 37′ 04″ O"
+    },
+    {
+      "name": "Juízo Local Criminal da Amadora",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Alfragide",
+      "municipality": "Amadora",
+      "coordinates": "38° 44′ 21″ N, 9° 13′ 32″ O"
+    },
+    {
+      "name": "Juízo Local Criminal da Covilhã",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Covilhã e Canhoso",
+      "municipality": "Covilhã",
+      "coordinates": "40° 16′ 37″ N, 7° 29′ 53″ O"
+    },
+    {
+      "name": "Juízo Local Criminal da Figueira da Foz",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Buarcos e São Julião",
+      "municipality": "Figueira da Foz",
+      "coordinates": "40° 08′ 58″ N, 8° 51′ 38″ O"
+    },
+    {
+      "name": "Juízo Local Criminal da Guarda",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Guarda",
+      "municipality": "Guarda",
+      "coordinates": "40° 32′ 12″ N, 7° 15′ 58″ O"
+    },
+    {
+      "name": "Juízo Local Criminal da Maia",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Cidade da Maia",
+      "municipality": "Maia",
+      "coordinates": "41° 14′ 06″ N, 8° 37′ 23″ O"
+    },
+    {
+      "name": "Juízo Local Criminal da Ribeira Grande",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Ribeira Grande (Matriz)",
+      "municipality": "Ribeira Grande",
+      "coordinates": "37° 49′ 08″ N, 25° 31′ 01″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Abrantes",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Abrantes (São Vicente e São João) e Alferrarede",
+      "municipality": "Abrantes",
+      "coordinates": "39° 27′ 34″ N, 8° 11′ 59″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Albufeira",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Albufeira e Olhos de Água",
+      "municipality": "Albufeira",
+      "coordinates": "37° 05′ 25″ N, 8° 14′ 42″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Alcobaça",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Alcobaça e Vestiaria",
+      "municipality": "Alcobaça",
+      "coordinates": "39° 33′ 08″ N, 8° 58′ 29″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Alenquer",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Alenquer (Santo Estêvão e Triana)",
+      "municipality": "Alenquer",
+      "coordinates": "39° 03′ 03″ N, 9° 00′ 16″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Almada",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Almada, Cova da Piedade, Pragal e Cacilhas",
+      "municipality": "Almada",
+      "coordinates": "38° 40′ 14″ N, 9° 10′ 10″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Amarante",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Amarante (São Gonçalo), Madalena, Cepelos e Gatão",
+      "municipality": "Amarante",
+      "coordinates": "41° 16′ 15″ N, 8° 04′ 36″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Angra do Heroísmo",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Angra (Nossa Senhora da Conceição)",
+      "municipality": "Angra do Heroísmo",
+      "coordinates": "38° 39′ 22″ N, 27° 12′ 50″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Aveiro",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Glória e Vera Cruz",
+      "municipality": "Aveiro",
+      "coordinates": "40° 38′ 20″ N, 8° 39′ 14″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Barcelos",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Barcelos, Vila Boa e Vila Frescainha (São Martinho e São Pedro)",
+      "municipality": "Barcelos",
+      "coordinates": "41° 31′ 49″ N, 8° 37′ 03″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Beja",
+      "part_of": "Tribunal Judicial da Comarca de Beja",
+      "parish": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+      "municipality": "Beja",
+      "coordinates": "38° 00′ 50″ N, 7° 51′ 40″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Benavente",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Benavente",
+      "municipality": "Benavente",
+      "coordinates": "38° 58′ 42″ N, 8° 48′ 23″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Braga",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Braga (São Vítor)",
+      "municipality": "Braga",
+      "coordinates": "41° 32′ 55″ N, 8° 24′ 45″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Bragança",
+      "part_of": "Tribunal Judicial da Comarca de Bragança",
+      "parish": "Sé, Santa Maria e Meixedo",
+      "municipality": "Bragança",
+      "coordinates": "41° 48′ 27″ N, 6° 45′ 33″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Caldas da Rainha",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório",
+      "municipality": "Caldas da Rainha",
+      "coordinates": "39° 24′ 26″ N, 9° 08′ 11″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Cantanhede",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Cantanhede e Pocariça",
+      "municipality": "Cantanhede",
+      "coordinates": "40° 20′ 48″ N, 8° 35′ 22″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Cascais",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Cascais e Estoril",
+      "municipality": "Cascais",
+      "coordinates": "38° 42′ 04″ N, 9° 25′ 40″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Castelo Branco",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Castelo Branco",
+      "municipality": "Castelo Branco",
+      "coordinates": "39° 49′ 26″ N, 7° 29′ 34″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Chaves",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Santa Maria Maior",
+      "municipality": "Chaves",
+      "coordinates": "41° 44′ 22″ N, 7° 28′ 04″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Coimbra",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+      "municipality": "Coimbra",
+      "coordinates": "40° 12′ 52″ N, 8° 25′ 55″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Elvas",
+      "part_of": "Tribunal Judicial da Comarca de Portalegre",
+      "parish": "Assunção, Ajuda, Salvador e Santo Ildefonso",
+      "municipality": "Elvas",
+      "coordinates": "38° 52′ 36″ N, 7° 10′ 09″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Fafe",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Fafe",
+      "municipality": "Fafe",
+      "coordinates": "41° 27′ 02″ N, 8° 10′ 08″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Faro",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Faro (Sé e São Pedro)",
+      "municipality": "Faro",
+      "coordinates": "37° 01′ 02″ N, 7° 55′ 44″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Felgueiras",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Felgueiras e Feirão",
+      "municipality": "Resende",
+      "coordinates": "41° 21′ 56″ N, 8° 11′ 57″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Gondomar",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Gondomar (São Cosme), Valbom e Jovim",
+      "municipality": "Gondomar",
+      "coordinates": "41° 08′ 26″ N, 8° 32′ 13″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Grândola",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Grândola e Santa Margarida da Serra",
+      "municipality": "Grândola",
+      "coordinates": "38° 10′ 43″ N, 8° 33′ 41″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Guimarães",
+      "part_of": "",
+      "parish": "Oliveira, São Paio e São Sebastião",
+      "municipality": "Guimarães",
+      "coordinates": "41° 26′ 40″ N, 8° 17′ 26″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Guimarães",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Oliveira, São Paio e São Sebastião",
+      "municipality": "Guimarães",
+      "coordinates": "41° 26′ 40″ N, 8° 17′ 26″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Lamego",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Lamego (Almacave e Sé)",
+      "municipality": "Lamego",
+      "coordinates": "41° 05′ 53″ N, 7° 48′ 24″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Leiria",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Leiria, Pousos, Barreira e Cortes",
+      "municipality": "Leiria",
+      "coordinates": "39° 44′ 26″ N, 8° 48′ 34″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Lisboa",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Parque das Nações",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 46′ 24″ N, 9° 05′ 48″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Loulé",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Loulé (São Clemente)",
+      "municipality": "Loulé",
+      "coordinates": "37° 08′ 18″ N, 8° 01′ 03″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Loures",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Loures",
+      "municipality": "Loures",
+      "coordinates": "38° 49′ 33″ N, 9° 09′ 47″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Lousada",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Cernadelo e Lousada (São Miguel e Santa Margarida)",
+      "municipality": "Lousada",
+      "coordinates": "41° 16′ 40″ N, 8° 16′ 55″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Mafra",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Mafra",
+      "municipality": "Mafra",
+      "coordinates": "38° 56′ 22″ N, 9° 19′ 41″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Marco de Canaveses",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Marco",
+      "municipality": "Marco de Canaveses",
+      "coordinates": "41° 11′ 02″ N, 8° 08′ 58″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Matosinhos",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Matosinhos e Leça da Palmeira",
+      "municipality": "Matosinhos",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo Local Criminal de Oeiras",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Oeiras e São Julião da Barra, Paço de Arcos e Caxias",
+      "municipality": "Oeiras",
+      "coordinates": "38° 41′ 03″ N, 9° 19′ 07″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Oliveira de Azeméis",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Oliveira de Azeméis, Santiago de Riba-Ul, Ul, Macinhata da Seixa e Madail",
+      "municipality": "Oliveira de Azeméis",
+      "coordinates": "40° 50′ 20″ N, 8° 28′ 38″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Ourém",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Nossa Senhora da Piedade",
+      "municipality": "Ourém",
+      "coordinates": "39° 39′ 26″ N, 8° 34′ 46″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Ovar",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Ovar, São João, Arada e São Vicente de Pereira Jusã",
+      "municipality": "Ovar",
+      "coordinates": "40° 51′ 35″ N, 8° 37′ 27″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Paredes",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Paredes",
+      "municipality": "Paredes",
+      "coordinates": "41° 12′ 26″ N, 8° 19′ 57″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Paços de Ferreira",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Paços de Ferreira",
+      "municipality": "Paços de Ferreira",
+      "coordinates": "41° 16′ 35″ N, 8° 22′ 35″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Penafiel",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Penafiel",
+      "municipality": "Penafiel",
+      "coordinates": "41° 12′ 07″ N, 8° 17′ 18″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Pombal",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Pombal",
+      "municipality": "Pombal",
+      "coordinates": "39° 54′ 58″ N, 8° 37′ 38″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Ponta Delgada",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Ponta Delgada (São José)",
+      "municipality": "Ponta Delgada",
+      "coordinates": "37° 44′ 22″ N, 25° 40′ 16″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Ponte da Barca",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Ponte da Barca, Vila Nova de Muía e Paço Vedro de Magalhães",
+      "municipality": "Ponte da Barca",
+      "coordinates": "41° 48′ 27″ N, 8° 24′ 54″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Portalegre",
+      "part_of": "Tribunal Judicial da Comarca de Portalegre",
+      "parish": "",
+      "municipality": "",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo Local Criminal de Portimão",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Portimão",
+      "municipality": "Portimão",
+      "coordinates": "37° 08′ 01″ N, 8° 32′ 17″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Porto de Mós",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Porto de Mós - São João Baptista e São Pedro",
+      "municipality": "Porto de Mós",
+      "coordinates": "39° 36′ 07″ N, 8° 49′ 01″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Santa Maria da Feira",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Santa Maria da Feira, Travanca, Sanfins e Espargo",
+      "municipality": "Santa Maria da Feira",
+      "coordinates": "40° 55′ 44″ N, 8° 32′ 47″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Santarém",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "União de Freguesias da Cidade de Santarém",
+      "municipality": "Santarém",
+      "coordinates": "39° 14′ 15″ N, 8° 41′ 15″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Santiago do Cacém",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Santiago do Cacém, Santa Cruz e São Bartolomeu da Serra",
+      "municipality": "Santiago do Cacém",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo Local Criminal de Setúbal",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)",
+      "municipality": "Setúbal",
+      "coordinates": "38° 31′ 19″ N, 8° 53′ 32″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Sintra",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+      "municipality": "Sintra",
+      "coordinates": "38° 48′ 19″ N, 9° 22′ 14″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Tomar",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Tomar (São João Baptista) e Santa Maria dos Olivais",
+      "municipality": "Tomar",
+      "coordinates": "39° 36′ 03″ N, 8° 24′ 50″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Torres Novas",
+      "part_of": "Tribunal Judicial da Comarca de Santarém Tribunal Judicial de Torres Novas",
+      "parish": "Torres Novas (Santa Maria, Salvador e Santiago)",
+      "municipality": "Torres Novas",
+      "coordinates": "39° 28′ 59″ N, 8° 32′ 21″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Torres Vedras",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Santa Maria, São Pedro e Matacães",
+      "municipality": "Torres Vedras",
+      "coordinates": "39° 05′ 25″ N, 9° 15′ 42″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Valongo",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Valongo",
+      "municipality": "Valongo",
+      "coordinates": "41° 11′ 35″ N, 8° 29′ 42″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Viana do Castelo",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+      "municipality": "Viana do Castelo",
+      "coordinates": "41° 41′ 39″ N, 8° 49′ 50″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Vila do Conde",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Vila do Conde",
+      "municipality": "Vila do Conde",
+      "coordinates": "41° 21′ 09″ N, 8° 44′ 48″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Vila Franca de Xira",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Vila Franca de Xira",
+      "municipality": "Vila Franca de Xira",
+      "coordinates": "38° 57′ 22″ N, 8° 59′ 20″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Vila Nova de Famalicão",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Vila Nova de Famalicão e Calendário",
+      "municipality": "Vila Nova de Famalicão",
+      "coordinates": "41° 25′ 09″ N, 8° 31′ 01″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Vila Nova de Gaia",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Santa Marinha e São Pedro da Afurada",
+      "municipality": "Vila Nova de Gaia",
+      "coordinates": "41° 07′ 45″ N, 8° 36′ 37″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Vila Real",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Vila Real",
+      "municipality": "Vila Real",
+      "coordinates": "41° 17′ 52″ N, 7° 44′ 45″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Vila Verde",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Vila Verde e Barbudo",
+      "municipality": "Vila Verde",
+      "coordinates": "41° 38′ 59″ N, 8° 26′ 11″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Viseu",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Viseu",
+      "municipality": "Viseu",
+      "coordinates": "40° 39′ 59″ N, 7° 55′ 04″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Águeda",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Águeda e Borralha",
+      "municipality": "Águeda",
+      "coordinates": "40° 34′ 24″ N, 8° 26′ 45″ O"
+    },
+    {
+      "name": "Juízo Local Criminal de Évora",
+      "part_of": "Tribunal Judicial da Comarca de Évora",
+      "parish": "Évora (São Mamede, Sé, São Pedro e Santo Antão)",
+      "municipality": "Évora",
+      "coordinates": "38° 34′ 15″ N, 7° 54′ 20″ O"
+    },
+    {
+      "name": "Juízo Local Criminal do Barreiro",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Barreiro e Lavradio",
+      "municipality": "Barreiro",
+      "coordinates": "38° 39′ 25″ N, 9° 04′ 01″ O"
+    },
+    {
+      "name": "Juízo Local Criminal do Funchal",
+      "part_of": "Tribunal Judicial da Comarca da Madeira",
+      "parish": "São Pedro",
+      "municipality": "Funchal",
+      "coordinates": "32° 39′ 02″ N, 16° 54′ 32″ O"
+    },
+    {
+      "name": "Juízo Local Criminal do Fundão",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo",
+      "municipality": "Fundão",
+      "coordinates": "40° 08′ 21″ N, 7° 30′ 14″ O"
+    },
+    {
+      "name": "Juízo Local Criminal do Montijo",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Montijo e Afonsoeiro",
+      "municipality": "Montijo",
+      "coordinates": "38° 42′ 37″ N, 8° 58′ 35″ O"
+    },
+    {
+      "name": "Juízo Local Criminal do Porto",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+      "municipality": "Porto",
+      "coordinates": "41° 09′ 02″ N, 8° 36′ 28″ O"
+    },
+    {
+      "name": "Juízo Local Criminal do Seixal",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Seixal, Arrentela e Aldeia de Paio Pires",
+      "municipality": "Seixal",
+      "coordinates": "38° 38′ 20″ N, 9° 06′ 06″ O"
+    },
+    {
+      "name": "Juízo Local Cível da Amadora",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Alfragide",
+      "municipality": "Amadora",
+      "coordinates": "38° 44′ 21″ N, 9° 13′ 32″ O"
+    },
+    {
+      "name": "Juízo Local Cível da Covilhã",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Covilhã e Canhoso",
+      "municipality": "Covilhã",
+      "coordinates": "40° 16′ 37″ N, 7° 29′ 53″ O"
+    },
+    {
+      "name": "Juízo Local Cível da Figueira da Foz",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Buarcos e São Julião",
+      "municipality": "Figueira da Foz",
+      "coordinates": "40° 08′ 58″ N, 8° 51′ 38″ O"
+    },
+    {
+      "name": "Juízo Local Cível da Guarda",
+      "part_of": "Tribunal Judicial da Comarca da Guarda",
+      "parish": "Guarda",
+      "municipality": "Guarda",
+      "coordinates": "40° 32′ 12″ N, 7° 15′ 58″ O"
+    },
+    {
+      "name": "Juízo Local Cível da Maia",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Cidade da Maia",
+      "municipality": "Maia",
+      "coordinates": "41° 14′ 06″ N, 8° 37′ 23″ O"
+    },
+    {
+      "name": "Juízo Local Cível da Moita",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Moita",
+      "municipality": "Moita",
+      "coordinates": "38° 38′ 57″ N, 8° 59′ 20″ O"
+    },
+    {
+      "name": "Juízo Local Cível da Póvoa de Varzim",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Póvoa de Varzim, Beiriz e Argivai",
+      "municipality": "Póvoa de Varzim",
+      "coordinates": "41° 22′ 59″ N, 8° 45′ 37″ O"
+    },
+    {
+      "name": "Juízo Local Cível da Ribeira Grande",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Ribeira Grande (Matriz)",
+      "municipality": "Ribeira Grande",
+      "coordinates": "37° 49′ 08″ N, 25° 31′ 01″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Abrantes",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Abrantes (São Vicente e São João) e Alferrarede",
+      "municipality": "Abrantes",
+      "coordinates": "39° 27′ 34″ N, 8° 11′ 59″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Albufeira",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Albufeira e Olhos de Água",
+      "municipality": "Albufeira",
+      "coordinates": "37° 05′ 25″ N, 8° 14′ 42″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Alcobaça",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Alcobaça e Vestiaria",
+      "municipality": "Alcobaça",
+      "coordinates": "39° 33′ 08″ N, 8° 58′ 29″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Alenquer",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Alenquer (Santo Estêvão e Triana)",
+      "municipality": "Alenquer",
+      "coordinates": "39° 03′ 03″ N, 9° 00′ 16″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Almada",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Almada, Cova da Piedade, Pragal e Cacilhas",
+      "municipality": "Almada",
+      "coordinates": "38° 40′ 14″ N, 9° 10′ 10″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Amarante",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Amarante (São Gonçalo), Madalena, Cepelos e Gatão",
+      "municipality": "Amarante",
+      "coordinates": "41° 16′ 15″ N, 8° 04′ 36″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Amares",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "União das freguesias de Amares e Figueiredo",
+      "municipality": "Amares",
+      "coordinates": "41° 37′ 50″ N, 8° 21′ 24″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Angra do Heroísmo",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Angra (Nossa Senhora da Conceição)",
+      "municipality": "Angra do Heroísmo",
+      "coordinates": "38° 39′ 22″ N, 27° 12′ 50″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Arcos de Valdevez",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Sintra Arcos de Valdevez",
+      "municipality": "Lisboa Grande Lisboa Viana do Castelo Minho",
+      "coordinates": "41° 50′ 47″ N, 8° 25′ 04″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Aveiro",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Glória e Vera Cruz",
+      "municipality": "Aveiro",
+      "coordinates": "40° 38′ 20″ N, 8° 39′ 14″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Barcelos",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Barcelos, Vila Boa e Vila Frescainha (São Martinho e São Pedro)",
+      "municipality": "Barcelos",
+      "coordinates": "41° 31′ 49″ N, 8° 37′ 03″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Beja",
+      "part_of": "Tribunal Judicial da Comarca de Beja",
+      "parish": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+      "municipality": "Beja",
+      "coordinates": "38° 00′ 50″ N, 7° 51′ 40″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Benavente",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Benavente",
+      "municipality": "Benavente",
+      "coordinates": "38° 58′ 42″ N, 8° 48′ 23″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Braga",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Braga (São Vítor)",
+      "municipality": "Braga",
+      "coordinates": "41° 32′ 55″ N, 8° 24′ 45″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Bragança",
+      "part_of": "Tribunal Judicial da Comarca de Bragança",
+      "parish": "Sé, Santa Maria e Meixedo",
+      "municipality": "Bragança",
+      "coordinates": "41° 48′ 24″ N, 6° 45′ 33″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Caldas da Rainha",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório",
+      "municipality": "Caldas da Rainha",
+      "coordinates": "39° 24′ 26″ N, 9° 08′ 11″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Cantanhede",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Cantanhede e Pocariça",
+      "municipality": "Cantanhede",
+      "coordinates": "40° 20′ 48″ N, 8° 35′ 22″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Cascais",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Cascais e Estoril",
+      "municipality": "Cascais",
+      "coordinates": "38° 42′ 04″ N, 9° 25′ 40″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Castelo Branco",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Castelo Branco",
+      "municipality": "Castelo Branco",
+      "coordinates": "39° 49′ 26″ N, 7° 29′ 34″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Chaves",
+      "part_of": "Tribunal Judicial da Comarca de Vila Real",
+      "parish": "Santa Maria Maior",
+      "municipality": "Chaves",
+      "coordinates": "41° 44′ 22″ N, 7° 28′ 04″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Coimbra",
+      "part_of": "Tribunal Judicial da Comarca de Coimbra",
+      "parish": "Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+      "municipality": "Coimbra",
+      "coordinates": "40° 12′ 48″ N, 8° 25′ 55″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Elvas",
+      "part_of": "Tribunal Judicial da Comarca de Portalegre",
+      "parish": "Assunção, Ajuda, Salvador e Santo Ildefonso",
+      "municipality": "Elvas",
+      "coordinates": "38° 52′ 36″ N, 7° 10′ 09″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Fafe",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Fafe",
+      "municipality": "Fafe",
+      "coordinates": "41° 27′ 02″ N, 8° 10′ 08″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Faro",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Faro (Sé e São Pedro)",
+      "municipality": "Faro",
+      "coordinates": "37° 01′ 01″ N, 7° 55′ 33″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Felgueiras",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Felgueiras e Feirão",
+      "municipality": "Resende",
+      "coordinates": "41° 21′ 56″ N, 8° 11′ 57″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Gondomar",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Gondomar (São Cosme), Valbom e Jovim",
+      "municipality": "Gondomar",
+      "coordinates": "41° 08′ 26″ N, 8° 32′ 13″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Grândola",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Grândola e Santa Margarida da Serra",
+      "municipality": "Grândola",
+      "coordinates": "38° 10′ 43″ N, 8° 33′ 41″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Guimarães",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Oliveira, São Paio e São Sebastião",
+      "municipality": "Guimarães",
+      "coordinates": "41° 26′ 40″ N, 8° 17′ 26″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Lamego",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Lamego (Almacave e Sé)",
+      "municipality": "Lamego",
+      "coordinates": "41° 05′ 53″ N, 7° 48′ 24″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Leiria",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Leiria, Pousos, Barreira e Cortes",
+      "municipality": "Leiria",
+      "coordinates": "39° 44′ 24″ N, 8° 48′ 31″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Lisboa",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Campolide",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 43′ 57″ N, 9° 09′ 27″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Loulé",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Loulé (São Clemente)",
+      "municipality": "Loulé",
+      "coordinates": "37° 08′ 16″ N, 8° 01′ 04″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Loures",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Loures",
+      "municipality": "Loures",
+      "coordinates": "38° 49′ 33″ N, 9° 09′ 47″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Lousada",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Cernadelo e Lousada (São Miguel e Santa Margarida)",
+      "municipality": "Lousada",
+      "coordinates": "41° 16′ 40″ N, 8° 16′ 55″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Mafra",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Mafra",
+      "municipality": "Mafra",
+      "coordinates": "38° 56′ 22″ N, 9° 19′ 41″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Marco de Canaveses",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Marco",
+      "municipality": "Marco de Canaveses",
+      "coordinates": "41° 11′ 02″ N, 8° 08′ 58″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Matosinhos",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Matosinhos e Leça da Palmeira",
+      "municipality": "Matosinhos",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo Local Cível de Oeiras",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Oeiras e São Julião da Barra, Paço de Arcos e Caxias",
+      "municipality": "Oeiras",
+      "coordinates": "38° 41′ 03″ N, 9° 19′ 07″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Oliveira de Azeméis",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Oliveira de Azeméis, Santiago de Riba-Ul, Ul, Macinhata da Seixa e Madail",
+      "municipality": "Oliveira de Azeméis",
+      "coordinates": "40° 50′ 20″ N, 8° 28′ 38″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Ourém",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Nossa Senhora da Piedade",
+      "municipality": "Ourém",
+      "coordinates": "39° 39′ 26″ N, 8° 34′ 46″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Ovar",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Ovar, São João, Arada e São Vicente de Pereira Jusã",
+      "municipality": "Ovar",
+      "coordinates": "40° 51′ 35″ N, 8° 37′ 27″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Paredes",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Paredes",
+      "municipality": "Paredes",
+      "coordinates": "41° 12′ 26″ N, 8° 19′ 57″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Paços de Ferreira",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Paços de Ferreira",
+      "municipality": "Paços de Ferreira",
+      "coordinates": "41° 16′ 35″ N, 8° 22′ 35″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Penafiel",
+      "part_of": "Tribunal Judicial da Comarca do Porto Este",
+      "parish": "Penafiel",
+      "municipality": "Penafiel",
+      "coordinates": "41° 12′ 07″ N, 8° 17′ 18″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Pombal",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Pombal",
+      "municipality": "Pombal",
+      "coordinates": "39° 54′ 58″ N, 8° 37′ 38″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Ponta Delgada",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Ponta Delgada (São José)",
+      "municipality": "Ponta Delgada",
+      "coordinates": "37° 44′ 22″ N, 25° 40′ 16″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Portalegre",
+      "part_of": "Tribunal Judicial da Comarca de Portalegre",
+      "parish": "Sé e São Lourenço",
+      "municipality": "Portalegre",
+      "coordinates": ""
+    },
+    {
+      "name": "Juízo Local Cível de Portimão",
+      "part_of": "Tribunal Judicial da Comarca de Faro",
+      "parish": "Portimão",
+      "municipality": "Portimão",
+      "coordinates": "37° 08′ 01″ N, 8° 32′ 17″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Porto de Mós",
+      "part_of": "Tribunal Judicial da Comarca de Leiria",
+      "parish": "Porto de Mós - São João Baptista e São Pedro",
+      "municipality": "Porto de Mós",
+      "coordinates": "39° 36′ 07″ N, 8° 49′ 01″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Santa Maria da Feira",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Santa Maria da Feira, Travanca, Sanfins e Espargo",
+      "municipality": "Santa Maria da Feira",
+      "coordinates": "40° 55′ 44″ N, 8° 32′ 47″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Santarém",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "União de Freguesias da Cidade de Santarém",
+      "municipality": "Santarém",
+      "coordinates": "39° 14′ 20″ N, 8° 41′ 09″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Santo Tirso",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Santo Tirso, Couto (Santa Cristina e São Miguel) e Burgães",
+      "municipality": "Santo Tirso",
+      "coordinates": "41° 20′ 32″ N, 8° 28′ 24″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Setúbal",
+      "part_of": "Tribunal Judicial da Comarca de Setúbal",
+      "parish": "Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)",
+      "municipality": "Setúbal",
+      "coordinates": "38° 31′ 19″ N, 8° 53′ 32″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Sintra",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+      "municipality": "Sintra",
+      "coordinates": "38° 48′ 19″ N, 9° 22′ 14″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Tomar",
+      "part_of": "Tribunal Judicial da Comarca de Santarém",
+      "parish": "Tomar (São João Baptista) e Santa Maria dos Olivais",
+      "municipality": "Tomar",
+      "coordinates": "39° 36′ 03″ N, 8° 24′ 50″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Torres Novas",
+      "part_of": "Tribunal Judicial da Comarca de Santarém Tribunal Judicial de Torres Novas",
+      "parish": "Torres Novas (Santa Maria, Salvador e Santiago)",
+      "municipality": "Torres Novas",
+      "coordinates": "39° 28′ 59″ N, 8° 32′ 21″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Torres Vedras",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Santa Maria, São Pedro e Matacães",
+      "municipality": "Torres Vedras",
+      "coordinates": "39° 05′ 25″ N, 9° 15′ 42″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Valongo",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Valongo",
+      "municipality": "Valongo",
+      "coordinates": "41° 11′ 35″ N, 8° 29′ 42″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Viana do Castelo",
+      "part_of": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "parish": "Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+      "municipality": "Viana do Castelo",
+      "coordinates": "41° 41′ 39″ N, 8° 49′ 50″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Vila Franca de Xira",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Vila Franca de Xira",
+      "municipality": "Vila Franca de Xira",
+      "coordinates": "38° 57′ 22″ N, 8° 59′ 20″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Vila Nova de Famalicão",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Vila Nova de Famalicão e Calendário",
+      "municipality": "Vila Nova de Famalicão",
+      "coordinates": "41° 25′ 09″ N, 8° 31′ 01″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Vila Nova de Gaia",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Santa Marinha e São Pedro da Afurada",
+      "municipality": "Vila Nova de Gaia",
+      "coordinates": "41° 07′ 45″ N, 8° 36′ 37″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Vila Verde",
+      "part_of": "Tribunal Judicial da Comarca de Braga",
+      "parish": "Vila Verde e Barbudo",
+      "municipality": "Vila Verde",
+      "coordinates": "41° 38′ 59″ N, 8° 26′ 11″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Viseu",
+      "part_of": "Tribunal Judicial da Comarca de Viseu",
+      "parish": "Viseu",
+      "municipality": "Viseu",
+      "coordinates": "40° 39′ 59″ N, 7° 55′ 04″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Águeda",
+      "part_of": "Tribunal Judicial da Comarca de Aveiro",
+      "parish": "Águeda e Borralha",
+      "municipality": "Águeda",
+      "coordinates": "40° 34′ 24″ N, 8° 26′ 45″ O"
+    },
+    {
+      "name": "Juízo Local Cível de Évora",
+      "part_of": "Tribunal Judicial da Comarca de Évora",
+      "parish": "Évora (São Mamede, Sé, São Pedro e Santo Antão)",
+      "municipality": "Évora",
+      "coordinates": "38° 34′ 15″ N, 7° 54′ 20″ O"
+    },
+    {
+      "name": "Juízo Local Cível do Funchal",
+      "part_of": "Tribunal Judicial da Comarca da Madeira",
+      "parish": "São Pedro",
+      "municipality": "Funchal",
+      "coordinates": "32° 39′ 02″ N, 16° 54′ 32″ O"
+    },
+    {
+      "name": "Juízo Local Cível do Fundão",
+      "part_of": "Tribunal Judicial da Comarca de Castelo Branco",
+      "parish": "Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo",
+      "municipality": "Fundão",
+      "coordinates": "40° 08′ 21″ N, 7° 30′ 14″ O"
+    },
+    {
+      "name": "Juízo Local Cível do Montijo",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Montijo e Afonsoeiro",
+      "municipality": "Montijo",
+      "coordinates": "38° 42′ 37″ N, 8° 58′ 35″ O"
+    },
+    {
+      "name": "Juízo Local Cível do Porto",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+      "municipality": "Porto",
+      "coordinates": "41° 08′ 43″ N, 8° 37′ 04″ O"
+    },
+    {
+      "name": "Juízo Local Cível do Seixal",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa",
+      "parish": "Seixal, Arrentela e Aldeia de Paio Pires",
+      "municipality": "Seixal",
+      "coordinates": "38° 38′ 20″ N, 9° 06′ 06″ O"
+    },
+    {
+      "name": "Juízo Local de Pequena Criminalidade de Lisboa",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Campus de Justiça de Lisboa",
+      "parish": "Parque das Nações",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 46′ 22″ N, 9° 05′ 45″ O"
+    },
+    {
+      "name": "Juízo Local de Pequena Criminalidade de Loures",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "parish": "Loures",
+      "municipality": "Loures",
+      "coordinates": "38° 49′ 33″ N, 9° 09′ 47″ O"
+    },
+    {
+      "name": "Juízo Local de Pequena Criminalidade de Sintra",
+      "part_of": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "parish": "Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+      "municipality": "Sintra",
+      "coordinates": "38° 48′ 19″ N, 9° 22′ 14″ O"
+    },
+    {
+      "name": "Juízo Local de Pequena Criminalidade do Porto",
+      "part_of": "Tribunal Judicial da Comarca do Porto",
+      "parish": "Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+      "municipality": "Porto",
+      "coordinates": "41° 09′ 19″ N, 8° 36′ 37″ O"
+    },
+    {
+      "name": "Juízo Misto de Família, Menores e do Trabalho da Praia da Vitória",
+      "part_of": "Tribunal Judicial da Comarca dos Açores",
+      "parish": "Santa Cruz",
+      "municipality": "Praia da Vitória",
+      "coordinates": "38° 43′ 48″ N, 27° 03′ 56″ O"
+    },
+    {
+      "name": "Supremo Tribunal Administrativo de Portugal",
+      "part_of": "",
+      "parish": "Misericórdia",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 42′ 52″ N, 9° 08′ 41″ O"
+    },
+    {
+      "name": "Supremo Tribunal de Justiça de Portugal",
+      "part_of": "",
+      "parish": "Santa Maria Maior",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 42′ 31″ N, 9° 08′ 11″ O"
+    },
+    {
+      "name": "Tribunal Administrativo de Círculo de Lisboa",
+      "part_of": "",
+      "parish": "Parque das Nações",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 46′ 26″ N, 9° 05′ 48″ O"
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal de Almada",
+      "part_of": "",
+      "parish": "Almada, Cova da Piedade, Pragal e Cacilhas",
+      "municipality": "Almada",
+      "coordinates": "38° 40′ 53″ N, 9° 09′ 27″ O"
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal de Aveiro",
+      "part_of": "",
+      "parish": "Glória e Vera Cruz",
+      "municipality": "Aveiro",
+      "coordinates": "40° 38′ 20″ N, 8° 39′ 13″ O"
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal de Beja",
+      "part_of": "",
+      "parish": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+      "municipality": "Beja",
+      "coordinates": "38° 00′ 37″ N, 7° 51′ 58″ O"
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal de Braga",
+      "part_of": "",
+      "parish": "Braga (São Vítor)",
+      "municipality": "Braga",
+      "coordinates": "41° 32′ 52″ N, 8° 25′ 11″ O"
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal de Castelo Branco",
+      "part_of": "",
+      "parish": "Castelo Branco",
+      "municipality": "Castelo Branco",
+      "coordinates": "39° 49′ 11″ N, 7° 29′ 49″ O"
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal de Coimbra",
+      "part_of": "",
+      "parish": "Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+      "municipality": "Coimbra",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal de Leiria",
+      "part_of": "",
+      "parish": "Leiria, Pousos, Barreira e Cortes",
+      "municipality": "Leiria",
+      "coordinates": "39° 44′ 18″ N, 8° 48′ 07″ O"
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal de Loulé",
+      "part_of": "",
+      "parish": "Loulé (São Clemente)",
+      "municipality": "Loulé",
+      "coordinates": "37° 08′ 18″ N, 8° 01′ 03″ O"
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal de Mirandela",
+      "part_of": "",
+      "parish": "Mirandela",
+      "municipality": "Mirandela",
+      "coordinates": "41° 29′ 12″ N, 7° 10′ 57″ O"
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal de Penafiel",
+      "part_of": "",
+      "parish": "Penafiel",
+      "municipality": "Penafiel",
+      "coordinates": "41° 12′ 23″ N, 8° 17′ 05″ O"
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal de Ponta Delgada",
+      "part_of": "",
+      "parish": "Ponta Delgada (São José)",
+      "municipality": "Ponta Delgada",
+      "coordinates": "37° 44′ 22″ N, 25° 40′ 16″ O"
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal de Sintra",
+      "part_of": "",
+      "parish": "Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+      "municipality": "Sintra",
+      "coordinates": "38° 48′ 19″ N, 9° 22′ 14″ O"
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal de Viseu",
+      "part_of": "",
+      "parish": "Viseu",
+      "municipality": "Viseu",
+      "coordinates": "40° 39′ 24″ N, 7° 54′ 54″ O"
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal do Funchal",
+      "part_of": "",
+      "parish": "Sé",
+      "municipality": "Funchal",
+      "coordinates": "32° 39′ 01″ N, 16° 54′ 24″ O"
+    },
+    {
+      "name": "Tribunal Administrativo e Fiscal do Porto",
+      "part_of": "",
+      "parish": "Porto",
+      "municipality": "Área Metropolitana do Porto Porto Douro Litoral",
+      "coordinates": "41° 08′ 49″ N, 8° 35′ 55″ O"
+    },
+    {
+      "name": "Tribunal Central Administrativo Norte",
+      "part_of": "",
+      "parish": "Porto",
+      "municipality": "Área Metropolitana do Porto Porto Douro Litoral",
+      "coordinates": "41° 08′ 53″ N, 8° 35′ 57″ O"
+    },
+    {
+      "name": "Tribunal Central Administrativo Sul",
+      "part_of": "",
+      "parish": "Alvalade",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 44′ 36″ N, 9° 08′ 57″ O"
+    },
+    {
+      "name": "Tribunal Central de Instrução Criminal",
+      "part_of": "Campus de Justiça de Lisboa",
+      "parish": "Parque das Nações",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 46′ 22″ N, 9° 05′ 49″ O"
+    },
+    {
+      "name": "Tribunal Constitucional de Portugal",
+      "part_of": "",
+      "parish": "Misericórdia",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 42′ 51″ N, 9° 08′ 52″ O"
+    },
+    {
+      "name": "Tribunal Criminal do Porto",
+      "part_of": "",
+      "parish": "porto",
+      "municipality": "",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal da Comarca de Arganil",
+      "part_of": "",
+      "parish": "",
+      "municipality": "",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal da Comarca de Porto de Mós",
+      "part_of": "",
+      "parish": "Porto de Mós",
+      "municipality": "Região de Leiria Leiria",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal da Concorrência, Regulação e Supervisão",
+      "part_of": "",
+      "parish": "União de Freguesias da Cidade de Santarém",
+      "municipality": "Santarém",
+      "coordinates": "39° 14′ 25″ N, 8° 41′ 10″ O"
+    },
+    {
+      "name": "Tribunal da Propriedade Intelectual",
+      "part_of": "",
+      "parish": "Campolide",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 43′ 56″ N, 9° 09′ 26″ O"
+    },
+    {
+      "name": "Tribunal da Relação de Coimbra",
+      "part_of": "",
+      "parish": "Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+      "municipality": "Coimbra",
+      "coordinates": "40° 12′ 52″ N, 8° 25′ 56″ O"
+    },
+    {
+      "name": "Tribunal da Relação de Guimarães",
+      "part_of": "",
+      "parish": "Oliveira, São Paio e São Sebastião",
+      "municipality": "Guimarães",
+      "coordinates": "41° 26′ 34″ N, 8° 17′ 40″ O"
+    },
+    {
+      "name": "Tribunal da Relação de Lisboa",
+      "part_of": "",
+      "parish": "Santa Maria Maior",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 42′ 27″ N, 9° 08′ 22″ O"
+    },
+    {
+      "name": "Tribunal da Relação de Évora",
+      "part_of": "",
+      "parish": "Évora (São Mamede, Sé, São Pedro e Santo Antão)",
+      "municipality": "Évora",
+      "coordinates": "38° 34′ 03″ N, 7° 54′ 28″ O"
+    },
+    {
+      "name": "Tribunal da Relação do Porto",
+      "part_of": "",
+      "parish": "Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+      "municipality": "Porto",
+      "coordinates": "41° 08′ 43″ N, 8° 37′ 04″ O"
+    },
+    {
+      "name": "Tribunal de Contas (Portugal)",
+      "part_of": "",
+      "parish": "Avenidas Novas",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 44′ 24″ N, 9° 08′ 48″ O"
+    },
+    {
+      "name": "Tribunal de Círculo de Santo Tirso",
+      "part_of": "",
+      "parish": "Santo Tirso",
+      "municipality": "Porto",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal de Círculo de Vila do Conde",
+      "part_of": "",
+      "parish": "",
+      "municipality": "",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal de Círculo do Barreiro",
+      "part_of": "",
+      "parish": "Barreiro",
+      "municipality": "Península de Setúbal Setúbal",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal de Execução de Penas de Coimbra",
+      "part_of": "",
+      "parish": "Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+      "municipality": "Coimbra",
+      "coordinates": "40° 12′ 50″ N, 8° 25′ 59″ O"
+    },
+    {
+      "name": "Tribunal de Execução de Penas de Évora",
+      "part_of": "",
+      "parish": "Évora (São Mamede, Sé, São Pedro e Santo Antão)",
+      "municipality": "Évora",
+      "coordinates": "38° 34′ 13″ N, 7° 54′ 52″ O"
+    },
+    {
+      "name": "Tribunal de Execução de Penas do Porto",
+      "part_of": "",
+      "parish": "Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+      "municipality": "Porto",
+      "coordinates": "41° 09′ 19″ N, 8° 36′ 37″ O"
+    },
+    {
+      "name": "Tribunal de Instrução Criminal de Almada",
+      "part_of": "",
+      "parish": "Almada",
+      "municipality": "Península de Setúbal Setúbal",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal de Instrução Criminal de Beja",
+      "part_of": "",
+      "parish": "Beja",
+      "municipality": "Alentejo Beja Baixo Alentejo",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal de Instrução Criminal de Lisboa",
+      "part_of": "",
+      "parish": "Lisboa",
+      "municipality": "Lisboa Grande Lisboa Lisboa",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal de Instrução Criminal de Portimão",
+      "part_of": "",
+      "parish": "Portimão",
+      "municipality": "Faro Algarve",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial da Comarca da Guarda",
+      "part_of": "",
+      "parish": "Guarda",
+      "municipality": "Guarda",
+      "coordinates": "40° 32′ 12″ N, 7° 15′ 58″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca da Madeira",
+      "part_of": "",
+      "parish": "São Pedro",
+      "municipality": "Funchal",
+      "coordinates": "32° 39′ 02″ N, 16° 54′ 32″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Aveiro",
+      "part_of": "",
+      "parish": "Glória e Vera Cruz",
+      "municipality": "Aveiro",
+      "coordinates": "40° 38′ 20″ N, 8° 39′ 14″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Beja",
+      "part_of": "",
+      "parish": "União das freguesias de Beja (Salvador e Santa Maria da Feira)",
+      "municipality": "Beja",
+      "coordinates": "38° 00′ 50″ N, 7° 51′ 40″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Braga",
+      "part_of": "",
+      "parish": "Braga (São Vítor)",
+      "municipality": "Braga",
+      "coordinates": "41° 32′ 55″ N, 8° 24′ 45″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Bragança",
+      "part_of": "",
+      "parish": "Sé, Santa Maria e Meixedo",
+      "municipality": "Bragança",
+      "coordinates": "41° 48′ 24″ N, 6° 45′ 33″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Cascais",
+      "part_of": "",
+      "parish": "Cascais",
+      "municipality": "Lisboa Grande Lisboa",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Castelo Branco",
+      "part_of": "",
+      "parish": "Castelo Branco",
+      "municipality": "Castelo Branco",
+      "coordinates": "39° 49′ 26″ N, 7° 29′ 34″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Coimbra",
+      "part_of": "",
+      "parish": "Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+      "municipality": "Coimbra",
+      "coordinates": "40° 12′ 52″ N, 8° 25′ 55″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Faro",
+      "part_of": "",
+      "parish": "Faro (Sé e São Pedro)",
+      "municipality": "Faro",
+      "coordinates": "37° 01′ 02″ N, 7° 55′ 44″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Leiria",
+      "part_of": "",
+      "parish": "Leiria, Pousos, Barreira e Cortes",
+      "municipality": "Leiria",
+      "coordinates": "39° 44′ 26″ N, 8° 48′ 34″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Lisboa",
+      "part_of": "",
+      "parish": "Campolide",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 43′ 57″ N, 9° 09′ 28″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Lisboa Norte",
+      "part_of": "",
+      "parish": "Loures",
+      "municipality": "Loures",
+      "coordinates": "38° 49′ 34″ N, 9° 09′ 47″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Lisboa Oeste",
+      "part_of": "",
+      "parish": "Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+      "municipality": "Sintra",
+      "coordinates": "38° 48′ 17″ N, 9° 22′ 18″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Mafra",
+      "part_of": "",
+      "parish": "Mafra",
+      "municipality": "Lisboa Grande Lisboa",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Matosinhos",
+      "part_of": "",
+      "parish": "Matosinhos",
+      "municipality": "Porto",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Oeiras",
+      "part_of": "",
+      "parish": "Oeiras",
+      "municipality": "Lisboa Grande Lisboa",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Portalegre",
+      "part_of": "",
+      "parish": "",
+      "municipality": "",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Santarém",
+      "part_of": "",
+      "parish": "União de Freguesias da Cidade de Santarém",
+      "municipality": "Santarém",
+      "coordinates": "39° 14′ 15″ N, 8° 41′ 15″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Setúbal",
+      "part_of": "",
+      "parish": "Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)",
+      "municipality": "Setúbal",
+      "coordinates": "38° 31′ 19″ N, 8° 53′ 32″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Sintra",
+      "part_of": "",
+      "parish": "Sintra",
+      "municipality": "Lisboa Grande Lisboa",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Soure",
+      "part_of": "",
+      "parish": "Soure",
+      "municipality": "Região Metropolitana de Coimbra Coimbra",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Viana do Castelo",
+      "part_of": "",
+      "parish": "Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+      "municipality": "Viana do Castelo",
+      "coordinates": "41° 41′ 28″ N, 8° 49′ 39″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Vila Nova de Famalicão",
+      "part_of": "",
+      "parish": "Vila Nova de Famalicão",
+      "municipality": "Braga Minho Ave",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Vila Real",
+      "part_of": "",
+      "parish": "Vila Real",
+      "municipality": "Vila Real",
+      "coordinates": "41° 17′ 52″ N, 7° 44′ 45″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Viseu",
+      "part_of": "",
+      "parish": "Viseu",
+      "municipality": "Viseu",
+      "coordinates": "40° 39′ 59″ N, 7° 55′ 04″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Águeda",
+      "part_of": "",
+      "parish": "Águeda",
+      "municipality": "Aveiro",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial da Comarca de Évora",
+      "part_of": "",
+      "parish": "Évora (São Mamede, Sé, São Pedro e Santo Antão)",
+      "municipality": "Évora",
+      "coordinates": "38° 34′ 15″ N, 7° 54′ 19″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca do Porto",
+      "part_of": "",
+      "parish": "Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+      "municipality": "Porto",
+      "coordinates": "41° 08′ 43″ N, 8° 37′ 04″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca do Porto Este",
+      "part_of": "",
+      "parish": "Penafiel",
+      "municipality": "Penafiel",
+      "coordinates": "41° 12′ 07″ N, 8° 17′ 18″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Comarca do Seixal",
+      "part_of": "",
+      "parish": "Seixal",
+      "municipality": "Península de Setúbal Setúbal",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial da Comarca dos Açores",
+      "part_of": "",
+      "parish": "Ponta Delgada (São José)",
+      "municipality": "Ponta Delgada",
+      "coordinates": "37° 44′ 21″ N, 25° 40′ 16″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Marinha Grande",
+      "part_of": "",
+      "parish": "Marinha Grande",
+      "municipality": "Marinha Grande",
+      "coordinates": "39° 45′ 13″ N, 8° 55′ 57″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Moita",
+      "part_of": "",
+      "parish": "Moita",
+      "municipality": "Península de Setúbal Setúbal",
+      "coordinates": "38° 38′ 57″ N, 8° 59′ 21″ O"
+    },
+    {
+      "name": "Tribunal Judicial da Sertã",
+      "part_of": "",
+      "parish": "Sertã",
+      "municipality": "Castelo Branco Médio Tejo",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial de Arraiolos",
+      "part_of": "",
+      "parish": "",
+      "municipality": "",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial de Esposende",
+      "part_of": "",
+      "parish": "Esposende",
+      "municipality": "Cávado Braga Minho",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial de Ourém",
+      "part_of": "",
+      "parish": "Nossa Senhora da Piedade",
+      "municipality": "Ourém",
+      "coordinates": "39° 39′ 26″ N, 8° 34′ 47″ O"
+    },
+    {
+      "name": "Tribunal Judicial de Penacova",
+      "part_of": "",
+      "parish": "Penacova",
+      "municipality": "Região Metropolitana de Coimbra Coimbra",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial de Pombal",
+      "part_of": "",
+      "parish": "Pombal",
+      "municipality": "Pombal",
+      "coordinates": "39° 54′ 58″ N, 8° 37′ 38″ O"
+    },
+    {
+      "name": "Tribunal Judicial de Santa Maria da Feira",
+      "part_of": "",
+      "parish": "Santa Maria da Feira",
+      "municipality": "Aveiro Área Metropolitana do Porto Douro Litoral",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial de Vila Nova de Gaia",
+      "part_of": "",
+      "parish": "Vila Nova de Gaia",
+      "municipality": "Porto Douro Litoral",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Judicial do Circulo de Santo Tirso",
+      "part_of": "",
+      "parish": "Santo Tirso",
+      "municipality": "Porto",
+      "coordinates": ""
+    },
+    {
+      "name": "Tribunal Marítimo",
+      "part_of": "",
+      "parish": "Estrela",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 42′ 17″ N, 9° 10′ 14″ O"
+    },
+    {
+      "name": "Tribunal Tributário de Lisboa",
+      "part_of": "",
+      "parish": "Parque das Nações",
+      "municipality": "Lisboa Lisboa",
+      "coordinates": "38° 46′ 26″ N, 9° 05′ 47″ O"
+    }
+  ],
+  "meta": {
+    "title": "Tribunais de Portugal - Free Download",
+    "description": "Juízos e tribunais judiciais de Portugal, com o tribunal de comarca a que pertencem, freguesia, município e coordenadas. Contains 605 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tribunais de Portugal | ListBase",
+    "seo_description": "Download Tribunais de Portugal — 605 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 605 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_tribunais_de_Portugal"
+    ]
+  }
+}
