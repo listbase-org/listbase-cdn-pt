@@ -1,0 +1,1232 @@
+{
+  "id": "pt-vencedores-grande-noite-do-fado",
+  "name": "Vencedores da Grande Noite do Fado",
+  "title": "Vencedores da Grande Noite do Fado",
+  "description": "Vencedores da Grande Noite do Fado desde 1952, por ano, modalidade e categoria, com o segundo classificado e a data quando indicados.",
+  "category": "music",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_vencedores_da_Grande_Noite_do_Fado",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_vencedores_da_Grande_Noite_do_Fado",
+  "updated": "2026-12",
+  "record_count": 147,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "modality",
+      "label": "Modality",
+      "type": "string"
+    },
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "string"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    },
+    {
+      "key": "runner_up",
+      "label": "Runner Up",
+      "type": "string"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1952,
+      "modality": "F",
+      "category": "S",
+      "winner": "Esmeralda Amoedo",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1953,
+      "modality": "F",
+      "category": "S",
+      "winner": "Maria Amorim",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1959,
+      "modality": "M",
+      "category": "S",
+      "winner": "Armando Brandão",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1963,
+      "modality": "F",
+      "category": "S",
+      "winner": "Maria de Fátima Afonso da Silva",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1963,
+      "modality": "M",
+      "category": "S",
+      "winner": "Orémio Jesus Gonçalves",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1964,
+      "modality": "F",
+      "category": "S",
+      "winner": "Celly Santos (Pseudónimo de Maria da Nazaré )",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1964,
+      "modality": "M",
+      "category": "S",
+      "winner": "Armando de Miranda",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1965,
+      "modality": "F",
+      "category": "S",
+      "winner": "Maria da Nazaré",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1966,
+      "modality": "F",
+      "category": "S",
+      "winner": "Felisberta Santos",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1966,
+      "modality": "M",
+      "category": "S",
+      "winner": "Jorge Marques",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1967,
+      "modality": "F",
+      "category": "S",
+      "winner": "Helena de Sousa",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1967,
+      "modality": "M",
+      "category": "S",
+      "winner": "Joaquim Gomes",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1968,
+      "modality": "F",
+      "category": "S",
+      "winner": "Odete Figueiredo",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1968,
+      "modality": "M",
+      "category": "S",
+      "winner": "José Alves",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1969,
+      "modality": "F",
+      "category": "S",
+      "winner": "Domingas Guedes da Cunha",
+      "runner_up": "Rosita Vaz",
+      "date": "18 de Novembro"
+    },
+    {
+      "year": 1969,
+      "modality": "M",
+      "category": "S",
+      "winner": "José João Dimas Bagorro",
+      "runner_up": "José Maria Cruz Martins",
+      "date": "18 de Novembro"
+    },
+    {
+      "year": 1973,
+      "modality": "F",
+      "category": "S",
+      "winner": "Edite Guerra",
+      "runner_up": "",
+      "date": "17 de Março"
+    },
+    {
+      "year": 1973,
+      "modality": "M",
+      "category": "S",
+      "winner": "Hermínio Silva",
+      "runner_up": "",
+      "date": "17 de Março"
+    },
+    {
+      "year": 1979,
+      "modality": "F",
+      "category": "S",
+      "winner": "Marina Mota",
+      "runner_up": "",
+      "date": "6 de Abril"
+    },
+    {
+      "year": 1979,
+      "modality": "M",
+      "category": "S",
+      "winner": "Camané",
+      "runner_up": "",
+      "date": "6 de Abril"
+    },
+    {
+      "year": 1980,
+      "modality": "F",
+      "category": "S",
+      "winner": "Celeste Branco",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1980,
+      "modality": "M",
+      "category": "S",
+      "winner": "Paulo Jorge",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1981,
+      "modality": "F",
+      "category": "S",
+      "winner": "Ruth Maria dos Santos",
+      "runner_up": "",
+      "date": "20 de Março"
+    },
+    {
+      "year": 1981,
+      "modality": "M",
+      "category": "S",
+      "winner": "Paulo Mendonça",
+      "runner_up": "",
+      "date": "20 de Março"
+    },
+    {
+      "year": 1982,
+      "modality": "F",
+      "category": "S",
+      "winner": "Maria Helena Gonçalves Nunes",
+      "runner_up": "",
+      "date": "19 de Março"
+    },
+    {
+      "year": 1982,
+      "modality": "M",
+      "category": "S",
+      "winner": "Fernando Mega",
+      "runner_up": "",
+      "date": "19 de Março"
+    },
+    {
+      "year": 1983,
+      "modality": "F",
+      "category": "S",
+      "winner": "Carla Maria da Silva Costa",
+      "runner_up": "Maria Sampedro de Figueiredo",
+      "date": "6 de Maio"
+    },
+    {
+      "year": 1983,
+      "modality": "M",
+      "category": "S",
+      "winner": "Fernando Jorge Luís Amaral",
+      "runner_up": "António da Silva Coelho",
+      "date": "6 de Maio"
+    },
+    {
+      "year": 1984,
+      "modality": "F",
+      "category": "S",
+      "winner": "Maria Leonor Santos",
+      "runner_up": "Maria de Fátima Fernandes",
+      "date": "18 de Maio"
+    },
+    {
+      "year": 1984,
+      "modality": "M",
+      "category": "S",
+      "winner": "Álvaro Augusto dos Santos",
+      "runner_up": "Natalino de Jesus",
+      "date": "18 de Maio"
+    },
+    {
+      "year": 1985,
+      "modality": "F",
+      "category": "S",
+      "winner": "Maria Fátima Fernandes Silva",
+      "runner_up": "Gisela Maria Marques de Oliveira",
+      "date": "17 de Maio"
+    },
+    {
+      "year": 1985,
+      "modality": "M",
+      "category": "S",
+      "winner": "Natalino Gomes Jesus",
+      "runner_up": "António Silva Coelho",
+      "date": "17 de Maio"
+    },
+    {
+      "year": 1986,
+      "modality": "F",
+      "category": "S",
+      "winner": "Maria São Pedro Figueira",
+      "runner_up": "",
+      "date": "20 de Junho"
+    },
+    {
+      "year": 1986,
+      "modality": "M",
+      "category": "S",
+      "winner": "Vítor Manuel Marques Moreira",
+      "runner_up": "",
+      "date": "20 de Junho"
+    },
+    {
+      "year": 1987,
+      "modality": "",
+      "category": "",
+      "winner": "",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1988,
+      "modality": "F",
+      "category": "S",
+      "winner": "Maria Augusta Costa",
+      "runner_up": "",
+      "date": "3 de Junho"
+    },
+    {
+      "year": 1988,
+      "modality": "M",
+      "category": "S",
+      "winner": "Américo Sousa",
+      "runner_up": "Jaime Dias",
+      "date": "3 de Junho"
+    },
+    {
+      "year": 1988,
+      "modality": "F",
+      "category": "J",
+      "winner": "Susana Marisa",
+      "runner_up": "",
+      "date": "3 de Junho"
+    },
+    {
+      "year": 1988,
+      "modality": "M",
+      "category": "J",
+      "winner": "Sérgio Paulo",
+      "runner_up": "",
+      "date": "3 de Junho"
+    },
+    {
+      "year": 1989,
+      "modality": "F",
+      "category": "S",
+      "winner": "Sílvia Filipe Sebastião",
+      "runner_up": "",
+      "date": "16 de Junho"
+    },
+    {
+      "year": 1989,
+      "modality": "M",
+      "category": "S",
+      "winner": "Alfredo Carvalho dos Santos Gaspar",
+      "runner_up": "",
+      "date": "16 de Junho"
+    },
+    {
+      "year": 1989,
+      "modality": "F",
+      "category": "J",
+      "winner": "Anabela Pires",
+      "runner_up": "",
+      "date": "16 de Junho"
+    },
+    {
+      "year": 1989,
+      "modality": "M",
+      "category": "J",
+      "winner": "Luís Filipe Matos",
+      "runner_up": "",
+      "date": "16 de Junho"
+    },
+    {
+      "year": 1990,
+      "modality": "F",
+      "category": "S",
+      "winner": "Mónica Severino",
+      "runner_up": "",
+      "date": "8 de Junho"
+    },
+    {
+      "year": 1990,
+      "modality": "M",
+      "category": "S",
+      "winner": "Rogério Santos",
+      "runner_up": "Júlio Dias",
+      "date": "8 de Junho"
+    },
+    {
+      "year": 1991,
+      "modality": "F",
+      "category": "S",
+      "winner": "Ana Paula Santos Carvalho",
+      "runner_up": "",
+      "date": "9 de Junho"
+    },
+    {
+      "year": 1991,
+      "modality": "M",
+      "category": "S",
+      "winner": "Jaime Dias",
+      "runner_up": "",
+      "date": "9 de Junho"
+    },
+    {
+      "year": 1992,
+      "modality": "F",
+      "category": "S",
+      "winner": "Célia Grenho",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1992,
+      "modality": "M",
+      "category": "S",
+      "winner": "Nuno Alexandre Rodrigues",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1993,
+      "modality": "F",
+      "category": "S",
+      "winner": "Ana Rato",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1993,
+      "modality": "M",
+      "category": "S",
+      "winner": "João Paulo Félix",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1994,
+      "modality": "F",
+      "category": "S",
+      "winner": "Tânia Maria Pataco",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1994,
+      "modality": "M",
+      "category": "S",
+      "winner": "Carlos Manuel Maia",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1994,
+      "modality": "F",
+      "category": "J",
+      "winner": "Liana [ carece de fontes ] ?",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1995,
+      "modality": "F",
+      "category": "S",
+      "winner": "Ana Luísa Maurício Costa",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1995,
+      "modality": "M",
+      "category": "S",
+      "winner": "Pedro Miguel Galveias",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1995,
+      "modality": "F",
+      "category": "J",
+      "winner": "Ana Margarida Mota Dias",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1995,
+      "modality": "M",
+      "category": "J",
+      "winner": "João Pedro Franco Silva",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1996,
+      "modality": "F",
+      "category": "S",
+      "winner": "Liliana Andreia Carvalho da Costa Casal Rochão",
+      "runner_up": "",
+      "date": "28 de Junho"
+    },
+    {
+      "year": 1996,
+      "modality": "M",
+      "category": "S",
+      "winner": "Luís Miguel Rocha Ramos",
+      "runner_up": "",
+      "date": "28 de Junho"
+    },
+    {
+      "year": 1996,
+      "modality": "F",
+      "category": "J",
+      "winner": "Vânia Mafalda Costa Damas",
+      "runner_up": "",
+      "date": "28 de Junho"
+    },
+    {
+      "year": 1996,
+      "modality": "M",
+      "category": "J",
+      "winner": "Diogo Ricardo Pereira Coutinho da Rocha",
+      "runner_up": "",
+      "date": "28 de Junho"
+    },
+    {
+      "year": 1997,
+      "modality": "F",
+      "category": "S",
+      "winner": "",
+      "runner_up": "Sónia Lisboa",
+      "date": "27 de Junho"
+    },
+    {
+      "year": 1997,
+      "modality": "F",
+      "category": "J",
+      "winner": "Raquel Tavares",
+      "runner_up": "",
+      "date": "27 de Junho"
+    },
+    {
+      "year": 1998,
+      "modality": "F",
+      "category": "S",
+      "winner": "Susana Cristina Pinto Casqueiro",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1998,
+      "modality": "M",
+      "category": "S",
+      "winner": "Ricardo Alexandre Paulo Ribeiro",
+      "runner_up": "Helder Santos",
+      "date": ""
+    },
+    {
+      "year": 1998,
+      "modality": "F",
+      "category": "J",
+      "winner": "Milene Alexandra Noé Candeias",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1998,
+      "modality": "M",
+      "category": "J",
+      "winner": "Marco André Rodrigues de Oliveira",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1999,
+      "modality": "F",
+      "category": "S",
+      "winner": "Ana Margarida Lamas? e Augusto",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1999,
+      "modality": "M",
+      "category": "S",
+      "winner": "Marco Rodrigues",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1999,
+      "modality": "F",
+      "category": "J",
+      "winner": "Andreia Sofia A. Matias",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1999,
+      "modality": "M",
+      "category": "J",
+      "winner": "Marco Alexandre P. Canudo",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 2000,
+      "modality": "F",
+      "category": "S",
+      "winner": "Ana Sofia Rodrigues Reis",
+      "runner_up": "Cátia Garcia",
+      "date": "17 de Junho"
+    },
+    {
+      "year": 2000,
+      "modality": "M",
+      "category": "S",
+      "winner": "José António Matoso",
+      "runner_up": "Fernando Ferreira",
+      "date": "17 de Junho"
+    },
+    {
+      "year": 2000,
+      "modality": "F",
+      "category": "J",
+      "winner": "Marília Maria Pais",
+      "runner_up": "",
+      "date": "17 de Junho"
+    },
+    {
+      "year": 2000,
+      "modality": "M",
+      "category": "J",
+      "winner": "Ângelo Braz Freire",
+      "runner_up": "",
+      "date": "17 de Junho"
+    },
+    {
+      "year": 2001,
+      "modality": "F",
+      "category": "S",
+      "winner": "Olga Maria F. Villa Nova",
+      "runner_up": "",
+      "date": "22 de Junho"
+    },
+    {
+      "year": 2001,
+      "modality": "M",
+      "category": "S",
+      "winner": "Paulo Miguel Silva Pedro",
+      "runner_up": "",
+      "date": "22 de Junho"
+    },
+    {
+      "year": 2001,
+      "modality": "F",
+      "category": "J",
+      "winner": "Cátia Miranda",
+      "runner_up": "",
+      "date": "22 de Junho"
+    },
+    {
+      "year": 2001,
+      "modality": "M",
+      "category": "J",
+      "winner": "João Carlos Miguel",
+      "runner_up": "",
+      "date": "22 de Junho"
+    },
+    {
+      "year": 2003,
+      "modality": "F",
+      "category": "S",
+      "winner": "Jaqueline Andreia de Abreu Carvalho",
+      "runner_up": "Alexandra Maria Martins Mendes",
+      "date": "22 de Novembro"
+    },
+    {
+      "year": 2003,
+      "modality": "M",
+      "category": "S",
+      "winner": "Márcio José Grijó da Costa",
+      "runner_up": "Augusto José Dinis Bico",
+      "date": "22 de Novembro"
+    },
+    {
+      "year": 2003,
+      "modality": "F",
+      "category": "J",
+      "winner": "Catarina Silva Rosa",
+      "runner_up": "Cristiana Vanessa Pereira",
+      "date": "22 de Novembro"
+    },
+    {
+      "year": 2003,
+      "modality": "M",
+      "category": "J",
+      "winner": "Sérgio Daniel Zeferino da Silva",
+      "runner_up": "Luís Pires da Silva",
+      "date": "22 de Novembro"
+    },
+    {
+      "year": 2003,
+      "modality": "I",
+      "category": "GP",
+      "winner": "Sérgio Caixeira",
+      "runner_up": "",
+      "date": "22 de Novembro"
+    },
+    {
+      "year": 2004,
+      "modality": "F",
+      "category": "S",
+      "winner": "Gisela Filipa Cardoso",
+      "runner_up": "Eliana Castro",
+      "date": "20 de Novembro"
+    },
+    {
+      "year": 2004,
+      "modality": "M",
+      "category": "S",
+      "winner": "Marco André",
+      "runner_up": "",
+      "date": "20 de Novembro"
+    },
+    {
+      "year": 2004,
+      "modality": "F",
+      "category": "J",
+      "winner": "Marta Rosa",
+      "runner_up": "Catarina Invêncio",
+      "date": "20 de Novembro"
+    },
+    {
+      "year": 2004,
+      "modality": "M",
+      "category": "J",
+      "winner": "Luís Pires da Silva",
+      "runner_up": "",
+      "date": "20 de Novembro"
+    },
+    {
+      "year": 2004,
+      "modality": "I",
+      "category": "",
+      "winner": "Ângelo Freire",
+      "runner_up": "",
+      "date": "20 de Novembro"
+    },
+    {
+      "year": 2005,
+      "modality": "F",
+      "category": "S",
+      "winner": "Raquel Peters",
+      "runner_up": "Milene Alexandra Candeias",
+      "date": "3 de Dezembro"
+    },
+    {
+      "year": 2005,
+      "modality": "M",
+      "category": "S",
+      "winner": "Luís de Matos",
+      "runner_up": "",
+      "date": "3 de Dezembro"
+    },
+    {
+      "year": 2005,
+      "modality": "F",
+      "category": "J",
+      "winner": "Catarina Invêncio",
+      "runner_up": "",
+      "date": "3 de Dezembro"
+    },
+    {
+      "year": 2005,
+      "modality": "M",
+      "category": "J",
+      "winner": "Vasco Rafael Nogueira",
+      "runner_up": "",
+      "date": "3 de Dezembro"
+    },
+    {
+      "year": 2005,
+      "modality": "I",
+      "category": "GP",
+      "winner": "José Cardoso da Silva",
+      "runner_up": "",
+      "date": "3 de Dezembro"
+    },
+    {
+      "year": 2005,
+      "modality": "I",
+      "category": "V",
+      "winner": "Pedro Marreiros",
+      "runner_up": "",
+      "date": "3 de Dezembro"
+    },
+    {
+      "year": 2006,
+      "modality": "F",
+      "category": "S",
+      "winner": "Milene Alexandra Candeias",
+      "runner_up": "",
+      "date": "22 de Dezembro"
+    },
+    {
+      "year": 2006,
+      "modality": "M",
+      "category": "S",
+      "winner": "Pedro Manuel Martins Viola",
+      "runner_up": "",
+      "date": "22 de Dezembro"
+    },
+    {
+      "year": 2006,
+      "modality": "F",
+      "category": "J",
+      "winner": "Joana Filipa Luz",
+      "runner_up": "Sara Sofia Correia",
+      "date": "22 de Dezembro"
+    },
+    {
+      "year": 2006,
+      "modality": "M",
+      "category": "J",
+      "winner": "José Luís Godinho Geadas",
+      "runner_up": "",
+      "date": "22 de Dezembro"
+    },
+    {
+      "year": 2006,
+      "modality": "I",
+      "category": "GP",
+      "winner": "Tiago Freira Morna",
+      "runner_up": "",
+      "date": "22 de Dezembro"
+    },
+    {
+      "year": 2006,
+      "modality": "I",
+      "category": "V",
+      "winner": "André Rocha Ramos",
+      "runner_up": "",
+      "date": "22 de Dezembro"
+    },
+    {
+      "year": 2007,
+      "modality": "F",
+      "category": "S",
+      "winner": "Elsa Marisa de Sousa Martins",
+      "runner_up": "Casimira Alves",
+      "date": "20 de Outubro"
+    },
+    {
+      "year": 2007,
+      "modality": "M",
+      "category": "S",
+      "winner": "Cristiano de Sousa",
+      "runner_up": "Eduardo Lourenço Castelão Marques",
+      "date": "20 de Outubro"
+    },
+    {
+      "year": 2007,
+      "modality": "F",
+      "category": "J",
+      "winner": "Sara Sofia Correia",
+      "runner_up": "Sandra Marina Santos Silva Fernandes",
+      "date": "20 de Outubro"
+    },
+    {
+      "year": 2007,
+      "modality": "M",
+      "category": "J",
+      "winner": "Luís Filipe Coelho Caeiro",
+      "runner_up": "João Bruno da Silva Sobral",
+      "date": "20 de Outubro"
+    },
+    {
+      "year": 2007,
+      "modality": "I",
+      "category": "GP",
+      "winner": "Hugo Lourenço Afonso",
+      "runner_up": "",
+      "date": "20 de Outubro"
+    },
+    {
+      "year": 2008,
+      "modality": "F",
+      "category": "S",
+      "winner": "Andreia Filipa Monteiro Rio",
+      "runner_up": "Maria Liliana Rodrigues Silva",
+      "date": "14 de Junho"
+    },
+    {
+      "year": 2008,
+      "modality": "M",
+      "category": "S",
+      "winner": "João Carlos da Silva Nunes Roque",
+      "runner_up": "João Carlos de Almeida Lopes",
+      "date": "14 de Junho"
+    },
+    {
+      "year": 2008,
+      "modality": "F",
+      "category": "J",
+      "winner": "Diana Marisa Barbas Vilarinho",
+      "runner_up": "Sofia Lousã Marques",
+      "date": "14 de Junho"
+    },
+    {
+      "year": 2008,
+      "modality": "M",
+      "category": "J",
+      "winner": "Não houve participantes apurados.",
+      "runner_up": "",
+      "date": "14 de Junho"
+    },
+    {
+      "year": 1995,
+      "modality": "F",
+      "category": "S",
+      "winner": "Liliana Antunes Fernandes",
+      "runner_up": "Ana Cristina Pereira [ carece de fontes ] ?",
+      "date": ""
+    },
+    {
+      "year": 1995,
+      "modality": "M",
+      "category": "S",
+      "winner": "Mário Manuel Aleixo Santos Barbosa",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1995,
+      "modality": "F",
+      "category": "J",
+      "winner": "Joana Filipa Lopes Penedos Amendoeira",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1995,
+      "modality": "M",
+      "category": "J",
+      "winner": "Sérgio Paulo Martins Nunes",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1996,
+      "modality": "F",
+      "category": "S",
+      "winner": "Carla Manuel Fonseca Teles Moreira",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1996,
+      "modality": "M",
+      "category": "S",
+      "winner": "Firmínio Pereira ?",
+      "runner_up": "Filomeno Baltazar Silva",
+      "date": ""
+    },
+    {
+      "year": 1996,
+      "modality": "F",
+      "category": "J",
+      "winner": "Susana da Conceição Pereira de Jesus",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1996,
+      "modality": "M",
+      "category": "J",
+      "winner": "Gonçalo Victor Plácido Cordeiro",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1997,
+      "modality": "F",
+      "category": "S",
+      "winner": "Deolinda Maria Pereira Bernardo",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1997,
+      "modality": "M",
+      "category": "S",
+      "winner": "Mário Rui Cardoso Lino de Sousa",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1997,
+      "modality": "F",
+      "category": "J",
+      "winner": "Filipa Carvalho Dias da Silva",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1997,
+      "modality": "M",
+      "category": "J",
+      "winner": "Renato José da Silva Matos",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1998,
+      "modality": "F",
+      "category": "S",
+      "winner": "Alexandra Maria P. Cardoso",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1998,
+      "modality": "M",
+      "category": "S",
+      "winner": "Filomeno Baltazar da Silva",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1998,
+      "modality": "F",
+      "category": "J",
+      "winner": "Andreia Patrícia Almeida Ribeiro",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1998,
+      "modality": "M",
+      "category": "J",
+      "winner": "André Filipe Sêco Pires",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1999,
+      "modality": "F",
+      "category": "S",
+      "winner": "Patrícia Mónica de Jesus Fraga",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1999,
+      "modality": "M",
+      "category": "S",
+      "winner": "Rui Jorge Ferreira T. Simões",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1999,
+      "modality": "F",
+      "category": "J",
+      "winner": "Cláudia Alexandra Santos Picado",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 1999,
+      "modality": "M",
+      "category": "J",
+      "winner": "Diogo Manuel Reis Clemente",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 2000,
+      "modality": "F",
+      "category": "S",
+      "winner": "Susana Maria da Mota Teixeira Ribeiro",
+      "runner_up": "",
+      "date": "17 de Novembro"
+    },
+    {
+      "year": 2000,
+      "modality": "M",
+      "category": "S",
+      "winner": "Diogo Ricardo Pereira Coutinho Rocha",
+      "runner_up": "",
+      "date": "17 de Novembro"
+    },
+    {
+      "year": 2000,
+      "modality": "F",
+      "category": "J",
+      "winner": "Mariline da Costa Cândido",
+      "runner_up": "",
+      "date": "17 de Novembro"
+    },
+    {
+      "year": 2000,
+      "modality": "M",
+      "category": "J",
+      "winner": "Márcio José Grijó da Costa e David Silva",
+      "runner_up": "",
+      "date": "17 de Novembro"
+    },
+    {
+      "year": 2001,
+      "modality": "F",
+      "category": "S",
+      "winner": "Cátia Garcia",
+      "runner_up": "",
+      "date": "29 de Setembro"
+    },
+    {
+      "year": 2001,
+      "modality": "M",
+      "category": "S",
+      "winner": "Ricardo Mesquita",
+      "runner_up": "",
+      "date": "29 de Setembro"
+    },
+    {
+      "year": 2001,
+      "modality": "F",
+      "category": "J",
+      "winner": "Melanie Moreira dos Santos",
+      "runner_up": "",
+      "date": "29 de Setembro"
+    },
+    {
+      "year": 2001,
+      "modality": "M",
+      "category": "J",
+      "winner": "Mikael Mendes Salgado",
+      "runner_up": "",
+      "date": "29 de Setembro"
+    },
+    {
+      "year": 2002,
+      "modality": "",
+      "category": "",
+      "winner": "Não se realizou",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 2003,
+      "modality": "",
+      "category": "",
+      "winner": "Não se realizou",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 2004,
+      "modality": "",
+      "category": "",
+      "winner": "Não se realizou",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 2005,
+      "modality": "",
+      "category": "",
+      "winner": "Não se realizou",
+      "runner_up": "",
+      "date": ""
+    },
+    {
+      "year": 2006,
+      "modality": "F",
+      "category": "S",
+      "winner": "Marisa Tavares Pinto",
+      "runner_up": "Catarina Carvalho",
+      "date": "04 de Outubro"
+    },
+    {
+      "year": 2006,
+      "modality": "M",
+      "category": "S",
+      "winner": "Paulo dos Santos",
+      "runner_up": "Carlos Farinha",
+      "date": "04 de Outubro"
+    },
+    {
+      "year": 2006,
+      "modality": "F",
+      "category": "J",
+      "winner": "Rute Rita Santos",
+      "runner_up": "Ana Catarina Mendes",
+      "date": "04 de Outubro"
+    },
+    {
+      "year": 2006,
+      "modality": "M",
+      "category": "J",
+      "winner": "Manuel Marques Jesus",
+      "runner_up": "",
+      "date": "04 de Outubro"
+    }
+  ],
+  "meta": {
+    "title": "Vencedores da Grande Noite do Fado - Free Download",
+    "description": "Vencedores da Grande Noite do Fado desde 1952, por ano, modalidade e categoria, com o segundo classificado e a data quando indicados. Contains 147 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Vencedores da Grande Noite do Fado | ListBase",
+    "seo_description": "Download Vencedores da Grande Noite do Fado — 147 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 147 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_vencedores_da_Grande_Noite_do_Fado"
+    ]
+  }
+}

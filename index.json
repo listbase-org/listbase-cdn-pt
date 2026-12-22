@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-22T02:15:28.793Z",
-  "total_datasets": 652,
-  "total_records": 766617,
+  "generated": "2026-12-22T02:15:33.095Z",
+  "total_datasets": 653,
+  "total_records": 766764,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -6124,6 +6124,33 @@
         "xlsx": {
           "name": "pt-vencedores-festival-rtp-cancao_PT.xlsx",
           "size": 12121
+        }
+      }
+    },
+    {
+      "id": "pt-vencedores-grande-noite-do-fado",
+      "name": "Vencedores da Grande Noite do Fado",
+      "category": "music",
+      "record_count": 147,
+      "columns": [
+        "year",
+        "modality",
+        "category",
+        "winner",
+        "runner_up",
+        "date"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_vencedores_da_Grande_Noite_do_Fado",
+      "updated": "2026-12",
+      "size": 27300,
+      "files": {
+        "csv": {
+          "name": "pt-vencedores-grande-noite-do-fado_PT.csv",
+          "size": 8629
+        },
+        "xlsx": {
+          "name": "pt-vencedores-grande-noite-do-fado_PT.xlsx",
+          "size": 12400
         }
       }
     },
