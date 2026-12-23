@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-22T02:15:36.325Z",
-  "total_datasets": 654,
-  "total_records": 766837,
+  "generated": "2026-12-23T02:40:39.373Z",
+  "total_datasets": 655,
+  "total_records": 766862,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "food",
@@ -2876,6 +2876,30 @@
         "xlsx": {
           "name": "pt-governadores-banco-de-portugal_PT.xlsx",
           "size": 7476
+        }
+      }
+    },
+    {
+      "id": "pt-impostos-de-portugal",
+      "name": "Impostos de Portugal",
+      "category": "finance",
+      "record_count": 25,
+      "columns": [
+        "sigla",
+        "designacao",
+        "categoria"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6191,
+      "files": {
+        "csv": {
+          "name": "pt-impostos-de-portugal_PT.csv",
+          "size": 3175
+        },
+        "xlsx": {
+          "name": "pt-impostos-de-portugal_PT.xlsx",
+          "size": 8303
         }
       }
     },

@@ -1,0 +1,166 @@
+{
+  "id": "pt-impostos-de-portugal",
+  "name": "Impostos de Portugal",
+  "title": "Impostos de Portugal",
+  "description": "Lista dos principais impostos e taxas em vigor em Portugal, com sigla, designação e categoria (rendimento, consumo, património, automóveis e outros).",
+  "category": "finance",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "sigla",
+      "label": "Sigla",
+      "type": "string"
+    },
+    {
+      "key": "designacao",
+      "label": "Designacao",
+      "type": "string"
+    },
+    {
+      "key": "categoria",
+      "label": "Categoria",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sigla": "IRS",
+      "designacao": "Imposto sobre o Rendimento de Pessoas Singulares",
+      "categoria": "Impostos sobre o rendimento"
+    },
+    {
+      "sigla": "IRC",
+      "designacao": "Imposto sobre o Rendimento de Pessoas Coletivas",
+      "categoria": "Impostos sobre o rendimento"
+    },
+    {
+      "sigla": "",
+      "designacao": "Derrama municipal",
+      "categoria": "Impostos sobre o rendimento"
+    },
+    {
+      "sigla": "IVA",
+      "designacao": "Imposto sobre o Valor Acrescentado",
+      "categoria": "Impostos sobre o consumo"
+    },
+    {
+      "sigla": "IS",
+      "designacao": "Imposto do Selo (também sobre o património)",
+      "categoria": "Impostos sobre o consumo"
+    },
+    {
+      "sigla": "",
+      "designacao": "Imposto \"Verde/Ambiental\"",
+      "categoria": "Impostos sobre o consumo"
+    },
+    {
+      "sigla": "IMI",
+      "designacao": "Imposto Municipal sobre Imóveis",
+      "categoria": "Impostos sobre o património"
+    },
+    {
+      "sigla": "IMT",
+      "designacao": "Imposto Municipal sobre as Transmissões Onerosas de Imóveis",
+      "categoria": "Impostos sobre o património"
+    },
+    {
+      "sigla": "IS",
+      "designacao": "Imposto do Selo (também sobre o consumo)",
+      "categoria": "Impostos sobre o património"
+    },
+    {
+      "sigla": "AIMI",
+      "designacao": "Adicional ao Imposto Municipal sobre Imóveis",
+      "categoria": "Impostos sobre o património"
+    },
+    {
+      "sigla": "IABA",
+      "designacao": "Imposto sobre o álcool, as bebidas alcoólicas e as bebidas adicionadas de açúcar ou outros edulcorantes",
+      "categoria": "Impostos especiais sobre o consumo"
+    },
+    {
+      "sigla": "ISP",
+      "designacao": "Imposto sobre os produtos petrolíferos e energéticos",
+      "categoria": "Impostos especiais sobre o consumo"
+    },
+    {
+      "sigla": "IT",
+      "designacao": "Imposto sobre o tabaco",
+      "categoria": "Impostos especiais sobre o consumo"
+    },
+    {
+      "sigla": "ISV",
+      "designacao": "Imposto Sobre Veículos",
+      "categoria": "Impostos automóveis"
+    },
+    {
+      "sigla": "IUC",
+      "designacao": "Imposto Único de Circulação",
+      "categoria": "Impostos automóveis"
+    },
+    {
+      "sigla": "AIUC",
+      "designacao": "Adicional de Imposto Único de Circulação",
+      "categoria": "Impostos automóveis"
+    },
+    {
+      "sigla": "CES",
+      "designacao": "Contribuição Extraordinária de Solidariedade, que incide sobre as pensões acima de um determinado montante.",
+      "categoria": "Outros impostos e taxas"
+    },
+    {
+      "sigla": "CAV",
+      "designacao": "Contribuição Audiovisual, usada para financiar o serviço público de radiodifusão e de televisão.",
+      "categoria": "Outros impostos e taxas"
+    },
+    {
+      "sigla": "TOS",
+      "designacao": "Taxa de Ocupação do Subsolo, cobrada pelos municípios que decorre da ocupação do subsolo pelas redes de distribuição de gás natural.",
+      "categoria": "Outros impostos e taxas"
+    },
+    {
+      "sigla": "TGR",
+      "designacao": "Taxa de Gestão de Resíduos, aplicada pelo tratamento de resíduos, criada com o objetivo de desincentivar a produção de resíduos, como também diminuir a quantidade de lixo que acaba em incineradoras ou aterros. Habitualmente cobrada através fatura da água, é calculada com base no respectivo consumo.",
+      "categoria": "Outros impostos e taxas"
+    },
+    {
+      "sigla": "TRH",
+      "designacao": "Taxa de Recursos Hídricos, aplicada à utilização de poços, noras, furos, minas, charcas, barragens, açudes ou descargas de águas residuais em propriedade privada.",
+      "categoria": "Outros impostos e taxas"
+    },
+    {
+      "sigla": "TMDP",
+      "designacao": "Taxa Municipal de Direitos de Passagem, cobrada pelos municípios que decorre da passagem pelo subsolo de cabos telefónicos.",
+      "categoria": "Outros impostos e taxas"
+    },
+    {
+      "sigla": "CECP ou LCP",
+      "designacao": "Compensação Equitativa sobre a Cópia Privada ou Lei da Cópia Privada, aplicada a suportes físicos (discos rígidos, pen drives, etc) ou equipamentos que os contenham integrados. (computadores, smartphones, leitores de multimédia, etc)",
+      "categoria": "Outros impostos e taxas"
+    },
+    {
+      "sigla": "TMT",
+      "designacao": "Taxa Municipal Turística, criada pela autarquia de Lisboa, mas que foi adoptada por outros municípios. É aplicada por dormida e por hóspede, que se aloje em empreendimentos turísticos e estabelecimentos de alojamento local.",
+      "categoria": "Outros impostos e taxas"
+    },
+    {
+      "sigla": "TSU",
+      "designacao": "Taxa Social Única, contribuição mensal para a Segurança Social aplicada a trabalhadores e empresas.",
+      "categoria": "Outros impostos e taxas"
+    }
+  ],
+  "meta": {
+    "title": "Impostos de Portugal - Free Download",
+    "description": "Lista dos principais impostos e taxas em vigor em Portugal, com sigla, designação e categoria (rendimento, consumo, património, automóveis e outros). Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Impostos de Portugal | ListBase",
+    "seo_description": "Download Impostos de Portugal — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
