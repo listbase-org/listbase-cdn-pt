@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-23T02:40:39.373Z",
-  "total_datasets": 655,
-  "total_records": 766862,
+  "generated": "2026-12-23T02:40:49.032Z",
+  "total_datasets": 656,
+  "total_records": 766996,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -6366,6 +6366,30 @@
         "xlsx": {
           "name": "pt-eleicoes-legislativas-resultados-por-partido_PT.xlsx",
           "size": 9159
+        }
+      }
+    },
+    {
+      "id": "pt-militantes-partidos-politicos-por-ano",
+      "name": "Militantes dos partidos políticos em Portugal por ano (1974–2021)",
+      "category": "politics",
+      "record_count": 134,
+      "columns": [
+        "ano",
+        "partido",
+        "militantes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 13458,
+      "files": {
+        "csv": {
+          "name": "pt-militantes-partidos-politicos-por-ano_PT.csv",
+          "size": 3257
+        },
+        "xlsx": {
+          "name": "pt-militantes-partidos-politicos-por-ano_PT.xlsx",
+          "size": 9394
         }
       }
     },

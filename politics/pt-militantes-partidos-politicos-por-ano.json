@@ -1,0 +1,711 @@
+{
+  "id": "pt-militantes-partidos-politicos-por-ano",
+  "name": "Militantes dos partidos políticos em Portugal por ano (1974–2021)",
+  "title": "Militantes dos partidos políticos em Portugal por ano (1974–2021)",
+  "description": "Número de militantes dos partidos políticos portugueses por ano, de 1974 a 2021 (formato longo: ano, partido, militantes).",
+  "category": "politics",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 134,
+  "columns": [
+    {
+      "key": "ano",
+      "label": "Ano",
+      "type": "number"
+    },
+    {
+      "key": "partido",
+      "label": "Partido",
+      "type": "string"
+    },
+    {
+      "key": "militantes",
+      "label": "Militantes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ano": "1974",
+      "partido": "PS",
+      "militantes": "35 971"
+    },
+    {
+      "ano": "1974",
+      "partido": "PPD/PSD",
+      "militantes": "10 875"
+    },
+    {
+      "ano": "1974",
+      "partido": "PCP",
+      "militantes": "14 593"
+    },
+    {
+      "ano": "1975",
+      "partido": "PS",
+      "militantes": "81 654"
+    },
+    {
+      "ano": "1975",
+      "partido": "PPD/PSD",
+      "militantes": "20 445"
+    },
+    {
+      "ano": "1975",
+      "partido": "CDS–PP",
+      "militantes": "123"
+    },
+    {
+      "ano": "1975",
+      "partido": "PCP",
+      "militantes": "100 000"
+    },
+    {
+      "ano": "1976",
+      "partido": "PS",
+      "militantes": "91 563"
+    },
+    {
+      "ano": "1976",
+      "partido": "PPD/PSD",
+      "militantes": "25 011"
+    },
+    {
+      "ano": "1976",
+      "partido": "CDS–PP",
+      "militantes": "185"
+    },
+    {
+      "ano": "1976",
+      "partido": "PCP",
+      "militantes": "115 000"
+    },
+    {
+      "ano": "1977",
+      "partido": "CDS–PP",
+      "militantes": "292"
+    },
+    {
+      "ano": "1978",
+      "partido": "PS",
+      "militantes": "96 563"
+    },
+    {
+      "ano": "1978",
+      "partido": "CDS–PP",
+      "militantes": "495"
+    },
+    {
+      "ano": "1978",
+      "partido": "PCP",
+      "militantes": "142 512"
+    },
+    {
+      "ano": "1979",
+      "partido": "PS",
+      "militantes": "107 732"
+    },
+    {
+      "ano": "1979",
+      "partido": "PPD/PSD",
+      "militantes": "32 267"
+    },
+    {
+      "ano": "1979",
+      "partido": "CDS–PP",
+      "militantes": "809"
+    },
+    {
+      "ano": "1979",
+      "partido": "PCP",
+      "militantes": "164 713"
+    },
+    {
+      "ano": "1980",
+      "partido": "PS",
+      "militantes": "115 762"
+    },
+    {
+      "ano": "1980",
+      "partido": "CDS–PP",
+      "militantes": "1 293"
+    },
+    {
+      "ano": "1980",
+      "partido": "PCP",
+      "militantes": "187 018"
+    },
+    {
+      "ano": "1981",
+      "partido": "CDS–PP",
+      "militantes": "2 109"
+    },
+    {
+      "ano": "1982",
+      "partido": "PS",
+      "militantes": "125 648"
+    },
+    {
+      "ano": "1982",
+      "partido": "CDS–PP",
+      "militantes": "2 999"
+    },
+    {
+      "ano": "1983",
+      "partido": "CDS–PP",
+      "militantes": "3 731"
+    },
+    {
+      "ano": "1983",
+      "partido": "PCP",
+      "militantes": "200 753"
+    },
+    {
+      "ano": "1984",
+      "partido": "PPD/PSD",
+      "militantes": "67 324"
+    },
+    {
+      "ano": "1984",
+      "partido": "CDS–PP",
+      "militantes": "4 008"
+    },
+    {
+      "ano": "1985",
+      "partido": "CDS–PP",
+      "militantes": "4 792"
+    },
+    {
+      "ano": "1986",
+      "partido": "PS",
+      "militantes": "46 655"
+    },
+    {
+      "ano": "1986",
+      "partido": "PPD/PSD",
+      "militantes": "89 899"
+    },
+    {
+      "ano": "1986",
+      "partido": "CDS–PP",
+      "militantes": "5 213"
+    },
+    {
+      "ano": "1987",
+      "partido": "PPD/PSD",
+      "militantes": "101 454"
+    },
+    {
+      "ano": "1987",
+      "partido": "CDS–PP",
+      "militantes": "5 480"
+    },
+    {
+      "ano": "1988",
+      "partido": "CDS–PP",
+      "militantes": "5 850"
+    },
+    {
+      "ano": "1988",
+      "partido": "PCP",
+      "militantes": "199 275"
+    },
+    {
+      "ano": "1989",
+      "partido": "PS",
+      "militantes": "62 117"
+    },
+    {
+      "ano": "1989",
+      "partido": "CDS–PP",
+      "militantes": "6 111"
+    },
+    {
+      "ano": "1990",
+      "partido": "PS",
+      "militantes": "55 558"
+    },
+    {
+      "ano": "1990",
+      "partido": "PPD/PSD",
+      "militantes": "125 386"
+    },
+    {
+      "ano": "1990",
+      "partido": "CDS–PP",
+      "militantes": "6 326"
+    },
+    {
+      "ano": "1991",
+      "partido": "PS",
+      "militantes": "59 869"
+    },
+    {
+      "ano": "1991",
+      "partido": "PPD/PSD",
+      "militantes": "139 253"
+    },
+    {
+      "ano": "1991",
+      "partido": "CDS–PP",
+      "militantes": "6 440"
+    },
+    {
+      "ano": "1992",
+      "partido": "PS",
+      "militantes": "65 447"
+    },
+    {
+      "ano": "1992",
+      "partido": "PPD/PSD",
+      "militantes": "143 075"
+    },
+    {
+      "ano": "1992",
+      "partido": "CDS–PP",
+      "militantes": "6 690"
+    },
+    {
+      "ano": "1992",
+      "partido": "PCP",
+      "militantes": "163 506"
+    },
+    {
+      "ano": "1993",
+      "partido": "PS",
+      "militantes": "68 498"
+    },
+    {
+      "ano": "1993",
+      "partido": "PPD/PSD",
+      "militantes": "162 496"
+    },
+    {
+      "ano": "1993",
+      "partido": "CDS–PP",
+      "militantes": "7 023"
+    },
+    {
+      "ano": "1994",
+      "partido": "PS",
+      "militantes": "74 127"
+    },
+    {
+      "ano": "1994",
+      "partido": "PPD/PSD",
+      "militantes": "171 931"
+    },
+    {
+      "ano": "1994",
+      "partido": "CDS–PP",
+      "militantes": "7 574"
+    },
+    {
+      "ano": "1995",
+      "partido": "PS",
+      "militantes": "81 358"
+    },
+    {
+      "ano": "1995",
+      "partido": "PPD/PSD",
+      "militantes": "181 390"
+    },
+    {
+      "ano": "1995",
+      "partido": "CDS–PP",
+      "militantes": "8 317"
+    },
+    {
+      "ano": "1996",
+      "partido": "PS",
+      "militantes": "90 062"
+    },
+    {
+      "ano": "1996",
+      "partido": "PPD/PSD",
+      "militantes": "183 630"
+    },
+    {
+      "ano": "1996",
+      "partido": "CDS–PP",
+      "militantes": "9 253"
+    },
+    {
+      "ano": "1996",
+      "partido": "PCP",
+      "militantes": "140 000"
+    },
+    {
+      "ano": "1997",
+      "partido": "CDS–PP",
+      "militantes": "9 652"
+    },
+    {
+      "ano": "1998",
+      "partido": "PS",
+      "militantes": "96 107"
+    },
+    {
+      "ano": "1998",
+      "partido": "CDS–PP",
+      "militantes": "11 036"
+    },
+    {
+      "ano": "1999",
+      "partido": "PS",
+      "militantes": "114 974"
+    },
+    {
+      "ano": "1999",
+      "partido": "PPD/PSD",
+      "militantes": "77 055"
+    },
+    {
+      "ano": "1999",
+      "partido": "CDS–PP",
+      "militantes": "11 534"
+    },
+    {
+      "ano": "1999",
+      "partido": "PCP",
+      "militantes": "131 000"
+    },
+    {
+      "ano": "1999",
+      "partido": "B.E.",
+      "militantes": "1 000"
+    },
+    {
+      "ano": "2000",
+      "partido": "PS",
+      "militantes": "124 611"
+    },
+    {
+      "ano": "2000",
+      "partido": "PPD/PSD",
+      "militantes": "87 290"
+    },
+    {
+      "ano": "2000",
+      "partido": "CDS–PP",
+      "militantes": "11 894"
+    },
+    {
+      "ano": "2000",
+      "partido": "PCP",
+      "militantes": "131 504"
+    },
+    {
+      "ano": "2001",
+      "partido": "PS",
+      "militantes": "122 548"
+    },
+    {
+      "ano": "2001",
+      "partido": "PPD/PSD",
+      "militantes": "93 000"
+    },
+    {
+      "ano": "2001",
+      "partido": "CDS–PP",
+      "militantes": "12 843"
+    },
+    {
+      "ano": "2001",
+      "partido": "PCP",
+      "militantes": "131 000"
+    },
+    {
+      "ano": "2002",
+      "partido": "PS",
+      "militantes": "66 917"
+    },
+    {
+      "ano": "2002",
+      "partido": "CDS–PP",
+      "militantes": "14 112"
+    },
+    {
+      "ano": "2002",
+      "partido": "B.E.",
+      "militantes": "3 000"
+    },
+    {
+      "ano": "2003",
+      "partido": "PS",
+      "militantes": "74 949"
+    },
+    {
+      "ano": "2003",
+      "partido": "PPD/PSD",
+      "militantes": "115 895"
+    },
+    {
+      "ano": "2003",
+      "partido": "CDS–PP",
+      "militantes": "15 470"
+    },
+    {
+      "ano": "2003",
+      "partido": "PCP",
+      "militantes": "131 000"
+    },
+    {
+      "ano": "2003",
+      "partido": "B.E.",
+      "militantes": "5 035"
+    },
+    {
+      "ano": "2004",
+      "partido": "PS",
+      "militantes": "75 949"
+    },
+    {
+      "ano": "2004",
+      "partido": "PPD/PSD",
+      "militantes": "121 420"
+    },
+    {
+      "ano": "2004",
+      "partido": "CDS–PP",
+      "militantes": "16 356"
+    },
+    {
+      "ano": "2004",
+      "partido": "PCP",
+      "militantes": "77 500"
+    },
+    {
+      "ano": "2005",
+      "partido": "PS",
+      "militantes": "90 629"
+    },
+    {
+      "ano": "2005",
+      "partido": "PPD/PSD",
+      "militantes": "116 000"
+    },
+    {
+      "ano": "2005",
+      "partido": "CDS–PP",
+      "militantes": "17 067"
+    },
+    {
+      "ano": "2005",
+      "partido": "PCP",
+      "militantes": "77 500"
+    },
+    {
+      "ano": "2005",
+      "partido": "B.E.",
+      "militantes": "5 200"
+    },
+    {
+      "ano": "2006",
+      "partido": "PS",
+      "militantes": "89 000"
+    },
+    {
+      "ano": "2006",
+      "partido": "PPD/PSD",
+      "militantes": "142 673"
+    },
+    {
+      "ano": "2006",
+      "partido": "CDS–PP",
+      "militantes": "17 579"
+    },
+    {
+      "ano": "2006",
+      "partido": "PCP",
+      "militantes": "80 000"
+    },
+    {
+      "ano": "2006",
+      "partido": "B.E.",
+      "militantes": "6 900"
+    },
+    {
+      "ano": "2007",
+      "partido": "PPD/PSD",
+      "militantes": "140 000"
+    },
+    {
+      "ano": "2007",
+      "partido": "CDS–PP",
+      "militantes": "18 844"
+    },
+    {
+      "ano": "2007",
+      "partido": "PCP",
+      "militantes": "58 928"
+    },
+    {
+      "ano": "2007",
+      "partido": "B.E.",
+      "militantes": "7 000"
+    },
+    {
+      "ano": "2008",
+      "partido": "PS",
+      "militantes": "52 491"
+    },
+    {
+      "ano": "2008",
+      "partido": "PPD/PSD",
+      "militantes": "153 000"
+    },
+    {
+      "ano": "2008",
+      "partido": "CDS–PP",
+      "militantes": "19 686"
+    },
+    {
+      "ano": "2008",
+      "partido": "PCP",
+      "militantes": "59 000"
+    },
+    {
+      "ano": "2008",
+      "partido": "B.E.",
+      "militantes": "6 700"
+    },
+    {
+      "ano": "2009",
+      "partido": "PS",
+      "militantes": "55 887"
+    },
+    {
+      "ano": "2009",
+      "partido": "PPD/PSD",
+      "militantes": "153 361"
+    },
+    {
+      "ano": "2009",
+      "partido": "CDS–PP",
+      "militantes": "21 129"
+    },
+    {
+      "ano": "2010",
+      "partido": "PS",
+      "militantes": "61 664"
+    },
+    {
+      "ano": "2010",
+      "partido": "PPD/PSD",
+      "militantes": "131 488"
+    },
+    {
+      "ano": "2010",
+      "partido": "CDS–PP",
+      "militantes": "23 464"
+    },
+    {
+      "ano": "2010",
+      "partido": "PCP",
+      "militantes": "58 928"
+    },
+    {
+      "ano": "2010",
+      "partido": "B.E.",
+      "militantes": "8 000"
+    },
+    {
+      "ano": "2011",
+      "partido": "PS",
+      "militantes": "68 065"
+    },
+    {
+      "ano": "2011",
+      "partido": "CDS–PP",
+      "militantes": "27 665"
+    },
+    {
+      "ano": "2011",
+      "partido": "B.E.",
+      "militantes": "8 311"
+    },
+    {
+      "ano": "2012",
+      "partido": "PS",
+      "militantes": "84 396"
+    },
+    {
+      "ano": "2012",
+      "partido": "PPD/PSD",
+      "militantes": "113 161"
+    },
+    {
+      "ano": "2012",
+      "partido": "CDS–PP",
+      "militantes": "29 555"
+    },
+    {
+      "ano": "2012",
+      "partido": "PCP",
+      "militantes": "60 484"
+    },
+    {
+      "ano": "2012",
+      "partido": "B.E.",
+      "militantes": "8 025"
+    },
+    {
+      "ano": "2013",
+      "partido": "PS",
+      "militantes": "88 652"
+    },
+    {
+      "ano": "2013",
+      "partido": "CDS–PP",
+      "militantes": "31 885"
+    },
+    {
+      "ano": "2014",
+      "partido": "PPD/PSD",
+      "militantes": "102 613"
+    },
+    {
+      "ano": "2014",
+      "partido": "CDS–PP",
+      "militantes": "33 490"
+    },
+    {
+      "ano": "2014",
+      "partido": "B.E.",
+      "militantes": "9 264"
+    },
+    {
+      "ano": "2015",
+      "partido": "PS",
+      "militantes": "90 736"
+    },
+    {
+      "ano": "2020",
+      "partido": "PS",
+      "militantes": "72 744"
+    },
+    {
+      "ano": "2021",
+      "partido": "PS",
+      "militantes": "74 073"
+    },
+    {
+      "ano": "2021",
+      "partido": "PAN",
+      "militantes": "40 000"
+    }
+  ],
+  "meta": {
+    "title": "Militantes dos partidos políticos em Portugal por ano (1974–2021) - Free Download",
+    "description": "Número de militantes dos partidos políticos portugueses por ano, de 1974 a 2021 (formato longo: ano, partido, militantes). Contains 134 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Militantes dos partidos políticos em Portugal por ano (1974–2021) | ListBase",
+    "seo_description": "Download Militantes dos partidos políticos em Portugal por ano (1974–2021) — 134 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 134 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
