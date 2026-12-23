@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-23T02:40:49.032Z",
-  "total_datasets": 656,
-  "total_records": 766996,
+  "generated": "2026-12-23T02:40:58.468Z",
+  "total_datasets": 657,
+  "total_records": 767023,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -21639,6 +21639,30 @@
         "xlsx": {
           "name": "pt-praias-portugal_PT.xlsx",
           "size": 13927
+        }
+      }
+    },
+    {
+      "id": "pt-regioes-de-turismo",
+      "name": "Regiões de turismo de Portugal (atuais e antigas)",
+      "category": "tourism",
+      "record_count": 27,
+      "columns": [
+        "regiao_de_turismo",
+        "sede",
+        "situacao"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4988,
+      "files": {
+        "csv": {
+          "name": "pt-regioes-de-turismo_PT.csv",
+          "size": 1616
+        },
+        "xlsx": {
+          "name": "pt-regioes-de-turismo_PT.xlsx",
+          "size": 7619
         }
       }
     },

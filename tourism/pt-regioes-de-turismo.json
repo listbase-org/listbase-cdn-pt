@@ -1,0 +1,176 @@
+{
+  "id": "pt-regioes-de-turismo",
+  "name": "Regiões de turismo de Portugal (atuais e antigas)",
+  "title": "Regiões de turismo de Portugal (atuais e antigas)",
+  "description": "Entidades e regiões de turismo de Portugal atualmente existentes e antigas regiões de turismo, com a respetiva sede.",
+  "category": "tourism",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "regiao_de_turismo",
+      "label": "Regiao De Turismo",
+      "type": "string"
+    },
+    {
+      "key": "sede",
+      "label": "Sede",
+      "type": "string"
+    },
+    {
+      "key": "situacao",
+      "label": "Situacao",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "regiao_de_turismo": "Turismo do Porto e Norte de Portugal",
+      "sede": "Viana do Castelo",
+      "situacao": "atual"
+    },
+    {
+      "regiao_de_turismo": "Turismo Centro de Portugal",
+      "sede": "Aveiro",
+      "situacao": "atual"
+    },
+    {
+      "regiao_de_turismo": "Entidade Regional de Turismo da Região de Lisboa",
+      "sede": "Lisboa",
+      "situacao": "atual"
+    },
+    {
+      "regiao_de_turismo": "Entidade Regional de Turismo do Alentejo e Ribatejo",
+      "sede": "Beja",
+      "situacao": "atual"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo do Algarve",
+      "sede": "Faro",
+      "situacao": "atual"
+    },
+    {
+      "regiao_de_turismo": "Direcção Regional do Turismo dos Açores",
+      "sede": "Horta",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Direcção Regional do Turismo da Madeira",
+      "sede": "Funchal",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo do Algarve",
+      "sede": "Faro",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo do Norte Alentejano",
+      "sede": "Elvas",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo do Alto Minho",
+      "sede": "Viana do Castelo",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo do Alto Tâmega e Barroso",
+      "sede": "Chaves",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo do Centro",
+      "sede": "Coimbra",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo da Costa Azul",
+      "sede": "Setúbal",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo Dão Lafões",
+      "sede": "Viseu",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo Douro Sul",
+      "sede": "Lamego",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo de Évora",
+      "sede": "Évora",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo de Leiria/Fátima",
+      "sede": "Leiria",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo do Nordeste Transmontano",
+      "sede": "Bragança",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo do Oeste",
+      "sede": "Óbidos (Portugal)",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo Planície Dourada",
+      "sede": "Beja",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo do Ribatejo",
+      "sede": "Santarém",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo da Rota da Luz",
+      "sede": "Aveiro",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo de São Mamede",
+      "sede": "Portalegre",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo da Serra da Estrela",
+      "sede": "Covilhã",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo da Serra do Marão",
+      "sede": "Vila Real",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo dos Templários (Floresta Central e Albufeiras)",
+      "sede": "Tomar",
+      "situacao": "antiga"
+    },
+    {
+      "regiao_de_turismo": "Região de Turismo do Verde Minho",
+      "sede": "Braga",
+      "situacao": "antiga"
+    }
+  ],
+  "meta": {
+    "title": "Regiões de turismo de Portugal (atuais e antigas) - Free Download",
+    "description": "Entidades e regiões de turismo de Portugal atualmente existentes e antigas regiões de turismo, com a respetiva sede. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Regiões de turismo de Portugal (atuais e antigas) | ListBase",
+    "seo_description": "Download Regiões de turismo de Portugal (atuais e antigas) — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
