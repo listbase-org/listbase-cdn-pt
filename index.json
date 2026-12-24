@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-24T02:35:09.495Z",
-  "total_datasets": 658,
-  "total_records": 767047,
+  "generated": "2026-12-24T02:35:18.689Z",
+  "total_datasets": 659,
+  "total_records": 767105,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "language",
@@ -5167,6 +5167,32 @@
         "xlsx": {
           "name": "pt-cronologia-descobrimentos-portugueses_PT.xlsx",
           "size": 14860
+        }
+      }
+    },
+    {
+      "id": "pt-menires-de-portugal",
+      "name": "Menires existentes em Portugal",
+      "category": "history",
+      "record_count": 58,
+      "columns": [
+        "name",
+        "location",
+        "coordinates",
+        "heritage_status",
+        "sipa"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_menires_existentes_em_Portugal",
+      "updated": "2026-12",
+      "size": 15217,
+      "files": {
+        "csv": {
+          "name": "pt-menires-de-portugal_PT.csv",
+          "size": 7163
+        },
+        "xlsx": {
+          "name": "pt-menires-de-portugal_PT.xlsx",
+          "size": 10156
         }
       }
     },

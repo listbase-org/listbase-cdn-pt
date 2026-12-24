@@ -1,0 +1,457 @@
+{
+  "id": "pt-menires-de-portugal",
+  "name": "Menires existentes em Portugal",
+  "title": "Menires existentes em Portugal",
+  "description": "Lista de menires, cromeleques e outros monumentos megalíticos existentes em Portugal, com localização, coordenadas geográficas, designação patrimonial e código SIPA.",
+  "category": "history",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_menires_existentes_em_Portugal",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_menires_existentes_em_Portugal",
+  "updated": "2026-12",
+  "record_count": 58,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "coordinates",
+      "label": "Coordinates",
+      "type": "string"
+    },
+    {
+      "key": "heritage_status",
+      "label": "Heritage Status",
+      "type": "string"
+    },
+    {
+      "key": "sipa",
+      "label": "Sipa",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Cromeleque do Monte das Figueiras",
+      "location": "",
+      "coordinates": "38° 54′ 04″ N, 7° 59′ 46″ O",
+      "heritage_status": "",
+      "sipa": ""
+    },
+    {
+      "name": "Menires de Lavajo",
+      "location": "Alcoutim e Pereiro",
+      "coordinates": "37° 30′ 05″ N, 7° 32′ 06″ O",
+      "heritage_status": "sem protecção legal",
+      "sipa": "32266"
+    },
+    {
+      "name": "Menires da Casa do Francês",
+      "location": "Algarve",
+      "coordinates": "37° 04′ 12″ N, 8° 55′ 05″ O",
+      "heritage_status": "",
+      "sipa": ""
+    },
+    {
+      "name": "Menir de Aldeia dos Fernandes",
+      "location": "Almodôvar",
+      "coordinates": "37° 34′ 17″ N, 8° 10′ 10″ O",
+      "heritage_status": "sem protecção legal",
+      "sipa": ""
+    },
+    {
+      "name": "Menir da Pedra d' Anta",
+      "location": "Alvadia",
+      "coordinates": "41° 26′ 42″ N, 7° 47′ 23″ O",
+      "heritage_status": "Em vias de classificação",
+      "sipa": "26484"
+    },
+    {
+      "name": "Menir de São Paio de Antas",
+      "location": "Antas",
+      "coordinates": "41° 36′ 03″ N, 8° 46′ 01″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "1920"
+    },
+    {
+      "name": "Menir de São Bartolomeu do Mar",
+      "location": "Belinho e Mar",
+      "coordinates": "41° 34′ 25″ N, 8° 47′ 28″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "1100"
+    },
+    {
+      "name": "Menir da Cabeça do Rochedo",
+      "location": "Bensafrim e Barão de São João",
+      "coordinates": "37° 08′ 22″ N, 8° 43′ 11″ O",
+      "heritage_status": "sem protecção legal",
+      "sipa": "1202"
+    },
+    {
+      "name": "Estela Menir da Caparrosa",
+      "location": "Caparrosa e Silvares",
+      "coordinates": "40° 37′ 59″ N, 8° 05′ 08″ O",
+      "heritage_status": "Em vias de classificação / Imóvel de Interesse Público",
+      "sipa": "4988"
+    },
+    {
+      "name": "Menir da Rocha dos Namorados",
+      "location": "Corval",
+      "coordinates": "38° 26′ 44″ N, 7° 28′ 32″ O",
+      "heritage_status": "sem protecção legal",
+      "sipa": "25663"
+    },
+    {
+      "name": "Menir de Santa Margarida",
+      "location": "Corval",
+      "coordinates": "38° 27′ 02″ N, 7° 25′ 48″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "1183"
+    },
+    {
+      "name": "Menir da Herdade da Ribeira",
+      "location": "Corval",
+      "coordinates": "",
+      "heritage_status": "sem protecção legal",
+      "sipa": ""
+    },
+    {
+      "name": "Menir do Patalou",
+      "location": "Espírito Santo, Nossa Senhora da Graça e São Simão",
+      "coordinates": "39° 28′ 58″ N, 7° 35′ 38″ O",
+      "heritage_status": "Monumento de Interesse Público",
+      "sipa": "35572"
+    },
+    {
+      "name": "Recinto Megalítico de São Cristóvão",
+      "location": "Felgueiras e Feirão",
+      "coordinates": "41° 02′ 36″ N, 7° 55′ 43″ O",
+      "heritage_status": "Sítio de Interesse Público",
+      "sipa": "2446"
+    },
+    {
+      "name": "Menir do Vale de Nascerães",
+      "location": "Fontelo",
+      "coordinates": "41° 06′ 34″ N, 7° 44′ 37″ O",
+      "heritage_status": "Em vias de classificação",
+      "sipa": "36363"
+    },
+    {
+      "name": "Sítio arqueológico da Quinta da Queimada",
+      "location": "Lagos",
+      "coordinates": "37° 07′ 52″ N, 8° 39′ 24″ O",
+      "heritage_status": "",
+      "sipa": ""
+    },
+    {
+      "name": "Menir da Chã",
+      "location": "Longa",
+      "coordinates": "41° 04′ 37″ N, 7° 35′ 21″ O",
+      "heritage_status": "Em estudo",
+      "sipa": "21656"
+    },
+    {
+      "name": "Menir de Luzim",
+      "location": "Luzim e Vila Cova",
+      "coordinates": "41° 08′ 42″ N, 8° 15′ 20″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "5320"
+    },
+    {
+      "name": "Conjunto megalítico da Herdade do Xerez",
+      "location": "Monsaraz",
+      "coordinates": "38° 27′ 12″ N, 7° 22′ 16″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "1182"
+    },
+    {
+      "name": "Menir da Abelhoa",
+      "location": "Monsaraz",
+      "coordinates": "38° 27′ 44″ N, 7° 22′ 59″ O",
+      "heritage_status": "Monumento Nacional",
+      "sipa": "1225"
+    },
+    {
+      "name": "Menir do Outeiro",
+      "location": "Monsaraz",
+      "coordinates": "38° 28′ 13″ N, 7° 23′ 37″ O",
+      "heritage_status": "Monumento Nacional",
+      "sipa": "3863"
+    },
+    {
+      "name": "Menir do Barrocal",
+      "location": "Monsaraz",
+      "coordinates": "38° 26′ 31″ N, 7° 24′ 50″ O",
+      "heritage_status": "",
+      "sipa": ""
+    },
+    {
+      "name": "Menir do Tojal",
+      "location": "Montemor-o-Novo",
+      "coordinates": "38° 31′ 04″ N, 8° 14′ 24″ O",
+      "heritage_status": "",
+      "sipa": ""
+    },
+    {
+      "name": "Menir da Oliveirinha",
+      "location": "Nossa Senhora da Graça do Divor",
+      "coordinates": "38° 39′ 10″ N, 7° 58′ 57″ O",
+      "heritage_status": "",
+      "sipa": ""
+    },
+    {
+      "name": "Cromeleque da Portela de Modos",
+      "location": "Nossa Senhora da Graça do Divor / Nossa Senhora da Tourega e Nossa Senhora de Guadalupe",
+      "coordinates": "38° 37′ 36″ N, 8° 01′ 29″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "4457"
+    },
+    {
+      "name": "Menires da Herdade da Casbarra",
+      "location": "Nossa Senhora da Graça do Divor",
+      "coordinates": "38° 37′ 00″ N, 7° 58′ 16″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "3836"
+    },
+    {
+      "name": "Menir dos Almendres",
+      "location": "Nossa Senhora da Tourega e Nossa Senhora de Guadalupe",
+      "coordinates": "38° 33′ 50″ N, 8° 02′ 54″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "35887"
+    },
+    {
+      "name": "Cromeleque de Vale Maria do Meio",
+      "location": "Nossa Senhora da Tourega e Nossa Senhora de Guadalupe",
+      "coordinates": "38° 37′ 21″ N, 8° 00′ 30″ O",
+      "heritage_status": "Monumento Nacional",
+      "sipa": "34014"
+    },
+    {
+      "name": "Menir na courela da Casa Nova",
+      "location": "Nossa Senhora da Vila, Nossa Senhora do Bispo e Silveiras",
+      "coordinates": "38° 38′ 56″ N, 8° 17′ 34″ O",
+      "heritage_status": "Monumento Nacional",
+      "sipa": "1188"
+    },
+    {
+      "name": "Menires da Pedra Longa",
+      "location": "Nossa Senhora da Vila, Nossa Senhora do Bispo e Silveiras",
+      "coordinates": "38° 41′ 56″ N, 8° 05′ 26″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "2733"
+    },
+    {
+      "name": "Cromeleque dos Cuncos",
+      "location": "Nossa Senhora da Vila, Nossa Senhora do Bispo e Silveiras",
+      "coordinates": "38° 38′ 42″ N, 8° 17′ 28″ O",
+      "heritage_status": "Imóvel de Interesse Público / Em vias de classificação",
+      "sipa": "30253"
+    },
+    {
+      "name": "Menir de Odiáxere",
+      "location": "Odiáxere",
+      "coordinates": "37° 08′ 46″ N, 8° 39′ 44″ O",
+      "heritage_status": "",
+      "sipa": ""
+    },
+    {
+      "name": "Menir dos Santos Mártires",
+      "location": "Paialvo",
+      "coordinates": "39° 32′ 32″ N, 8° 26′ 02″ O",
+      "heritage_status": "sem protecção legal",
+      "sipa": ""
+    },
+    {
+      "name": "Cromeleque do Monte das Fontaínhas Velhas",
+      "location": "Pavia",
+      "coordinates": "38° 55′ 52″ N, 8° 07′ 16″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "2741"
+    },
+    {
+      "name": "Menir de Penedono",
+      "location": "Penedono e Granja",
+      "coordinates": "40° 58′ 21″ N, 7° 23′ 37″ O",
+      "heritage_status": "",
+      "sipa": ""
+    },
+    {
+      "name": "Pedra Moirinha",
+      "location": "Portimão",
+      "coordinates": "37° 08′ 42″ N, 8° 33′ 12″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "1292"
+    },
+    {
+      "name": "Núcleo de seis menires, na Herdade dos Perdigões",
+      "location": "Reguengos de Monsaraz",
+      "coordinates": "38° 26′ 25″ N, 7° 32′ 38″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "2734"
+    },
+    {
+      "name": "Menir na Herdade das Vidigueiras",
+      "location": "Reguengos de Monsaraz",
+      "coordinates": "38° 23′ 26″ N, 7° 31′ 19″ O",
+      "heritage_status": "sem protecção legal",
+      "sipa": "1187"
+    },
+    {
+      "name": "Complexo Arqueológico dos Perdigões",
+      "location": "Reguengos de Monsaraz",
+      "coordinates": "38° 26′ 26″ N, 7° 32′ 52″ O",
+      "heritage_status": "Monumento Nacional",
+      "sipa": "2734"
+    },
+    {
+      "name": "Menir da Meada",
+      "location": "Santa Maria da Devesa",
+      "coordinates": "39° 29′ 46″ N, 7° 26′ 44″ O",
+      "heritage_status": "Monumento Nacional",
+      "sipa": "1756"
+    },
+    {
+      "name": "Menir dos Gregórios ou Pedra dos Cucos",
+      "location": "Silves",
+      "coordinates": "37° 14′ 18″ N, 8° 21′ 10″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "3977"
+    },
+    {
+      "name": "Menir da Vilarinha 3",
+      "location": "São Bartolomeu de Messines",
+      "coordinates": "37° 14′ 43″ N, 8° 20′ 40″ O",
+      "heritage_status": "Monumento de Interesse Municipal",
+      "sipa": "35855"
+    },
+    {
+      "name": "Menir da Vilarinha 1",
+      "location": "São Bartolomeu de Messines",
+      "coordinates": "37° 14′ 55″ N, 8° 20′ 16″ O",
+      "heritage_status": "Monumento de Interesse Municipal",
+      "sipa": "35853"
+    },
+    {
+      "name": "Menir da Vilarinha 2",
+      "location": "São Bartolomeu de Messines",
+      "coordinates": "37° 14′ 48″ N, 8° 20′ 30″ O",
+      "heritage_status": "Monumento de Interesse Municipal",
+      "sipa": "35854"
+    },
+    {
+      "name": "Menir de Vale Fuzeiros / Horta de Baixo",
+      "location": "São Bartolomeu de Messines",
+      "coordinates": "37° 14′ 47″ N, 8° 21′ 08″ O",
+      "heritage_status": "Monumento de Interesse Municipal",
+      "sipa": "35856"
+    },
+    {
+      "name": "Menir dos Abrutiais",
+      "location": "São Bartolomeu de Messines",
+      "coordinates": "37° 16′ 21″ N, 8° 18′ 03″ O",
+      "heritage_status": "Monumento de Interesse Municipal",
+      "sipa": "35840"
+    },
+    {
+      "name": "Menir de Monte do Trigo",
+      "location": "São Brás de Alportel",
+      "coordinates": "",
+      "heritage_status": "",
+      "sipa": ""
+    },
+    {
+      "name": "Conjunto Megalítico de Barreira",
+      "location": "São João das Lampas e Terrugem",
+      "coordinates": "38° 53′ 17″ N, 9° 22′ 19″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "3049"
+    },
+    {
+      "name": "Menir de Mac Abraão",
+      "location": "Vila de Frades",
+      "coordinates": "38° 13′ 06″ N, 7° 52′ 27″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "992"
+    },
+    {
+      "name": "Cromeleque de Amantes 1",
+      "location": "Vila do Bispo",
+      "coordinates": "37° 03′ 54″ N, 8° 54′ 58″ O",
+      "heritage_status": "",
+      "sipa": ""
+    },
+    {
+      "name": "Cromeleque de Amantes 2",
+      "location": "Vila do Bispo",
+      "coordinates": "37° 03′ 53″ N, 8° 54′ 54″ O",
+      "heritage_status": "",
+      "sipa": ""
+    },
+    {
+      "name": "Menires do Cerro do Camacho",
+      "location": "Vila do Bispo",
+      "coordinates": "37° 03′ 47″ N, 8° 54′ 55″ O",
+      "heritage_status": "sem protecção legal",
+      "sipa": ""
+    },
+    {
+      "name": "Menires de Milrei",
+      "location": "Vila do Bispo",
+      "coordinates": "37° 04′ 12″ N, 8° 53′ 08″ O",
+      "heritage_status": "",
+      "sipa": ""
+    },
+    {
+      "name": "Menir de Aspradantes",
+      "location": "Vila do Bispo e Raposeira",
+      "coordinates": "37° 04′ 18″ N, 8° 51′ 52″ O",
+      "heritage_status": "Imóvel de Interesse Público",
+      "sipa": "2810"
+    },
+    {
+      "name": "Conjunto de menires de Milrei e do Padrão",
+      "location": "Vila do Bispo e Raposeira",
+      "coordinates": "37° 03′ 46″ N, 8° 53′ 18″ O",
+      "heritage_status": "sem protecção legal",
+      "sipa": ""
+    },
+    {
+      "name": "Conjunto de menires de Vila do Bispo (Pedra Escorregadia; Casa do Francês; Amantes I; Amantes II; Cerro do Camacho)",
+      "location": "Vila do Bispo e Raposeira",
+      "coordinates": "37° 03′ 51″ N, 8° 55′ 02″ O",
+      "heritage_status": "Em vias de classificação",
+      "sipa": "2812"
+    },
+    {
+      "name": "Menhire von Vila do Bispo e Raposeira",
+      "location": "Vila do Bispo e Raposeira",
+      "coordinates": "37° 03′ 46″ N, 8° 53′ 18″ O",
+      "heritage_status": "",
+      "sipa": ""
+    },
+    {
+      "name": "Necrópole Megalítica do Bustelo",
+      "location": "Vila Verde",
+      "coordinates": "41° 41′ 45″ N, 8° 27′ 33″ O",
+      "heritage_status": "",
+      "sipa": ""
+    }
+  ],
+  "meta": {
+    "title": "Menires existentes em Portugal - Free Download",
+    "description": "Lista de menires, cromeleques e outros monumentos megalíticos existentes em Portugal, com localização, coordenadas geográficas, designação patrimonial e código SIPA. Contains 58 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Menires existentes em Portugal | ListBase",
+    "seo_description": "Download Menires existentes em Portugal — 58 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 58 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_menires_existentes_em_Portugal"
+    ]
+  }
+}
