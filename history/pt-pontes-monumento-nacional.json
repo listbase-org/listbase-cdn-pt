@@ -1,0 +1,219 @@
+{
+  "id": "pt-pontes-monumento-nacional",
+  "name": "Pontes em Portugal classificadas como Monumento Nacional",
+  "title": "Pontes em Portugal classificadas como Monumento Nacional",
+  "description": "Lista de pontes em Portugal classificadas como Monumento Nacional, com localização, data de fundação ou criação, coordenadas geográficas e código SIPA.",
+  "category": "history",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_pontes_em_Portugal_classificadas_como_Monumento_Nacional",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_pontes_em_Portugal_classificadas_como_Monumento_Nacional",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "coordinates",
+      "label": "Coordinates",
+      "type": "string"
+    },
+    {
+      "key": "sipa",
+      "label": "Sipa",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Ponte de São Gonçalo",
+      "location": "Amarante (São Gonçalo), Madalena, Cepelos e Gatão",
+      "date": "século XVIII",
+      "coordinates": "41° 16′ 08″ N, 8° 04′ 41″ O",
+      "sipa": "3885"
+    },
+    {
+      "name": "Ponte de Ponte de Lima",
+      "location": "Arca e Ponte de Lima",
+      "date": "século I / século XIV",
+      "coordinates": "41° 46′ 08″ N, 8° 35′ 07″ O",
+      "sipa": "424"
+    },
+    {
+      "name": "Ponte de Barcelos",
+      "location": "Barcelos, Vila Boa e Vila Frescainha (São Martinho e São Pedro) / Barcelinhos",
+      "date": "século XIV",
+      "coordinates": "41° 31′ 39″ N, 8° 37′ 20″ O",
+      "sipa": "202"
+    },
+    {
+      "name": "Ponte Velha de Vizela",
+      "location": "Caldas de Vizela (São Miguel e São João)",
+      "date": "",
+      "coordinates": "41° 22′ 23″ N, 8° 18′ 43″ O",
+      "sipa": "205"
+    },
+    {
+      "name": "Ponte sobre o rio Aguiar",
+      "location": "Castelo Rodrigo",
+      "date": "século XIV",
+      "coordinates": "40° 55′ 06″ N, 6° 55′ 50″ O",
+      "sipa": "3083"
+    },
+    {
+      "name": "Ponte da Cava da Velha",
+      "location": "Castro Laboreiro e Lamas de Mouro",
+      "date": "século I / século XII / século XIII",
+      "coordinates": "42° 00′ 12″ N, 8° 09′ 50″ O",
+      "sipa": "4096"
+    },
+    {
+      "name": "Ponte de Cavez",
+      "location": "Cavez",
+      "date": "século XIII",
+      "coordinates": "41° 30′ 50″ N, 7° 53′ 28″ O",
+      "sipa": "204"
+    },
+    {
+      "name": "Ponte Romana sobre o Rio Poio ou Alvadia",
+      "location": "Cerva e Limões",
+      "date": "",
+      "coordinates": "41° 27′ 56″ N, 7° 49′ 39″ O",
+      "sipa": "5837"
+    },
+    {
+      "name": "Ponte de Mem Gutierres",
+      "location": "Esperança e Brunhais",
+      "date": "século XIV / século XV",
+      "coordinates": "41° 34′ 37″ N, 8° 09′ 58″ O",
+      "sipa": "1915"
+    },
+    {
+      "name": "Ponte de Serves",
+      "location": "Gondar",
+      "date": "",
+      "coordinates": "41° 25′ 13″ N, 8° 22′ 38″ O",
+      "sipa": "303"
+    },
+    {
+      "name": "Ponte da Arrábida",
+      "location": "Lordelo do Ouro e Massarelos / Santa Marinha e São Pedro da Afurada",
+      "date": "22 de junho de 1963",
+      "coordinates": "41° 08′ 51″ N, 8° 38′ 25″ O",
+      "sipa": "5507"
+    },
+    {
+      "name": "Ponte de Lagoncinha",
+      "location": "Lousado",
+      "date": "",
+      "coordinates": "41° 20′ 56″ N, 8° 31′ 12″ O",
+      "sipa": "213"
+    },
+    {
+      "name": "Ponte de Trajano",
+      "location": "Madalena e Samaiões",
+      "date": "século I / século XIX / século II",
+      "coordinates": "41° 44′ 18″ N, 7° 28′ 02″ O",
+      "sipa": "3668"
+    },
+    {
+      "name": "Ponte do Prado",
+      "location": "Merelim (São Paio), Panoias e Parada de Tibães / Vila de Prado",
+      "date": "século XVII",
+      "coordinates": "41° 35′ 45″ N, 8° 27′ 47″ O",
+      "sipa": "1250"
+    },
+    {
+      "name": "Ponte sobre o rio Tua",
+      "location": "Mirandela",
+      "date": "século XVI",
+      "coordinates": "41° 29′ 06″ N, 7° 11′ 04″ O",
+      "sipa": "382"
+    },
+    {
+      "name": "Ponte de Mértola",
+      "location": "Mértola",
+      "date": "século XII / século II / século IX",
+      "coordinates": "37° 38′ 09″ N, 7° 39′ 51″ O",
+      "sipa": "905"
+    },
+    {
+      "name": "Ponte do Cabril",
+      "location": "Pedrógão Pequeno / Pedrógão Grande",
+      "date": "século XVI / século XVII",
+      "coordinates": "39° 54′ 19″ N, 8° 08′ 22″ O",
+      "sipa": "18090 / 3286"
+    },
+    {
+      "name": "Ponte de Rodas",
+      "location": "Ponte / União das freguesias de Caldelas, Sequeiros e Paranhos",
+      "date": "",
+      "coordinates": "41° 40′ 22″ N, 8° 22′ 58″ O",
+      "sipa": "44"
+    },
+    {
+      "name": "Ponte de Ponte da Barca",
+      "location": "Ponte da Barca, Vila Nova de Muía e Paço Vedro de Magalhães",
+      "date": "século XVI / século XVIII / século XIX",
+      "coordinates": "41° 48′ 34″ N, 8° 25′ 15″ O",
+      "sipa": "439"
+    },
+    {
+      "name": "Ponte de Vila Formosa",
+      "location": "Seda",
+      "date": "século I / século II",
+      "coordinates": "39° 12′ 58″ N, 7° 47′ 05″ O",
+      "sipa": "4947"
+    },
+    {
+      "name": "Ponte de Pedra sobre o Rio Tuela",
+      "location": "Torre de Dona Chama",
+      "date": "século XIX / século III",
+      "coordinates": "41° 39′ 55″ N, 7° 08′ 45″ O",
+      "sipa": "827"
+    },
+    {
+      "name": "Ponte do Porto",
+      "location": "União das freguesias de Ferreiros, Prozelo e Besteiros / Crespos e Pousada",
+      "date": "século XIV",
+      "coordinates": "41° 36′ 58″ N, 8° 20′ 33″ O",
+      "sipa": "1910"
+    },
+    {
+      "name": "Ponte romana sobre a ribeira de Odivelas",
+      "location": "Vila Ruiva",
+      "date": "século XI / século XV / século XVI / século V",
+      "coordinates": "38° 15′ 35″ N, 7° 56′ 46″ O",
+      "sipa": "1027"
+    },
+    {
+      "name": "Ponte de Vilar de Mouros",
+      "location": "Vilar de Mouros",
+      "date": "século XIV / século XV",
+      "coordinates": "41° 53′ 15″ N, 8° 47′ 22″ O",
+      "sipa": "438"
+    }
+  ],
+  "meta": {
+    "title": "Pontes em Portugal classificadas como Monumento Nacional - Free Download",
+    "description": "Lista de pontes em Portugal classificadas como Monumento Nacional, com localização, data de fundação ou criação, coordenadas geográficas e código SIPA. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Pontes em Portugal classificadas como Monumento Nacional | ListBase",
+    "seo_description": "Download Pontes em Portugal classificadas como Monumento Nacional — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_pontes_em_Portugal_classificadas_como_Monumento_Nacional"
+    ]
+  }
+}

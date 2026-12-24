@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-23T02:40:58.468Z",
-  "total_datasets": 657,
-  "total_records": 767023,
+  "generated": "2026-12-24T02:35:09.495Z",
+  "total_datasets": 658,
+  "total_records": 767047,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -5220,6 +5220,32 @@
         "xlsx": {
           "name": "pt-pelourinhos-de-portugal_PT.xlsx",
           "size": 33754
+        }
+      }
+    },
+    {
+      "id": "pt-pontes-monumento-nacional",
+      "name": "Pontes em Portugal classificadas como Monumento Nacional",
+      "category": "history",
+      "record_count": 24,
+      "columns": [
+        "name",
+        "location",
+        "date",
+        "coordinates",
+        "sipa"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_pontes_em_Portugal_classificadas_como_Monumento_Nacional",
+      "updated": "2026-12",
+      "size": 7351,
+      "files": {
+        "csv": {
+          "name": "pt-pontes-monumento-nacional_PT.csv",
+          "size": 3090
+        },
+        "xlsx": {
+          "name": "pt-pontes-monumento-nacional_PT.xlsx",
+          "size": 8511
         }
       }
     },
