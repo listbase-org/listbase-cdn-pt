@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-24T02:35:18.689Z",
-  "total_datasets": 659,
-  "total_records": 767105,
+  "generated": "2026-12-24T02:35:27.532Z",
+  "total_datasets": 660,
+  "total_records": 767123,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -3014,6 +3014,29 @@
         "xlsx": {
           "name": "pt-swift-codigos_PT.xlsx",
           "size": 15640
+        }
+      }
+    },
+    {
+      "id": "pt-br-bebidas-do-brasil",
+      "name": "Bebidas do Brasil",
+      "category": "food",
+      "record_count": 18,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_bebidas_do_Brasil",
+      "updated": "2026-12",
+      "size": 3267,
+      "files": {
+        "csv": {
+          "name": "pt-br-bebidas-do-brasil_PT.csv",
+          "size": 1097
+        },
+        "xlsx": {
+          "name": "pt-br-bebidas-do-brasil_PT.xlsx",
+          "size": 7439
         }
       }
     },

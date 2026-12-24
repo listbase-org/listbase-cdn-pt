@@ -1,0 +1,108 @@
+{
+  "id": "pt-br-bebidas-do-brasil",
+  "name": "Bebidas do Brasil",
+  "title": "Bebidas do Brasil",
+  "description": "Lista de bebidas típicas do Brasil, com breve descrição de preparação ou características quando indicada na fonte.",
+  "category": "food",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_bebidas_do_Brasil",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_bebidas_do_Brasil",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Aluá",
+      "description": "preparado com milho, arroz e açúcar. Também é conhecida como vinho de milho."
+    },
+    {
+      "name": "Bombeirinho",
+      "description": "preparado com cachaça e calda de groselha, semelhante ao coquetel Kir Royal."
+    },
+    {
+      "name": "Cachaça",
+      "description": "uma bebida destilada feita de caldo de cana. É a bebida alcoólica mais popular do Brasil. Também é conhecida como cana, caninha e pinga."
+    },
+    {
+      "name": "Caipirinha",
+      "description": "coquetel preparado com cachaça, suco de limão e açúcar."
+    },
+    {
+      "name": "Caju Amigo",
+      "description": ""
+    },
+    {
+      "name": "Cajuína",
+      "description": ""
+    },
+    {
+      "name": "Capeta",
+      "description": "um coquetel preparado com vodka, guaraná em pó e doce de leite desnatado."
+    },
+    {
+      "name": "Cauim",
+      "description": ""
+    },
+    {
+      "name": "Chá mate gelado",
+      "description": "Chá gelado de erva-mate torrado (Ilex paraguariensis). Famosa em casas e muito vendida nas praias do Rio de Janeiro."
+    },
+    {
+      "name": "Chimarrão",
+      "description": ""
+    },
+    {
+      "name": "Guaraná",
+      "description": ""
+    },
+    {
+      "name": "Limonada suíça",
+      "description": "preparada com pedaços de limão com casca, cubos de gelo, açúcar e água, sendo também muito popular em sua versão com leite condensado."
+    },
+    {
+      "name": "Quentão",
+      "description": ""
+    },
+    {
+      "name": "Rabo-de-galo",
+      "description": ""
+    },
+    {
+      "name": "Tiquira",
+      "description": "um tipo de cachaça preparada com mandioca."
+    },
+    {
+      "name": "Vinho quente",
+      "description": ""
+    },
+    {
+      "name": "Calicivici",
+      "description": "uma bebida de baga confusa com vinho"
+    },
+    {
+      "name": "Cajuína de Teresina, Piauí, Brasil",
+      "description": ""
+    }
+  ],
+  "meta": {
+    "title": "Bebidas do Brasil - Free Download",
+    "description": "Lista de bebidas típicas do Brasil, com breve descrição de preparação ou características quando indicada na fonte. Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bebidas do Brasil | ListBase",
+    "seo_description": "Download Bebidas do Brasil — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_bebidas_do_Brasil"
+    ]
+  }
+}
