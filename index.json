@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-25T02:17:01.038Z",
-  "total_datasets": 662,
-  "total_records": 767425,
+  "generated": "2026-12-25T02:17:10.313Z",
+  "total_datasets": 663,
+  "total_records": 767495,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "units",
@@ -21911,6 +21911,35 @@
         "xlsx": {
           "name": "pt-br-sistemas-ferroviarios-urbanos_PT.xlsx",
           "size": 8030
+        }
+      }
+    },
+    {
+      "id": "pt-linhas-ferroviarias-portugal",
+      "name": "Linhas ferroviárias em Portugal",
+      "category": "transport",
+      "record_count": 70,
+      "columns": [
+        "name",
+        "status",
+        "route",
+        "region",
+        "length",
+        "electrification",
+        "gauge",
+        "opening"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_linhas_ferrovi%C3%A1rias_em_Portugal",
+      "updated": "2026-12",
+      "size": 21672,
+      "files": {
+        "csv": {
+          "name": "pt-linhas-ferroviarias-portugal_PT.csv",
+          "size": 8966
+        },
+        "xlsx": {
+          "name": "pt-linhas-ferroviarias-portugal_PT.xlsx",
+          "size": 11549
         }
       }
     },

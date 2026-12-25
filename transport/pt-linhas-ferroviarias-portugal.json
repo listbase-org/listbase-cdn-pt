@@ -1,0 +1,766 @@
+{
+  "id": "pt-linhas-ferroviarias-portugal",
+  "name": "Linhas ferroviárias em Portugal",
+  "title": "Linhas ferroviárias em Portugal",
+  "description": "Lista de linhas ferroviárias em Portugal com o estado, o percurso, a região, a extensão, a eletrificação, a bitola e o ano de abertura.",
+  "category": "transport",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_linhas_ferrovi%C3%A1rias_em_Portugal",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_linhas_ferrovi%C3%A1rias_em_Portugal",
+  "updated": "2026-12",
+  "record_count": 70,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    },
+    {
+      "key": "route",
+      "label": "Route",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "length",
+      "label": "Length",
+      "type": "string"
+    },
+    {
+      "key": "electrification",
+      "label": "Electrification",
+      "type": "string"
+    },
+    {
+      "key": "gauge",
+      "label": "Gauge",
+      "type": "string"
+    },
+    {
+      "key": "opening",
+      "label": "Opening",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Linha de Alta Velocidade Porto–Vigo",
+      "status": "A Construir",
+      "route": "Porto-Campanhã – Vigo-Urzáiz",
+      "region": "Norte",
+      "length": "97 Km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "~2030"
+    },
+    {
+      "name": "Linha de Alta Velocidade Lisboa–Madrid",
+      "status": "A Construir",
+      "route": "Lisboa-Oriente – Madrid-Atocha",
+      "region": "AM de Lisboa , Alentejo",
+      "length": "207 Km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "~2034"
+    },
+    {
+      "name": "Linha de Alta Velocidade Porto–Lisboa",
+      "status": "A Construir",
+      "route": "Porto-Campanhã – Lisboa-Oriente",
+      "region": "Norte , Centro , AM de Lisboa",
+      "length": "290 Km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "~2029"
+    },
+    {
+      "name": "Ramal Internacional de Valença",
+      "status": "Em serviço",
+      "route": "Valença – Guilharei",
+      "region": "Norte",
+      "length": "4,3 Km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1868"
+    },
+    {
+      "name": "Linha do Minho",
+      "status": "Em serviço",
+      "route": "Porto-São Bento – Valença ( Fronteira )",
+      "region": "Norte",
+      "length": "129,7 Km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1882"
+    },
+    {
+      "name": "Ramal de Monção",
+      "status": "Encerrada em 1989",
+      "route": "Valença – Monção",
+      "region": "Norte",
+      "length": "16,5 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1915"
+    },
+    {
+      "name": "Ramal de Viana-Doca",
+      "status": "Encerrada em 1988",
+      "route": "Viana do Castelo – Porto de Viana",
+      "region": "Norte",
+      "length": "2,3 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1924"
+    },
+    {
+      "name": "Ramal de Braga",
+      "status": "Em serviço",
+      "route": "Nine – Braga",
+      "region": "Norte",
+      "length": "15 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1875"
+    },
+    {
+      "name": "Linha de Guimarães",
+      "status": "Em serviço",
+      "route": "Lousado – Guimarães",
+      "region": "Norte",
+      "length": "30,1 Km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1884"
+    },
+    {
+      "name": "Linha de Guimarães-Fafe",
+      "status": "Encerrada em 1986",
+      "route": "Guimarães – Fafe",
+      "region": "Norte",
+      "length": "24,8 Km",
+      "electrification": "–",
+      "gauge": "Estreita",
+      "opening": "1907"
+    },
+    {
+      "name": "Linha do Vale do Sousa",
+      "status": "A Construir",
+      "route": "Valongo – Felgueiras",
+      "region": "Norte",
+      "length": "36,7 Km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "após 2030"
+    },
+    {
+      "name": "Linha da Póvoa a Famalicão",
+      "status": "Encerrada em 2001",
+      "route": "Póvoa de Varzim – Famalicão",
+      "region": "Norte",
+      "length": "29,2 km",
+      "electrification": "–",
+      "gauge": "Estreita",
+      "opening": "1875"
+    },
+    {
+      "name": "Ramal de Matosinhos",
+      "status": "Encerrada em 1965",
+      "route": "Senhora da Hora – Estação Ferroviária de Leixões",
+      "region": "Norte",
+      "length": "6 km",
+      "electrification": "–",
+      "gauge": "Estreita",
+      "opening": "1884"
+    },
+    {
+      "name": "Ramal da Alfândega",
+      "status": "Encerrada em 1989",
+      "route": "Porto-Campanhã – Porto-Alfândega",
+      "region": "Norte",
+      "length": "3,9 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1888"
+    },
+    {
+      "name": "Linha de Leixões",
+      "status": "Em serviço",
+      "route": "Porto de Leixões – Contumil",
+      "region": "Norte",
+      "length": "18,7 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1938"
+    },
+    {
+      "name": "Linha de Penafiel à Lixa e Entre-os-Rios",
+      "status": "Encerrada em 1929",
+      "route": "Penafiel – Entre-os-Rios – Lixa",
+      "region": "Norte",
+      "length": "45,9 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1912"
+    },
+    {
+      "name": "Linha internacional de Barca d'Alva-La Fregeneda a La Fuente de San Esteban",
+      "status": "Encerrada em 1985",
+      "route": "Barca d'Alva – La Fuente de San Esteban-Boadilla",
+      "region": "Douro , Salamanca",
+      "length": "77,5 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1887"
+    },
+    {
+      "name": "Linha do Douro",
+      "status": "Em serviço",
+      "route": "Ermesinde – Barca d'Alva",
+      "region": "Norte , Douro",
+      "length": "191 km",
+      "electrification": "25 kV 50 Hz Ermesinde – Peso da Régua - Em estado de obra",
+      "gauge": "Ibérica",
+      "opening": "1875–1887"
+    },
+    {
+      "name": "Linha do Corgo",
+      "status": "Encerrada em 2009",
+      "route": "Régua – Chaves",
+      "region": "Norte",
+      "length": "96,1 km",
+      "electrification": "–",
+      "gauge": "Estreita",
+      "opening": "1906–1921"
+    },
+    {
+      "name": "Linha do Sabor",
+      "status": "Encerrada em 1988",
+      "route": "Pocinho – Duas Igrejas-Miranda",
+      "region": "Norte",
+      "length": "105 km",
+      "electrification": "–",
+      "gauge": "Estreita",
+      "opening": "1911"
+    },
+    {
+      "name": "Linha do Tâmega",
+      "status": "Encerrada em 2009",
+      "route": "Livração – Arco de Baúlhe",
+      "region": "Norte",
+      "length": "51,6 km",
+      "electrification": "–",
+      "gauge": "Estreita",
+      "opening": "1909–1949"
+    },
+    {
+      "name": "Linha do Tua",
+      "status": "Encerrada em 1991",
+      "route": "Tua – Bragança",
+      "region": "Norte",
+      "length": "134 km",
+      "electrification": "–",
+      "gauge": "Estreita",
+      "opening": "1887–1906"
+    },
+    {
+      "name": "Linha do Vouga",
+      "status": "Em serviço",
+      "route": "Espinho-Vouga – Sernada do Vouga",
+      "region": "Centro , Norte",
+      "length": "61 km",
+      "electrification": "Não Eletrificado",
+      "gauge": "Estreita",
+      "opening": "1911"
+    },
+    {
+      "name": "Ramal de Aveiro",
+      "status": "Em serviço",
+      "route": "Sernada do Vouga – Aveiro",
+      "region": "Centro",
+      "length": "37,7 km",
+      "electrification": "Não Eletrificado",
+      "gauge": "Estreita",
+      "opening": "1911"
+    },
+    {
+      "name": "Ramal do Porto de Aveiro",
+      "status": "Em serviço",
+      "route": "Cacia – Porto de Aveiro",
+      "region": "Centro",
+      "length": "9 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "2010"
+    },
+    {
+      "name": "Ramal de Aveiro-Mar",
+      "status": "Encerrada",
+      "route": "Aveiro – Canal do Cojo",
+      "region": "Centro",
+      "length": "0,9 km",
+      "electrification": "–",
+      "gauge": "Estreita",
+      "opening": "1913"
+    },
+    {
+      "name": "Ramal do Canal de São Roque",
+      "status": "Encerrada",
+      "route": "Aveiro – Canal de São Roque",
+      "region": "Centro",
+      "length": "2,4 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1913"
+    },
+    {
+      "name": "Ramal da Base Aérea da Maceda",
+      "status": "Encerrada em 2010",
+      "route": "Carvalheira-Maceda – Aeródromo Militar de Ovar",
+      "region": "Centro",
+      "length": "0,59 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "–"
+    },
+    {
+      "name": "Linha da Beira Alta",
+      "status": "Em serviço",
+      "route": "Pampilhosa – Vilar Formoso ( Fronteira )",
+      "region": "Centro",
+      "length": "202 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1882"
+    },
+    {
+      "name": "Linha do Dão",
+      "status": "Encerrada em 1989",
+      "route": "Santa Comba Dão – Viseu",
+      "region": "Centro",
+      "length": "49,3 km",
+      "electrification": "–",
+      "gauge": "Estreita",
+      "opening": "1890"
+    },
+    {
+      "name": "Ramal de Alfarelos",
+      "status": "Em serviço",
+      "route": "Alfarelos – Bifurcação de Lares",
+      "region": "Centro",
+      "length": "16,5 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1889"
+    },
+    {
+      "name": "Ramal da Lousã",
+      "status": "Encerrada em 2010",
+      "route": "Coimbra-B – Serpins",
+      "region": "Centro",
+      "length": "1,7 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1885–1930"
+    },
+    {
+      "name": "Ramal da Figueira da Foz",
+      "status": "Encerrada em 2009",
+      "route": "Figueira da Foz – Pampilhosa",
+      "region": "Centro",
+      "length": "50,4 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1882"
+    },
+    {
+      "name": "Ramal do Louriçal",
+      "status": "Em serviço",
+      "route": "Louriçal – Celbi e The Navigator Company",
+      "region": "Centro",
+      "length": "8 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1993"
+    },
+    {
+      "name": "Ramal de Tomar",
+      "status": "Em serviço",
+      "route": "Lamarosa – Tomar",
+      "region": "Centro",
+      "length": "14,8 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1928"
+    },
+    {
+      "name": "Linha da Beira Baixa",
+      "status": "Em serviço",
+      "route": "Entroncamento – Guarda",
+      "region": "Centro",
+      "length": "240,2 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1891–1893"
+    },
+    {
+      "name": "Ramal do Pego",
+      "status": "Em serviço",
+      "route": "Mouriscas-A – Central do Pego",
+      "region": "Centro",
+      "length": "6,7 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1992"
+    },
+    {
+      "name": "Ramal de Rio Maior",
+      "status": "Encerrada em 1965",
+      "route": "Espadanal – Vale de Santarém",
+      "region": "Centro",
+      "length": "30,4 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1945"
+    },
+    {
+      "name": "Linha do Norte",
+      "status": "Em serviço",
+      "route": "Lisboa-Santa Apolónia – Porto-São Bento",
+      "region": "AM de Lisboa , Alentejo , Centro , Norte",
+      "length": "336 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1856–1877"
+    },
+    {
+      "name": "Linha da Matinha",
+      "status": "Em serviço",
+      "route": "Lisboa-Santa Apolónia – Cais da Matinha",
+      "region": "AM de Lisboa",
+      "length": "2,8 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "–"
+    },
+    {
+      "name": "Ramal de Maceira-Liz",
+      "status": "Em serviço",
+      "route": "Martingança – Maceira-Liz",
+      "region": "Centro",
+      "length": "5 km",
+      "electrification": "Não Eletrificado",
+      "gauge": "Ibérica",
+      "opening": "1921"
+    },
+    {
+      "name": "Linha do Oeste",
+      "status": "Em serviço",
+      "route": "Agualva-Cacém – Figueira da Foz",
+      "region": "AM de Lisboa , Centro",
+      "length": "215,1 km",
+      "electrification": "25 kV 50 Hz - Em estado de obra",
+      "gauge": "Ibérica",
+      "opening": "1887–1888"
+    },
+    {
+      "name": "Linha de Sintra",
+      "status": "Em serviço",
+      "route": "Lisboa-Rossio – Sintra",
+      "region": "AM de Lisboa",
+      "length": "27,2 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1887–1891"
+    },
+    {
+      "name": "Linha de Cintura",
+      "status": "Em serviço",
+      "route": "Doca de Alcântara – Braço de Prata",
+      "region": "AM de Lisboa",
+      "length": "11,3 km",
+      "electrification": "25 kV 50 Hz Alcântara-Terra – Braço de Prata",
+      "gauge": "Ibérica",
+      "opening": "1888"
+    },
+    {
+      "name": "Linha de Cascais",
+      "status": "Em serviço",
+      "route": "Cais do Sodré – Cascais",
+      "region": "AM de Lisboa",
+      "length": "25,4 km",
+      "electrification": "25 kV 50 Hz - Em estado de obra",
+      "gauge": "Ibérica",
+      "opening": "1889"
+    },
+    {
+      "name": "Ramal do Estádio Nacional",
+      "status": "Encerrada",
+      "route": "Cruz Quebrada – Estádio Nacional",
+      "region": "AM de Lisboa",
+      "length": "1,6 km",
+      "electrification": "1500 V",
+      "gauge": "Ibérica",
+      "opening": "1944"
+    },
+    {
+      "name": "Ramal do Montijo",
+      "status": "Encerrada em 1989",
+      "route": "Pinhal Novo – Montijo",
+      "region": "AM de Lisboa",
+      "length": "10,6 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1908"
+    },
+    {
+      "name": "Ramal do Seixal",
+      "status": "Encerrada em 1969",
+      "route": "Barreiro-A – Seixal",
+      "region": "AM de Lisboa",
+      "length": "4,4 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1923"
+    },
+    {
+      "name": "Ramal da Siderurgia Nacional",
+      "status": "Em serviço",
+      "route": "Coina – Siderurgia Nacional",
+      "region": "AM de Lisboa",
+      "length": "3,7 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "2008"
+    },
+    {
+      "name": "Linha do Sado",
+      "status": "Em serviço",
+      "route": "Barreiro – Praias do Sado A",
+      "region": "AM de Lisboa",
+      "length": "32,4 Km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1914"
+    },
+    {
+      "name": "Linha do Alentejo",
+      "status": "Em serviço",
+      "route": "Barreiro – Funcheira",
+      "region": "AM de Lisboa , Alentejo",
+      "length": "217,6 km",
+      "electrification": "71% - 25 kV 50 Hz Barreiro – Beja e Ourique – Funcheira - Em estado de obra",
+      "gauge": "Ibérica",
+      "opening": "1857–1888"
+    },
+    {
+      "name": "Linha do Leste",
+      "status": "Em serviço",
+      "route": "Abrantes – Elvas",
+      "region": "Centro , Alentejo",
+      "length": "146,2 km",
+      "electrification": "Não Eletrificado",
+      "gauge": "Ibérica",
+      "opening": "1863"
+    },
+    {
+      "name": "Nova Linha de Évora",
+      "status": "Em serviço",
+      "route": "Évora – Elvas",
+      "region": "Alentejo",
+      "length": "80 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "2025"
+    },
+    {
+      "name": "Linha de Évora",
+      "status": "Em serviço",
+      "route": "Casa Branca – Évora",
+      "region": "Alentejo",
+      "length": "26,2 Km de 85,1 km",
+      "electrification": "30% - 25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1863"
+    },
+    {
+      "name": "Linha de Évora",
+      "status": "Encerrada em 2009",
+      "route": "Évora – Estremoz",
+      "region": "Alentejo",
+      "length": "26,2 Km de 85,1 km",
+      "electrification": "30% - 25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1863"
+    },
+    {
+      "name": "Ramal da Mina da Nogueirinha",
+      "status": "Encerrada",
+      "route": "Casa Branca – Nogueirinha",
+      "region": "Alentejo",
+      "length": "5,2 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1903"
+    },
+    {
+      "name": "Ramal de Portalegre",
+      "status": "Encerrada em 1990",
+      "route": "Estremoz – Portalegre",
+      "region": "Alentejo",
+      "length": "63,1 Km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1925–1949"
+    },
+    {
+      "name": "Ramal de Vila Viçosa",
+      "status": "Encerrada em 1990",
+      "route": "Estremoz – Vila Viçosa",
+      "region": "Alentejo",
+      "length": "16 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1905"
+    },
+    {
+      "name": "Ramal de Reguengos",
+      "status": "Encerrada em 1988",
+      "route": "Évora – Reguengos de Monsaraz",
+      "region": "Alentejo",
+      "length": "40,6 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1927"
+    },
+    {
+      "name": "Ramal de Montemor",
+      "status": "Encerrada em 1989",
+      "route": "Torre da Gadanha – Montemor-o-Novo",
+      "region": "Alentejo",
+      "length": "12,8 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1909"
+    },
+    {
+      "name": "Ramal de Mora",
+      "status": "Encerrada em 1990",
+      "route": "Évora – Mora",
+      "region": "Alentejo",
+      "length": "60 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1907"
+    },
+    {
+      "name": "Ramal de Moura",
+      "status": "Encerrada em 1990",
+      "route": "Beja – Moura",
+      "region": "Alentejo",
+      "length": "58,8 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1869–1902"
+    },
+    {
+      "name": "Linha de Sines",
+      "status": "Em serviço",
+      "route": "Porto de Sines – Ermidas-Sado",
+      "region": "Alentejo",
+      "length": "50,7 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1927–1936"
+    },
+    {
+      "name": "Ramal de Sines",
+      "status": "Encerrada",
+      "route": "Ortiga – Sines",
+      "region": "Alentejo",
+      "length": "11,4 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1936"
+    },
+    {
+      "name": "Linha de Vendas Novas",
+      "status": "Em serviço",
+      "route": "Setil – Vendas Novas",
+      "region": "Alentejo",
+      "length": "69,6 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1904"
+    },
+    {
+      "name": "Ramal de Aljustrel",
+      "status": "Encerrada em 1993",
+      "route": "Castro Verde-Almodôvar – Minas de Aljustrel",
+      "region": "Alentejo",
+      "length": "11,6 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1929"
+    },
+    {
+      "name": "Ramal de Neves Corvo",
+      "status": "Em serviço",
+      "route": "Ourique – Mina de Neves-Corvo",
+      "region": "Alentejo",
+      "length": "30,8 km",
+      "electrification": "Não Eletrificado",
+      "gauge": "Ibérica",
+      "opening": "1992"
+    },
+    {
+      "name": "Ramal de Cáceres",
+      "status": "Encerrada em 2012",
+      "route": "Torre das Vargens – Marvão-Beirã ( Fronteira )",
+      "region": "Alentejo",
+      "length": "72,4 km",
+      "electrification": "–",
+      "gauge": "Ibérica",
+      "opening": "1879"
+    },
+    {
+      "name": "Linha do Sul",
+      "status": "Em serviço",
+      "route": "Campolide-A – Tunes",
+      "region": "AM de Lisboa , Alentejo , Algarve",
+      "length": "273,6 Km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1861–1912"
+    },
+    {
+      "name": "Linha do Algarve",
+      "status": "Em serviço",
+      "route": "Lagos – Vila Real de Santo António",
+      "region": "Algarve",
+      "length": "139,5 km",
+      "electrification": "25 kV 50 Hz",
+      "gauge": "Ibérica",
+      "opening": "1889–1922"
+    }
+  ],
+  "meta": {
+    "title": "Linhas ferroviárias em Portugal - Free Download",
+    "description": "Lista de linhas ferroviárias em Portugal com o estado, o percurso, a região, a extensão, a eletrificação, a bitola e o ano de abertura. Contains 70 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Linhas ferroviárias em Portugal | ListBase",
+    "seo_description": "Download Linhas ferroviárias em Portugal — 70 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 70 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_linhas_ferrovi%C3%A1rias_em_Portugal"
+    ]
+  }
+}
