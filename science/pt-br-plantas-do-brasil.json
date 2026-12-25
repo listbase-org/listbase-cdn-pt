@@ -1,0 +1,1052 @@
+{
+  "id": "pt-br-plantas-do-brasil",
+  "name": "Plantas do Brasil",
+  "title": "Plantas do Brasil",
+  "description": "Lista de plantas do Brasil com o nome científico e os nomes vernáculos em português.",
+  "category": "science",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_plantas_do_Brasil",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_plantas_do_Brasil",
+  "updated": "2026-12",
+  "record_count": 254,
+  "columns": [
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "vernacular_names",
+      "label": "Vernacular Names",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "scientific_name": "Acanthosyris spinescens",
+      "vernacular_names": "sombra-de-touro"
+    },
+    {
+      "scientific_name": "Acca sellowiana",
+      "vernacular_names": ""
+    },
+    {
+      "scientific_name": "Acrocomia aculeata",
+      "vernacular_names": "coyol , macaúaba"
+    },
+    {
+      "scientific_name": "Aiphanes aculeata",
+      "vernacular_names": "pujamo"
+    },
+    {
+      "scientific_name": "Alibertia edulis",
+      "vernacular_names": "marmelada-de-cavalo"
+    },
+    {
+      "scientific_name": "Allagoptera arenaria",
+      "vernacular_names": "guriri"
+    },
+    {
+      "scientific_name": "Ambelania acida",
+      "vernacular_names": "pepino-do-mato"
+    },
+    {
+      "scientific_name": "Anacardium giganteum",
+      "vernacular_names": "cajuí"
+    },
+    {
+      "scientific_name": "Anacardium humile",
+      "vernacular_names": "caju-anão"
+    },
+    {
+      "scientific_name": "Anacardium microcarpum",
+      "vernacular_names": "caju"
+    },
+    {
+      "scientific_name": "Anacardium occidentale",
+      "vernacular_names": ""
+    },
+    {
+      "scientific_name": "Ananas comosus",
+      "vernacular_names": "abacaxi"
+    },
+    {
+      "scientific_name": "Annona cacans",
+      "vernacular_names": "araticum-cagão"
+    },
+    {
+      "scientific_name": "Annona coriacea",
+      "vernacular_names": "fruta-do-conde"
+    },
+    {
+      "scientific_name": "Annona crassiflora",
+      "vernacular_names": "marolo"
+    },
+    {
+      "scientific_name": "Annona glabra",
+      "vernacular_names": ""
+    },
+    {
+      "scientific_name": "Annona montana",
+      "vernacular_names": ""
+    },
+    {
+      "scientific_name": "Annona salzmannii",
+      "vernacular_names": ""
+    },
+    {
+      "scientific_name": "Astrocaryum aculeatum",
+      "vernacular_names": "tucuma"
+    },
+    {
+      "scientific_name": "Astrocaryum vulgare",
+      "vernacular_names": "tucum , awarra"
+    },
+    {
+      "scientific_name": "Astrocaryum",
+      "vernacular_names": "murumuru"
+    },
+    {
+      "scientific_name": "Attalea dubia",
+      "vernacular_names": "indaiá"
+    },
+    {
+      "scientific_name": "Bactris ferruginea",
+      "vernacular_names": "mané-velho"
+    },
+    {
+      "scientific_name": "Bactris maraja",
+      "vernacular_names": "marajá"
+    },
+    {
+      "scientific_name": "Bactris setosa",
+      "vernacular_names": "tucum"
+    },
+    {
+      "scientific_name": "Bellucia grossularioides",
+      "vernacular_names": "goiaba-de-anta"
+    },
+    {
+      "scientific_name": "Bellucia imperialis",
+      "vernacular_names": "goiaba-de-anta-vermelha"
+    },
+    {
+      "scientific_name": "Bertholletia excelsa",
+      "vernacular_names": "castanha-do-pará"
+    },
+    {
+      "scientific_name": "Bombacopsis glabra",
+      "vernacular_names": "Castanha do Maranhão"
+    },
+    {
+      "scientific_name": "Brosimum gaudichaudii",
+      "vernacular_names": "maminha-cadela"
+    },
+    {
+      "scientific_name": "Butia capitata",
+      "vernacular_names": "butiá"
+    },
+    {
+      "scientific_name": "Butia eriospatha",
+      "vernacular_names": "butiá-da-serra"
+    },
+    {
+      "scientific_name": "Butia odorata",
+      "vernacular_names": "butiá-da-praia"
+    },
+    {
+      "scientific_name": "Butia purpurascens",
+      "vernacular_names": "butiá-jataí"
+    },
+    {
+      "scientific_name": "Butia yatai",
+      "vernacular_names": "jataí"
+    },
+    {
+      "scientific_name": "Byrsonima crassifolia",
+      "vernacular_names": "crabú , kraabu"
+    },
+    {
+      "scientific_name": "Byrsonima verbacifolia",
+      "vernacular_names": "murici-rasteiro"
+    },
+    {
+      "scientific_name": "Campomanesia adamantium",
+      "vernacular_names": "guabiroba-amarela , guabiroba-verde"
+    },
+    {
+      "scientific_name": "Campomanesia aurea",
+      "vernacular_names": "guabirobinha-do-campo"
+    },
+    {
+      "scientific_name": "Campomanesia guazumifolia",
+      "vernacular_names": "sete-capotes"
+    },
+    {
+      "scientific_name": "Campomanesia lineatifolia",
+      "vernacular_names": "guabiraba"
+    },
+    {
+      "scientific_name": "Campomanesia neriiflora",
+      "vernacular_names": "guabiroba-branca"
+    },
+    {
+      "scientific_name": "Campomanesia phaea",
+      "vernacular_names": "cambucí"
+    },
+    {
+      "scientific_name": "Campomanesia pubescens",
+      "vernacular_names": "guabiroba-peluda"
+    },
+    {
+      "scientific_name": "Campomanesia schlechtendaliana",
+      "vernacular_names": "guabiroba-rugosa"
+    },
+    {
+      "scientific_name": "Campomanesia sessiliflora",
+      "vernacular_names": "guabiroba-verde"
+    },
+    {
+      "scientific_name": "Campomanesia xanthocarpa var. litoralis",
+      "vernacular_names": "guabiroba-da-praia"
+    },
+    {
+      "scientific_name": "Campomanesia xanthocarpa",
+      "vernacular_names": "guabiroba"
+    },
+    {
+      "scientific_name": "Cariocar coriaceum",
+      "vernacular_names": "pequiá , piquiá"
+    },
+    {
+      "scientific_name": "Caryocar brasiliensis",
+      "vernacular_names": "pequi"
+    },
+    {
+      "scientific_name": "Caryocar microcarpum",
+      "vernacular_names": "pequiarana"
+    },
+    {
+      "scientific_name": "Caryocar villosum",
+      "vernacular_names": "pequiá , piquiá"
+    },
+    {
+      "scientific_name": "Casearia decandra",
+      "vernacular_names": "cambroé"
+    },
+    {
+      "scientific_name": "Casearia rupestris",
+      "vernacular_names": "pururuca"
+    },
+    {
+      "scientific_name": "Cassia leiandra",
+      "vernacular_names": "mari-mari"
+    },
+    {
+      "scientific_name": "Celtis iguanaea",
+      "vernacular_names": "jamerí"
+    },
+    {
+      "scientific_name": "Cereus jamacaru",
+      "vernacular_names": "mandacarú"
+    },
+    {
+      "scientific_name": "Cheilochlinium cognatum",
+      "vernacular_names": "uarutama"
+    },
+    {
+      "scientific_name": "Chondodendron platyphyllum",
+      "vernacular_names": "jaboticaba-de-cipó"
+    },
+    {
+      "scientific_name": "Chrysobalanus icaco",
+      "vernacular_names": "ajurú"
+    },
+    {
+      "scientific_name": "Cocos nucifera",
+      "vernacular_names": "coco"
+    },
+    {
+      "scientific_name": "Cordiera elliptica",
+      "vernacular_names": "marmelada-de-pinto"
+    },
+    {
+      "scientific_name": "Cordiera humilis",
+      "vernacular_names": "marmelada-rasteira"
+    },
+    {
+      "scientific_name": "Cordiera sessilis",
+      "vernacular_names": "marmelada-de-cachorro"
+    },
+    {
+      "scientific_name": "Couepia bracteosa",
+      "vernacular_names": "pajura"
+    },
+    {
+      "scientific_name": "Couepia longipendula",
+      "vernacular_names": "pendula"
+    },
+    {
+      "scientific_name": "Couepia subcordata",
+      "vernacular_names": "umarirana"
+    },
+    {
+      "scientific_name": "Couma utilis",
+      "vernacular_names": "sorvinha"
+    },
+    {
+      "scientific_name": "Crataeva tapia",
+      "vernacular_names": "tapia"
+    },
+    {
+      "scientific_name": "Dicella nucifera",
+      "vernacular_names": "castanha-de-cipó"
+    },
+    {
+      "scientific_name": "Diospyros brasiliensis",
+      "vernacular_names": ""
+    },
+    {
+      "scientific_name": "Diospyros hispida",
+      "vernacular_names": "caqui-do-cerrado"
+    },
+    {
+      "scientific_name": "Diospyros inconstans",
+      "vernacular_names": "marmelinho"
+    },
+    {
+      "scientific_name": "Dipteryx alata",
+      "vernacular_names": "baru , cumbaru , cumbaru"
+    },
+    {
+      "scientific_name": "Duguetia furfuracea",
+      "vernacular_names": "marolinho-do-cerrado"
+    },
+    {
+      "scientific_name": "Duguetia lanceolada",
+      "vernacular_names": "pindaíva"
+    },
+    {
+      "scientific_name": "Endopleura uchi",
+      "vernacular_names": "uxí"
+    },
+    {
+      "scientific_name": "Eugenia brasiliensis",
+      "vernacular_names": "gumixama , grumichama"
+    },
+    {
+      "scientific_name": "Eugenia calycina",
+      "vernacular_names": "cerejinha"
+    },
+    {
+      "scientific_name": "Eugenia candolleana",
+      "vernacular_names": "murtinha , cambuí-roxo"
+    },
+    {
+      "scientific_name": "Eugenia copacabanensis",
+      "vernacular_names": "cambuí-amarelo"
+    },
+    {
+      "scientific_name": "Eugenia dysenterica",
+      "vernacular_names": "cagaita"
+    },
+    {
+      "scientific_name": "Eugenia florida",
+      "vernacular_names": "guamirim"
+    },
+    {
+      "scientific_name": "Eugenia involucrata",
+      "vernacular_names": "cereja-do-rio-grande"
+    },
+    {
+      "scientific_name": "Eugenia itaguahiensis",
+      "vernacular_names": "grumixama-mirim"
+    },
+    {
+      "scientific_name": "Eugenia klotzschiana",
+      "vernacular_names": "pêra-do-campo"
+    },
+    {
+      "scientific_name": "Eugenia leitonii",
+      "vernacular_names": "goiabão"
+    },
+    {
+      "scientific_name": "Eugenia luschnathiana",
+      "vernacular_names": "pitomba"
+    },
+    {
+      "scientific_name": "Eugenia lutescens",
+      "vernacular_names": "perinha"
+    },
+    {
+      "scientific_name": "Eugenia multicostata",
+      "vernacular_names": "pau-alazão"
+    },
+    {
+      "scientific_name": "Eugenia myrcianthes",
+      "vernacular_names": "pêssego-do-mato"
+    },
+    {
+      "scientific_name": "Eugenia neonitida",
+      "vernacular_names": "pitangatuba"
+    },
+    {
+      "scientific_name": "Eugenia patrisii",
+      "vernacular_names": "ubaia"
+    },
+    {
+      "scientific_name": "Eugenia pitanga",
+      "vernacular_names": "pitanga-do-cerrado"
+    },
+    {
+      "scientific_name": "Eugenia pyriformis",
+      "vernacular_names": "uvaia-piriforme , uvaia-redonda , uvaia-rugosa-doce"
+    },
+    {
+      "scientific_name": "Eugenia speciosa",
+      "vernacular_names": "laranjinha-do-mato"
+    },
+    {
+      "scientific_name": "Eugenia stipitata",
+      "vernacular_names": "araçá-boi"
+    },
+    {
+      "scientific_name": "Eugenia uniflora",
+      "vernacular_names": "pitanga"
+    },
+    {
+      "scientific_name": "Euterpe edulis",
+      "vernacular_names": "juçara"
+    },
+    {
+      "scientific_name": "Euterpe oleracea",
+      "vernacular_names": "açaí , açaí-do-para"
+    },
+    {
+      "scientific_name": "Euterpe precatoria",
+      "vernacular_names": "açaí-da-amazônia"
+    },
+    {
+      "scientific_name": "Fuchsia regia",
+      "vernacular_names": "brinco-de-princesa"
+    },
+    {
+      "scientific_name": "Garcinia acuminata",
+      "vernacular_names": "bacuri-azedo"
+    },
+    {
+      "scientific_name": "Garcinia brasiliensis",
+      "vernacular_names": "bacupari-miúdo"
+    },
+    {
+      "scientific_name": "Garcinia gardneriana",
+      "vernacular_names": "bacupari"
+    },
+    {
+      "scientific_name": "Garcinia macrophylla",
+      "vernacular_names": "bacuripari"
+    },
+    {
+      "scientific_name": "Garcinia madruno",
+      "vernacular_names": "bacuri"
+    },
+    {
+      "scientific_name": "Gaylussacia angustifolia",
+      "vernacular_names": "camarinha-da-serra"
+    },
+    {
+      "scientific_name": "Gaylussacia brasiliensis",
+      "vernacular_names": "camarinha"
+    },
+    {
+      "scientific_name": "Genipa americana",
+      "vernacular_names": "hawa , jagua , huito , genipapo"
+    },
+    {
+      "scientific_name": "Genipa infudibuliformis",
+      "vernacular_names": "jenipapo-liso"
+    },
+    {
+      "scientific_name": "Hancornia speciosa var. pubescens",
+      "vernacular_names": "mangaba"
+    },
+    {
+      "scientific_name": "Hancornia speciosa",
+      "vernacular_names": "mangaba-da-restinga"
+    },
+    {
+      "scientific_name": "Hymenaea courbaril",
+      "vernacular_names": "jatoba , guapinol"
+    },
+    {
+      "scientific_name": "Hymenaea stigonocarpa",
+      "vernacular_names": "jatobá-do-cerrado"
+    },
+    {
+      "scientific_name": "Inga cinnamomea",
+      "vernacular_names": "ingá-chinelo"
+    },
+    {
+      "scientific_name": "Inga edulis",
+      "vernacular_names": "guama , guaba"
+    },
+    {
+      "scientific_name": "Inga laurina",
+      "vernacular_names": "ingá-branco"
+    },
+    {
+      "scientific_name": "Inga marginata",
+      "vernacular_names": "ingá-feijão"
+    },
+    {
+      "scientific_name": "Inga sessilis",
+      "vernacular_names": "ingá-ferradura"
+    },
+    {
+      "scientific_name": "Inga vera",
+      "vernacular_names": "ingá-banana"
+    },
+    {
+      "scientific_name": "Inga vulpina",
+      "vernacular_names": "ingá-miúdo"
+    },
+    {
+      "scientific_name": "Jacaratia spinosa",
+      "vernacular_names": "jaracatia"
+    },
+    {
+      "scientific_name": "Lecythis lanceolata",
+      "vernacular_names": "sapucaia-mirim"
+    },
+    {
+      "scientific_name": "Lecythis pisonis",
+      "vernacular_names": "sapucaia"
+    },
+    {
+      "scientific_name": "Licania salzmannii",
+      "vernacular_names": "oití-da-bahia"
+    },
+    {
+      "scientific_name": "Maclura tinctoria",
+      "vernacular_names": "taiúva"
+    },
+    {
+      "scientific_name": "Manilkara huberi",
+      "vernacular_names": "maçaranduba"
+    },
+    {
+      "scientific_name": "Manilkara salzmannii",
+      "vernacular_names": "maçaranduba-preta"
+    },
+    {
+      "scientific_name": "Manilkara subsericea",
+      "vernacular_names": "maçaranduba"
+    },
+    {
+      "scientific_name": "Mauritia flexuosa",
+      "vernacular_names": "burití , moriche , ita , ité , aguaje"
+    },
+    {
+      "scientific_name": "Maximiliana maripa",
+      "vernacular_names": "inajá"
+    },
+    {
+      "scientific_name": "Melancium campestre",
+      "vernacular_names": "melancia-do-campo"
+    },
+    {
+      "scientific_name": "Mouriri pusa",
+      "vernacular_names": "puçá"
+    },
+    {
+      "scientific_name": "Myrcianthes pungens",
+      "vernacular_names": "guabiju"
+    },
+    {
+      "scientific_name": "Myrciaria aureana",
+      "vernacular_names": "jaboticaba-branca"
+    },
+    {
+      "scientific_name": "Myrciaria cauliflora",
+      "vernacular_names": "jaboticaba-paulista , jaboticaba-ponhema , jaboticaba-precoce , jaboticaba-vermelha"
+    },
+    {
+      "scientific_name": "Myrciaria coronata",
+      "vernacular_names": "jaboticaba-coroada"
+    },
+    {
+      "scientific_name": "Myrciaria dubia",
+      "vernacular_names": "camu-camu , caçari , camocamo"
+    },
+    {
+      "scientific_name": "Myrciaria floribunda",
+      "vernacular_names": "camboim"
+    },
+    {
+      "scientific_name": "Myrciaria glazioviana",
+      "vernacular_names": "cabeludinha"
+    },
+    {
+      "scientific_name": "Myrciaria grandifolia",
+      "vernacular_names": "jaboticaba-graúda"
+    },
+    {
+      "scientific_name": "Myrciaria jaboticaba",
+      "vernacular_names": "jaboticaba-sabarazinha , jaboticaba-cascuda"
+    },
+    {
+      "scientific_name": "Myrciaria oblongata",
+      "vernacular_names": "jaboticaba-azeda"
+    },
+    {
+      "scientific_name": "Myrciaria phitrantha",
+      "vernacular_names": "jaboticaba-costada"
+    },
+    {
+      "scientific_name": "Myrciaria tenella",
+      "vernacular_names": "camboim"
+    },
+    {
+      "scientific_name": "Myrciaria trunciflora",
+      "vernacular_names": "jaboticaba-de-cabinho"
+    },
+    {
+      "scientific_name": "Oenocarpus bacaba",
+      "vernacular_names": "bacaba , bacaba-açu , camon , manoco , punama"
+    },
+    {
+      "scientific_name": "Oenocarpus bataua",
+      "vernacular_names": "pataua , patawa , sehe"
+    },
+    {
+      "scientific_name": "Oenocarpus distichus",
+      "vernacular_names": "bacaba-de-leque"
+    },
+    {
+      "scientific_name": "Opuntia paraguayensis",
+      "vernacular_names": "arumbeva"
+    },
+    {
+      "scientific_name": "Orbignya phalerata",
+      "vernacular_names": "babaçú , cusi"
+    },
+    {
+      "scientific_name": "Pachira aquatica",
+      "vernacular_names": "monguba , saba"
+    },
+    {
+      "scientific_name": "Parinari obtusifolia",
+      "vernacular_names": "fruta-de-ema"
+    },
+    {
+      "scientific_name": "Passiflora alata",
+      "vernacular_names": ""
+    },
+    {
+      "scientific_name": "Passiflora ambigua",
+      "vernacular_names": "maracujá-doce"
+    },
+    {
+      "scientific_name": "Passiflora amethystina",
+      "vernacular_names": "maracujá-de-cobra"
+    },
+    {
+      "scientific_name": "Passiflora caerulea",
+      "vernacular_names": "maracujá-azul"
+    },
+    {
+      "scientific_name": "Passiflora cincinnata",
+      "vernacular_names": "maracujá-mochila"
+    },
+    {
+      "scientific_name": "Passiflora coccinea",
+      "vernacular_names": "maracujá-poranga"
+    },
+    {
+      "scientific_name": "Passiflora edulis",
+      "vernacular_names": "maracujá"
+    },
+    {
+      "scientific_name": "Passiflora eichleriana",
+      "vernacular_names": "maracujá-de-cobra"
+    },
+    {
+      "scientific_name": "Passiflora elegans",
+      "vernacular_names": "maracujá-de-estalo"
+    },
+    {
+      "scientific_name": "Passiflora foetida",
+      "vernacular_names": "maracujá"
+    },
+    {
+      "scientific_name": "Passiflora galbana",
+      "vernacular_names": "maracujá-do-mato"
+    },
+    {
+      "scientific_name": "Passiflora giberti",
+      "vernacular_names": "maracujá-bravo"
+    },
+    {
+      "scientific_name": "Passiflora laurifolia",
+      "vernacular_names": ""
+    },
+    {
+      "scientific_name": "Passiflora loefgreenii",
+      "vernacular_names": "maracujá-de-alho"
+    },
+    {
+      "scientific_name": "Passiflora mucronata",
+      "vernacular_names": "maracujá-de-restinga"
+    },
+    {
+      "scientific_name": "Passiflora nitida",
+      "vernacular_names": ""
+    },
+    {
+      "scientific_name": "Passiflora picturata",
+      "vernacular_names": ""
+    },
+    {
+      "scientific_name": "Passiflora quadrangularis",
+      "vernacular_names": "tumbo"
+    },
+    {
+      "scientific_name": "Passiflora serrato-digitata",
+      "vernacular_names": "maracujá-pedra"
+    },
+    {
+      "scientific_name": "Passiflora setacea",
+      "vernacular_names": "maracujá-sururuca"
+    },
+    {
+      "scientific_name": "Passiflora tenuiphila",
+      "vernacular_names": "maracujá-de-cobra"
+    },
+    {
+      "scientific_name": "Passiflora vitifolia",
+      "vernacular_names": ""
+    },
+    {
+      "scientific_name": "Paullinia cupana",
+      "vernacular_names": "guaraná"
+    },
+    {
+      "scientific_name": "Peritassa campestris",
+      "vernacular_names": "bacupari-do-cerrado"
+    },
+    {
+      "scientific_name": "Physalis pubescens",
+      "vernacular_names": "camapú"
+    },
+    {
+      "scientific_name": "Pilosocereus arrabidae",
+      "vernacular_names": "pitaia-da-restinga"
+    },
+    {
+      "scientific_name": "Platonia insignis",
+      "vernacular_names": "bacuri , bacuri-açu"
+    },
+    {
+      "scientific_name": "Plinia cauliflora",
+      "vernacular_names": "jabuticaba"
+    },
+    {
+      "scientific_name": "Plinia edulis",
+      "vernacular_names": "cambuca"
+    },
+    {
+      "scientific_name": "Plinia rivularis",
+      "vernacular_names": "guaburiti"
+    },
+    {
+      "scientific_name": "Poraqueiba sericea",
+      "vernacular_names": "umari"
+    },
+    {
+      "scientific_name": "Porcelia macrocarpa",
+      "vernacular_names": "banana-de-macaco"
+    },
+    {
+      "scientific_name": "Posoqueria latifolia",
+      "vernacular_names": "baga-de-macaco"
+    },
+    {
+      "scientific_name": "Pourouma cecropiifolia",
+      "vernacular_names": "mapati"
+    },
+    {
+      "scientific_name": "Pouteria bullata",
+      "vernacular_names": "bapeba"
+    },
+    {
+      "scientific_name": "Pouteria caimito",
+      "vernacular_names": "abiu-ticúna"
+    },
+    {
+      "scientific_name": "Pouteria gardneriana",
+      "vernacular_names": "aguaí-guaçu"
+    },
+    {
+      "scientific_name": "Pouteria gardnerii",
+      "vernacular_names": "sapotinha"
+    },
+    {
+      "scientific_name": "Pouteria grandiflora",
+      "vernacular_names": "bapeba-da-restinga"
+    },
+    {
+      "scientific_name": "Pouteria macrophylla",
+      "vernacular_names": "cutite"
+    },
+    {
+      "scientific_name": "Pouteria pachycalyx",
+      "vernacular_names": "bapeba"
+    },
+    {
+      "scientific_name": "Pouteria ramiflora",
+      "vernacular_names": "curriola"
+    },
+    {
+      "scientific_name": "Pouteria torta",
+      "vernacular_names": "guapeva"
+    },
+    {
+      "scientific_name": "Pouteria venosa",
+      "vernacular_names": "aboirana"
+    },
+    {
+      "scientific_name": "Pradosia brevipes",
+      "vernacular_names": "fruto-de-tatu"
+    },
+    {
+      "scientific_name": "Pradosia lactescens",
+      "vernacular_names": "marmixa"
+    },
+    {
+      "scientific_name": "Psidium acutangulum",
+      "vernacular_names": "araçá-pêra"
+    },
+    {
+      "scientific_name": "Psidium cattleianum",
+      "vernacular_names": ""
+    },
+    {
+      "scientific_name": "Psidium cinereum",
+      "vernacular_names": "grey araça"
+    },
+    {
+      "scientific_name": "Psidium firmum",
+      "vernacular_names": "araçá-do-cerrado"
+    },
+    {
+      "scientific_name": "Psidium guajava",
+      "vernacular_names": "goiaba-yonemura , goiaba-amarela , goiaba-cascuda"
+    },
+    {
+      "scientific_name": "Psidium guajava var. minor",
+      "vernacular_names": "goiaba-miniatura"
+    },
+    {
+      "scientific_name": "Psidium guineense",
+      "vernacular_names": "araçá-do-campo"
+    },
+    {
+      "scientific_name": "Psidium rufum",
+      "vernacular_names": "araçá-roxo"
+    },
+    {
+      "scientific_name": "Psidium salutare",
+      "vernacular_names": "araçá-rasteiro"
+    },
+    {
+      "scientific_name": "Quararibea cordata",
+      "vernacular_names": "sapota , sapote"
+    },
+    {
+      "scientific_name": "Rhamnidium elaeocarpus",
+      "vernacular_names": "saguaraji"
+    },
+    {
+      "scientific_name": "Rollinia emarginata",
+      "vernacular_names": "araticum-mirim"
+    },
+    {
+      "scientific_name": "Rollinia mucosa , Rollinia deliciosa",
+      "vernacular_names": "biriba"
+    },
+    {
+      "scientific_name": "Rollinia salicifolia",
+      "vernacular_names": "cortiça-lisa"
+    },
+    {
+      "scientific_name": "Rollinia sericea",
+      "vernacular_names": "cortiça"
+    },
+    {
+      "scientific_name": "Rollinia sylvatica",
+      "vernacular_names": "cortiça"
+    },
+    {
+      "scientific_name": "Rubus erythrocladus",
+      "vernacular_names": "amora-verde"
+    },
+    {
+      "scientific_name": "Rubus rosifolius",
+      "vernacular_names": ""
+    },
+    {
+      "scientific_name": "Rubus sellowii",
+      "vernacular_names": "amora-preto-vermelha"
+    },
+    {
+      "scientific_name": "Salacia elliptica",
+      "vernacular_names": "siputá"
+    },
+    {
+      "scientific_name": "Scheelea butyracea",
+      "vernacular_names": "jaci"
+    },
+    {
+      "scientific_name": "Scheelea phalerata",
+      "vernacular_names": "bacuri"
+    },
+    {
+      "scientific_name": "Sicana odorifera",
+      "vernacular_names": "cassabanana"
+    },
+    {
+      "scientific_name": "Sideroxylon obtusifolium",
+      "vernacular_names": "sapotiaba"
+    },
+    {
+      "scientific_name": "Solanum sessiliflorum",
+      "vernacular_names": "cubiu , cocona"
+    },
+    {
+      "scientific_name": "Spondias macrocarpa",
+      "vernacular_names": "cajá-redondo"
+    },
+    {
+      "scientific_name": "Spondias mombin",
+      "vernacular_names": "jobo"
+    },
+    {
+      "scientific_name": "Spondias sp.",
+      "vernacular_names": "umbu-cajá"
+    },
+    {
+      "scientific_name": "Spondias tuberosa",
+      "vernacular_names": "umbú"
+    },
+    {
+      "scientific_name": "Spondias venulosa",
+      "vernacular_names": "cajá-grande"
+    },
+    {
+      "scientific_name": "Sterculia apetala",
+      "vernacular_names": "mandovi"
+    },
+    {
+      "scientific_name": "Sterculia striata",
+      "vernacular_names": "chicá-do-cerrado"
+    },
+    {
+      "scientific_name": "Syagrus cearensis",
+      "vernacular_names": "catolé"
+    },
+    {
+      "scientific_name": "Syagrus coronata",
+      "vernacular_names": "licuri"
+    },
+    {
+      "scientific_name": "Syagrus flexuosa",
+      "vernacular_names": "acumã"
+    },
+    {
+      "scientific_name": "Syagrus macrocarpa",
+      "vernacular_names": "marirosa"
+    },
+    {
+      "scientific_name": "Syagrus oleracea",
+      "vernacular_names": "guariroba"
+    },
+    {
+      "scientific_name": "Syagrus romanzoffiana",
+      "vernacular_names": "jeriva"
+    },
+    {
+      "scientific_name": "Syagrus schyzophylla",
+      "vernacular_names": "aricuriroba"
+    },
+    {
+      "scientific_name": "Syagrus vagans",
+      "vernacular_names": "ariri"
+    },
+    {
+      "scientific_name": "Talisia esculenta",
+      "vernacular_names": "pitomba"
+    },
+    {
+      "scientific_name": "Theobroma bicolor",
+      "vernacular_names": "pataste"
+    },
+    {
+      "scientific_name": "Theobroma cacao",
+      "vernacular_names": "cacau"
+    },
+    {
+      "scientific_name": "Theobroma grandiflora",
+      "vernacular_names": "cupuaçu"
+    },
+    {
+      "scientific_name": "Theobroma speciosum",
+      "vernacular_names": "cacauí"
+    },
+    {
+      "scientific_name": "Theobroma subincanum",
+      "vernacular_names": "cupuí"
+    },
+    {
+      "scientific_name": "Tontellea micrantha",
+      "vernacular_names": "bacupari"
+    },
+    {
+      "scientific_name": "Vasconcella quercifolia",
+      "vernacular_names": "mamãozinho-do-mato"
+    },
+    {
+      "scientific_name": "Vitex cymosa",
+      "vernacular_names": "jaramantaia"
+    },
+    {
+      "scientific_name": "Vitex montevidensis",
+      "vernacular_names": "tarumã"
+    },
+    {
+      "scientific_name": "Vitex polygama",
+      "vernacular_names": "tarumã-do-cerrado"
+    },
+    {
+      "scientific_name": "Xymenia americana",
+      "vernacular_names": "limãozinho-da-praia"
+    },
+    {
+      "scientific_name": "Zizyphus joazeiro",
+      "vernacular_names": "juazeiro , joá"
+    },
+    {
+      "scientific_name": "Zizyphus mistol",
+      "vernacular_names": "mistol"
+    }
+  ],
+  "meta": {
+    "title": "Plantas do Brasil - Free Download",
+    "description": "Lista de plantas do Brasil com o nome científico e os nomes vernáculos em português. Contains 254 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Plantas do Brasil | ListBase",
+    "seo_description": "Download Plantas do Brasil — 254 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 254 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_plantas_do_Brasil"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-24T02:35:27.532Z",
-  "total_datasets": 660,
-  "total_records": 767123,
+  "generated": "2026-12-25T02:16:52.433Z",
+  "total_datasets": 661,
+  "total_records": 767377,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -17523,6 +17523,29 @@
         "xlsx": {
           "name": "pt-br-observatorios-astronomicos_PT.xlsx",
           "size": 9449
+        }
+      }
+    },
+    {
+      "id": "pt-br-plantas-do-brasil",
+      "name": "Plantas do Brasil",
+      "category": "science",
+      "record_count": 254,
+      "columns": [
+        "scientific_name",
+        "vernacular_names"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_plantas_do_Brasil",
+      "updated": "2026-12",
+      "size": 27140,
+      "files": {
+        "csv": {
+          "name": "pt-br-plantas-do-brasil_PT.csv",
+          "size": 9385
+        },
+        "xlsx": {
+          "name": "pt-br-plantas-do-brasil_PT.xlsx",
+          "size": 13609
         }
       }
     },
