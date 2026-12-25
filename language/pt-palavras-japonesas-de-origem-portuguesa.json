@@ -1,0 +1,387 @@
+{
+  "id": "pt-palavras-japonesas-de-origem-portuguesa",
+  "name": "Palavras japonesas de origem portuguesa",
+  "title": "Palavras japonesas de origem portuguesa",
+  "description": "Lista de palavras japonesas de origem portuguesa, com a pronúncia e a escrita em japonês, o equivalente em português moderno, a forma arcaica ou morfologia e observações.",
+  "category": "language",
+  "source": "https://pt.wikipedia.org/wiki/Palavras_japonesas_de_origem_portuguesa",
+  "source_url": "https://pt.wikipedia.org/wiki/Palavras_japonesas_de_origem_portuguesa",
+  "updated": "2026-12",
+  "record_count": 48,
+  "columns": [
+    {
+      "key": "japanese_pronunciation",
+      "label": "Japanese Pronunciation",
+      "type": "string"
+    },
+    {
+      "key": "modern_portuguese",
+      "label": "Modern Portuguese",
+      "type": "string"
+    },
+    {
+      "key": "japanese_writing",
+      "label": "Japanese Writing",
+      "type": "string"
+    },
+    {
+      "key": "archaic_portuguese_or_morphology",
+      "label": "Archaic Portuguese Or Morphology",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "japanese_pronunciation": "arukōru",
+      "modern_portuguese": "álcool",
+      "japanese_writing": "アルコール",
+      "archaic_portuguese_or_morphology": "álcools",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "bateren",
+      "modern_portuguese": "padre",
+      "japanese_writing": "伴天連・破天連",
+      "archaic_portuguese_or_morphology": "padre",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "bīdama",
+      "modern_portuguese": "berlinde, bola-de-gude",
+      "japanese_writing": "ビー玉",
+      "archaic_portuguese_or_morphology": "vi(dro) + 玉 ( dama = \"bola\")",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "biidoro",
+      "modern_portuguese": "vidro",
+      "japanese_writing": "ビードロ",
+      "archaic_portuguese_or_morphology": "vidro",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "birōdo",
+      "modern_portuguese": "veludo",
+      "japanese_writing": "ビロード or 天鵞絨",
+      "archaic_portuguese_or_morphology": "veludo",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "bouro / bouru",
+      "modern_portuguese": "bolo , bola",
+      "japanese_writing": "ボーロ・ボール",
+      "archaic_portuguese_or_morphology": "bolo",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "botan",
+      "modern_portuguese": "botão",
+      "japanese_writing": "ボタン・釦・鈕",
+      "archaic_portuguese_or_morphology": "botão",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "buranko",
+      "modern_portuguese": "balanço, baloiço",
+      "japanese_writing": "ブランコ",
+      "archaic_portuguese_or_morphology": "balanço",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "charumera / charumeru",
+      "modern_portuguese": "charamela",
+      "japanese_writing": "チャルメラ・哨吶",
+      "archaic_portuguese_or_morphology": "charamela",
+      "notes": "Antigo instrumento musical de sopro"
+    },
+    {
+      "japanese_pronunciation": "chokki",
+      "modern_portuguese": "jaqueta, colete",
+      "japanese_writing": "チョッキ",
+      "archaic_portuguese_or_morphology": "jaque",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "furasuko",
+      "modern_portuguese": "frasco",
+      "japanese_writing": "フラスコ",
+      "archaic_portuguese_or_morphology": "frasco",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "gurando",
+      "modern_portuguese": "",
+      "japanese_writing": "グランド",
+      "archaic_portuguese_or_morphology": "grande",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "iesu",
+      "modern_portuguese": "Jesus",
+      "japanese_writing": "イエス",
+      "archaic_portuguese_or_morphology": "Jesu",
+      "notes": "Também pode significar \"sim\", do inglês yes"
+    },
+    {
+      "japanese_pronunciation": "igirisu",
+      "modern_portuguese": "inglês",
+      "japanese_writing": "イギリス・英吉利",
+      "archaic_portuguese_or_morphology": "inglez",
+      "notes": "Igirisu actualmente significa o Reino Unido ."
+    },
+    {
+      "japanese_pronunciation": "iruman",
+      "modern_portuguese": "irmão",
+      "japanese_writing": "イルマン・入満・伊留満・由婁漫",
+      "archaic_portuguese_or_morphology": "irmão",
+      "notes": "Termo usado no início da cristianização do Japão para identificar o missionário antes de se tornar padre."
+    },
+    {
+      "japanese_pronunciation": "jouro",
+      "modern_portuguese": "jarro",
+      "japanese_writing": "じょうろ・如雨露",
+      "archaic_portuguese_or_morphology": "jarro",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "juban / jiban",
+      "modern_portuguese": "camiseta, camisete",
+      "japanese_writing": "じゅばん・襦袢",
+      "archaic_portuguese_or_morphology": "gibão",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "kanakin / kanekin",
+      "modern_portuguese": "canequim",
+      "japanese_writing": "金巾 ・ ▽かなきん ・ ▽かねきん",
+      "archaic_portuguese_or_morphology": "canequim",
+      "notes": "Não usado no português actual."
+    },
+    {
+      "japanese_pronunciation": "kantera / kandeya",
+      "modern_portuguese": "candeia",
+      "japanese_writing": "カンテラ・カンデヤ",
+      "archaic_portuguese_or_morphology": "candeia, candela",
+      "notes": "No Português atual prefere-se a palavra vela ."
+    },
+    {
+      "japanese_pronunciation": "kapitan",
+      "modern_portuguese": "capitão",
+      "japanese_writing": "甲比丹・甲必丹",
+      "archaic_portuguese_or_morphology": "capitão",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "kappa",
+      "modern_portuguese": "capa impermeável",
+      "japanese_writing": "合羽",
+      "archaic_portuguese_or_morphology": "capa",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "karuta",
+      "modern_portuguese": "cartas de jogar",
+      "japanese_writing": "かるた・歌留多・加留多・骨牌",
+      "archaic_portuguese_or_morphology": "cartas",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "kasutera , kasuteera , kasuteira",
+      "modern_portuguese": "pão-de-ló",
+      "japanese_writing": "カステラ",
+      "archaic_portuguese_or_morphology": "castella",
+      "notes": "Tipo de bolo com massa de pão-de-ló"
+    },
+    {
+      "japanese_pronunciation": "katarogu",
+      "modern_portuguese": "catálogo",
+      "japanese_writing": "カタログ",
+      "archaic_portuguese_or_morphology": "catálogo",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "kirishitan",
+      "modern_portuguese": "cristão",
+      "japanese_writing": "キリシタン・切支丹・吉利支丹",
+      "archaic_portuguese_or_morphology": "christão",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "kirisuto",
+      "modern_portuguese": "Cristo",
+      "japanese_writing": "キリスト or 基督",
+      "archaic_portuguese_or_morphology": "Christo",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "kompeitō",
+      "modern_portuguese": "confete",
+      "japanese_writing": "金米糖・金平糖・金餅糖",
+      "archaic_portuguese_or_morphology": "confeito",
+      "notes": "Em Japonês é um tipo especial de doce ou rebuçado ."
+    },
+    {
+      "japanese_pronunciation": "koppu",
+      "modern_portuguese": "copo",
+      "japanese_writing": "コップ",
+      "archaic_portuguese_or_morphology": "copo",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "kurusu",
+      "modern_portuguese": "cruz",
+      "japanese_writing": "クルス",
+      "archaic_portuguese_or_morphology": "cruz",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "marumero",
+      "modern_portuguese": "marmelo",
+      "japanese_writing": "木瓜 or マルメロ",
+      "archaic_portuguese_or_morphology": "marmelo",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "meriyasu",
+      "modern_portuguese": "meias",
+      "japanese_writing": "メリヤス・莫大小・目利安",
+      "archaic_portuguese_or_morphology": "meias",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "miira",
+      "modern_portuguese": "mirra",
+      "japanese_writing": "ミイラ・木乃伊",
+      "archaic_portuguese_or_morphology": "mirra",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "ombu",
+      "modern_portuguese": "ombro",
+      "japanese_writing": "おんぶ",
+      "archaic_portuguese_or_morphology": "ombro",
+      "notes": "carregar uma pessoa(principalmente bebé) aos ombros e às costas"
+    },
+    {
+      "japanese_pronunciation": "oranda",
+      "modern_portuguese": "Holanda (Atualmente Países Baixos)",
+      "japanese_writing": "オランダ・和蘭(陀)・阿蘭陀",
+      "archaic_portuguese_or_morphology": "Hollanda",
+      "notes": "Países Baixos / Holanda"
+    },
+    {
+      "japanese_pronunciation": "pan",
+      "modern_portuguese": "pão",
+      "japanese_writing": "パン・麺麭・麪包",
+      "archaic_portuguese_or_morphology": "pão",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "pandoro",
+      "modern_portuguese": "pão-de-ló",
+      "japanese_writing": "パンドロ",
+      "archaic_portuguese_or_morphology": "Pão-de-ló",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "rasha",
+      "modern_portuguese": "sarja",
+      "japanese_writing": "羅紗",
+      "archaic_portuguese_or_morphology": "raxa",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "rozario",
+      "modern_portuguese": "Rosário",
+      "japanese_writing": "ロザリオ",
+      "archaic_portuguese_or_morphology": "rosario",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "sabato",
+      "modern_portuguese": "sábado",
+      "japanese_writing": "サバト",
+      "archaic_portuguese_or_morphology": "sábado",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "sarasa",
+      "modern_portuguese": "morim",
+      "japanese_writing": "更紗",
+      "archaic_portuguese_or_morphology": "saraça",
+      "notes": "Tecido de algodão fino"
+    },
+    {
+      "japanese_pronunciation": "shabon",
+      "modern_portuguese": "sabão",
+      "japanese_writing": "シャボン",
+      "archaic_portuguese_or_morphology": "sabão",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "shabondama",
+      "modern_portuguese": "bola de sabão",
+      "japanese_writing": "シャボン玉",
+      "archaic_portuguese_or_morphology": "sabão + 玉 ( dama = bola)",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "shōro",
+      "modern_portuguese": "choro",
+      "japanese_writing": "ショーロ",
+      "archaic_portuguese_or_morphology": "choro",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "shurasuko",
+      "modern_portuguese": "churrasco",
+      "japanese_writing": "シュラスコ",
+      "archaic_portuguese_or_morphology": "churrasco",
+      "notes": ""
+    },
+    {
+      "japanese_pronunciation": "subeta",
+      "modern_portuguese": "espada",
+      "japanese_writing": "すべた ・ スベタ",
+      "archaic_portuguese_or_morphology": "espada",
+      "notes": "Atualmente é utilizado para designar mulheres feias em japonês"
+    },
+    {
+      "japanese_pronunciation": "tabako",
+      "modern_portuguese": "tabaco",
+      "japanese_writing": "煙草・莨",
+      "archaic_portuguese_or_morphology": "tabaco",
+      "notes": "Em japonês, a palavra é usada para descrever a planta do tabaco e também o cigarro ."
+    },
+    {
+      "japanese_pronunciation": "tempura",
+      "modern_portuguese": "Têmporas",
+      "japanese_writing": "天麩羅・天婦羅",
+      "archaic_portuguese_or_morphology": "Têmporas",
+      "notes": "As Têmporas eram dias de jejum religioso nos quais os católicos portugueses não comiam carne e fritavam empanados de legumes e peixes, alimentos que eram normalmente consumidos crus ou cozidos pelos japoneses."
+    },
+    {
+      "japanese_pronunciation": "zabon",
+      "modern_portuguese": "toranja",
+      "japanese_writing": "朱欒・香欒",
+      "archaic_portuguese_or_morphology": "zamboa",
+      "notes": "Fruto da árvore Citrus adami"
+    }
+  ],
+  "meta": {
+    "title": "Palavras japonesas de origem portuguesa - Free Download",
+    "description": "Lista de palavras japonesas de origem portuguesa, com a pronúncia e a escrita em japonês, o equivalente em português moderno, a forma arcaica ou morfologia e observações. Contains 48 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Palavras japonesas de origem portuguesa | ListBase",
+    "seo_description": "Download Palavras japonesas de origem portuguesa — 48 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 48 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Palavras_japonesas_de_origem_portuguesa"
+    ]
+  }
+}

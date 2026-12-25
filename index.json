@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-25T02:16:52.433Z",
-  "total_datasets": 661,
-  "total_records": 767377,
+  "generated": "2026-12-25T02:17:01.038Z",
+  "total_datasets": 662,
+  "total_records": 767425,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -5568,6 +5568,32 @@
         "xlsx": {
           "name": "pt-gentilicos-de-localidades-portuguesas_PT.xlsx",
           "size": 43462
+        }
+      }
+    },
+    {
+      "id": "pt-palavras-japonesas-de-origem-portuguesa",
+      "name": "Palavras japonesas de origem portuguesa",
+      "category": "language",
+      "record_count": 48,
+      "columns": [
+        "japanese_pronunciation",
+        "modern_portuguese",
+        "japanese_writing",
+        "archaic_portuguese_or_morphology",
+        "notes"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Palavras_japonesas_de_origem_portuguesa",
+      "updated": "2026-12",
+      "size": 13310,
+      "files": {
+        "csv": {
+          "name": "pt-palavras-japonesas-de-origem-portuguesa_PT.csv",
+          "size": 3824
+        },
+        "xlsx": {
+          "name": "pt-palavras-japonesas-de-origem-portuguesa_PT.xlsx",
+          "size": 9880
         }
       }
     },
