@@ -1,0 +1,206 @@
+{
+  "id": "pt-instrumentos-musicais-populares-portugueses",
+  "name": "Instrumentos musicais populares portugueses",
+  "title": "Instrumentos musicais populares portugueses",
+  "description": "Instrumentos musicais populares de Portugal, agrupados por família organológica (idiofones, membranofones, cordofones e aerofones) segundo a classificação de Hornbostel-Sachs.",
+  "category": "music",
+  "source": "https://pt.wikipedia.org/wiki/Instrumentos_musicais_populares_portugueses",
+  "source_url": "https://pt.wikipedia.org/wiki/Instrumentos_musicais_populares_portugueses",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "instrumento",
+      "label": "Instrumento",
+      "type": "string"
+    },
+    {
+      "key": "familia",
+      "label": "Familia",
+      "type": "string"
+    },
+    {
+      "key": "subcategoria",
+      "label": "Subcategoria",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "instrumento": "Castanholas",
+      "familia": "Idiofones",
+      "subcategoria": "Marcar o Ritmo"
+    },
+    {
+      "instrumento": "Ferrinhos (Triângulo)",
+      "familia": "Idiofones",
+      "subcategoria": "Marcar o Ritmo"
+    },
+    {
+      "instrumento": "Bilha com Abano",
+      "familia": "Idiofones",
+      "subcategoria": "Marcar o Ritmo"
+    },
+    {
+      "instrumento": "Reque-reque",
+      "familia": "Idiofones",
+      "subcategoria": "Marcar o Ritmo"
+    },
+    {
+      "instrumento": "Matracas",
+      "familia": "Idiofones",
+      "subcategoria": "Festividades"
+    },
+    {
+      "instrumento": "Zaclitracs",
+      "familia": "Idiofones",
+      "subcategoria": "Festividades"
+    },
+    {
+      "instrumento": "Adufe",
+      "familia": "Membranofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Bombos",
+      "familia": "Membranofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Caixa e Tamboril",
+      "familia": "Membranofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Sarronca",
+      "familia": "Membranofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Braguinha",
+      "familia": "Cordofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Cavaquinho",
+      "familia": "Cordofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Guitarra Portuguesa",
+      "familia": "Cordofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Rabeca Chuleira",
+      "familia": "Cordofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Viola Amarantina",
+      "familia": "Cordofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Viola de Arame",
+      "familia": "Cordofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Viola Beiroa",
+      "familia": "Cordofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Viola Braguesa",
+      "familia": "Cordofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Viola Campaniça",
+      "familia": "Cordofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Viola Toeira",
+      "familia": "Cordofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Violão",
+      "familia": "Cordofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Concertina",
+      "familia": "Aerofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Flauta",
+      "familia": "Aerofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Gaita de Foles",
+      "familia": "Aerofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Palheta",
+      "familia": "Aerofones",
+      "subcategoria": ""
+    },
+    {
+      "instrumento": "Assobios de Caça",
+      "familia": "Aerofones",
+      "subcategoria": "Modos de vida"
+    },
+    {
+      "instrumento": "Búzios",
+      "familia": "Aerofones",
+      "subcategoria": "Modos de vida"
+    },
+    {
+      "instrumento": "Cornetas",
+      "familia": "Aerofones",
+      "subcategoria": "Modos de vida"
+    },
+    {
+      "instrumento": "Cornos",
+      "familia": "Aerofones",
+      "subcategoria": "Modos de vida"
+    },
+    {
+      "instrumento": "Gaita de Amolador",
+      "familia": "Aerofones",
+      "subcategoria": "Modos de vida"
+    },
+    {
+      "instrumento": "Gaitas de Palhas",
+      "familia": "Aerofones",
+      "subcategoria": "Como passatempo Individual"
+    },
+    {
+      "instrumento": "Harmónica de Boca",
+      "familia": "Aerofones",
+      "subcategoria": "Como passatempo Individual"
+    },
+    {
+      "instrumento": "Ocarina",
+      "familia": "Aerofones",
+      "subcategoria": "Como passatempo Individual"
+    }
+  ],
+  "meta": {
+    "title": "Instrumentos musicais populares portugueses - Free Download",
+    "description": "Instrumentos musicais populares de Portugal, agrupados por família organológica (idiofones, membranofones, cordofones e aerofones) segundo a classificação de Hornbostel-Sachs. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Instrumentos musicais populares portugueses | ListBase",
+    "seo_description": "Download Instrumentos musicais populares portugueses — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Instrumentos_musicais_populares_portugueses"
+    ]
+  }
+}

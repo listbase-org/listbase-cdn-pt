@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-25T02:17:10.313Z",
-  "total_datasets": 663,
-  "total_records": 767495,
+  "generated": "2026-12-26T02:19:54.779Z",
+  "total_datasets": 664,
+  "total_records": 767528,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -6173,6 +6173,30 @@
         "xlsx": {
           "name": "pt-eurovisao-participacoes_PT.xlsx",
           "size": 11360
+        }
+      }
+    },
+    {
+      "id": "pt-instrumentos-musicais-populares-portugueses",
+      "name": "Instrumentos musicais populares portugueses",
+      "category": "music",
+      "record_count": 33,
+      "columns": [
+        "instrumento",
+        "familia",
+        "subcategoria"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Instrumentos_musicais_populares_portugueses",
+      "updated": "2026-12",
+      "size": 5444,
+      "files": {
+        "csv": {
+          "name": "pt-instrumentos-musicais-populares-portugueses_PT.csv",
+          "size": 1274
+        },
+        "xlsx": {
+          "name": "pt-instrumentos-musicais-populares-portugueses_PT.xlsx",
+          "size": 7556
         }
       }
     },
