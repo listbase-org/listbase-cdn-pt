@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-26T02:19:54.779Z",
-  "total_datasets": 664,
-  "total_records": 767528,
+  "generated": "2026-12-26T02:20:05.047Z",
+  "total_datasets": 665,
+  "total_records": 767553,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "food",
@@ -2685,6 +2685,32 @@
         "xlsx": {
           "name": "pt-usinas-nucleares_PT.xlsx",
           "size": 7141
+        }
+      }
+    },
+    {
+      "id": "pt-bancos-de-angola",
+      "name": "Bancos de Angola",
+      "category": "finance",
+      "record_count": 25,
+      "columns": [
+        "nome_completo",
+        "sigla",
+        "codigo_swift",
+        "website",
+        "comentarios"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_bancos_de_Angola",
+      "updated": "2026-12",
+      "size": 6729,
+      "files": {
+        "csv": {
+          "name": "pt-bancos-de-angola_PT.csv",
+          "size": 2367
+        },
+        "xlsx": {
+          "name": "pt-bancos-de-angola_PT.xlsx",
+          "size": 8250
         }
       }
     },

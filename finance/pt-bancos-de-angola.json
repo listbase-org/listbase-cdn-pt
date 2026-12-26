@@ -1,0 +1,226 @@
+{
+  "id": "pt-bancos-de-angola",
+  "name": "Bancos de Angola",
+  "title": "Bancos de Angola",
+  "description": "Lista de bancos que operam em Angola, com sigla, código SWIFT, website e notas sobre a sua propriedade.",
+  "category": "finance",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_bancos_de_Angola",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_bancos_de_Angola",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "nome_completo",
+      "label": "Nome Completo",
+      "type": "string"
+    },
+    {
+      "key": "sigla",
+      "label": "Sigla",
+      "type": "string"
+    },
+    {
+      "key": "codigo_swift",
+      "label": "Codigo Swift",
+      "type": "string"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "type": "string"
+    },
+    {
+      "key": "comentarios",
+      "label": "Comentarios",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nome_completo": "Banco Angolano de Investimentos",
+      "sigla": "BAI",
+      "codigo_swift": "BAIPAOLUXXX",
+      "website": "http://www.bancobai.ao/",
+      "comentarios": "Sociedade anônima de capital aberto"
+    },
+    {
+      "nome_completo": "Banco Angolano de Negócios e Comércio",
+      "sigla": "BANC",
+      "codigo_swift": "ANCEAOLUXXX",
+      "website": "http://www.banc.co.ao/",
+      "comentarios": "-"
+    },
+    {
+      "nome_completo": "Banco BIC Angola",
+      "sigla": "BIC",
+      "codigo_swift": "BCCBAOLUXXX",
+      "website": "http://www.bancobic.ao/",
+      "comentarios": "-"
+    },
+    {
+      "nome_completo": "Banco Comercial Angolano",
+      "sigla": "BCA",
+      "codigo_swift": "COMLAOLUXXX",
+      "website": "http://www.bca.co.ao/",
+      "comentarios": "-"
+    },
+    {
+      "nome_completo": "Banco de Comércio e Indústria",
+      "sigla": "BCI",
+      "codigo_swift": "BCIDAOLUXXX",
+      "website": "http://www.bci.ao/",
+      "comentarios": "Controlado pelo Grupo Carrinho"
+    },
+    {
+      "nome_completo": "Banco de Desenvolvimento de Angola",
+      "sigla": "BDA",
+      "codigo_swift": "BDAAAOLUXXX",
+      "website": "http://www.bda.ao/",
+      "comentarios": "Propriedade do Estado"
+    },
+    {
+      "nome_completo": "Banco Económico (Angola)",
+      "sigla": "BE",
+      "codigo_swift": "BESCAOLUXXX",
+      "website": "http://www.bancoeconomico.ao",
+      "comentarios": "Controlado pelo Grupo Económico - Fundo de Capital de Risco de Subscrição Particular"
+    },
+    {
+      "nome_completo": "Banco de Fomento Angola",
+      "sigla": "BFA",
+      "codigo_swift": "BMFXAOLUXXX",
+      "website": "http://www.bfa.ao/",
+      "comentarios": "Grupo BPI 50.1%, Unitel S.A. 49.9%"
+    },
+    {
+      "nome_completo": "Banco de Investimento Rural",
+      "sigla": "BIR",
+      "codigo_swift": "BIRVAOLUXXX",
+      "website": "http://www.bir.ao",
+      "comentarios": "Banco de capital privado"
+    },
+    {
+      "nome_completo": "Banco Privado Atlântico",
+      "sigla": "BPA",
+      "codigo_swift": "PRTLAOLUXXX",
+      "website": "http://www.atlantico.ao/",
+      "comentarios": "-"
+    },
+    {
+      "nome_completo": "Banco de Poupança e Crédito",
+      "sigla": "BPC",
+      "codigo_swift": "BPCLAOLUXXX",
+      "website": "http://www.bpc.ao/",
+      "comentarios": "Propriedade do Estado"
+    },
+    {
+      "nome_completo": "Banco de Negócios Internacional",
+      "sigla": "BNI",
+      "codigo_swift": "BNICAOLUXXX",
+      "website": "http://www.bni.ao/",
+      "comentarios": "-"
+    },
+    {
+      "nome_completo": "Banco Keve",
+      "sigla": "KEVE",
+      "codigo_swift": "BRDKAOLUXXX",
+      "website": "http://www.bancokeve.ao/",
+      "comentarios": "-"
+    },
+    {
+      "nome_completo": "Banco Prestígio S.A",
+      "sigla": "BPR",
+      "codigo_swift": "PRTSAOLU",
+      "website": "http://www.bancoprestigio.ao/",
+      "comentarios": ""
+    },
+    {
+      "nome_completo": "Banco Sol",
+      "sigla": "-",
+      "codigo_swift": "SOLOAOLUXXX",
+      "website": "http://www.bancosol.ao/",
+      "comentarios": "-"
+    },
+    {
+      "nome_completo": "Banco Caixa Geral Angola",
+      "sigla": "BCGA",
+      "codigo_swift": "BCGTAOLUXXX",
+      "website": "http://www.caixatotta.ao",
+      "comentarios": "-"
+    },
+    {
+      "nome_completo": "Banco Millennium Atlântico",
+      "sigla": "BMA",
+      "codigo_swift": "BCOMAOLUXXX",
+      "website": "https://www.atlantico.ao",
+      "comentarios": "Millennium BCP (Portugal) 52.7%, Sonangol 31.5%, Banco Privado Atlântico 15.8%"
+    },
+    {
+      "nome_completo": "Banco VTB-África",
+      "sigla": "VTB",
+      "codigo_swift": "VTBLAOLUXXX",
+      "website": "http://www.vtb.ao",
+      "comentarios": "VTB Bank"
+    },
+    {
+      "nome_completo": "Access Bank Angola, S.A.",
+      "sigla": "-",
+      "codigo_swift": "FBCOAOLUXXX",
+      "website": "http://angola.accessbankplc.com",
+      "comentarios": "Access Bank PLC"
+    },
+    {
+      "nome_completo": "Banco BAI Micro Finanças",
+      "sigla": "BMF",
+      "codigo_swift": "NOSAAOLUXXX",
+      "website": "http://www.bancobmf.ao/",
+      "comentarios": "Anteriormente era Novo Banco"
+    },
+    {
+      "nome_completo": "Banco Kwanza Invest",
+      "sigla": "BKI",
+      "codigo_swift": "BQCAAOLUXXX",
+      "website": "http://www.bancokwanzainvest.com",
+      "comentarios": "Anteriormente chamado Quantum"
+    },
+    {
+      "nome_completo": "Banco Comercial do Huambo",
+      "sigla": "BCH",
+      "codigo_swift": "BCHUAOLUXXX",
+      "website": "http://www.bch.co.ao/",
+      "comentarios": "-"
+    },
+    {
+      "nome_completo": "Standard Bank Angola",
+      "sigla": "SBA",
+      "codigo_swift": "SBICAOLUXXX",
+      "website": "http://www.standardbank.co.ao",
+      "comentarios": "-"
+    },
+    {
+      "nome_completo": "Banco de Poupança e Promoção Habitacional",
+      "sigla": "BPPH",
+      "codigo_swift": "-",
+      "website": "-",
+      "comentarios": "-"
+    },
+    {
+      "nome_completo": "Banco Valor S.A.",
+      "sigla": "BVB",
+      "codigo_swift": "BVBXAOLUXXX",
+      "website": "https://www.bancovalor.ao/",
+      "comentarios": "-"
+    }
+  ],
+  "meta": {
+    "title": "Bancos de Angola - Free Download",
+    "description": "Lista de bancos que operam em Angola, com sigla, código SWIFT, website e notas sobre a sua propriedade. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bancos de Angola | ListBase",
+    "seo_description": "Download Bancos de Angola — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_bancos_de_Angola"
+    ]
+  }
+}
