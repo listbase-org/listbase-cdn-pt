@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-26T02:20:05.047Z",
-  "total_datasets": 665,
-  "total_records": 767553,
+  "generated": "2026-12-26T02:20:14.949Z",
+  "total_datasets": 666,
+  "total_records": 767823,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "economy",
@@ -633,6 +633,36 @@
         "xlsx": {
           "name": "pt-festas-romarias-e-festivais-portugal_PT.xlsx",
           "size": 15761
+        }
+      }
+    },
+    {
+      "id": "pt-patrimonio-edificado-distrito-evora",
+      "name": "Património edificado classificado no distrito de Évora",
+      "category": "culture",
+      "record_count": 270,
+      "columns": [
+        "concelho",
+        "id",
+        "designacao",
+        "categoria",
+        "tipologia",
+        "freguesia",
+        "grau",
+        "ano",
+        "coordenadas"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_patrim%C3%B3nio_edificado_no_distrito_de_%C3%89vora",
+      "updated": "2026-12",
+      "size": 92816,
+      "files": {
+        "csv": {
+          "name": "pt-patrimonio-edificado-distrito-evora_PT.csv",
+          "size": 43038
+        },
+        "xlsx": {
+          "name": "pt-patrimonio-edificado-distrito-evora_PT.xlsx",
+          "size": 25768
         }
       }
     },
