@@ -1,0 +1,103 @@
+{
+  "id": "pt-companhias-monopolistas-portuguesas",
+  "name": "Companhias monopolistas portuguesas",
+  "title": "Companhias monopolistas portuguesas",
+  "description": "Lista das companhias monopolistas portuguesas, desde a Casa da Guiné e a Casa da Índia até às companhias coloniais do século XIX, com as datas indicadas na fonte.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "company": "Casa da Guiné (meados do século XV )"
+    },
+    {
+      "company": "Casa da Índia ( 1503 )"
+    },
+    {
+      "company": "Companhia da Índia Portuguesa ( 1549 )"
+    },
+    {
+      "company": "Companhia da Índia Oriental ( 1628 )"
+    },
+    {
+      "company": "Companhia de Corisco ( 1648 )"
+    },
+    {
+      "company": "Companhia Geral do Comércio do Brasil ( 1649 - 1720 )"
+    },
+    {
+      "company": "Companhia da Costa da Guiné (Companhia do Porto de Palmida, 1664 )"
+    },
+    {
+      "company": "Companhia de Cacheu, Rios e Comércio da Guiné ( 1675 )"
+    },
+    {
+      "company": "Companhia de Comércio do Maranhão (Companhia do Estanco do Maranhão, 1682 - 1685 )"
+    },
+    {
+      "company": "Companhia para o Comércio da China ( 1687 )"
+    },
+    {
+      "company": "Companhia para o Comércio de Timor ( 1689 )"
+    },
+    {
+      "company": "Companhia de Cacheu e Cabo Verde ( 1690 )"
+    },
+    {
+      "company": "Companhia da África Ocidental ( 1697 )"
+    },
+    {
+      "company": "Companhia do Comércio da Ásia Portuguesa ( 1753 )"
+    },
+    {
+      "company": "Companhia Geral de Comércio do Grão-Pará e Maranhão ( 1755 - 1778 )"
+    },
+    {
+      "company": "Companhia Geral de Comércio de Pernambuco e Paraíba ( 1756 )"
+    },
+    {
+      "company": "Companhia Geral da Agricultura das Vinhas do Alto Douro (Companhia para a Agricultura das Vinhas do Alto Douro, Real Companhia Velha, 1756 )"
+    },
+    {
+      "company": "Companhia Geral das Reais Pescarias do Reino do Algarve ( 1773 )"
+    },
+    {
+      "company": "Companhia de Comércio da Costa d'África ( 1780 )"
+    },
+    {
+      "company": "Companhia de Moçambique (primeira) (188?)"
+    },
+    {
+      "company": "Companhia do Niassa ( 1890 )"
+    },
+    {
+      "company": "Companhia de Moçambique (segunda) ( 1891 )"
+    },
+    {
+      "company": "Companhia da Zambézia ( 1892 )"
+    },
+    {
+      "company": "Companhia do Boror (1892)"
+    }
+  ],
+  "meta": {
+    "title": "Companhias monopolistas portuguesas - Free Download",
+    "description": "Lista das companhias monopolistas portuguesas, desde a Casa da Guiné e a Casa da Índia até às companhias coloniais do século XIX, com as datas indicadas na fonte. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Companhias monopolistas portuguesas | ListBase",
+    "seo_description": "Download Companhias monopolistas portuguesas — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
