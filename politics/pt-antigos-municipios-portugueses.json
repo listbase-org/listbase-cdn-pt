@@ -1,0 +1,3520 @@
+{
+  "id": "pt-antigos-municipios-portugueses",
+  "name": "Antigos municípios (concelhos) de Portugal",
+  "title": "Antigos municípios (concelhos) de Portugal",
+  "description": "Lista dos antigos concelhos de Portugal, com o concelho atual a que pertencem e as datas de criação e extinção.",
+  "category": "politics",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 579,
+  "columns": [
+    {
+      "key": "former_municipality",
+      "label": "Former Municipality",
+      "type": "string"
+    },
+    {
+      "key": "current_municipality",
+      "label": "Current Municipality",
+      "type": "string"
+    },
+    {
+      "key": "created",
+      "label": "Created",
+      "type": "number"
+    },
+    {
+      "key": "extinct",
+      "label": "Extinct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "former_municipality": "Abadim",
+      "current_municipality": "Cabeceiras de Basto",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Abiul",
+      "current_municipality": "Pombal",
+      "created": "1167",
+      "extinct": "1821"
+    },
+    {
+      "former_municipality": "Aboim da Nóbrega",
+      "current_municipality": "Vila Verde e Ponte da Barca",
+      "created": "1513",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Abreiro",
+      "current_municipality": "Mirandela",
+      "created": "1225",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Abrunheira",
+      "current_municipality": "Montemor-o-Velho e Soure",
+      "created": "1836",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Abrunhosa-a-Velha",
+      "current_municipality": "Mangualde",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Açores",
+      "current_municipality": "Celorico da Beira",
+      "created": "1512",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Água de Pau",
+      "current_municipality": "Lagoa",
+      "created": "1515",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Água de Peixes",
+      "current_municipality": "Alvito",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Água Revés",
+      "current_municipality": "Valpaços",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Aguada de Baixo",
+      "current_municipality": "Águeda",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Aguada de Cima",
+      "current_municipality": "Águeda",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Águas Belas",
+      "current_municipality": "Ferreira do Zêzere",
+      "created": "1513",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Aguda",
+      "current_municipality": "Figueiró dos Vinhos",
+      "created": "1212",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Aguiar",
+      "current_municipality": "Viana do Alentejo",
+      "created": "1287",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Aguiar de Sousa",
+      "current_municipality": "Paredes , Gondomar , Valongo , Lousada e Paços de Ferreira",
+      "created": "1269",
+      "extinct": "1821"
+    },
+    {
+      "former_municipality": "Águias",
+      "current_municipality": "Mora",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Aguieira (Valongo do Vouga)",
+      "current_municipality": "Águeda",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Aguim",
+      "current_municipality": "Anadia",
+      "created": "1238",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Albergaria de Penela",
+      "current_municipality": "Ponte de Lima e Vila Verde",
+      "created": "20 de Junho de 1514",
+      "extinct": "1837"
+    },
+    {
+      "former_municipality": "Albergaria dos Fusos",
+      "current_municipality": "Cuba",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Alcáçovas",
+      "current_municipality": "Viana do Alentejo",
+      "created": "1258",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Alcafache",
+      "current_municipality": "Mangualde",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Alcaide",
+      "current_municipality": "Fundão",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Alcanede",
+      "current_municipality": "Santarém e Rio Maior",
+      "created": "1163",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Alcoentre",
+      "current_municipality": "Azambuja e Cadaval",
+      "created": "1174",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Aldeia Galega da Merceana",
+      "current_municipality": "Alenquer",
+      "created": "1305",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Alegrete",
+      "current_municipality": "Portalegre",
+      "created": "",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Alfaiates",
+      "current_municipality": "Sabugal",
+      "created": "1297",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Alfarela de Jales",
+      "current_municipality": "Vila Pouca de Aguiar e Murça",
+      "created": "1220",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Alfeizerão",
+      "current_municipality": "Alcobaça",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Algodres",
+      "current_municipality": "Fornos de Algodres",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Algoso",
+      "current_municipality": "Vimioso , Miranda do Douro / e Mogadouro",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Alhadas",
+      "current_municipality": "Figueira da Foz",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Alhais",
+      "current_municipality": "Vila Nova de Paiva",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Alhandra",
+      "current_municipality": "Vila Franca de Xira",
+      "created": "",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Alhos Vedros",
+      "current_municipality": "Moita",
+      "created": "séc. XIV",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Aljubarrota",
+      "current_municipality": "Alcobaça",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Almendra",
+      "current_municipality": "Vila Nova de Foz Côa e Figueira de Castelo Rodrigo",
+      "created": "1298",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Alpalhão",
+      "current_municipality": "Nisa",
+      "created": "1512",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Alpedrinha",
+      "current_municipality": "Fundão",
+      "created": "1202",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Alpedriz",
+      "current_municipality": "Alcobaça",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Alter Pedroso",
+      "current_municipality": "Alter do Chão",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Alva",
+      "current_municipality": "Castro Daire",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Alvalade",
+      "current_municipality": "Santiago do Cacém",
+      "created": "",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Alvarenga",
+      "current_municipality": "Arouca",
+      "created": "1514",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Alvares",
+      "current_municipality": "Góis",
+      "created": "",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Álvaro",
+      "current_municipality": "Oleiros",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Alverca da Beira",
+      "current_municipality": "Pinhel",
+      "created": "",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Alverca do Ribatejo",
+      "current_municipality": "Vila Franca de Xira",
+      "created": "1160",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Alvoco da Serra",
+      "current_municipality": "Seia",
+      "created": "1514",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Alvor",
+      "current_municipality": "Portimão",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Alvorninha",
+      "current_municipality": "Caldas da Rainha",
+      "created": "1210",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Amêndoa",
+      "current_municipality": "Mação",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Amieira",
+      "current_municipality": "Nisa",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Amieira",
+      "current_municipality": "Portel",
+      "created": "15 de Novembro de 1512",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Ançã",
+      "current_municipality": "Cantanhede , Coimbra e / Mealhada",
+      "created": "1371",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Angeja",
+      "current_municipality": "Albergaria-a-Velha",
+      "created": "1514",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Anobra",
+      "current_municipality": "Condeixa-a-Nova",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Ansiães",
+      "current_municipality": "Carrazeda de Ansiães",
+      "created": "1075",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Apúlia",
+      "current_municipality": "Esposende",
+      "created": "",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Aradas",
+      "current_municipality": "Aveiro",
+      "created": "1181",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Arazede",
+      "current_municipality": "Montemor-o-Velho",
+      "created": "1781",
+      "extinct": "1840"
+    },
+    {
+      "former_municipality": "Arcos",
+      "current_municipality": "Tabuaço",
+      "created": "1214",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Arega",
+      "current_municipality": "Figueiró dos Vinhos",
+      "created": "1201",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Aregos",
+      "current_municipality": "Resende",
+      "created": "1183",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Arez",
+      "current_municipality": "Nisa",
+      "created": "sec. XII",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Arnoia",
+      "current_municipality": "Celorico de Basto",
+      "created": "1520",
+      "extinct": "1719"
+    },
+    {
+      "former_municipality": "Asseiceira",
+      "current_municipality": "Tomar",
+      "created": "1253",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Assequins",
+      "current_municipality": "Águeda",
+      "created": "1514",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Assumar",
+      "current_municipality": "Monforte",
+      "created": "1288",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Atalaia",
+      "current_municipality": "Vila Nova da Barquinha",
+      "created": "1213",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Atalaia do Campo",
+      "current_municipality": "Fundão",
+      "created": "1570",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Atei",
+      "current_municipality": "Mondim de Basto",
+      "created": "1514",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Atouguia da Baleia",
+      "current_municipality": "Peniche",
+      "created": "1167",
+      "extinct": "6 de Novembro de 1836"
+    },
+    {
+      "former_municipality": "Aveiras de Baixo",
+      "current_municipality": "Azambuja",
+      "created": "1207",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Aveiras de Cima",
+      "current_municipality": "Azambuja",
+      "created": "1210",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Avelar",
+      "current_municipality": "Ansião",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Avelãs de Caminho",
+      "current_municipality": "Anadia",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Avelãs de Cima",
+      "current_municipality": "Anadia",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Aveloso",
+      "current_municipality": "Mêda",
+      "created": "1514",
+      "extinct": "1832"
+    },
+    {
+      "former_municipality": "Avô",
+      "current_municipality": "Oliveira do Hospital",
+      "created": "1187",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Azambujeira",
+      "current_municipality": "Rio Maior",
+      "created": "1633",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Azaruja",
+      "current_municipality": "Évora",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Azeitão (Vila Nogueira de Azeitão)",
+      "current_municipality": "Setúbal",
+      "created": "Independente de Sesimbra a 5 de Dezembro de 1759",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Ázere",
+      "current_municipality": "Tábua",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Azinhoso",
+      "current_municipality": "Mogadouro",
+      "created": "1386",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Azueira",
+      "current_municipality": "Mafra , Torres Vedras e Sobral de Monte Agraço",
+      "created": "1820",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Azurara",
+      "current_municipality": "Vila do Conde",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Baltar",
+      "current_municipality": "Paredes",
+      "created": "1834",
+      "extinct": "1837"
+    },
+    {
+      "former_municipality": "Banho",
+      "current_municipality": "São Pedro do Sul",
+      "created": "1152",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Baraçal",
+      "current_municipality": "Celorico da Beira",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Barbacena",
+      "current_municipality": "Elvas",
+      "created": "1273",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Barcos",
+      "current_municipality": "Tabuaço",
+      "created": "1263",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Barqueiros",
+      "current_municipality": "Mesão Frio",
+      "created": "1123",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Barreiros",
+      "current_municipality": "Viseu",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Barrô de Aguada",
+      "current_municipality": "Águeda",
+      "created": "1514",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Belas",
+      "current_municipality": "Sintra",
+      "created": "",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Belém",
+      "current_municipality": "Lisboa",
+      "created": "1852",
+      "extinct": "1885"
+    },
+    {
+      "former_municipality": "Belide",
+      "current_municipality": "Condeixa-a-Nova",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Belver",
+      "current_municipality": "Gavião",
+      "created": "1518",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Bemposta",
+      "current_municipality": "Mogadouro",
+      "created": "foral de D. Dinis / de 15 de Junho de 1315",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Bemposta",
+      "current_municipality": "Penamacor",
+      "created": "1510",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Benavila",
+      "current_municipality": "Avis",
+      "created": "1296",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Benviver",
+      "current_municipality": "Marco de Canaveses",
+      "created": "1514",
+      "extinct": "1852"
+    },
+    {
+      "former_municipality": "Beringel",
+      "current_municipality": "Beja",
+      "created": "23 de Novembro de 1519",
+      "extinct": "1839"
+    },
+    {
+      "former_municipality": "Bertiandos",
+      "current_municipality": "Ponte de Lima",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Besteiros",
+      "current_municipality": "Tondela",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Boa Aldeia",
+      "current_municipality": "Tondela",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Bobadela",
+      "current_municipality": "Oliveira do Hospital",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Botão",
+      "current_municipality": "Coimbra",
+      "created": "1514",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Bouças",
+      "current_municipality": "Matosinhos",
+      "created": "1833",
+      "extinct": "1909"
+    },
+    {
+      "former_municipality": "Britiande",
+      "current_municipality": "Lamego",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Brotas",
+      "current_municipality": "Mora",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Brunhido",
+      "current_municipality": "Águeda",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Buarcos",
+      "current_municipality": "Figueira da Foz",
+      "created": "1342",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Burgo",
+      "current_municipality": "Arouca",
+      "created": "1363",
+      "extinct": "1817"
+    },
+    {
+      "former_municipality": "Cabaços",
+      "current_municipality": "Ponte de Lima",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Cabeçais e Fermedo",
+      "current_municipality": "Arouca e Santa Maria da Feira",
+      "created": "",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Cabeção",
+      "current_municipality": "Mora",
+      "created": "1395",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Cabeço de Vide",
+      "current_municipality": "Fronteira",
+      "created": "1512",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Cabra",
+      "current_municipality": "Gouveia",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Cabrela",
+      "current_municipality": "Montemor-o-Novo",
+      "created": "1170",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Cabril",
+      "current_municipality": "Castro Daire",
+      "created": "1514",
+      "extinct": "1835"
+    },
+    {
+      "former_municipality": "Cacela",
+      "current_municipality": "Vila Real de Santo António",
+      "created": "17 de Julho de 1283",
+      "extinct": "12 de Dezembro de 1775"
+    },
+    {
+      "former_municipality": "Cadima",
+      "current_municipality": "Cantanhede",
+      "created": "",
+      "extinct": "31 de Dezembro de 1853"
+    },
+    {
+      "former_municipality": "Calde",
+      "current_municipality": "Viseu",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Cambeses (Couto de ou S. Tiago de)",
+      "current_municipality": "Barcelos",
+      "created": "1085",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Campanhã",
+      "current_municipality": "Porto",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Canal",
+      "current_municipality": "Estremoz",
+      "created": "século XVI",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Canas de Sabugosa",
+      "current_municipality": "Tondela",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Canas de Senhorim",
+      "current_municipality": "Nelas",
+      "created": "1196",
+      "extinct": "1852"
+    },
+    {
+      "former_municipality": "Canaveses",
+      "current_municipality": "Marco de Canaveses",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Candosa",
+      "current_municipality": "Tábua",
+      "created": "1514",
+      "extinct": "1842"
+    },
+    {
+      "former_municipality": "Canelas",
+      "current_municipality": "Peso da Régua",
+      "created": "",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Canha",
+      "current_municipality": "Montijo",
+      "created": "1172",
+      "extinct": "17 de Abril de 1838"
+    },
+    {
+      "former_municipality": "Cano",
+      "current_municipality": "Sousel",
+      "created": "1512",
+      "extinct": "1826"
+    },
+    {
+      "former_municipality": "Capareiros ( Barroselas )",
+      "current_municipality": "Viana do Castelo",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Capelas",
+      "current_municipality": "Ponta Delgada",
+      "created": "carta de lei de / 23 de Julho de 1839",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Carapito",
+      "current_municipality": "Aguiar da Beira",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Cardigos",
+      "current_municipality": "Mação",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Caria",
+      "current_municipality": "Belmonte",
+      "created": "1512",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Caria",
+      "current_municipality": "Moimenta da Beira e Sernancelhe",
+      "created": "",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Carrazedo de Montenegro",
+      "current_municipality": "Valpaços , Chaves e Murça",
+      "created": "",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Carvalho",
+      "current_municipality": "Penacova",
+      "created": "1514",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Carvoeira",
+      "current_municipality": "Mafra",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Carvoeiro",
+      "current_municipality": "Mação",
+      "created": "18 de Maio de 1518",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Casal",
+      "current_municipality": "Seia",
+      "created": "1514",
+      "extinct": "1842"
+    },
+    {
+      "former_municipality": "Casal de Álvaro",
+      "current_municipality": "Águeda",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Casével",
+      "current_municipality": "Castro Verde",
+      "created": "1510",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Castanheira do Ribatejo",
+      "current_municipality": "Vila Franca de Xira",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Castanheira do Vouga",
+      "current_municipality": "Águeda",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Castanheiro do Sul",
+      "current_municipality": "São João da Pesqueira e Tabuaço",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Casteição",
+      "current_municipality": "Mêda",
+      "created": "1196",
+      "extinct": "6 de Novembro de 1836"
+    },
+    {
+      "former_municipality": "Castelo",
+      "current_municipality": "Moimenta da Beira",
+      "created": "",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Castelo Bom",
+      "current_municipality": "Almeida",
+      "created": "1296",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Castelo Mendo",
+      "current_municipality": "Almeida",
+      "created": "1229",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Castelo Novo",
+      "current_municipality": "Fundão",
+      "created": "1202",
+      "extinct": "1835"
+    },
+    {
+      "former_municipality": "Castelo Rodrigo",
+      "current_municipality": "Figueira de Castelo Rodrigo",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Castro Laboreiro",
+      "current_municipality": "Melgaço",
+      "created": "1271",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Castro Vicente",
+      "current_municipality": "Mogadouro",
+      "created": "1305",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Cedovim",
+      "current_municipality": "Vila Nova de Foz Côa",
+      "created": "1271",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Cela",
+      "current_municipality": "Alcobaça",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Celavisa",
+      "current_municipality": "Arganil",
+      "created": "1217",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Celeirós",
+      "current_municipality": "Sabrosa",
+      "created": "1160",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Centuncelli / (hoje Colmeal da Torre )",
+      "current_municipality": "Belmonte",
+      "created": "1188",
+      "extinct": "1198"
+    },
+    {
+      "former_municipality": "Cepães",
+      "current_municipality": "Fafe",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Cercal do Alentejo",
+      "current_municipality": "Santiago do Cacém",
+      "created": "1836",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Cernache",
+      "current_municipality": "Coimbra",
+      "created": "1420",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Cerva",
+      "current_municipality": "Ribeira de Pena",
+      "created": "",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Cervães",
+      "current_municipality": "Vila Verde",
+      "created": "",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Chacim",
+      "current_municipality": "Macedo de Cavaleiros",
+      "created": "",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Chancelaria",
+      "current_municipality": "Alter do Chão",
+      "created": "1518",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Chão de Couce",
+      "current_municipality": "Ansião",
+      "created": "1514",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Chavães",
+      "current_municipality": "Tabuaço",
+      "created": "1265",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Cheleiros",
+      "current_municipality": "Mafra",
+      "created": "1195",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Cinco Vilas",
+      "current_municipality": "Figueira de Castelo Rodrigo",
+      "created": "1519",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Codesseiro",
+      "current_municipality": "Guarda",
+      "created": "1519",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Coina",
+      "current_municipality": "Barreiro",
+      "created": "1516",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Coja",
+      "current_municipality": "Arganil",
+      "created": "1260",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Colares",
+      "current_municipality": "Sintra",
+      "created": "1255",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Colos",
+      "current_municipality": "Odemira",
+      "created": "Foral de D. Manuel / de 26 de Junho de 1499",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Condeixa-a-Velha",
+      "current_municipality": "Condeixa-a-Nova",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Correlhã",
+      "current_municipality": "Ponte de Lima",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Cortiços",
+      "current_municipality": "Macedo de Cavaleiros",
+      "created": "",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Couto de Esteves",
+      "current_municipality": "Sever do Vouga",
+      "created": "1128",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Couto do Mosteiro",
+      "current_municipality": "Santa Comba Dão",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Coz",
+      "current_municipality": "Alcobaça",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Cucujães",
+      "current_municipality": "Oliveira de Azeméis",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Currelos",
+      "current_municipality": "Carregal do Sal",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Dornes",
+      "current_municipality": "Ferreira do Zêzere",
+      "created": "1513",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Douro Calvo",
+      "current_municipality": "Sátão",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Ega",
+      "current_municipality": "Condeixa-a-Nova",
+      "created": "1231",
+      "extinct": "1835"
+    },
+    {
+      "former_municipality": "Eiras",
+      "current_municipality": "Coimbra",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Eixo",
+      "current_municipality": "Aveiro",
+      "created": "século XII",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Entradas",
+      "current_municipality": "Castro Verde",
+      "created": "1512",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Envendos",
+      "current_municipality": "Mação",
+      "created": "18 de Maio de 1518",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Enxara dos Cavaleiros",
+      "current_municipality": "Mafra",
+      "created": "1519",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Ericeira",
+      "current_municipality": "Mafra",
+      "created": "1229",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Ermelo",
+      "current_municipality": "Mondim de Basto e Vila Real",
+      "created": "1196",
+      "extinct": "31 de Dezembro de 1853"
+    },
+    {
+      "former_municipality": "Ermida do Paiva",
+      "current_municipality": "Castro Daire",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Ervedal",
+      "current_municipality": "Avis",
+      "created": "1512",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Ervedal da Beira",
+      "current_municipality": "Oliveira do Hospital",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Ervededo",
+      "current_municipality": "Chaves e Montalegre",
+      "created": "1836",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Ervedosa",
+      "current_municipality": "Vinhais",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Ervedosa do Douro",
+      "current_municipality": "São João da Pesqueira",
+      "created": "",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Escalhão",
+      "current_municipality": "Figueira de Castelo Rodrigo",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Esgueira",
+      "current_municipality": "Aveiro",
+      "created": "1528",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Évora de Alcobaça",
+      "current_municipality": "Alcobaça",
+      "created": "1332",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Évora Monte",
+      "current_municipality": "Estremoz",
+      "created": "",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Facha",
+      "current_municipality": "Ponte de Lima",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Faílde e Carocedo",
+      "current_municipality": "Bragança",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Fajão",
+      "current_municipality": "Pampilhosa da Serra e Arganil",
+      "created": "",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Famalicão",
+      "current_municipality": "Guarda",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Farinha Podre",
+      "current_municipality": "Penacova , Arganil e Tábua",
+      "created": "",
+      "extinct": "31 de Dezembro de 1853"
+    },
+    {
+      "former_municipality": "Faro do Alentejo (Farinho)",
+      "current_municipality": "Cuba",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Favaios",
+      "current_municipality": "Alijó",
+      "created": "",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Feitosa",
+      "current_municipality": "Ponte de Lima",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Ferreira",
+      "current_municipality": "Paços de Ferreira",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Ferreira de Aves",
+      "current_municipality": "Sátão",
+      "created": "1126",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Ferreiros",
+      "current_municipality": "Anadia",
+      "created": "1210",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Ferreiros de Tendais",
+      "current_municipality": "Cinfães",
+      "created": "1210",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Figueira",
+      "current_municipality": "Avis",
+      "created": "1510",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Figueiró da Granja",
+      "current_municipality": "Fornos de Algodres",
+      "created": "século XV",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Folgosinho",
+      "current_municipality": "Gouveia",
+      "created": "1187",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Fonte Arcada",
+      "current_municipality": "Sernancelhe",
+      "created": "1193",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Fontelo",
+      "current_municipality": "Armamar",
+      "created": "1514",
+      "extinct": "1835"
+    },
+    {
+      "former_municipality": "Fontes",
+      "current_municipality": "Santa Marta de Penaguião",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Forno Telheiro",
+      "current_municipality": "Celorico da Beira",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Frazão",
+      "current_municipality": "Paços de Ferreira",
+      "created": "1821",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Frechas",
+      "current_municipality": "Mirandela",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Fráguas",
+      "current_municipality": "Vila Nova de Paiva",
+      "created": "1514",
+      "extinct": "1883"
+    },
+    {
+      "former_municipality": "Freixiel",
+      "current_municipality": "Vila Flor",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Freixo de Numão",
+      "current_municipality": "Vila Nova de Foz Côa",
+      "created": "1372",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Frieira",
+      "current_municipality": "Bragança",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Frossos",
+      "current_municipality": "Albergaria-a-Velha",
+      "created": "1124",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Gafanhão",
+      "current_municipality": "São Pedro do Sul",
+      "created": "1505",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Galegos",
+      "current_municipality": "Vila Real / (povoação da freguesia de / Vale de Nogueiras )",
+      "created": "12 de Novembro de 1519",
+      "extinct": "6 de Novembro de 1836"
+    },
+    {
+      "former_municipality": "Galveias",
+      "current_municipality": "Ponte de Sor",
+      "created": "1538",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Garvão",
+      "current_municipality": "Ourique",
+      "created": "1267",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Geraz do Lima",
+      "current_municipality": "Viana do Castelo",
+      "created": "1515",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Gestaçô",
+      "current_municipality": "Amarante",
+      "created": "1514",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Godim",
+      "current_municipality": "Peso da Régua",
+      "created": "",
+      "extinct": "1837"
+    },
+    {
+      "former_municipality": "Gondufe",
+      "current_municipality": "Ponte de Lima",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Gosende",
+      "current_municipality": "Castro Daire",
+      "created": "",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Gostei, Formil e Castanheira",
+      "current_municipality": "Bragança",
+      "created": "1298",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Goujoim",
+      "current_municipality": "Armamar",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Gouvães",
+      "current_municipality": "Sabrosa",
+      "created": "1202",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Gouveia do Tâmega",
+      "current_municipality": "Amarante e Marco de Canaveses",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Gove",
+      "current_municipality": "Baião",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Gradil",
+      "current_municipality": "Mafra",
+      "created": "1327",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Granja do Tedo",
+      "current_municipality": "Tabuaço",
+      "created": "",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Grijó",
+      "current_municipality": "Vila Nova de Gaia",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Guardão",
+      "current_municipality": "Tondela",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Guilheiro",
+      "current_municipality": "Trancoso",
+      "created": "1251",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Gulfar",
+      "current_municipality": "Sátão",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Horta",
+      "current_municipality": "Vila Nova de Foz Côa",
+      "created": "1512",
+      "extinct": "século XVIII"
+    },
+    {
+      "former_municipality": "Idanha-a-Velha",
+      "current_municipality": "Idanha-a-Nova",
+      "created": "1229",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Infias",
+      "current_municipality": "Fornos de Algodres",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Izeda",
+      "current_municipality": "Bragança e Macedo de Cavaleiros",
+      "created": "1836",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Jarmelo",
+      "current_municipality": "Guarda",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Juromenha",
+      "current_municipality": "Alandroal",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Ladário",
+      "current_municipality": "Sátão",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Lafões",
+      "current_municipality": "Oliveira de Frades , / São Pedro do Sul e Vouzela",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Lagares da Beira",
+      "current_municipality": "Oliveira do Hospital",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Lagos da Beira",
+      "current_municipality": "Oliveira do Hospital",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Lalim",
+      "current_municipality": "Lamego",
+      "created": "1514",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Lamarosa",
+      "current_municipality": "Coruche",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Lamas de Orelhão",
+      "current_municipality": "Mirandela",
+      "created": "1259",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Lamegal",
+      "current_municipality": "Pinhel",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Landeira",
+      "current_municipality": "Vendas Novas",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Landim",
+      "current_municipality": "Vila Nova de Famalicão e Santo Tirso",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Lanheses",
+      "current_municipality": "Viana do Castelo e Ponte de Lima",
+      "created": "1793",
+      "extinct": "1835"
+    },
+    {
+      "former_municipality": "Lapa",
+      "current_municipality": "Sernancelhe",
+      "created": "1740",
+      "extinct": "1885"
+    },
+    {
+      "former_municipality": "Lardosa",
+      "current_municipality": "Castelo Branco",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Larim",
+      "current_municipality": "Vila Verde",
+      "created": "1514",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Lavos",
+      "current_municipality": "Figueira da Foz",
+      "created": "",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Lavradio",
+      "current_municipality": "Barreiro",
+      "created": "1670",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Lavre",
+      "current_municipality": "Montemor-o-Novo",
+      "created": "1304",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Lazarim",
+      "current_municipality": "Lamego",
+      "created": "século XII",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Leomil",
+      "current_municipality": "Moimenta da Beira",
+      "created": "1283",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Lindoso",
+      "current_municipality": "Ponte da Barca",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Linhares",
+      "current_municipality": "Celorico da Beira",
+      "created": "1169",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Longa",
+      "current_municipality": "Tabuaço",
+      "created": "",
+      "extinct": "6 de Novembro de 1836"
+    },
+    {
+      "former_municipality": "Longomel",
+      "current_municipality": "Ponte de Sor",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Longroiva",
+      "current_municipality": "Mêda",
+      "created": "1124",
+      "extinct": "6 de Novembro de 1836"
+    },
+    {
+      "former_municipality": "Lordelo",
+      "current_municipality": "Vila Real",
+      "created": "12 de Novembro de 1519",
+      "extinct": "6 de Novembro de 1836"
+    },
+    {
+      "former_municipality": "Loriga",
+      "current_municipality": "Seia",
+      "created": "1136",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Louredo",
+      "current_municipality": "Paredes",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Louriçal",
+      "current_municipality": "Pombal",
+      "created": "",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Lourosa",
+      "current_municipality": "Oliveira do Hospital",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Lumiares",
+      "current_municipality": "Armamar",
+      "created": "1514",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Maçãs de Caminho",
+      "current_municipality": "Alvaiázere",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Maçãs de Dona Maria",
+      "current_municipality": "Alvaiázere",
+      "created": "1514",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Maceira Dão",
+      "current_municipality": "Mangualde",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Macieira de Cambra",
+      "current_municipality": "Vale de Cambra",
+      "created": "1514",
+      "extinct": "1926"
+    },
+    {
+      "former_municipality": "Magueija",
+      "current_municipality": "Lamego",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Maiorca",
+      "current_municipality": "Figueira da Foz",
+      "created": "",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Maiorga",
+      "current_municipality": "Alcobaça",
+      "created": "1454",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Manique do Intendente",
+      "current_municipality": "Azambuja",
+      "created": "1791",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Margem",
+      "current_municipality": "Gavião",
+      "created": "1518",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Marialva",
+      "current_municipality": "Mêda",
+      "created": "1157",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Matança",
+      "current_municipality": "Fornos de Algodres",
+      "created": "1270",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Meadas",
+      "current_municipality": "Castelo de Vide",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Meãs do Campo",
+      "current_municipality": "Montemor-o-Velho",
+      "created": "1832",
+      "extinct": "1840"
+    },
+    {
+      "former_municipality": "Medelim",
+      "current_municipality": "Idanha-a-Nova",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Melo",
+      "current_municipality": "Gouveia",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Melres",
+      "current_municipality": "Gondomar",
+      "created": "1514",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Mesquitela",
+      "current_municipality": "Celorico da Beira",
+      "created": "1664",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Messejana",
+      "current_municipality": "Aljustrel",
+      "created": "1235",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Mezio",
+      "current_municipality": "Castro Daire",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Midões",
+      "current_municipality": "Tábua",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Moção",
+      "current_municipality": "Castro Daire",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Mões",
+      "current_municipality": "Castro Daire",
+      "created": "1820",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Moita dos Ferreiros",
+      "current_municipality": "Lourinhã",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Mondim da Beira",
+      "current_municipality": "Tarouca",
+      "created": "",
+      "extinct": "1896"
+    },
+    {
+      "former_municipality": "Monforte de Rio Livre",
+      "current_municipality": "Chaves e Valpaços",
+      "created": "1273",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Monsanto",
+      "current_municipality": "Idanha-a-Nova e Penamacor",
+      "created": "1174",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Monsaraz",
+      "current_municipality": "Reguengos de Monsaraz",
+      "created": "1276",
+      "extinct": "1838"
+    },
+    {
+      "former_municipality": "Monsul",
+      "current_municipality": "Póvoa de Lanhoso",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Montalvão",
+      "current_municipality": "Nisa",
+      "created": "1512",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Montargil",
+      "current_municipality": "Ponte de Sor",
+      "created": "",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Monte de Fralães",
+      "current_municipality": "Barcelos",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Monte Real",
+      "current_municipality": "Leiria",
+      "created": "1292",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Montoito",
+      "current_municipality": "Redondo",
+      "created": "1517",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Moreira",
+      "current_municipality": "Trancoso",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Moreira de Rei",
+      "current_municipality": "Trancoso",
+      "created": "século XII",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Mós",
+      "current_municipality": "Torre de Moncorvo",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Mouraz",
+      "current_municipality": "Tondela",
+      "created": "1198",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Mouronho",
+      "current_municipality": "Tábua",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Muge",
+      "current_municipality": "Salvaterra de Magos",
+      "created": "1304",
+      "extinct": "1837"
+    },
+    {
+      "former_municipality": "Muxagata",
+      "current_municipality": "Vila Nova de Foz Côa",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Nagosa",
+      "current_municipality": "Moimenta da Beira",
+      "created": "",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Negrelos",
+      "current_municipality": "Santo Tirso",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Nogueira do Cravo",
+      "current_municipality": "Oliveira do Hospital",
+      "created": "1177",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Noudar",
+      "current_municipality": "Barrancos",
+      "created": "",
+      "extinct": "1825"
+    },
+    {
+      "former_municipality": "Nozelos",
+      "current_municipality": "Macedo de Cavaleiros",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Odeceixe",
+      "current_municipality": "Aljezur",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Óis da Ribeira",
+      "current_municipality": "Águeda",
+      "created": "1516",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Óis do Bairro",
+      "current_municipality": "Anadia",
+      "created": "1514",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Olalhas",
+      "current_municipality": "Tomar",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Olivais",
+      "current_municipality": "Lisboa e Loures",
+      "created": "1852",
+      "extinct": "1886"
+    },
+    {
+      "former_municipality": "Oliveira do Conde",
+      "current_municipality": "Carregal do Sal",
+      "created": "1286",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Oliveirinha",
+      "current_municipality": "Tábua",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Olivença",
+      "current_municipality": "ocupado por Espanha",
+      "created": "1298",
+      "extinct": "1801"
+    },
+    {
+      "former_municipality": "Oriola",
+      "current_municipality": "Portel",
+      "created": "1282",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Ouguela",
+      "current_municipality": "Campo Maior",
+      "created": "Foral de D. Dinis / de 5 de Janeiro de 1298",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Outeiro",
+      "current_municipality": "Bragança",
+      "created": "1514",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Outil",
+      "current_municipality": "Cantanhede",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Óvoa",
+      "current_municipality": "Santa Comba Dão e Penacova",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Paçó",
+      "current_municipality": "Vinhais",
+      "created": "1312",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Paderne",
+      "current_municipality": "Albufeira",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Padrões",
+      "current_municipality": "Almodôvar e Castro Verde",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Paialvo",
+      "current_municipality": "Tomar",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Paio de Pele",
+      "current_municipality": "Vila Nova da Barquinha",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Panoias",
+      "current_municipality": "Ourique",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Parada de Ester",
+      "current_municipality": "Castro Daire",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Parada do Pinhão",
+      "current_municipality": "Sabrosa",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Parada do Bispo",
+      "current_municipality": "Lamego",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Parada de Bouro",
+      "current_municipality": "Vieira do Minho",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Paradela (São Pedro das Águias)",
+      "current_municipality": "Tabuaço",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Paredes da Beira",
+      "current_municipality": "São João da Pesqueira",
+      "created": "século XI",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Passô",
+      "current_municipality": "Moimenta da Beira",
+      "created": "",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Paus",
+      "current_municipality": "Albergaria-a-Velha",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Pavia",
+      "current_municipality": "Mora",
+      "created": "1287",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Pederneira",
+      "current_municipality": "Nazaré",
+      "created": "1514",
+      "extinct": "1912 (vila e concelho mudam o nome para Nazaré )"
+    },
+    {
+      "former_municipality": "Pedrógão Pequeno",
+      "current_municipality": "Sertã",
+      "created": "20 de Outubro de 1513",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Penajoia",
+      "current_municipality": "Lamego",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Pena Verde",
+      "current_municipality": "Aguiar da Beira",
+      "created": "1240",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Penalva de Alva",
+      "current_municipality": "Oliveira do Hospital",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Penas Roias",
+      "current_municipality": "Mogadouro",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Pendilhe",
+      "current_municipality": "Vila Nova de Paiva",
+      "created": "",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Penela da Beira",
+      "current_municipality": "Penedono",
+      "created": "1055",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Penela do Minho",
+      "current_municipality": "Ponte de Lima e Vila Verde",
+      "created": "1514",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Penha Garcia",
+      "current_municipality": "Idanha-a-Nova",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Pera Velha",
+      "current_municipality": "Moimenta da Beira",
+      "created": "1834",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Peral",
+      "current_municipality": "Cadaval",
+      "created": "10 de Julho de 1371",
+      "extinct": "17 de Julho de 1371"
+    },
+    {
+      "former_municipality": "Pereira",
+      "current_municipality": "Montemor-o-Velho",
+      "created": "1282",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Pereira Jusã",
+      "current_municipality": "Ovar",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Pernes",
+      "current_municipality": "Santarém",
+      "created": "1514",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Pias",
+      "current_municipality": "Ferreira do Zêzere",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Pico de Regalados",
+      "current_municipality": "Vila Verde",
+      "created": "1513",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Pinheiro",
+      "current_municipality": "Castro Daire",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Pinheiro de Ázere",
+      "current_municipality": "Santa Comba Dão",
+      "created": "1514",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Pinheiro da Bemposta",
+      "current_municipality": "Oliveira de Azeméis",
+      "created": "1514",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Pinheiro de Coja",
+      "current_municipality": "Tábua",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Pinheiros",
+      "current_municipality": "Tabuaço",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Pinhovelo",
+      "current_municipality": "Macedo de Cavaleiros",
+      "created": "",
+      "extinct": "1832"
+    },
+    {
+      "former_municipality": "Podentes",
+      "current_municipality": "Penela",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Pombalinho",
+      "current_municipality": "Soure",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Pombeiro",
+      "current_municipality": "Arganil",
+      "created": "1513",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Porto Carreiro",
+      "current_municipality": "Penafiel e Marco de Canaveses",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Pousaflores",
+      "current_municipality": "Ansião",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Póvoa e Meadas",
+      "current_municipality": "Castelo de Vide",
+      "created": "1248",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Póvoa de Penela",
+      "current_municipality": "Penedono",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Póvoa de Rio de Moinhos",
+      "current_municipality": "Castelo Branco",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Póvoa de Santa Cristina",
+      "current_municipality": "Montemor-o-Velho / (povoação da freguesia de / Tentúgal )",
+      "created": "1265",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Povolide",
+      "current_municipality": "Viseu",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Povos",
+      "current_municipality": "Vila Franca de Xira / (povoação da freguesia de / Vila Franca de Xira )",
+      "created": "1195",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Prado",
+      "current_municipality": "Vila Verde , Barcelos e Braga",
+      "created": "1260",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Praia",
+      "current_municipality": "Santa Cruz da Graciosa",
+      "created": "1540",
+      "extinct": "1867"
+    },
+    {
+      "former_municipality": "Préstimo",
+      "current_municipality": "Águeda",
+      "created": "1514",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Proença-a-Velha",
+      "current_municipality": "Idanha-a-Nova",
+      "created": "1218",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Provesende",
+      "current_municipality": "Sabrosa",
+      "created": "",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Pussos",
+      "current_municipality": "Alvaiázere",
+      "created": "1514",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Queijada",
+      "current_municipality": "Ponte de Lima",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Quiaios",
+      "current_municipality": "Figueira da Foz",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Rabaçal",
+      "current_municipality": "Penela",
+      "created": "",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Raiva",
+      "current_municipality": "Castelo de Paiva",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Ranhados",
+      "current_municipality": "Mêda",
+      "created": "1286",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Ranhados",
+      "current_municipality": "Viseu",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Rates",
+      "current_municipality": "Póvoa de Varzim",
+      "created": "1517",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Real",
+      "current_municipality": "Amarante",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Rebordainhos",
+      "current_municipality": "Bragança",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Rebordãos",
+      "current_municipality": "Bragança",
+      "created": "1208",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Rebordões",
+      "current_municipality": "Ponte de Lima",
+      "created": "século XII",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Recardães",
+      "current_municipality": "Águeda",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Redinha",
+      "current_municipality": "Pombal",
+      "created": "1159",
+      "extinct": "1842"
+    },
+    {
+      "former_municipality": "Redondos",
+      "current_municipality": "Figueira da Foz",
+      "created": "1561",
+      "extinct": "1771"
+    },
+    {
+      "former_municipality": "Refojos de Riba de Ave",
+      "current_municipality": "Santo Tirso",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Reigada",
+      "current_municipality": "Figueira de Castelo Rodrigo",
+      "created": "1519",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Reriz",
+      "current_municipality": "Castro Daire",
+      "created": "1514",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Ribaldeira",
+      "current_municipality": "Torres Vedras",
+      "created": "",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Ribeira de Soaz",
+      "current_municipality": "Póvoa de Lanhoso , / Terras de Bouro e Vieira do Minho",
+      "created": "1515",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Rio de Moinhos",
+      "current_municipality": "Sátão",
+      "created": "1240",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Ronfe",
+      "current_municipality": "Guimarães",
+      "created": "",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Rosmaninhal",
+      "current_municipality": "Idanha-a-Nova",
+      "created": "1510",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Rossas",
+      "current_municipality": "Vieira do Minho",
+      "created": "1510",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Rua",
+      "current_municipality": "Moimenta da Beira e Sernancelhe",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Ruivães",
+      "current_municipality": "Vieira do Minho",
+      "created": "",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Sabugosa",
+      "current_municipality": "Tondela",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Sagres",
+      "current_municipality": "Vila do Bispo",
+      "created": "",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Salir de Matos",
+      "current_municipality": "Caldas da Rainha",
+      "created": "1514",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Salir do Porto",
+      "current_municipality": "Caldas da Rainha",
+      "created": "10 de Março de 1515",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Salvaterra do Extremo",
+      "current_municipality": "Idanha-a-Nova",
+      "created": "1229",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Samodães",
+      "current_municipality": "Lamego",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Samora Correia",
+      "current_municipality": "Benavente",
+      "created": "1300",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Sampaio",
+      "current_municipality": "Vila Flor",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Sanceriz",
+      "current_municipality": "Bragança",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Sande",
+      "current_municipality": "Lamego",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Sandim",
+      "current_municipality": "Vila Nova de Gaia",
+      "created": "",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Sandomil",
+      "current_municipality": "Seia",
+      "created": "século XIII",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Sanfins",
+      "current_municipality": "Cinfães",
+      "created": "1514",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Sanfins do Douro",
+      "current_municipality": "Alijó",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Sangalhos",
+      "current_municipality": "Anadia",
+      "created": "1514",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Sanguinheda",
+      "current_municipality": "Arganil e Tábua",
+      "created": "1513",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Santa Catarina",
+      "current_municipality": "Caldas da Rainha",
+      "created": "1349",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Santa Cristina do Couto",
+      "current_municipality": "Santo Tirso",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Santa Cruz de Riba Tâmega",
+      "current_municipality": "Amarante , Lousada , / Marco de Canaveses e Penafiel",
+      "created": "1513",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Santa Eulália de Barrosas",
+      "current_municipality": "Vizela e Felgueiras",
+      "created": "1836",
+      "extinct": "31 de Dezembro de 1855"
+    },
+    {
+      "former_municipality": "Santa Marinha",
+      "current_municipality": "Seia",
+      "created": "1190",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Santa Marta do Bouro",
+      "current_municipality": "Amares e Terras de Bouro",
+      "created": "",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Santalha",
+      "current_municipality": "Vinhais",
+      "created": "1836",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Santo Varão",
+      "current_municipality": "Montemor-o-Velho e Soure",
+      "created": "1836",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "São Cosmado",
+      "current_municipality": "Armamar",
+      "created": "",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "São Cristóvão de Nogueira",
+      "current_municipality": "Cinfães",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "São João da Foz do Douro",
+      "current_municipality": "Porto",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "São João de Areias",
+      "current_municipality": "Santa Comba Dão",
+      "created": "< 1258",
+      "extinct": "7 de Setembro de 1895"
+    },
+    {
+      "former_municipality": "São João de Rei",
+      "current_municipality": "Póvoa de Lanhoso",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "São João do Monte",
+      "current_municipality": "Tondela",
+      "created": "",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "São Lourenço do Bairro",
+      "current_municipality": "Anadia",
+      "created": "1514",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "São Mamede de Ribatua",
+      "current_municipality": "Alijó",
+      "created": "1162",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "São Martinho de Mouros",
+      "current_municipality": "Resende",
+      "created": "1121",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "São Martinho do Porto",
+      "current_municipality": "Alcobaça",
+      "created": "",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "São Miguel de Acha",
+      "current_municipality": "Idanha-a-Nova",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "São Miguel do Outeiro",
+      "current_municipality": "Tondela",
+      "created": "",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "São Pedro da Cova",
+      "current_municipality": "Gondomar",
+      "created": "1820",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "São Pedro de Farinha Podre",
+      "current_municipality": "Penacova , Arganil e Tábua",
+      "created": "",
+      "extinct": "31 de Dezembro de 1853"
+    },
+    {
+      "former_municipality": "São Romão",
+      "current_municipality": "Seia",
+      "created": "século XIII",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "São Sebastião",
+      "current_municipality": "Angra do Heroísmo",
+      "created": "Alvará de D. Manuel / de 23 de Março de 1503",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "São Sebastião da Feira",
+      "current_municipality": "Oliveira do Hospital",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "São Tomé de Negrelos",
+      "current_municipality": "Santo Tirso",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "São Vicente da Beira",
+      "current_municipality": "Castelo Branco",
+      "created": "1195",
+      "extinct": "1895"
+    },
+    {
+      "former_municipality": "Sarzedas",
+      "current_municipality": "Castelo Branco",
+      "created": "1212",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Sarzedo",
+      "current_municipality": "Covilhã",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Seda",
+      "current_municipality": "Alter do Chão",
+      "created": "1271",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Segadães",
+      "current_municipality": "Águeda",
+      "created": "1516",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Segura",
+      "current_municipality": "Idanha-a-Nova",
+      "created": "1510",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Seixo do Ervedal",
+      "current_municipality": "Oliveira do Hospital",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Seixo de Gatões",
+      "current_municipality": "Montemor-o-Velho",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Semide",
+      "current_municipality": "Miranda do Corvo",
+      "created": "",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Sendim",
+      "current_municipality": "Tabuaço",
+      "created": "1250",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Senhorim",
+      "current_municipality": "Nelas",
+      "created": "1140",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Serpins",
+      "current_municipality": "Lousã",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Sever",
+      "current_municipality": "Moimenta da Beira",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Sezulfe",
+      "current_municipality": "Macedo de Cavaleiros",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Silvã de Cima",
+      "current_municipality": "Sátão",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Silvares",
+      "current_municipality": "Santa Comba Dão",
+      "created": "< 1258",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Silvares",
+      "current_municipality": "Tondela",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Sinde",
+      "current_municipality": "Tábua",
+      "created": "1514",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Soajo",
+      "current_municipality": "Arcos de Valdevez",
+      "created": "1514",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Soalhães",
+      "current_municipality": "Marco de Canaveses",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Sobreira Formosa",
+      "current_municipality": "Proença-a-Nova",
+      "created": "1212",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Sobrosa",
+      "current_municipality": "Paredes",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Sortelha",
+      "current_municipality": "Sabugal",
+      "created": "1288",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Sosa",
+      "current_municipality": "Vagos",
+      "created": "1514",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Soutelo do Douro",
+      "current_municipality": "São João da Pesqueira",
+      "created": "séc. XIV",
+      "extinct": "1830"
+    },
+    {
+      "former_municipality": "Souto",
+      "current_municipality": "Penedono",
+      "created": "3 de Fevereiro de 1218",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Sul",
+      "current_municipality": "São Pedro do Sul e Castro Daire",
+      "created": "séc. XIII",
+      "extinct": "24 de Outubro de 1853"
+    },
+    {
+      "former_municipality": "Tancos",
+      "current_municipality": "Vila Nova da Barquinha",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Tavares",
+      "current_municipality": "Mangualde",
+      "created": "1114",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Távora",
+      "current_municipality": "Tabuaço",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Teixeira",
+      "current_municipality": "Baião",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Tendais",
+      "current_municipality": "Cinfães",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Tentúgal",
+      "current_municipality": "Montemor-o-Velho",
+      "created": "1108",
+      "extinct": "31 de Dezembro de 1853"
+    },
+    {
+      "former_municipality": "Terena",
+      "current_municipality": "Alandroal",
+      "created": "1262",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Tolosa",
+      "current_municipality": "Nisa",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Topo",
+      "current_municipality": "Calheta",
+      "created": "1510",
+      "extinct": "1867"
+    },
+    {
+      "former_municipality": "Torre de Dona Chama",
+      "current_municipality": "Mirandela e Macedo de Cavaleiros",
+      "created": "1287",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Torrão",
+      "current_municipality": "Alcácer do Sal",
+      "created": "1512",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Torrão",
+      "current_municipality": "Marco de Canaveses",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Torrozelo",
+      "current_municipality": "Seia",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Touça",
+      "current_municipality": "Vila Nova de Foz Côa",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Tourém",
+      "current_municipality": "Montalegre",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Trapa",
+      "current_municipality": "São Pedro do Sul",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Travanca",
+      "current_municipality": "Cinfães",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Travancinha",
+      "current_municipality": "Seia",
+      "created": "1527",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Treixedo",
+      "current_municipality": "Santa Comba Dão",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Trevões",
+      "current_municipality": "São João da Pesqueira , Penedono e Tabuaço",
+      "created": "",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Trofa",
+      "current_municipality": "Águeda",
+      "created": "1449",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Tuias",
+      "current_municipality": "Marco de Canaveses",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Turquel",
+      "current_municipality": "Alcobaça",
+      "created": "1352",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Ucanha",
+      "current_municipality": "Tarouca",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Ulme",
+      "current_municipality": "Chamusca",
+      "created": "18 de Fevereiro de 1561",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Unhão",
+      "current_municipality": "Felgueiras",
+      "created": "1515",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vacariça",
+      "current_municipality": "Mealhada",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Valadares",
+      "current_municipality": "Monção",
+      "created": "",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Valdigem",
+      "current_municipality": "Lamego",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Vale de Asnes",
+      "current_municipality": "Mirandela",
+      "created": "",
+      "extinct": "década de 1830"
+    },
+    {
+      "former_municipality": "Vale de Nogueira",
+      "current_municipality": "Bragança",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Vale de Prados",
+      "current_municipality": "Macedo de Cavaleiros",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Valença do Douro",
+      "current_municipality": "Tabuaço",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Valezim",
+      "current_municipality": "Seia",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Valhelhas",
+      "current_municipality": "Guarda",
+      "created": "1187",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Valongo dos Azeites",
+      "current_municipality": "São João da Pesqueira",
+      "created": "",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Várzea da Serra",
+      "current_municipality": "Tarouca",
+      "created": "",
+      "extinct": "1834"
+    },
+    {
+      "former_municipality": "Várzea de Trevões",
+      "current_municipality": "São João da Pesqueira",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Veiros",
+      "current_municipality": "Estremoz",
+      "created": "1510",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Verride",
+      "current_municipality": "Montemor-o-Velho",
+      "created": "",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Vide",
+      "current_municipality": "Seia",
+      "created": "Séc XVII",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vila Alva",
+      "current_municipality": "Cuba",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vila Boa de Roda",
+      "current_municipality": "Vieira do Minho",
+      "created": "1261",
+      "extinct": "1832"
+    },
+    {
+      "former_municipality": "Vila Boim",
+      "current_municipality": "Elvas",
+      "created": "1305",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vila Chã",
+      "current_municipality": "Vila Verde",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vila Chã e Larim",
+      "current_municipality": "Vila Verde",
+      "created": "1836",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Vila Cova à Coelheira",
+      "current_municipality": "Seia",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Vila Cova à Coelheira",
+      "current_municipality": "Vila Nova de Paiva",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Vila Cova de Sub-Avô",
+      "current_municipality": "Arganil",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vila da Ponte",
+      "current_municipality": "Sernancelhe",
+      "created": "1661",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Vila de Frades",
+      "current_municipality": "Vidigueira",
+      "created": "",
+      "extinct": "1854"
+    },
+    {
+      "former_municipality": "Vila do Touro",
+      "current_municipality": "Sabugal",
+      "created": "século XIII",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Vila Fernando",
+      "current_municipality": "Elvas",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Vila Flor",
+      "current_municipality": "Nisa",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Vila Franca de Lampaças",
+      "current_municipality": "Bragança",
+      "created": "1286",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Vila Garcia",
+      "current_municipality": "Terras de Bouro",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Vila Nova da Barca",
+      "current_municipality": "Montemor-o-Velho",
+      "created": "1840",
+      "extinct": "1844"
+    },
+    {
+      "former_municipality": "Vila Nova da Erra",
+      "current_municipality": "Coruche",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vila Nova de Alvito / (Vila Nova da Baronia)",
+      "current_municipality": "Alvito",
+      "created": "1280",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vila Nova de Anços",
+      "current_municipality": "Soure",
+      "created": "século XIV",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vila Nova de Milfontes",
+      "current_municipality": "Odemira",
+      "created": "1486",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vila Nova de Monsarros",
+      "current_municipality": "Anadia",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Vila Nova de / São João Baptista de Gáfete",
+      "current_municipality": "Crato",
+      "created": "1688",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vila Nova de Souto d'El-Rei",
+      "current_municipality": "Lamego",
+      "created": "século XVIII",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vila Nova do Casal",
+      "current_municipality": "Gouveia",
+      "created": "1514",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vila Pouca da Beira",
+      "current_municipality": "Oliveira do Hospital",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Vila Ruiva",
+      "current_municipality": "Cuba",
+      "created": "",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Vila Seca",
+      "current_municipality": "Armamar",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Vila Verde de Ficalho",
+      "current_municipality": "Serpa",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vila Verde dos Francos",
+      "current_municipality": "Alenquer",
+      "created": "1160",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Vilar de Maçada",
+      "current_municipality": "Alijó",
+      "created": "",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Vilar Maior",
+      "current_municipality": "Sabugal",
+      "created": "1296",
+      "extinct": "1855"
+    },
+    {
+      "former_municipality": "Vilar Seco de Lomba",
+      "current_municipality": "Vinhais",
+      "created": "",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Vilarinho da Castanheira",
+      "current_municipality": "Carrazeda de Ansiães",
+      "created": "1218",
+      "extinct": "31 de Dezembro de 1853"
+    },
+    {
+      "former_municipality": "Vilarinho do Bairro",
+      "current_municipality": "Anadia",
+      "created": "1515",
+      "extinct": "século XIX"
+    },
+    {
+      "former_municipality": "Vilas Boas",
+      "current_municipality": "Vila Flor",
+      "created": "",
+      "extinct": "1836"
+    },
+    {
+      "former_municipality": "Vimieiro",
+      "current_municipality": "Arraiolos",
+      "created": "1512",
+      "extinct": "24 de Outubro de 1855"
+    },
+    {
+      "former_municipality": "Vimieiro",
+      "current_municipality": "Braga",
+      "created": "1517",
+      "extinct": ""
+    },
+    {
+      "former_municipality": "Vouga",
+      "current_municipality": "Águeda",
+      "created": "",
+      "extinct": "1853"
+    },
+    {
+      "former_municipality": "Zebreira",
+      "current_municipality": "Idanha-a-Nova",
+      "created": "",
+      "extinct": "1834"
+    }
+  ],
+  "meta": {
+    "title": "Antigos municípios (concelhos) de Portugal - Free Download",
+    "description": "Lista dos antigos concelhos de Portugal, com o concelho atual a que pertencem e as datas de criação e extinção. Contains 579 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Antigos municípios (concelhos) de Portugal | ListBase",
+    "seo_description": "Download Antigos municípios (concelhos) de Portugal — 579 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 579 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

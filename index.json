@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-28T02:24:40.445Z",
-  "total_datasets": 668,
-  "total_records": 767901,
+  "generated": "2026-12-28T02:24:49.980Z",
+  "total_datasets": 669,
+  "total_records": 768480,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -6428,6 +6428,31 @@
         "xlsx": {
           "name": "pt-vencedores-grande-noite-do-fado_PT.xlsx",
           "size": 12400
+        }
+      }
+    },
+    {
+      "id": "pt-antigos-municipios-portugueses",
+      "name": "Antigos municípios (concelhos) de Portugal",
+      "category": "politics",
+      "record_count": 579,
+      "columns": [
+        "former_municipality",
+        "current_municipality",
+        "created",
+        "extinct"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 90213,
+      "files": {
+        "csv": {
+          "name": "pt-antigos-municipios-portugueses_PT.csv",
+          "size": 25659
+        },
+        "xlsx": {
+          "name": "pt-antigos-municipios-portugueses_PT.xlsx",
+          "size": 24475
         }
       }
     },
