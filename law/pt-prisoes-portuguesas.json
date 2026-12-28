@@ -1,0 +1,311 @@
+{
+  "id": "pt-prisoes-portuguesas",
+  "name": "Estabelecimentos prisionais de Portugal",
+  "title": "Estabelecimentos prisionais de Portugal",
+  "description": "Lista dos estabelecimentos prisionais portugueses por jurisdição (Porto, Coimbra, Lisboa, Évora e prisões especiais), incluindo cadeias históricas.",
+  "category": "law",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 54,
+  "columns": [
+    {
+      "key": "prison",
+      "label": "Prison",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "category_source",
+      "label": "Category Source",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "prison": "Estabelecimento Prisional de Braga",
+      "group": "Jurisdição do Porto",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Bragança",
+      "group": "Jurisdição do Porto",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Chaves",
+      "group": "Jurisdição do Porto",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Santa Cruz do Bispo Masculino",
+      "group": "Jurisdição do Porto",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Santa Cruz do Bispo Feminino",
+      "group": "Jurisdição do Porto",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Guimarães",
+      "group": "Jurisdição do Porto",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Izeda",
+      "group": "Jurisdição do Porto",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Lamego",
+      "group": "Jurisdição do Porto",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Paços de Ferreira",
+      "group": "Jurisdição do Porto",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional do Porto",
+      "group": "Jurisdição do Porto",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Vale do Sousa",
+      "group": "Jurisdição do Porto",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Viana do Castelo",
+      "group": "Jurisdição do Porto",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Vila Real",
+      "group": "Jurisdição do Porto",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional instalado junto da Polícia Judiciária do Porto",
+      "group": "Jurisdição do Porto",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Aveiro",
+      "group": "Jurisdição de Coimbra",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Castelo Branco",
+      "group": "Jurisdição de Coimbra",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Coimbra",
+      "group": "Jurisdição de Coimbra",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Covilhã",
+      "group": "Jurisdição de Coimbra",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional da Guarda",
+      "group": "Jurisdição de Coimbra",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Leiria",
+      "group": "Jurisdição de Coimbra",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Torres Novas",
+      "group": "Jurisdição de Coimbra",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Viseu",
+      "group": "Jurisdição de Coimbra",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Alcoentre",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Angra do Heroísmo",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Caldas da Rainha",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional da Carregueira",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Caxias",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional do Funchal",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional do Linhó",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Lisboa",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Monsanto",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional do Montijo",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Ponta Delgada",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Sintra",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Tires",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Vale de Judeus",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional instalado junto da Polícia Judiciária de Lisboa",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Cadeia de Apoio da Horta",
+      "group": "Jurisdição de Lisboa",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Beja",
+      "group": "Jurisdição de Évora",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Elvas",
+      "group": "Jurisdição de Évora",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Faro",
+      "group": "Jurisdição de Évora",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Odemira",
+      "group": "Jurisdição de Évora",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Olhão",
+      "group": "Jurisdição de Évora",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Pinheiro da Cruz",
+      "group": "Jurisdição de Évora",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Setúbal",
+      "group": "Jurisdição de Évora",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Silves",
+      "group": "Jurisdição de Évora",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional Militar ( Tomar )",
+      "group": "Prisões Especiais",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Évora",
+      "group": "Prisões Especiais",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Estabelecimento Prisional de Leiria (Jovens)",
+      "group": "Prisões Especiais",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Hospital Prisional de São João de Deus ( Caxias )",
+      "group": "Prisões Especiais",
+      "category_source": "Estabelecimentos Prisionais"
+    },
+    {
+      "prison": "Cadeia do Aljube",
+      "group": "Cadeias Históricas",
+      "category_source": "Cadeias Históricas"
+    },
+    {
+      "prison": "Cadeia da Relação do Porto",
+      "group": "Cadeias Históricas",
+      "category_source": "Cadeias Históricas"
+    },
+    {
+      "prison": "Forte de Peniche",
+      "group": "Cadeias Históricas",
+      "category_source": "Cadeias Históricas"
+    },
+    {
+      "prison": "Cadeia do Limoeiro",
+      "group": "Cadeias Históricas",
+      "category_source": "Cadeias Históricas"
+    }
+  ],
+  "meta": {
+    "title": "Estabelecimentos prisionais de Portugal - Free Download",
+    "description": "Lista dos estabelecimentos prisionais portugueses por jurisdição (Porto, Coimbra, Lisboa, Évora e prisões especiais), incluindo cadeias históricas. Contains 54 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Estabelecimentos prisionais de Portugal | ListBase",
+    "seo_description": "Download Estabelecimentos prisionais de Portugal — 54 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 54 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

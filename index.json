@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-26T02:20:14.949Z",
-  "total_datasets": 666,
-  "total_records": 767823,
+  "generated": "2026-12-28T02:24:30.405Z",
+  "total_datasets": 667,
+  "total_records": 767877,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -5993,6 +5993,30 @@
         "xlsx": {
           "name": "pt-presidentes-supremo-tribunal-justica_PT.xlsx",
           "size": 9618
+        }
+      }
+    },
+    {
+      "id": "pt-prisoes-portuguesas",
+      "name": "Estabelecimentos prisionais de Portugal",
+      "category": "law",
+      "record_count": 54,
+      "columns": [
+        "prison",
+        "group",
+        "category_source"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10400,
+      "files": {
+        "csv": {
+          "name": "pt-prisoes-portuguesas_PT.csv",
+          "size": 5185
+        },
+        "xlsx": {
+          "name": "pt-prisoes-portuguesas_PT.xlsx",
+          "size": 8070
         }
       }
     },
