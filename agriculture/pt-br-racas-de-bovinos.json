@@ -1,0 +1,576 @@
+{
+  "id": "pt-br-racas-de-bovinos",
+  "name": "Raças de bovinos do Brasil",
+  "title": "Raças de bovinos do Brasil",
+  "description": "Raças bovinas registradas ou documentadas no Brasil, com grupo, origem, aptidão e entidade de registro.",
+  "category": "agriculture",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_ra%C3%A7as_de_bovinos_do_Brasil",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_ra%C3%A7as_de_bovinos_do_Brasil",
+  "updated": "2026-12",
+  "record_count": 65,
+  "columns": [
+    {
+      "key": "breed",
+      "label": "Breed",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "origin",
+      "label": "Origin",
+      "type": "string"
+    },
+    {
+      "key": "purpose",
+      "label": "Purpose",
+      "type": "string"
+    },
+    {
+      "key": "registry",
+      "label": "Registry",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "breed": "Aberdeen Angus",
+      "group": "Taurina",
+      "origin": "Ilhas Britânicas",
+      "purpose": "Corte",
+      "registry": "ANC Herd-Book Collares; Associação Brasileira de Angus",
+      "notes": "Mocha"
+    },
+    {
+      "breed": "Ayrshire",
+      "group": "Taurina",
+      "origin": "Europa",
+      "purpose": "Leite",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Black Hereford",
+      "group": "n/d",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Blonde d'Aquitaine",
+      "group": "Taurina",
+      "origin": "França",
+      "purpose": "Corte",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Blonel",
+      "group": "n/d",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Bonsmara",
+      "group": "Composta",
+      "origin": "África do Sul",
+      "purpose": "Corte",
+      "registry": "ANC Herd-Book Collares",
+      "notes": "5/8 Africander, 3/16 Hereford e 3/16 Shorthorn"
+    },
+    {
+      "breed": "Braford",
+      "group": "Composta",
+      "origin": "n/d",
+      "purpose": "Corte",
+      "registry": "Associação Brasileira de Hereford e Braford",
+      "notes": "5/8 Hereford e 3/8 Brahman ou Nelore"
+    },
+    {
+      "breed": "Brahman",
+      "group": "Zebuína",
+      "origin": "Estados Unidos",
+      "purpose": "Corte",
+      "registry": "ABCZ",
+      "notes": "Formada com animais de origem indiana"
+    },
+    {
+      "breed": "Brangus",
+      "group": "Composta",
+      "origin": "n/d",
+      "purpose": "Corte",
+      "registry": "Associação Brasileira Brangus",
+      "notes": "5/8 Angus e 3/8 Brahman ou Nelore"
+    },
+    {
+      "breed": "Bravon",
+      "group": "Composta",
+      "origin": "Brasil",
+      "purpose": "Corte",
+      "registry": "ANC Herd-Book Collares",
+      "notes": "Principalmente 5/8 Devon e 3/8 zebu; reconhecida em 2026"
+    },
+    {
+      "breed": "Canchim",
+      "group": "Composta",
+      "origin": "Brasil (São Carlos, SP)",
+      "purpose": "Corte",
+      "registry": "ANC Herd-Book Collares",
+      "notes": "5/8 Charolês e 3/8 zebu; formada a partir de 1940"
+    },
+    {
+      "breed": "Cangaian",
+      "group": "Zebuína",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "ABCZ",
+      "notes": "Pequeno porte e pouca expressão comercial"
+    },
+    {
+      "breed": "Caracu",
+      "group": "Taurina",
+      "origin": "Brasil (Sudeste), de ascendência ibérica",
+      "purpose": "Corte e leite",
+      "registry": "Associação Brasileira de Criadores de Caracu",
+      "notes": "Adaptada localmente"
+    },
+    {
+      "breed": "Charolês",
+      "group": "Taurina",
+      "origin": "França",
+      "purpose": "Corte",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Crioula Lageana",
+      "group": "Taurina",
+      "origin": "Brasil (Sul), de ascendência ibérica",
+      "purpose": "n/d",
+      "registry": "Associação Brasileira de Criadores de Bovinos da Raça Crioula Lageana",
+      "notes": "Raça local"
+    },
+    {
+      "breed": "Curraleiro Pé-Duro",
+      "group": "Taurina",
+      "origin": "Brasil (Nordeste), de ascendência ibérica",
+      "purpose": "Corte, com produção de leite",
+      "registry": "Associação Brasileira dos Criadores de Bovinos Curraleiro Pé Duro",
+      "notes": "Reconhecida oficialmente em 2012"
+    },
+    {
+      "breed": "Devon",
+      "group": "Taurina",
+      "origin": "Inglaterra",
+      "purpose": "Corte",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Dinamarquesa Vermelha",
+      "group": "Taurina",
+      "origin": "Dinamarca",
+      "purpose": "Leite e corte",
+      "registry": "ANC Herd-Book Collares",
+      "notes": "Recebeu introgressão do Pardo-Suíço"
+    },
+    {
+      "breed": "Droughtmaster",
+      "group": "n/d",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Flamenga",
+      "group": "Taurina",
+      "origin": "Bélgica e França",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Franqueiro",
+      "group": "n/d",
+      "origin": "Brasil (Sudeste)",
+      "purpose": "n/d",
+      "registry": "n/d",
+      "notes": "Raça local sem registro nas entidades consultadas"
+    },
+    {
+      "breed": "Galloway",
+      "group": "Taurina",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Gasconne",
+      "group": "n/d",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Gelbvieh",
+      "group": "Taurina",
+      "origin": "Alemanha",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Gir",
+      "group": "Zebuína",
+      "origin": "Índia",
+      "purpose": "Leite e corte",
+      "registry": "ABCZ",
+      "notes": "Inclui a variedade mocha"
+    },
+    {
+      "breed": "Girolando",
+      "group": "Composta",
+      "origin": "Brasil",
+      "purpose": "Leite",
+      "registry": "Associação Brasileira dos Criadores de Girolando",
+      "notes": "Cruzamento de Gir com Holandês (5/8 Holandês e 3/8 Gir)"
+    },
+    {
+      "breed": "Greyman",
+      "group": "n/d",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Guzerá",
+      "group": "Zebuína",
+      "origin": "Índia",
+      "purpose": "Corte e leite",
+      "registry": "ABCZ",
+      "notes": "Derivada do Kankrej"
+    },
+    {
+      "breed": "Hereford",
+      "group": "Taurina",
+      "origin": "Noroeste da Europa",
+      "purpose": "Corte",
+      "registry": "ANC Herd-Book Collares; Associação Brasileira de Hereford e Braford",
+      "notes": ""
+    },
+    {
+      "breed": "Herens",
+      "group": "Taurina",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Holandesa",
+      "group": "Taurina",
+      "origin": "Europa",
+      "purpose": "Leite",
+      "registry": "Associação Brasileira de Criadores de Bovinos da Raça Holandesa",
+      "notes": ""
+    },
+    {
+      "breed": "Indubrasil",
+      "group": "Zebuína",
+      "origin": "Brasil",
+      "purpose": "Corte",
+      "registry": "ABCZ",
+      "notes": "Formada de Gir, Guzerá e Nelore"
+    },
+    {
+      "breed": "Jersey",
+      "group": "Taurina",
+      "origin": "Europa",
+      "purpose": "Leite",
+      "registry": "Associação dos Criadores de Gado Jersey do Brasil",
+      "notes": ""
+    },
+    {
+      "breed": "Junqueira",
+      "group": "Taurina",
+      "origin": "Brasil (Sudeste)",
+      "purpose": "n/d",
+      "registry": "n/d",
+      "notes": "Provável ancestral comum com o Caracu e o Mocho Nacional"
+    },
+    {
+      "breed": "Limousin",
+      "group": "Taurina",
+      "origin": "França",
+      "purpose": "Corte",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Lincoln Red",
+      "group": "n/d",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Maine-Anjou",
+      "group": "Taurina",
+      "origin": "França",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": "Próxima ao tipo Shorthorn"
+    },
+    {
+      "breed": "Marchigiana",
+      "group": "Taurina",
+      "origin": "Itália",
+      "purpose": "Corte",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Mocho Nacional",
+      "group": "Taurina",
+      "origin": "Brasil (Sudeste)",
+      "purpose": "n/d",
+      "registry": "n/d",
+      "notes": "Raça local em risco de extinção"
+    },
+    {
+      "breed": "Murray Grey",
+      "group": "Taurina",
+      "origin": "Austrália",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Nelore",
+      "group": "Zebuína",
+      "origin": "Índia (tipo Ongole), formada no Brasil",
+      "purpose": "Corte",
+      "registry": "ABCZ",
+      "notes": "Raça predominante no país"
+    },
+    {
+      "breed": "Normando",
+      "group": "Taurina",
+      "origin": "Noroeste da Europa",
+      "purpose": "Corte e leite",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Pantaneiro",
+      "group": "Taurina",
+      "origin": "Brasil (Pantanal), de ascendência ibérica",
+      "purpose": "Corte e leite",
+      "registry": "n/d",
+      "notes": "Raça local em risco de extinção"
+    },
+    {
+      "breed": "Pardo-Suíço",
+      "group": "Taurina",
+      "origin": "Europa",
+      "purpose": "Leite",
+      "registry": "Associação Brasileira de Criadores de Gado Pardo-Suíço",
+      "notes": "Há também linhagem de corte"
+    },
+    {
+      "breed": "Pinzgauer",
+      "group": "Taurina",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Pitangueiras",
+      "group": "Composta",
+      "origin": "Brasil (Pitangueiras, SP)",
+      "purpose": "Leite e corte",
+      "registry": "ANC Herd-Book Collares",
+      "notes": "5/8 Red Poll e 3/8 zebu (Guzerá); mocha"
+    },
+    {
+      "breed": "Punganur",
+      "group": "Zebuína",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "ABCZ",
+      "notes": "Pequeno porte e pouca expressão comercial"
+    },
+    {
+      "breed": "Purunã",
+      "group": "Composta",
+      "origin": "Brasil",
+      "purpose": "Corte",
+      "registry": "Associação dos Criadores de Bovino Purunã",
+      "notes": "1/4 Charolês, 1/4 Caracu, 1/4 Angus e 1/4 Canchim"
+    },
+    {
+      "breed": "Red Poll",
+      "group": "Taurina",
+      "origin": "Ilhas Britânicas",
+      "purpose": "Corte e leite",
+      "registry": "ANC Herd-Book Collares",
+      "notes": "Mocha"
+    },
+    {
+      "breed": "Retinta",
+      "group": "Taurina",
+      "origin": "Espanha",
+      "purpose": "Corte",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Salers",
+      "group": "Taurina",
+      "origin": "França (Auvérnia)",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Santa Gertrudis",
+      "group": "Composta",
+      "origin": "Estados Unidos",
+      "purpose": "Corte",
+      "registry": "Associação Brasileira de Santa Gertrudis",
+      "notes": "5/8 Shorthorn e 3/8 Brahman"
+    },
+    {
+      "breed": "Senepol",
+      "group": "Taurina",
+      "origin": "Ilha de Saint Croix, Ilhas Virgens",
+      "purpose": "Corte",
+      "registry": "Associação Brasileira de Criadores de Bovinos Senepol",
+      "notes": "Mocha, adaptada ao clima tropical"
+    },
+    {
+      "breed": "Shorthorn",
+      "group": "Taurina",
+      "origin": "Noroeste da Europa",
+      "purpose": "Corte",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Simbrasil",
+      "group": "Composta",
+      "origin": "n/d",
+      "purpose": "Corte",
+      "registry": "Associação Brasileira de Criadores das Raças Simental e Simbrasil",
+      "notes": "5/8 Simental e 3/8 Brahman ou Nelore"
+    },
+    {
+      "breed": "Simental",
+      "group": "Taurina",
+      "origin": "Suíça e Alemanha",
+      "purpose": "Corte e leite",
+      "registry": "Associação Brasileira de Criadores das Raças Simental e Simbrasil",
+      "notes": ""
+    },
+    {
+      "breed": "Sindi",
+      "group": "Zebuína",
+      "origin": "Subcontinente indiano",
+      "purpose": "Corte e leite",
+      "registry": "ABCZ",
+      "notes": "Porte pequeno; derivada do Red Sindhi"
+    },
+    {
+      "breed": "South Devon",
+      "group": "Taurina",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Speckle Park",
+      "group": "n/d",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Sueca Vermelha",
+      "group": "Taurina",
+      "origin": "Suécia",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Tabapuã",
+      "group": "Zebuína",
+      "origin": "Brasil",
+      "purpose": "Corte",
+      "registry": "ABCZ",
+      "notes": "Formada de Mocho Nacional, Indubrasil, Nelore e Guzerá"
+    },
+    {
+      "breed": "Tarentaise",
+      "group": "n/d",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Texas Longhorn",
+      "group": "Taurina",
+      "origin": "Estados Unidos",
+      "purpose": "n/d",
+      "registry": "ANC Herd-Book Collares",
+      "notes": ""
+    },
+    {
+      "breed": "Ultrablack",
+      "group": "n/d",
+      "origin": "n/d",
+      "purpose": "n/d",
+      "registry": "Associação Brasileira de Angus",
+      "notes": ""
+    },
+    {
+      "breed": "Wagyu",
+      "group": "Taurina",
+      "origin": "Japão",
+      "purpose": "Corte",
+      "registry": "Associação Brasileira de Criadores de Bovino da Raça Wagyu",
+      "notes": "Selecionada para marmoreio"
+    }
+  ],
+  "meta": {
+    "title": "Raças de bovinos do Brasil - Free Download",
+    "description": "Raças bovinas registradas ou documentadas no Brasil, com grupo, origem, aptidão e entidade de registro. Contains 65 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Raças de bovinos do Brasil | ListBase",
+    "seo_description": "Download Raças de bovinos do Brasil — 65 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 65 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_ra%C3%A7as_de_bovinos_do_Brasil"
+    ]
+  }
+}

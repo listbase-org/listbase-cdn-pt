@@ -1,12 +1,12 @@
 {
   "lang": "pt",
-  "generated": "2026-12-28T02:24:49.980Z",
-  "total_datasets": 669,
-  "total_records": 768480,
+  "generated": "2026-12-29T02:20:31.926Z",
+  "total_datasets": 670,
+  "total_records": 768545,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -268,6 +268,33 @@
         "xlsx": {
           "name": "pt-br-producao-cafe-por-estado_PT.xlsx",
           "size": 7022
+        }
+      }
+    },
+    {
+      "id": "pt-br-racas-de-bovinos",
+      "name": "Raças de bovinos do Brasil",
+      "category": "agriculture",
+      "record_count": 65,
+      "columns": [
+        "breed",
+        "group",
+        "origin",
+        "purpose",
+        "registry",
+        "notes"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_ra%C3%A7as_de_bovinos_do_Brasil",
+      "updated": "2026-12",
+      "size": 15403,
+      "files": {
+        "csv": {
+          "name": "pt-br-racas-de-bovinos_PT.csv",
+          "size": 6340
+        },
+        "xlsx": {
+          "name": "pt-br-racas-de-bovinos_PT.xlsx",
+          "size": 9986
         }
       }
     },
