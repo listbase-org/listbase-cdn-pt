@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-29T02:20:42.285Z",
-  "total_datasets": 671,
-  "total_records": 768557,
+  "generated": "2026-12-29T02:20:51.938Z",
+  "total_datasets": 672,
+  "total_records": 768586,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -1176,6 +1176,30 @@
         "xlsx": {
           "name": "pt-br-anos-de-estudo-por-unidade-federativa-2024_PT.xlsx",
           "size": 7436
+        }
+      }
+    },
+    {
+      "id": "pt-br-enem-inscricoes-por-ano",
+      "name": "Enem – inscrições e taxas de inscrição por ano",
+      "category": "education",
+      "record_count": 29,
+      "columns": [
+        "year",
+        "confirmed_registrations",
+        "registration_fee"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Exame_Nacional_do_Ensino_M%C3%A9dio",
+      "updated": "2026-12",
+      "size": 4970,
+      "files": {
+        "csv": {
+          "name": "pt-br-enem-inscricoes-por-ano_PT.csv",
+          "size": 746
+        },
+        "xlsx": {
+          "name": "pt-br-enem-inscricoes-por-ano_PT.xlsx",
+          "size": 7494
         }
       }
     },

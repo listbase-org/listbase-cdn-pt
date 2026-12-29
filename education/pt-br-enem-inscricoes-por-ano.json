@@ -1,0 +1,186 @@
+{
+  "id": "pt-br-enem-inscricoes-por-ano",
+  "name": "Enem – inscrições e taxas de inscrição por ano",
+  "title": "Enem – inscrições e taxas de inscrição por ano",
+  "description": "Número de inscritos confirmados em cada edição do Exame Nacional do Ensino Médio (Enem), no Brasil, e taxa de inscrição nos anos informados pela fonte.",
+  "category": "education",
+  "source": "https://pt.wikipedia.org/wiki/Exame_Nacional_do_Ensino_M%C3%A9dio",
+  "source_url": "https://pt.wikipedia.org/wiki/Exame_Nacional_do_Ensino_M%C3%A9dio",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "confirmed_registrations",
+      "label": "Confirmed Registrations",
+      "type": "string"
+    },
+    {
+      "key": "registration_fee",
+      "label": "Registration Fee",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "2026",
+      "confirmed_registrations": "5 051 345",
+      "registration_fee": ""
+    },
+    {
+      "year": "2025",
+      "confirmed_registrations": "4 811 338",
+      "registration_fee": ""
+    },
+    {
+      "year": "2024",
+      "confirmed_registrations": "4 325 960",
+      "registration_fee": ""
+    },
+    {
+      "year": "2023",
+      "confirmed_registrations": "3 933 970",
+      "registration_fee": "R$85"
+    },
+    {
+      "year": "2022",
+      "confirmed_registrations": "3 409 682",
+      "registration_fee": "R$85"
+    },
+    {
+      "year": "2021",
+      "confirmed_registrations": "4 004 764",
+      "registration_fee": "R$85"
+    },
+    {
+      "year": "2020",
+      "confirmed_registrations": "5 783 357",
+      "registration_fee": "R$85"
+    },
+    {
+      "year": "2019",
+      "confirmed_registrations": "5 095 308",
+      "registration_fee": "R$85"
+    },
+    {
+      "year": "2018",
+      "confirmed_registrations": "5 513 662",
+      "registration_fee": "R$82"
+    },
+    {
+      "year": "2017",
+      "confirmed_registrations": "6 731 186",
+      "registration_fee": "R$82"
+    },
+    {
+      "year": "2016",
+      "confirmed_registrations": "8 627 371",
+      "registration_fee": "R$68"
+    },
+    {
+      "year": "2015",
+      "confirmed_registrations": "7 792 025",
+      "registration_fee": "R$63"
+    },
+    {
+      "year": "2014",
+      "confirmed_registrations": "8 722 290",
+      "registration_fee": "R$35"
+    },
+    {
+      "year": "2013",
+      "confirmed_registrations": "7 173 574",
+      "registration_fee": "R$35"
+    },
+    {
+      "year": "2012",
+      "confirmed_registrations": "5 791 332",
+      "registration_fee": "R$35"
+    },
+    {
+      "year": "2011",
+      "confirmed_registrations": "5 380 857",
+      "registration_fee": "R$35"
+    },
+    {
+      "year": "2010",
+      "confirmed_registrations": "4 626 094",
+      "registration_fee": "R$35"
+    },
+    {
+      "year": "2009",
+      "confirmed_registrations": "4 148 721",
+      "registration_fee": "R$35"
+    },
+    {
+      "year": "2008",
+      "confirmed_registrations": "4 018 070",
+      "registration_fee": ""
+    },
+    {
+      "year": "2007",
+      "confirmed_registrations": "3 568 592",
+      "registration_fee": ""
+    },
+    {
+      "year": "2006",
+      "confirmed_registrations": "3 742 827",
+      "registration_fee": ""
+    },
+    {
+      "year": "2005",
+      "confirmed_registrations": "3 004 491",
+      "registration_fee": ""
+    },
+    {
+      "year": "2004",
+      "confirmed_registrations": "1 552 316",
+      "registration_fee": ""
+    },
+    {
+      "year": "2003",
+      "confirmed_registrations": "1 882 393",
+      "registration_fee": ""
+    },
+    {
+      "year": "2002",
+      "confirmed_registrations": "1 829 170",
+      "registration_fee": ""
+    },
+    {
+      "year": "2001",
+      "confirmed_registrations": "1 624 131",
+      "registration_fee": ""
+    },
+    {
+      "year": "2000",
+      "confirmed_registrations": "390 180",
+      "registration_fee": ""
+    },
+    {
+      "year": "1999",
+      "confirmed_registrations": "346 819",
+      "registration_fee": ""
+    },
+    {
+      "year": "1998",
+      "confirmed_registrations": "157 221",
+      "registration_fee": ""
+    }
+  ],
+  "meta": {
+    "title": "Enem – inscrições e taxas de inscrição por ano - Free Download",
+    "description": "Número de inscritos confirmados em cada edição do Exame Nacional do Ensino Médio (Enem), no Brasil, e taxa de inscrição nos anos informados pela fonte. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Enem – inscrições e taxas de inscrição por ano | ListBase",
+    "seo_description": "Download Enem – inscrições e taxas de inscrição por ano — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Exame_Nacional_do_Ensino_M%C3%A9dio"
+    ]
+  }
+}
