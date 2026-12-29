@@ -1,0 +1,101 @@
+{
+  "id": "pt-br-praias-e-marinas-bandeira-azul",
+  "name": "Praias e marinas com Bandeira Azul no Brasil",
+  "title": "Praias e marinas com Bandeira Azul no Brasil",
+  "description": "Praias e marinas brasileiras listadas com a Bandeira Azul, indicando o município e o estado de cada uma.",
+  "category": "tourism",
+  "source": "https://pt.wikipedia.org/wiki/Bandeira_azul",
+  "source_url": "https://pt.wikipedia.org/wiki/Bandeira_azul",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "beach_or_marina",
+      "label": "Beach Or Marina",
+      "type": "string"
+    },
+    {
+      "key": "municipality",
+      "label": "Municipality",
+      "type": "string"
+    },
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "beach_or_marina": "Lagoa do Peri",
+      "municipality": "Florianópolis",
+      "state": "Santa Catarina"
+    },
+    {
+      "beach_or_marina": "Marina Costabella",
+      "municipality": "Angra dos Reis",
+      "state": "Rio de Janeiro"
+    },
+    {
+      "beach_or_marina": "Marinas Nacionais",
+      "municipality": "Guarujá",
+      "state": "São Paulo"
+    },
+    {
+      "beach_or_marina": "Praia Grande",
+      "municipality": "Penha",
+      "state": "Santa Catarina"
+    },
+    {
+      "beach_or_marina": "Palmas",
+      "municipality": "Governador Celso Ramos",
+      "state": "Santa Catarina"
+    },
+    {
+      "beach_or_marina": "Praia do Tombo",
+      "municipality": "Guarujá",
+      "state": "São Paulo"
+    },
+    {
+      "beach_or_marina": "Prainha",
+      "municipality": "Rio de Janeiro",
+      "state": "Rio de Janeiro"
+    },
+    {
+      "beach_or_marina": "Estaleiro",
+      "municipality": "Balneário Camboriú",
+      "state": "Santa Catarina"
+    },
+    {
+      "beach_or_marina": "Estaleirinho",
+      "municipality": "Balneário Camboriú",
+      "state": "Santa Catarina"
+    },
+    {
+      "beach_or_marina": "Ponta de Nossa Senhora do Guadalupe",
+      "municipality": "Salvador",
+      "state": "Bahia"
+    },
+    {
+      "beach_or_marina": "Guarajuba",
+      "municipality": "Camaçari",
+      "state": "Bahia"
+    },
+    {
+      "beach_or_marina": "Itacimirim",
+      "municipality": "Camaçari",
+      "state": "Bahia"
+    }
+  ],
+  "meta": {
+    "title": "Praias e marinas com Bandeira Azul no Brasil - Free Download",
+    "description": "Praias e marinas brasileiras listadas com a Bandeira Azul, indicando o município e o estado de cada uma. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Praias e marinas com Bandeira Azul no Brasil | ListBase",
+    "seo_description": "Download Praias e marinas com Bandeira Azul no Brasil — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Bandeira_azul"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-29T02:20:31.926Z",
-  "total_datasets": 670,
-  "total_records": 768545,
+  "generated": "2026-12-29T02:20:42.285Z",
+  "total_datasets": 671,
+  "total_records": 768557,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "transport",
@@ -21860,6 +21860,30 @@
         "xlsx": {
           "name": "pt-br-patrimonio-mundial_PT.xlsx",
           "size": 18275
+        }
+      }
+    },
+    {
+      "id": "pt-br-praias-e-marinas-bandeira-azul",
+      "name": "Praias e marinas com Bandeira Azul no Brasil",
+      "category": "tourism",
+      "record_count": 12,
+      "columns": [
+        "beach_or_marina",
+        "municipality",
+        "state"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Bandeira_azul",
+      "updated": "2026-12",
+      "size": 2976,
+      "files": {
+        "csv": {
+          "name": "pt-br-praias-e-marinas-bandeira-azul_PT.csv",
+          "size": 596
+        },
+        "xlsx": {
+          "name": "pt-br-praias-e-marinas-bandeira-azul_PT.xlsx",
+          "size": 7135
         }
       }
     },
