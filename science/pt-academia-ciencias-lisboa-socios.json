@@ -1,0 +1,311 @@
+{
+  "id": "pt-academia-ciencias-lisboa-socios",
+  "name": "Sócios efetivos da Classe de Ciências da Academia das Ciências de Lisboa",
+  "title": "Sócios efetivos da Classe de Ciências da Academia das Ciências de Lisboa",
+  "description": "Membros efetivos da Classe de Ciências da Academia das Ciências de Lisboa, com a respetiva secção e o ano de eleição.",
+  "category": "science",
+  "source": "https://pt.wikipedia.org/wiki/Academia_das_Ci%C3%AAncias_de_Lisboa",
+  "source_url": "https://pt.wikipedia.org/wiki/Academia_das_Ci%C3%AAncias_de_Lisboa",
+  "updated": "2026-12",
+  "record_count": 54,
+  "columns": [
+    {
+      "key": "section",
+      "label": "Section",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "election_year",
+      "label": "Election Year",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "section": "1.ª Secção; Matemática",
+      "name": "João Paulo Dias",
+      "election_year": "2007"
+    },
+    {
+      "section": "1.ª Secção; Matemática",
+      "name": "José Francisco Rodrigues",
+      "election_year": "2009"
+    },
+    {
+      "section": "1.ª Secção; Matemática",
+      "name": "João Filipe Queiró",
+      "election_year": "2015"
+    },
+    {
+      "section": "1.ª Secção; Matemática",
+      "name": "Hugo Beirão da Veiga",
+      "election_year": "2017"
+    },
+    {
+      "section": "1.ª Secção; Matemática",
+      "name": "Maria Ivette Gomes",
+      "election_year": "2018"
+    },
+    {
+      "section": "1.ª Secção; Matemática",
+      "name": "Fernando Ferreira",
+      "election_year": "2022"
+    },
+    {
+      "section": "1.ª Secção; Matemática",
+      "name": "Eduardo Marques de Sá",
+      "election_year": "2023"
+    },
+    {
+      "section": "2.ª Secção; Física",
+      "name": "Filipe Duarte Santos",
+      "election_year": "1999"
+    },
+    {
+      "section": "2.ª Secção; Física",
+      "name": "Paulo Peixeiro de Freitas",
+      "election_year": "2016"
+    },
+    {
+      "section": "2.ª Secção; Física",
+      "name": "António Amorim Barbosa",
+      "election_year": "2020"
+    },
+    {
+      "section": "2.ª Secção; Física",
+      "name": "João Pedro Conde",
+      "election_year": "2022"
+    },
+    {
+      "section": "2.ª Secção; Física",
+      "name": "Nuno Peres",
+      "election_year": "2022"
+    },
+    {
+      "section": "2.ª Secção; Física",
+      "name": "Luís Carlos",
+      "election_year": "2023"
+    },
+    {
+      "section": "2.ª Secção; Física",
+      "name": "Luís de Oliveira e Silva",
+      "election_year": "2024"
+    },
+    {
+      "section": "3.ª Secção; Química",
+      "name": "Armando Pombeiro",
+      "election_year": "1988"
+    },
+    {
+      "section": "3.ª Secção; Química",
+      "name": "António Varandas",
+      "election_year": "2020"
+    },
+    {
+      "section": "3.ª Secção; Química",
+      "name": "João Rocha",
+      "election_year": "2020"
+    },
+    {
+      "section": "3.ª Secção; Química",
+      "name": "José Galhardas de Moura",
+      "election_year": "2020"
+    },
+    {
+      "section": "3.ª Secção; Química",
+      "name": "José Abrunheiro da Silva Cavaleiro",
+      "election_year": "2023"
+    },
+    {
+      "section": "3.ª Secção; Química",
+      "name": "José Luís Figueiredo",
+      "election_year": "2023"
+    },
+    {
+      "section": "3.ª Secção; Química",
+      "name": "Victor Lobo",
+      "election_year": "2023"
+    },
+    {
+      "section": "4.ª Secção; Ciências da Terra; e do Espaço",
+      "name": "Miguel Telles Antunes",
+      "election_year": "2000"
+    },
+    {
+      "section": "4.ª Secção; Ciências da Terra; e do Espaço",
+      "name": "António Ribeiro",
+      "election_year": "2000"
+    },
+    {
+      "section": "4.ª Secção; Ciências da Terra; e do Espaço",
+      "name": "José Pereira Osório",
+      "election_year": "2013"
+    },
+    {
+      "section": "4.ª Secção; Ciências da Terra; e do Espaço",
+      "name": "Manuel Lemos de Sousa",
+      "election_year": "2014"
+    },
+    {
+      "section": "4.ª Secção; Ciências da Terra; e do Espaço",
+      "name": "Fernando Barriga",
+      "election_year": "2020"
+    },
+    {
+      "section": "4.ª Secção; Ciências da Terra; e do Espaço",
+      "name": "Miguel Miranda",
+      "election_year": "2022"
+    },
+    {
+      "section": "4.ª Secção; Ciências da Terra; e do Espaço",
+      "name": "José Miguel Cardoso Pereira",
+      "election_year": "2022"
+    },
+    {
+      "section": "5.ª Secção; Ciências Biológicas",
+      "name": "Maria Salomé Pais",
+      "election_year": "2005"
+    },
+    {
+      "section": "5.ª Secção; Ciências Biológicas",
+      "name": "Rui Malhó",
+      "election_year": "2016"
+    },
+    {
+      "section": "5.ª Secção; Ciências Biológicas",
+      "name": "Cecília Leão",
+      "election_year": "2019"
+    },
+    {
+      "section": "5.ª Secção; Ciências Biológicas",
+      "name": "Helena Santos",
+      "election_year": "2019"
+    },
+    {
+      "section": "5.ª Secção; Ciências Biológicas",
+      "name": "Ricardo Serrão Santos",
+      "election_year": "2022"
+    },
+    {
+      "section": "5.ª Secção; Ciências Biológicas",
+      "name": "Nuno Ferrand",
+      "election_year": "2022"
+    },
+    {
+      "section": "5.ª Secção; Ciências Biológicas",
+      "name": "Isabel Sá-Correia",
+      "election_year": "2023"
+    },
+    {
+      "section": "6.ª Secção; Ciências Médicas; e da Saúde",
+      "name": "José Manuel Toscano Rico",
+      "election_year": "1988"
+    },
+    {
+      "section": "6.ª Secção; Ciências Médicas; e da Saúde",
+      "name": "Alexandre Castro Caldas",
+      "election_year": "2017"
+    },
+    {
+      "section": "6.ª Secção; Ciências Médicas; e da Saúde",
+      "name": "Jorge Soares",
+      "election_year": "2020"
+    },
+    {
+      "section": "6.ª Secção; Ciências Médicas; e da Saúde",
+      "name": "Manuel Sobrinho Simões",
+      "election_year": "2022"
+    },
+    {
+      "section": "6.ª Secção; Ciências Médicas; e da Saúde",
+      "name": "José Pereira Miguel",
+      "election_year": "2024"
+    },
+    {
+      "section": "7.ª Secção; Ciências da Engenharia; e Outras Ciências Aplicadas",
+      "name": "Manuela Chaves",
+      "election_year": "2001"
+    },
+    {
+      "section": "7.ª Secção; Ciências da Engenharia; e Outras Ciências Aplicadas",
+      "name": "Luís Aires-Barros",
+      "election_year": "2010"
+    },
+    {
+      "section": "7.ª Secção; Ciências da Engenharia; e Outras Ciências Aplicadas",
+      "name": "Carlos de Sousa Oliveira",
+      "election_year": "2022"
+    },
+    {
+      "section": "7.ª Secção; Ciências da Engenharia; e Outras Ciências Aplicadas",
+      "name": "Rui Martins",
+      "election_year": "2022"
+    },
+    {
+      "section": "7.ª Secção; Ciências da Engenharia; e Outras Ciências Aplicadas",
+      "name": "António Reis",
+      "election_year": "2022"
+    },
+    {
+      "section": "7.ª Secção; Ciências da Engenharia; e Outras Ciências Aplicadas",
+      "name": "Hélder Rodrigues",
+      "election_year": "2023"
+    },
+    {
+      "section": "7.ª Secção; Ciências da Engenharia; e Outras Ciências Aplicadas",
+      "name": "Paulo Tavares de Castro",
+      "election_year": "2023"
+    },
+    {
+      "section": "8.ª Secção; Ciências e Tecnologias; da Informação",
+      "name": "Carlos Salema",
+      "election_year": "2007"
+    },
+    {
+      "section": "8.ª Secção; Ciências e Tecnologias; da Informação",
+      "name": "José Fonseca de Moura",
+      "election_year": "2022"
+    },
+    {
+      "section": "8.ª Secção; Ciências e Tecnologias; da Informação",
+      "name": "Mário Figueiredo",
+      "election_year": "2023"
+    },
+    {
+      "section": "9.ª Secção; Tecnologias, Conhecimento; e Sociedade",
+      "name": "Rui Vilela Mendes",
+      "election_year": "2008"
+    },
+    {
+      "section": "9.ª Secção; Tecnologias, Conhecimento; e Sociedade",
+      "name": "Henrique Leitão",
+      "election_year": "2015"
+    },
+    {
+      "section": "9.ª Secção; Tecnologias, Conhecimento; e Sociedade",
+      "name": "João Queiroz e Melo",
+      "election_year": "2017"
+    },
+    {
+      "section": "9.ª Secção; Tecnologias, Conhecimento; e Sociedade",
+      "name": "João Luís Cardoso",
+      "election_year": "2022"
+    }
+  ],
+  "meta": {
+    "title": "Sócios efetivos da Classe de Ciências da Academia das Ciências de Lisboa - Free Download",
+    "description": "Membros efetivos da Classe de Ciências da Academia das Ciências de Lisboa, com a respetiva secção e o ano de eleição. Contains 54 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sócios efetivos da Classe de Ciências da Academia das Ciências de Lisboa | ListBase",
+    "seo_description": "Download Sócios efetivos da Classe de Ciências da Academia das Ciências de Lisboa — 54 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 54 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Academia_das_Ci%C3%AAncias_de_Lisboa"
+    ]
+  }
+}

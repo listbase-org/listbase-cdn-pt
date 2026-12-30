@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-30T02:24:41.679Z",
-  "total_datasets": 674,
-  "total_records": 768678,
+  "generated": "2026-12-30T02:24:53.919Z",
+  "total_datasets": 675,
+  "total_records": 768732,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "society",
@@ -17648,6 +17648,30 @@
         "xlsx": {
           "name": "pt-viseu-aeroportos_PT.xlsx",
           "size": 8139
+        }
+      }
+    },
+    {
+      "id": "pt-academia-ciencias-lisboa-socios",
+      "name": "Sócios efetivos da Classe de Ciências da Academia das Ciências de Lisboa",
+      "category": "science",
+      "record_count": 54,
+      "columns": [
+        "section",
+        "name",
+        "election_year"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Academia_das_Ci%C3%AAncias_de_Lisboa",
+      "updated": "2026-12",
+      "size": 9328,
+      "files": {
+        "csv": {
+          "name": "pt-academia-ciencias-lisboa-socios_PT.csv",
+          "size": 3896
+        },
+        "xlsx": {
+          "name": "pt-academia-ciencias-lisboa-socios_PT.xlsx",
+          "size": 8345
         }
       }
     },
