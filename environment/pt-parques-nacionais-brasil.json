@@ -1,0 +1,664 @@
+{
+  "id": "pt-parques-nacionais-brasil",
+  "name": "Parques nacionais do Brasil",
+  "title": "Parques nacionais do Brasil",
+  "description": "Lista dos parques nacionais do Brasil, com localização, data de criação, área, visitantes e descrição.",
+  "category": "environment",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_parques_nacionais_do_Brasil",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_parques_nacionais_do_Brasil",
+  "updated": "2026-12",
+  "record_count": 76,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "created",
+      "label": "Created",
+      "type": "string"
+    },
+    {
+      "key": "area",
+      "label": "Area",
+      "type": "string"
+    },
+    {
+      "key": "visitors_2021",
+      "label": "Visitors 2021",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Acari",
+      "location": "Amazonas",
+      "created": "11 de maio de 2016",
+      "area": "896 436 hectares (8 964,4 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "O parque se destaca por sua beleza cênica e potencial ecoturístico e científico, comportando a maior cachoeira da região e diversas corredeiras, e tem como objetivos proteger a diversidade biológica de parte dos rios Acari, Camaiú, Sucunduri, Abacaxis e de seus afluentes."
+    },
+    {
+      "name": "Alto Cariri",
+      "location": "Bahia",
+      "created": "11 de junho de 2010",
+      "area": "19 238,02 hectares (192,4 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Um dos últimos fragmentos de Mata Atlântica do sudoeste da Bahia, também o único lugar onde ainda ocorre o muriqui-do-norte neste estado."
+    },
+    {
+      "name": "Amazônia",
+      "location": "Pará",
+      "created": "12 de fevereiro de 1974",
+      "area": "1 084 895,62 hectares (10 849,0 km2)",
+      "visitors_2021": "1 111",
+      "description": "Localizado ao longo do rio Tapajós, tem como objetivo preservar trechos consideráveis da Floresta Amazônica na região, sendo criado na mesma época da construção da Transamazônica. É habitat de muitas espécies ameaçadas de extinção, como a ararajuba, e nele se localizam inúmeras nascentes dos tributários do rio Tapajós."
+    },
+    {
+      "name": "Anavilhanas",
+      "location": "Amazonas",
+      "created": "2 de junho de 1981",
+      "area": "340 831,53 hectares (3 408,3 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Um dos mais internacionalmente conhecidos parques amazônicos, preserva importantes ecossistemas ao longo do rio Negro, próximo à cidade de Manaus. Foi criado inicialmente como estação ecológica. Umas das maiores atrações são as praias que aparecem no período da seca e trilhas aquáticas pela mata de igapó."
+    },
+    {
+      "name": "Aparados da Serra",
+      "location": "Rio Grande do Sul; Santa Catarina",
+      "created": "17 de dezembro de 1959",
+      "area": "13 141,05 hectares (131,4 km2)",
+      "visitors_2021": "256 930",
+      "description": "Localizado na Serra Gaúcha, preserva consideráveis porções da Mata Atlântica, e apresenta inúmeros paredões de até 700 m de altura, que conferem notável beleza cênica ao parque.É habitat de inúmeros animais ameaçados de extinção na Mata Atlântica, como o papagaio-do-peito-roxo e a onça-parda."
+    },
+    {
+      "name": "Araguaia",
+      "location": "Tocantins",
+      "created": "31 de dezembro de 1959",
+      "area": "555 517,83 hectares (5 555,2 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Localizado na parte norte da Ilha do Bananal, o parque preserva importantes porções do Cerrado e ecossistemas do rio Araguaia. Parte do parque está incluído na Terra Indígena Inãwébohona."
+    },
+    {
+      "name": "Araucárias",
+      "location": "Santa Catarina",
+      "created": "19 de outubro de 2005",
+      "area": "12 841 hectares (128,4 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Tem como principal objetivo preservar remanescentes de Mata de Araucária em Santa Catarina. O parque encontra-se fechado para visitação."
+    },
+    {
+      "name": "Boa Nova",
+      "location": "Bahia",
+      "created": "11 de junho de 2010",
+      "area": "12 065,31 hectares (120,7 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Criado para proteger e regenerar a vegetação de transição entre Caatinga e Mata Atlântica, é possível ir de uma vegetação extremamente seca a uma floresta tropical úmida em apenas 15 km. Foi criado com um refúgio de vida silvestre de 15 024 hectares. A região já é visitada por observadores de aves desde a década de 1990, e é habitat do gravatazeiro, ave ameaçada endêmica da região."
+    },
+    {
+      "name": "Boqueirão da Onça",
+      "location": "Bahia",
+      "created": "5 de abril de 2018",
+      "area": "346 908,1 hectares (3 469,1 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "A a região do parque guarda a maior população de onças-pintadas da Caatinga. Na região de Boqueirão da Onça também se localizam a maior concentração de sítios arqueológicos do Brasil, totalizando cerca de 3 000 pontos, com inscrições rupestres datadas de 16 000 anos. O Parque Nacional faz parte de um mosaico de unidades de conservação, que inclui uma Área de Proteção Ambiental (APP), onde se localiza a Toca da Boa Vista, a maior caverna do hemisfério sul."
+    },
+    {
+      "name": "Brasília",
+      "location": "Distrito Federal",
+      "created": "29 de novembro de 1961",
+      "area": "42 355,54 hectares (423,6 km2)",
+      "visitors_2021": "229 119",
+      "description": "Criado logo após a fundação de Brasília, o objetivo é preservar o Cerrado e mananciais próximos a essa cidade, e tem sua criação diretamente ligada à fundação da capital do Brasil. Nele se localiza a represa Santa Maria, que abastece 25% da área urbana. É habitat de inúmeras espécies ameaçadas do Cerrado, como o lobo-guará, o tatu-canastra, o tamanduá-bandeira e o papagaio-galego."
+    },
+    {
+      "name": "Cabo Orange",
+      "location": "Amapá",
+      "created": "15 de julho de 1980",
+      "area": "657 318,06 hectares (6 573,2 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Protegendo grandes porções de floresta, junto com outras unidades de conservação, forma um complexo de áreas protegidas do extremo norte do Brasil. Nele se encontra o rio Oiapoque, o ponto mais ao norte do Brasil."
+    },
+    {
+      "name": "Campos Amazônicos",
+      "location": "Amazonas; Rondônia",
+      "created": "21 de junho de 2006",
+      "area": "961 317,77 hectares (9 613,2 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Unidade de conservação de encraves de Cerrado na Floresta Amazônica, às margens do rio Roosevelt. Já possui intensa visitação, principalmente de turistas estrangeiros."
+    },
+    {
+      "name": "Campos Ferruginosos",
+      "location": "Pará",
+      "created": "5 de junho de 2017",
+      "area": "79 086,04 hectares (790,9 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "É o maior parque de cavernas em áreas ferríferas do Brasil, com cerca de 350 cavernas, conferindo ao parque, além de importância ecológica, importância arqueológica. Grande parte do parque está preservada, mas há áreas alteradas pelo homem, em diferentes estágios de sucessão ecológica."
+    },
+    {
+      "name": "Campos Gerais",
+      "location": "Paraná",
+      "created": "23 de março de 2006",
+      "area": "21 298,91 hectares (213,0 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Criado com o objetivo de preservar remanescentes de Mata de Araucária e Campos Sulinos do Paraná."
+    },
+    {
+      "name": "Caparaó",
+      "location": "Espírito Santo; Minas Gerais",
+      "created": "24 de maio de 1961",
+      "area": "31 762,93 hectares (317,6 km2)",
+      "visitors_2021": "28 933",
+      "description": "Localizado entre os estados de Minas Gerais e Espírito Santo, o parque se caracteriza pelo relevo acidentado, destacando-se o ponto mais alto da região sudeste, o Pico da Bandeira. Protege ecossistemas de altitude da Mata Atlântica, como os campos rupestres."
+    },
+    {
+      "name": "Catimbau",
+      "location": "Pernambuco",
+      "created": "13 de dezembro de 2002",
+      "area": "62 294,14 hectares (622,9 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Unidade de conservação que abrange áreas de Caatinga do interior de Pernambuco, sendo integrante dos corredores ecológicos desse bioma. Dentro da área do parque existem inúmeras formações rochosas criadas por erosão eólica e paredões de arenito. Existem pinturas rupestres na área do parque, conhecidas por Tradição Nordeste e Tradição Agreste."
+    },
+    {
+      "name": "Cavernas do Peruaçu",
+      "location": "Minas Gerais",
+      "created": "21 de setembro de 1999",
+      "area": "56 448,32 hectares (564,5 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Preserva considerável trecho de Cerrado no noroeste de Minas Gerais, incluindo também importantes sítios arqueológicos, cavernas e cânions ao longo do vale do rio Peruaçu."
+    },
+    {
+      "name": "Chapada das Mesas",
+      "location": "Maranhão",
+      "created": "12 de dezembro de 2005",
+      "area": "159 951,62 hectares (1 599,5 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Conhecido principalmente por suas cachoeiras, o parque foi criado para preservar importantes trechos de Cerrado do sul do Maranhão. Entretanto, o parque ainda se encontra oficialmente fechado para visitação."
+    },
+    {
+      "name": "Chapada Diamantina",
+      "location": "Bahia",
+      "created": "17 de setembro de 1985",
+      "area": "152 141,87 hectares (1 521,4 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Localizado no sertão baiano, o parque é importante na conservação da Caatinga, mas também possui trechos de Mata Atlântica e Cerrado, sendo uma importante Reserva da Biosfera. Os tabuleiros e chapadas promovem considerável beleza cênica e são pontos turísticos do parque."
+    },
+    {
+      "name": "Chapada dos Guimarães",
+      "location": "Mato Grosso",
+      "created": "12 de abril de 1989",
+      "area": "32 769,55 hectares (327,7 km2)",
+      "visitors_2021": "135 090",
+      "description": "Próximo à cidade de Cuiabá, importante unidade de conservação do Cerrado, com vários pontos turísticos formados por chapadas, grutas e cachoeiras, como o Morro São Jerônimo e a Cidade de Pedra. Localizado na bacia do rio Paraguai, protege nascentes do rio Cuiabá. Já foram registrados mais de 400 espécies da fauna, entre elas a onça-pintada, o tamanduá-bandeira e o lobo-guará."
+    },
+    {
+      "name": "Chapada dos Veadeiros",
+      "location": "Goiás",
+      "created": "17 de novembro de 1961",
+      "area": "64 795,37 hectares (648,0 km2)",
+      "visitors_2021": "20 607",
+      "description": "Considerado um Patrimônio Mundial pela UNESCO, importante na conservação do Cerrado, preservando inúmeras nascentes de rios. Também possui antigos garimpos, protegendo parte do patrimônio histórico da região. Na fauna, destacam-se a presença de grandes mamíferos típicos do Cerrado como o cervo-do-pantanal, o tatu-canastra, a onça-pintada e o tamanduá-bandeira."
+    },
+    {
+      "name": "Descobrimento",
+      "location": "Bahia",
+      "created": "20 de abril de 1999",
+      "area": "22 693,97 hectares (226,9 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Faz parte de importante rede de unidades de conservação das florestas do sul da Bahia, criadas como homenagem aos 500 anos do Brasil, no ano 2000. Trata-se de unidade de conservação com extremo valor biológico."
+    },
+    {
+      "name": "Emas",
+      "location": "Goiás",
+      "created": "11 de janeiro de 1961",
+      "area": "132 642,07 hectares (1 326,4 km2)",
+      "visitors_2021": "1 367",
+      "description": "Atualmente é o maior fragmento de Cerrado do sudoeste de Goiás, sendo importante na conservação de mananciais e da flora e fauna do Cerrado. Localiza-se em um dos extremos da Serra dos Caiapós, com muitos chapadões, com áreas que podem ter até 800 m de altitude. É habitat de espécies típicas do Cerrado, como a ema e o tamanduá-bandeira."
+    },
+    {
+      "name": "Furna Feia",
+      "location": "Rio Grande do Norte",
+      "created": "5 de junho de 2012",
+      "area": "8 517,63 hectares (85,2 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Primeiro parque nacional do Rio Grande do Norte, tem cavernas como principal atração turística. Preserva parte do ecossistema da Caatinga."
+    },
+    {
+      "name": "Grande Sertão Veredas",
+      "location": "Minas Gerais; Bahia",
+      "created": "12 de abril de 1989",
+      "area": "230 853,42 hectares (2 308,5 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Uma importante unidade de conservação do Cerrado no extremo noroeste de Minas Gerais. Seu nome é uma homenagem ao romance de Guimarães Rosa."
+    },
+    {
+      "name": "Guaricana",
+      "location": "Paraná",
+      "created": "13 de outubro de 2014",
+      "area": "49 286,87 hectares (492,9 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Parque criado com o objetivo de proteger os remanescentes de Mata Atlântica da Serra do Mar paranaense."
+    },
+    {
+      "name": "Iguaçu",
+      "location": "Paraná",
+      "created": "10 de janeiro de 1939",
+      "area": "169 695,88 hectares (1 697,0 km2)",
+      "visitors_2021": "696 380",
+      "description": "O segundo parque a ser criado no Brasil, conhecido por suas cataratas no rio Iguaçu, podendo ter até 270 saltos dependendo do volume do rio, com quedas de até 80 m de altura. Nele também se localiza o rio Floriano, o único rio totalmente \"selvagem\" do sul do Brasil. Atualmente, é uma importante unidade de conservação, por ser o único grande fragmento de Mata Atlântica no oeste paranaense."
+    },
+    {
+      "name": "Ilha Grande",
+      "location": "Mato Grosso do Sul; Paraná",
+      "created": "30 de setembro de 1997",
+      "area": "76 033,12 hectares (760,3 km2)",
+      "visitors_2021": "3 405",
+      "description": "Preserva ilhas e várzeas ao longo do rio Paraná sendo a única porção desse rio não represada no Brasil, apresentando uma das maiores populações do cervo-do-pantanal fora do ecossistema pantaneiro. Foi criado em meio a pressão de ativistas pela preservação das várzeas do rio Paraná, logo após a construção da usina de Itaipu."
+    },
+    {
+      "name": "Itatiaia",
+      "location": "Minas Gerais; Rio de Janeiro",
+      "created": "14 de junho de 1937",
+      "area": "28 084,10 hectares (280,8 km2)",
+      "visitors_2021": "108 265",
+      "description": "O parque mais antigo do Brasil, localizado na Serra da Mantiqueira. Protege ecossistemas da Mata Atlântica, principalmente campos de altitude e nascentes de importantes rios da região sudeste, como o rio Paraíba do Sul. Nele está localizado o Pico das Agulhas Negras."
+    },
+    {
+      "name": "Jamanxim",
+      "location": "Pará",
+      "created": "13 de fevereiro de 2006",
+      "area": "859 797,04 hectares (8 598,0 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Parque recentemente criado no oeste do Pará, sofre problemas com a regularização fundiária, desmatamento e garimpo. Apesar disso, o parque abriga muitas espécies da fauna e flora amazônicos."
+    },
+    {
+      "name": "Jaú",
+      "location": "Amazonas",
+      "created": "20 de setembro de 1980",
+      "area": "2 367 333,44 hectares (23 673,3 km2)",
+      "visitors_2021": "1 112",
+      "description": "O segundo maior parque nacional do Brasil e um dos maiores do mundo, tem como objetivo proteger os ecossistemas da floresta Amazônica, assim como inúmeras comunidades tradicionais. Destaca-se por ser o único a proteger quase que totalmente uma bacia de rio de águas pretas, o rio Jaú. É reconhecido como Sítio do Patrimônio Mundial Natural e Reserva da Biosfera pela Unesco."
+    },
+    {
+      "name": "Jericoacoara",
+      "location": "Ceará",
+      "created": "4 de fevereiro de 2002",
+      "area": "8 862,89 hectares (88,6 km2)",
+      "visitors_2021": "1 669 277",
+      "description": "Foi criado para preservar ecossistemas marinhos, a partir de uma Área de Proteção Ambiental. Possui praias com considerável beleza cênica, e algumas formações rochosas peculiares, como a Pedra Furada."
+    },
+    {
+      "name": "Juruena",
+      "location": "Amazonas; Mato Grosso",
+      "created": "5 de junho de 2006",
+      "area": "1 958 203,56 hectares (19 582,0 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Criado no dia Mundial do Meio Ambiente, esse parque é integrante do Corredor de Conservação do Sul da Amazônia, que visa conter o avanço do desmatamento no arco do desflorestamento."
+    },
+    {
+      "name": "Lagoa do Peixe",
+      "location": "Rio Grande do Sul",
+      "created": "6 de novembro de 1986",
+      "area": "36 721,71 hectares (367,2 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Unidade de conservação que preserva ecossistemas costeiros dos Pampas e Mata Atlântica, importante na observação de aves. É considerado um Sítio Ramsar."
+    },
+    {
+      "name": "Lençóis Maranhenses",
+      "location": "Maranhão",
+      "created": "2 de junho de 1981",
+      "area": "156 605,72 hectares (1 566,1 km2)",
+      "visitors_2021": "280 878",
+      "description": "Protege ecossistemas marinhos das praias do litoral oriental do Maranhão. As dunas que estão no parque são importante ponto turístico, e cobrem cerca de 90 mil hectares do parque."
+    },
+    {
+      "name": "Mapinguari",
+      "location": "Amazonas; Rondônia",
+      "created": "5 de junho de 2008",
+      "area": "1 776 914,18 hectares (17 769,1 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Como muitos parques da região amazônica, sofre com situação fundiária não regularizada e desmatamento e mineração ilegais. Ainda assim, grande parte do parque ainda é coberta por vegetação nativa."
+    },
+    {
+      "name": "Marinho de Fernando de Noronha",
+      "location": "Pernambuco",
+      "created": "14 de setembro de 1988",
+      "area": "10 927,64 hectares (109,3 km2)",
+      "visitors_2021": "532 988",
+      "description": "Cobrindo maior parte da ilha de Fernando de Noronha, o parque foi criado com objetivo de proteger as espécies endêmicas da ilha e sítios de reprodução de aves marinhas."
+    },
+    {
+      "name": "Marinho das Ilhas dos Currais",
+      "location": "Paraná",
+      "created": "20 de junho de 2013",
+      "area": "1 359,69 hectares (13,6 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Quatro ilhas rochosas no litoral da cidade do Pontal do Paraná formam esse parque nacional que protege ecossistemas marinhos do sul do Brasil."
+    },
+    {
+      "name": "Marinho dos Abrolhos",
+      "location": "Bahia",
+      "created": "6 de abril de 1983",
+      "area": "87 942,03 hectares (879,4 km2)",
+      "visitors_2021": "4 545",
+      "description": "Com a finalidade de proteger ecossistemas marinhos e recifes de corais do litoral do sul da Bahia, serve como sítio de reprodução para a baleia-jubarte e tartarugas-marinhas."
+    },
+    {
+      "name": "Montanhas do Tumucumaque",
+      "location": "Amapá",
+      "created": "22 de agosto de 2002",
+      "area": "3 865 188,53 hectares (38 651,9 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Maior parque nacional do Brasil, junto aos parques nacionais da Serra do Divisor, do Cabo Orange, do Pico da Neblina e do Monte Roraima, o conjunto de parques nacionais fronteiriços da Amazônia brasileira."
+    },
+    {
+      "name": "Monte Pascoal",
+      "location": "Bahia",
+      "created": "20 de novembro de 1961",
+      "area": "22 383 hectares (223,8 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Localizado no sul da Bahia, nele se localiza a elevação avistada pelos portugueses quando chegaram ao Brasil, o Monte Pascoal. Parte do parque se sobrepõe com território Pataxó."
+    },
+    {
+      "name": "Monte Roraima",
+      "location": "Roraima",
+      "created": "28 de junho de 1989",
+      "area": "116 747,80 hectares (1 167,5 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Localizado na fronteira com a Venezuela e a Guiana, preserva parte da Amazônia no extremo norte do Brasil. O Monte Roraima é a maior atração turística ao parque."
+    },
+    {
+      "name": "Nascentes do Lago Jari",
+      "location": "Amazonas",
+      "created": "8 de maio de 2008",
+      "area": "812 745,18 hectares (8 127,5 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Parque relativamente isolado, e criado com intuito de impedir impactos negativos ao meio ambiente com a repavimentação da rodovia BR-319."
+    },
+    {
+      "name": "Nascentes do Rio Parnaíba",
+      "location": "Bahia; Maranhão; Piauí; Tocantins",
+      "created": "16 de julho de 2002",
+      "area": "724 324,61 hectares (7 243,2 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Unidade de conservação do Cerrado e Caatinga, teve seu limite ampliado recentemente, incorporando áreas de nascentes da bacia do rio Parnaíba."
+    },
+    {
+      "name": "Pacaás Novos",
+      "location": "Rondônia",
+      "created": "21 de setembro de 1979",
+      "area": "708 664,30 hectares (7 086,6 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Criada para proteger poções da Amazônia em área de intensa pressão de desmatamento. Sofre com a retirada ilegal de madeira, assim como invasão para grilagem de terras."
+    },
+    {
+      "name": "Pantanal Matogrossense",
+      "location": "Mato Grosso",
+      "created": "24 de setembro de 1981",
+      "area": "135 606,47 hectares (1 356,1 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Único parque nacional do bioma do Pantanal, apresenta inúmeras espécies de grandes mamíferos típicos desse bioma, como o cervo-do-pantanal, a onça-pintada e o tamanduá-bandeira."
+    },
+    {
+      "name": "Pau Brasil",
+      "location": "Bahia",
+      "created": "20 de abril de 1999",
+      "area": "19 027,22 hectares (190,3 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Um das unidades de conservação integrantes do mosaico de áreas protegidas do sul da Bahia, preservando importantes remanescentes da Mata Atlântica. Foi criado em meio às comemorações dos 500 anos do descobrimento do Brasil."
+    },
+    {
+      "name": "Pico da Neblina",
+      "location": "Amazonas",
+      "created": "5 de junho de 1979",
+      "area": "2 252 616,84 hectares (22 526,2 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Localizado na fronteira com a Venezuela, nele se encontra o pico culminante do Brasil, o Pico da Neblina."
+    },
+    {
+      "name": "Povos Indígenas do Rio Tanaru",
+      "location": "Rondônia",
+      "created": "10 de junho de 2026",
+      "area": "7 638 hectares (76,4 km2)",
+      "visitors_2021": "",
+      "description": ""
+    },
+    {
+      "name": "Restinga de Jurubatiba",
+      "location": "Rio de Janeiro",
+      "created": "29 de abril de 1998",
+      "area": "14 867,28 hectares (148,7 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Único parque nacional a proteger o ecossistema da restinga, possui 44 km de praias, com inúmeras lagoas costeiras e é habitat de espécies raras, incluindo espécies descritas recentemente. É o parque nacional com maior quantidade de pesquisas científicas em desenvolvimento. Nele se localiza parte do Canal Campos-Macaé, que foi construído com mão-de-obra escrava."
+    },
+    {
+      "name": "Rio Novo",
+      "location": "Pará",
+      "created": "13 de fevereiro de 2006",
+      "area": "538 151,33 hectares (5 381,5 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Criado para conter o avanço do desmatamento no sul do Pará, o parque protege grandes porções de floresta. Situação fundiária regularizada."
+    },
+    {
+      "name": "Saint-Hilaire/Lange",
+      "location": "Paraná",
+      "created": "23 de novembro de 2001",
+      "area": "25 118,90 hectares (251,2 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Localizado no litoral paranaense, o parque preserva importantes trechos da Mata Atlântica na Serra do Mar, fazendo parte de uma rede de unidades de conservação com os maiores trechos desse bioma no Brasil."
+    },
+    {
+      "name": "São Joaquim",
+      "location": "Santa Catarina",
+      "created": "6 de julho de 1961",
+      "area": "49 300 hectares (493,0 km2)",
+      "visitors_2021": "87 650",
+      "description": "Área que protege importantes remanescentes da Mata Atlântica catarinense, também possui espécies raras, como o papagaio-charão. Apresenta notável beleza cênica por conta de cânions e o relevo acidentado."
+    },
+    {
+      "name": "Sempre-vivas",
+      "location": "Minas Gerais",
+      "created": "13 de dezembro de 2002",
+      "area": "124 154,47 hectares (1 241,5 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Preserva trechos consideráveis de Cerrado, apresentando uma série de atrativos ao turismo. Dado ser uma região altamente preservada, apresenta rica fauna e flora. Situação fundiária ainda não regularizada."
+    },
+    {
+      "name": "Serra da Bocaina",
+      "location": "São Paulo; Rio de Janeiro",
+      "created": "8 de junho de 1972",
+      "area": "104 044,89 hectares (1 040,4 km2)",
+      "visitors_2021": "718 453",
+      "description": "Único parque nacional do estado de São Paulo, na divisa com Rio de Janeiro. Preserva importantes remanescentes da Mata Atlântica, e possui importantes pontos de visitação, principalmente na parte fluminense."
+    },
+    {
+      "name": "Serra da Bodoquena",
+      "location": "Mato Grosso do Sul",
+      "created": "21 de setembro de 2000",
+      "area": "77 021,58 hectares (770,2 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Apesar de conservar áreas de Cerrado, o parque é importante na conservação de ecossistemas associados da Mata Atlântica e Pantanal. A visitação não ocorre, mas em áreas vizinhas, principalmente em Bonito, ela é frequente."
+    },
+    {
+      "name": "Serra da Canastra",
+      "location": "Minas Gerais",
+      "created": "3 de abril de 1972",
+      "area": "197 809,78 hectares (1 978,1 km2)",
+      "visitors_2021": "124 613",
+      "description": "Maior unidade de conservação do Cerrado no sul de Minas Gerais, nele se localiza a nascente do rio São Francisco. Importante em vários estudos da fauna desse bioma, como do lobo-guará e o tamanduá-bandeira."
+    },
+    {
+      "name": "Serra da Capivara",
+      "location": "Piauí",
+      "created": "5 de junho de 1979",
+      "area": "91 848,88 hectares (918,5 km2)",
+      "visitors_2021": "14 163",
+      "description": "Uma das maiores unidades de conservação da Caatinga, possui especial importância em estudos arqueológicos sobre a chegada do homem à América, e por conta disso, foi declarado como Patrimônio Cultural da Humanidade pela UNESCO. A partir de 2005 foi instituído um corredor ecológico para conectar os parques da Serra da Capivara e da Serra das Confusões."
+    },
+    {
+      "name": "Serra do Cipó",
+      "location": "Minas Gerais",
+      "created": "30 de setembro de 1987",
+      "area": "31 639,18 hectares (316,4 km2)",
+      "visitors_2021": "14 728",
+      "description": "Localizado na Serra do Espinhaço, conserva trechos de Cerrado e Mata Atlântica próximos a Belo Horizonte, o que o torna bastante visado para o turismo."
+    },
+    {
+      "name": "Serra das Confusões",
+      "location": "Piauí",
+      "created": "2 de outubro de 1998",
+      "area": "823 843,08 hectares (8 238,4 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Uma das maiores unidades de conservação da Caatinga, junto com o Parque Nacional da Serra da Capivara."
+    },
+    {
+      "name": "Serra da Cutia",
+      "location": "Rondônia",
+      "created": "1 de agosto de 2001",
+      "area": "283 501,38 hectares (2 835,0 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Importante unidade de conservação da Amazônia em região com alta pressão de desmatamento. Turismo ainda pouco explorado."
+    },
+    {
+      "name": "Serra das Lontras",
+      "location": "Bahia",
+      "created": "11 de junho de 2010",
+      "area": "11 343,69 hectares (113,4 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Junto com a Reserva Biológica de Una, protege remanescentes de floresta do sul da Bahia, incluindo espécies raras de primatas, como o macaco-prego-do-peito-amarelo e o mico-leão-de-cara-dourada."
+    },
+    {
+      "name": "Serra da Mocidade",
+      "location": "Roraima",
+      "created": "29 de abril de 1998",
+      "area": "376 812,61 hectares (3 768,1 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Localizado na parte central de Roraima, o parque é vizinho ao território dos Ianomâmis."
+    },
+    {
+      "name": "Serra de Itabaiana",
+      "location": "Sergipe",
+      "created": "15 de junho de 2005",
+      "area": "7 998,99 hectares (80,0 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Esse parque nacional era uma estação ecológica com apenas 288,53 hectares (2,9 km2), que foi ampliada em 2005. O parque vem sofrendo problemas na sua efetivação."
+    },
+    {
+      "name": "Serra do Divisor",
+      "location": "Acre",
+      "created": "16 de junho de 1989",
+      "area": "837 555,19 hectares (8 375,6 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Criado na década de 1980 e localizado na fronteira com o Peru, este parque nacional foi estabelecido em meio a pressão internacional para preservação da Amazônia."
+    },
+    {
+      "name": "Serra do Gandarela",
+      "location": "Minas Gerais",
+      "created": "13 de outubro de 2014",
+      "area": "31 270,83 hectares (312,7 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Localizado na região de Ouro Preto com o objetivo de proteger mananciais que abastecem Belo Horizonte. Existe polêmica entre ambientalistas e mineradores com relação à demarcação do parque."
+    },
+    {
+      "name": "Serra do Itajaí",
+      "location": "Santa Catarina",
+      "created": "20 de dezembro de 2006",
+      "area": "57 374,71 hectares (573,7 km2)",
+      "visitors_2021": "621",
+      "description": "Protege a Mata Atlântica das escarpas de Santa Catarina, possuindo extremo valor na conservação da biodiversidade. Potencial turístico elevado, graças à beleza cênica."
+    },
+    {
+      "name": "Serra do Pardo",
+      "location": "Pará",
+      "created": "17 de fevereiro de 2005",
+      "area": "445 407,99 hectares (4 454,1 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Às margens do rio Pardo, protege parte da Amazônia. Algumas comunidades tradicionais ainda habitam a área do parque, mas atualmente ele se encontra com sua situação fundiária regularizada."
+    },
+    {
+      "name": "Serra do Teixeira",
+      "location": "Paraíba",
+      "created": "5 de junho de 2023",
+      "area": "61 095 hectares (611,0 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Primeiro parque nacional da Paraíba. Abriga o Pico do Jabre, ponto mais alto do estado e de grande beleza cênica. Protege o bioma da Caatinga."
+    },
+    {
+      "name": "Serra dos Órgãos",
+      "location": "Rio de Janeiro",
+      "created": "30 de novembro de 1939",
+      "area": "20 020,54 hectares (200,2 km2)",
+      "visitors_2021": "108 827",
+      "description": "Um dos mais antigos parques nacionais brasileiros, apresenta notável beleza cênica por conta das escarpas da Serra dos Órgãos. A formação rochosa mais exuberante é o Dedo de Deus, considerada um marco na prática do montanhismo no Brasil."
+    },
+    {
+      "name": "Serra Geral",
+      "location": "Rio Grande do Sul; Santa Catarina",
+      "created": "20 de maio de 1992",
+      "area": "17 301,89 hectares (173,0 km2)",
+      "visitors_2021": "256 930",
+      "description": "O parque protege remanescentes de Mata Atlântica do sul do Brasil, sendo famoso pelos diversos cânions e escarpas que existem na área do parque, sendo o mais conhecido o Cânion Fortaleza."
+    },
+    {
+      "name": "Sete Cidades",
+      "location": "Piauí",
+      "created": "8 de junho de 1961",
+      "area": "6 303,64 hectares (63,0 km2)",
+      "visitors_2021": "29 002",
+      "description": "Apresenta formações rochosas peculiares, que são atração turística. Preserva parte do bioma da Caatinga."
+    },
+    {
+      "name": "Superagui",
+      "location": "Paraná",
+      "created": "25 de abril de 1989",
+      "area": "33 860,36 hectares (338,6 km2)",
+      "visitors_2021": "2 086",
+      "description": "Protegendo importantes remanescentes da Mata Atlântica do litoral paranaense, é lar do mico-leão-de-cara-preta, espécie endêmica da região. Existe conflito com ambientalistas por conta de ainda haver habitantes na área do parque."
+    },
+    {
+      "name": "Tijuca",
+      "location": "Rio de Janeiro",
+      "created": "6 de julho de 1961",
+      "area": "3 958,47 hectares (39,6 km2)",
+      "visitors_2021": "1 739 666",
+      "description": "Localizado na cidade do Rio de Janeiro, é considerado uma das maiores florestas urbanas do mundo. Nele se localiza o Corcovado, que se tornou célebre por conta da estátua do Cristo Redentor."
+    },
+    {
+      "name": "Ubajara",
+      "location": "Ceará",
+      "created": "30 de abril de 1959",
+      "area": "6 271,23 hectares (62,7 km2)",
+      "visitors_2021": "109 118",
+      "description": "Importante unidade de conservação dos brejos de altitude do interior do Ceará, com espécies raras na região, como a onça-parda e o guariba-de-mãos-ruivas. Apresenta inúmeras escarpas e cavernas, conferindo beleza cênica ao parque."
+    },
+    {
+      "name": "Viruá",
+      "location": "Roraima",
+      "created": "29 de abril de 1998",
+      "area": "241 948,07 hectares (2 419,5 km2)",
+      "visitors_2021": "Dados não disponíveis",
+      "description": "Localizado no centro de Roraima, às margens do rio Branco. Constitui um grande mosaico de campinaranas, alternando formações abertas e florestais, marcado por enorme heterogeneidade ambiental, resultando em uma elevada biodiversidade, e tem se tornado referência no estudo desse tipo de ecossistema na Amazônia."
+    }
+  ],
+  "meta": {
+    "title": "Parques nacionais do Brasil - Free Download",
+    "description": "Lista dos parques nacionais do Brasil, com localização, data de criação, área, visitantes e descrição. Contains 76 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Parques nacionais do Brasil | ListBase",
+    "seo_description": "Download Parques nacionais do Brasil — 76 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 76 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_parques_nacionais_do_Brasil"
+    ]
+  }
+}
