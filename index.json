@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-30T02:24:29.343Z",
-  "total_datasets": 673,
-  "total_records": 768662,
+  "generated": "2026-12-30T02:24:41.679Z",
+  "total_datasets": 674,
+  "total_records": 768678,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "sports",
@@ -18241,6 +18241,29 @@
         "xlsx": {
           "name": "pt-br-religiao-por-unidade-federativa-censo-2022_PT.xlsx",
           "size": 8419
+        }
+      }
+    },
+    {
+      "id": "pt-imigracao-italiana-brasil-regioes-origem",
+      "name": "Regiões de origem dos imigrantes italianos no Brasil (1876–1920)",
+      "category": "society",
+      "record_count": 16,
+      "columns": [
+        "origin_region",
+        "immigrants"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Imigra%C3%A7%C3%A3o_italiana_no_Brasil",
+      "updated": "2026-12",
+      "size": 2854,
+      "files": {
+        "csv": {
+          "name": "pt-imigracao-italiana-brasil-regioes-origem_PT.csv",
+          "size": 363
+        },
+        "xlsx": {
+          "name": "pt-imigracao-italiana-brasil-regioes-origem_PT.xlsx",
+          "size": 7109
         }
       }
     },

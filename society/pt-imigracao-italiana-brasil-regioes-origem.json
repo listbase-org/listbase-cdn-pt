@@ -1,0 +1,100 @@
+{
+  "id": "pt-imigracao-italiana-brasil-regioes-origem",
+  "name": "Regiões de origem dos imigrantes italianos no Brasil (1876–1920)",
+  "title": "Regiões de origem dos imigrantes italianos no Brasil (1876–1920)",
+  "description": "Número de imigrantes italianos chegados ao Brasil entre 1876 e 1920, segundo a região italiana de origem.",
+  "category": "society",
+  "source": "https://pt.wikipedia.org/wiki/Imigra%C3%A7%C3%A3o_italiana_no_Brasil",
+  "source_url": "https://pt.wikipedia.org/wiki/Imigra%C3%A7%C3%A3o_italiana_no_Brasil",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "origin_region",
+      "label": "Origin Region",
+      "type": "string"
+    },
+    {
+      "key": "immigrants",
+      "label": "Immigrants",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "origin_region": "Vêneto",
+      "immigrants": "365 710"
+    },
+    {
+      "origin_region": "Campânia",
+      "immigrants": "166 080"
+    },
+    {
+      "origin_region": "Calábria",
+      "immigrants": "113 155"
+    },
+    {
+      "origin_region": "Lombardia",
+      "immigrants": "105 973"
+    },
+    {
+      "origin_region": "Abruzos-Molise",
+      "immigrants": "93 020"
+    },
+    {
+      "origin_region": "Toscana",
+      "immigrants": "81 056"
+    },
+    {
+      "origin_region": "Emília-Romanha",
+      "immigrants": "59 877"
+    },
+    {
+      "origin_region": "Basilicata",
+      "immigrants": "52 888"
+    },
+    {
+      "origin_region": "Sicília",
+      "immigrants": "44 390"
+    },
+    {
+      "origin_region": "Piemonte",
+      "immigrants": "40 336"
+    },
+    {
+      "origin_region": "Apúlia",
+      "immigrants": "34 833"
+    },
+    {
+      "origin_region": "Marcas",
+      "immigrants": "25 074"
+    },
+    {
+      "origin_region": "Lácio",
+      "immigrants": "15 982"
+    },
+    {
+      "origin_region": "Úmbria",
+      "immigrants": "11 818"
+    },
+    {
+      "origin_region": "Ligúria",
+      "immigrants": "9 328"
+    },
+    {
+      "origin_region": "Sardenha",
+      "immigrants": "6 113"
+    }
+  ],
+  "meta": {
+    "title": "Regiões de origem dos imigrantes italianos no Brasil (1876–1920) - Free Download",
+    "description": "Número de imigrantes italianos chegados ao Brasil entre 1876 e 1920, segundo a região italiana de origem. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Regiões de origem dos imigrantes italianos no Brasil (1876–1920) | ListBase",
+    "seo_description": "Download Regiões de origem dos imigrantes italianos no Brasil (1876–1920) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Imigra%C3%A7%C3%A3o_italiana_no_Brasil"
+    ]
+  }
+}
