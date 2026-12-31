@@ -1,0 +1,332 @@
+{
+  "id": "pt-generos-musicais-do-brasil",
+  "name": "Gêneros musicais do Brasil",
+  "title": "Gêneros musicais do Brasil",
+  "description": "Gêneros e estilos musicais brasileiros, com descrições e características.",
+  "category": "music",
+  "source": "https://pt.wikipedia.org/wiki/Categoria%3AG%C3%AAneros_musicais_do_Brasil",
+  "source_url": "https://pt.wikipedia.org/wiki/Categoria%3AG%C3%AAneros_musicais_do_Brasil",
+  "updated": "2026-12",
+  "record_count": 74,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Arrasta-pé",
+      "description": "Arrasta-pé (inicialmente chamado polca) é um gênero musical e dança típicos da Região Nordeste do Brasil."
+    },
+    {
+      "name": "Axé (gênero musical)",
+      "description": "gênero musical"
+    },
+    {
+      "name": "Baião (música)",
+      "description": "Baião é um gênero de música e dança popular da região Nordeste do Brasil, derivado de um tipo de lundu, denominado \"baiano\", de cujo nome é corruptela."
+    },
+    {
+      "name": "Batucada",
+      "description": "Batucada também chamada de batuque em algumas localidades. A princípio eram reuniões de negros para cantar e dançar, chamado também de Tambor de crioula no Maranhão."
+    },
+    {
+      "name": "Bossa nova",
+      "description": "gênero musical"
+    },
+    {
+      "name": "Brega",
+      "description": "música"
+    },
+    {
+      "name": "Brega funk",
+      "description": "gênero musical brasileiro"
+    },
+    {
+      "name": "Cacuriá",
+      "description": "O cacuriá é uma dança típica do estado do Maranhão, no Brasil, surgida como parte das festividades do Divino Espírito Santo, uma das tradições juninas."
+    },
+    {
+      "name": "Calypso",
+      "description": "gênero musical brasileiro"
+    },
+    {
+      "name": "Canto congregacional",
+      "description": "Tipo de canção"
+    },
+    {
+      "name": "Chamamé",
+      "description": "Chamamé é um ritmo musical que representa uma macrorregião cultural compreendidada pelos países Argentina, Paraguai, Uruguai, Chile, Bolivia e Brasil."
+    },
+    {
+      "name": "Chula (Bahia)",
+      "description": "uma dança e gênero musical baiano"
+    },
+    {
+      "name": "Ciranda",
+      "description": "gênero musical e tipo de dança"
+    },
+    {
+      "name": "Coco (dança)",
+      "description": "O coco é uma manifestação cultural e estilo musical originário do litoral da região Nordeste do Brasil."
+    },
+    {
+      "name": "Congo (folclore)",
+      "description": "Congo é um dos muitos conjuntos de danças, músicas e manifestação folclóricas trazida pelos congoleses escravizados trazidos ao Brasil no Período Colonial."
+    },
+    {
+      "name": "Congo capixaba",
+      "description": "Brazilian musical genre, typical of the coastal regions of Espírito Santo"
+    },
+    {
+      "name": "Corinhos",
+      "description": "Corinhos são cânticos de cunho evangelístico, que se caracterizam por uma estrutura melódica simples e intuitiva, de pequena extensão, segundo João Wilson Faustini."
+    },
+    {
+      "name": "Cânticos evangélicos",
+      "description": "Os Cânticos, Cânticos Espirituais ou Cânticos Evangélicos são formulações populares da Música Cristã, seguindo o estilo americanizado de canção popular."
+    },
+    {
+      "name": "Dobrado (gênero musical)",
+      "description": "gênero musical brasileiro derivado das marchas militares"
+    },
+    {
+      "name": "Eletrobrega",
+      "description": "O \"Eletrobrega\" é um gênero musical que surgiu no final da década de 2010, no Brasil."
+    },
+    {
+      "name": "Embolada",
+      "description": "gênero musical"
+    },
+    {
+      "name": "Fandango nordestino",
+      "description": "O Fandango do Nordeste do Brasil, ou Fandango Nordestino, é uma festa popular brasileira em homenagem aos marujos, que acontece na época do Natal, no Norte e no Nordeste do Brasil e ainda em alguns lugares de São Paulo."
+    },
+    {
+      "name": "Festa do Gambá",
+      "description": "festejo popular iniciado em 1723 e, celebrado de 28 a 30 de junho em homenagem a São Benedito, na vila de Pinhel, em Aveiro, Pará, Brasil"
+    },
+    {
+      "name": "Forrocore",
+      "description": "Forrocore, também escrito forró-core, é um estilo musical que mistura o forró com hardcore punk, consagrado na parceria Raimundos/Zenilton."
+    },
+    {
+      "name": "Forronerão",
+      "description": "subgênero do forró"
+    },
+    {
+      "name": "Funk bruxaria",
+      "description": "O Funk Bruxaria é um dos subgêneros do funk brasileiro, que surgiu nos bailes funks da Zona Sul de São Paulo na década de 2020. É caracterizado pela sonoridade agressiva e atmosfera de terror, com forte utilização de sons agudos (conhecidos como \"tuin\" ou \"estoura tímpano\"), sintetizadores e distorções."
+    },
+    {
+      "name": "Funk proibidão",
+      "description": "subgênero do funk carioca"
+    },
+    {
+      "name": "Guitarrada",
+      "description": "gênero musical brasileiro instrumental oriundo do Pará"
+    },
+    {
+      "name": "Incelença",
+      "description": "As Incelenças, também denominadas Incelências (em língua portuguesa: Excelência, por corruptela), Cantigas de Guarda, Cantigas de Sentinela ou Benditos de defuntos constituem uma forma de expressão musical típica de localidades do Ceará, Sertão Nordestino, cidades do Vale do Paraíba e, em escala maior, em outras regiões do Brasil."
+    },
+    {
+      "name": "Iúna (capoeira)",
+      "description": "toque de capoeira"
+    },
+    {
+      "name": "Jongo",
+      "description": "dança afro-brasileira"
+    },
+    {
+      "name": "Lambada",
+      "description": "A lambada é um gênero musical com origens na Região Norte do Brasil, mais especificamente no estado do Pará nos anos 1970. Tem, como base, o carimbó e a guitarrada. Foi influenciada por ritmos como a cúmbia e o merengue."
+    },
+    {
+      "name": "Lambadão cuiabano",
+      "description": "O Lambadão é um ritmo musical variante da lambada, cujas raízes são o carimbó/sirimbó, a lambada e o rasqueado."
+    },
+    {
+      "name": "Latin house",
+      "description": "Latin house é um gênero musical que se originou na América Latina."
+    },
+    {
+      "name": "Lundu",
+      "description": "O lundu, também conhecido como landum, lundum e londu, é uma dança e canto de origem africana introduzido no Brasil provavelmente por escravos de Angola."
+    },
+    {
+      "name": "Lundu marajoara",
+      "description": "variante do lundu, praticado principalmente nos municípios de Soure e Salvaterra, na Ilha de Marajó, Pará"
+    },
+    {
+      "name": "Mandelão",
+      "description": "O funk mandelão, também conhecido como mandelão ou ritmo dos fluxos, é um subgênero do funk paulista surgido na periferia da Região Metropolitana de São Paulo durante a década de 2010, especialmente associado aos “fluxos” — bailes de rua realizados em bairros periféricos — e ao chamado Baile do Mandela, em Praia Grande, no litoral paulista, de onde deriva sua denominação."
+    },
+    {
+      "name": "Maracatu",
+      "description": "Ritmo musical, dança e ritual de sincretismo religioso pernambucano"
+    },
+    {
+      "name": "Maracatu Ilê Aláfia",
+      "description": "Maracatu Ilê Aláfia é uma manifestação cultural que surgiu no bairro do Jabaquara, na cidade de São Paulo, em 1999, com o intuito de celebrar as raízes afro-brasileiras a partir da musicalidade."
+    },
+    {
+      "name": "Marcha-rancho",
+      "description": "Marcha-Rancho é um gênero musical brasileiro criado e desenvolvido a partir dos Ranchos Carnavalescos do carnaval no Rio de Janeiro."
+    },
+    {
+      "name": "Marchinha de carnaval",
+      "description": "Marchinha de Carnaval é um gênero de música popular que foi predominante no Carnaval Brasileiro dos anos 20 aos anos 60 do século XX, com forte influência das marchas portuguesas."
+    },
+    {
+      "name": "Maxixe",
+      "description": "O maxixe ou tango brasileiro, é um tipo de dança de salão brasileira criada por afrodescendentes, no Rio de Janeiro na segunda metade do século XIX."
+    },
+    {
+      "name": "Moda de viola",
+      "description": "A moda de viola é uma expressão da música caipira brasileira caracterizada por canções narrativas, geralmente acompanhadas apenas pela viola (viola caipira), sendo formado a partir de diferentes ritmos, desde toadas, cantigas, viras, canas-verdes, valsinhas e modinhas, união de influências europeias, ameríndias e africanas."
+    },
+    {
+      "name": "Modinha",
+      "description": "Modinha é um gênero musical de canção sentimental brasileira e portuguesa, cultivada nos séculos XVIII e XIX."
+    },
+    {
+      "name": "Música de capoeira",
+      "description": "A Música de Capoeira é o acompanhamento musical tradicional usado na arte afro-brasileira da capoeira, apresentando instrumentos como berimbau, pandeiro, atabaque, agogô e reco-reco."
+    },
+    {
+      "name": "Música junina",
+      "description": "Música junina, canção junina e ainda de São João ou joanina é o gênero musical brasileiro de canções dedicadas aos festejos que ocorrem no mês de junho em homenagem a Santo Antônio, São João e São Pedro."
+    },
+    {
+      "name": "Música pop no Brasil",
+      "description": "música pop feita ou associada ao Brasil"
+    },
+    {
+      "name": "Pisadinha",
+      "description": "A pisadinha, às vezes confundida com sua variação piseiro, é um ritmo musical surgido no estado da Bahia."
+    },
+    {
+      "name": "Piseiro",
+      "description": "subgênero musical, vertente do forró eletrônico"
+    },
+    {
+      "name": "Ponto cantado",
+      "description": "Ponto cantado é um gênero musical praticado nas religiões afro-brasileiras e em eventos culturais."
+    },
+    {
+      "name": "Pra God",
+      "description": "Pra God, também grafado Pragod e PraGod, e ainda referido simplesmente como “Pagode Gospel”, é um neologismo existente no meio evangélico para designar canções gospel em ritmo de pagode."
+    },
+    {
+      "name": "Rasqueado",
+      "description": "Rasqueado é um nome dado a vários estilos musicais presentes na cultura, tanto brasileira como estrangeira."
+    },
+    {
+      "name": "Reggae no Brasil",
+      "description": "cena ou gênero musical"
+    },
+    {
+      "name": "Repente",
+      "description": "Repente (conhecido também como Cantoria) é uma arte brasileira baseada no improviso cantado, alternado por dois cantores, daí o nome repente."
+    },
+    {
+      "name": "Samba afro",
+      "description": "Samba Afro é um gênero musical da Bahia, executado por blocos afro deste estado brasileiro, notadamente o Ilê Aiyê."
+    },
+    {
+      "name": "Samba de bumbo",
+      "description": "O samba de bumbo é um samba típico do estado de São Paulo. Seu desenvolvimento se deu nas fazendas de café do interior do estado no século XIX e tem sua origem entre populações africanas."
+    },
+    {
+      "name": "Samba junino",
+      "description": "manifestação cultural brasileira de Salvador"
+    },
+    {
+      "name": "Samba-batido",
+      "description": "No estado brasileiro da Bahia, o samba-batido são manifestações de batuque e práticas musicais afro-brasileiras associadas ao samba tradicional."
+    },
+    {
+      "name": "Samba-choro",
+      "description": "O Samba-Choro é um subgênero musical surgido na década de 1930 resultante das fusões dos elementos rítmicos e da formação instrumental do samba com o choro, ambos gêneros musicais da música popular brasileira."
+    },
+    {
+      "name": "Samba-chulado",
+      "description": "O Samba-chulado é uma variante do samba existente na Bahia de melodia mais complexa e extensa que o samba-de-roda comum, no qual se entremeiam verso da tradição popular."
+    },
+    {
+      "name": "Samba-corrido",
+      "description": "O Samba-corrido (também conhecido como samba-de-primeira) é uma variante do antigo samba existente na Bahia, sem segunda-parte, cronologicamente intermediário entre o samba primitivo rural e o moderno samba urbano."
+    },
+    {
+      "name": "Samba-exaltação",
+      "description": "Samba-exaltação é um gênero de samba surgido em 1939 que exalta as escolas de samba."
+    },
+    {
+      "name": "Samba-raiado",
+      "description": "O samba de raiado foi um sub-gênero musical do samba trazido à cidade do Rio de Janeiro pelas \"tias baianas\" no início do século XX."
+    },
+    {
+      "name": "Samba-rock",
+      "description": "Estilo de dança"
+    },
+    {
+      "name": "Samba-sincopado",
+      "description": "O samba-sincopado é um estilo de samba que acentua à síncopa do gênero musical. É por vezes chamado também de \"samba do telecoteco\"."
+    },
+    {
+      "name": "Seresta",
+      "description": "Seresta é uma festa e gênero musical que surgiu no século XX no Brasil, derivado da serenata."
+    },
+    {
+      "name": "Siriá",
+      "description": "O siriá, ou dança do amor idílico, ou dança do siriá é uma dança brasileira originária do município de Cametá, localizado no estado do Pará. É considerada uma expressão de amor e de sedução para os indígenas e, de gratidão para os escravos africanos ante um acontecimento, considerado milagroso."
+    },
+    {
+      "name": "Stronda",
+      "description": "Stronda ou stronda music é um estilo musical brasileiro nascido na cidade Rio de Janeiro, como uma derivação do rap e do hip hop, onde os instrumentais são similares e os líricos abordados geralmente tratam de mulheres, festas, bebidas, amor e sexo."
+    },
+    {
+      "name": "Tchê music",
+      "description": "Tchê music ou chê music é uma variação da música gaúcha tradicional, que incorpora desde elementos de música baiana, do choro, do pagode, do samba, do baião, do arrocha do sertanejo aos ritmos musicais mais comuns do Rio Grande do Sul, Santa Catarina e Paraná, como o chamamé, vaneirão e xote e principalmente do Maxixe."
+    },
+    {
+      "name": "Tecnobrega",
+      "description": "Na música, o tecnobrega é um gênero musical brasileiro que surgiu na cidade de Belém do Pará, no final da década de 1990 e inicio da década de 2000, como uma evolução do gênero brega tradicional, caracterizado pelo remix de músicas com batidas dançantes e samples no sintetizador, que combinam influências da musica regional e global."
+    },
+    {
+      "name": "Vanerão",
+      "description": "Estilo de dança típico do Rio Grande do Sul"
+    },
+    {
+      "name": "Vissungo",
+      "description": "Vissungo é o nome que se dá a determinados cantos entoadas por escravizados africanos nas minas de ouro e diamante, no interior de Minas Gerais."
+    },
+    {
+      "name": "Xote",
+      "description": "Xote, xótis, chótis é um ritmo musical brasileiro, derivado da chotiça (em alemão: scottische), ritmo binário ou quaternário e uma dança de salão de origem centro-europeia. É um ritmo/dança muito executado no forró."
+    },
+    {
+      "name": "Ópera-samba-rock",
+      "description": "Ópera-samba-rock é um estilo de produção musical baseado em Ópera rock, mas com o diferencial de apresentar, além do rock, estilos da Música do Brasil, como a MPB e o Samba, e temáticas brasileiras em suas letras e concepções, além de ser cantado em português."
+    }
+  ],
+  "meta": {
+    "title": "Gêneros musicais do Brasil - Free Download",
+    "description": "Gêneros e estilos musicais brasileiros, com descrições e características. Contains 74 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Gêneros musicais do Brasil | ListBase",
+    "seo_description": "Download Gêneros musicais do Brasil — 74 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 74 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Categoria%3AG%C3%AAneros_musicais_do_Brasil"
+    ]
+  }
+}

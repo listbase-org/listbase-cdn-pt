@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-31T02:24:09.278Z",
-  "total_datasets": 677,
-  "total_records": 768849,
+  "generated": "2026-12-31T02:24:21.054Z",
+  "total_datasets": 678,
+  "total_records": 768923,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -6399,6 +6399,29 @@
         "xlsx": {
           "name": "pt-eurovisao-participacoes_PT.xlsx",
           "size": 11360
+        }
+      }
+    },
+    {
+      "id": "pt-generos-musicais-do-brasil",
+      "name": "Gêneros musicais do Brasil",
+      "category": "music",
+      "record_count": 74,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Categoria%3AG%C3%AAneros_musicais_do_Brasil",
+      "updated": "2026-12",
+      "size": 16308,
+      "files": {
+        "csv": {
+          "name": "pt-generos-musicais-do-brasil_PT.csv",
+          "size": 11372
+        },
+        "xlsx": {
+          "name": "pt-generos-musicais-do-brasil_PT.xlsx",
+          "size": 12194
         }
       }
     },
