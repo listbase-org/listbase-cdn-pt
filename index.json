@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-31T02:23:57.522Z",
-  "total_datasets": 676,
-  "total_records": 768763,
+  "generated": "2026-12-31T02:24:09.278Z",
+  "total_datasets": 677,
+  "total_records": 768849,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "geography",
@@ -3317,6 +3317,29 @@
         "xlsx": {
           "name": "pt-docaria-conventual-por-regiao_PT.xlsx",
           "size": 9767
+        }
+      }
+    },
+    {
+      "id": "pt-doces-do-brasil",
+      "name": "Doces e sobremesas do Brasil",
+      "category": "food",
+      "record_count": 86,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Categoria%3ADoces_do_Brasil",
+      "updated": "2026-12",
+      "size": 15229,
+      "files": {
+        "csv": {
+          "name": "pt-doces-do-brasil_PT.csv",
+          "size": 9758
+        },
+        "xlsx": {
+          "name": "pt-doces-do-brasil_PT.xlsx",
+          "size": 11169
         }
       }
     },
