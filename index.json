@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-30T02:24:53.919Z",
-  "total_datasets": 675,
-  "total_records": 768732,
+  "generated": "2026-12-31T02:23:57.522Z",
+  "total_datasets": 676,
+  "total_records": 768763,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -5629,6 +5629,29 @@
         "xlsx": {
           "name": "pt-br-toponimos-tupi_PT.xlsx",
           "size": 9033
+        }
+      }
+    },
+    {
+      "id": "pt-crioulos-de-base-portuguesa",
+      "name": "Línguas crioulas de base portuguesa",
+      "category": "language",
+      "record_count": 31,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Categoria%3AL%C3%ADnguas_crioulas_de_base_portuguesa",
+      "updated": "2026-12",
+      "size": 10113,
+      "files": {
+        "csv": {
+          "name": "pt-crioulos-de-base-portuguesa_PT.csv",
+          "size": 7148
+        },
+        "xlsx": {
+          "name": "pt-crioulos-de-base-portuguesa_PT.xlsx",
+          "size": 9308
         }
       }
     },

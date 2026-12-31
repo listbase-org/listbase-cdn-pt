@@ -1,0 +1,160 @@
+{
+  "id": "pt-crioulos-de-base-portuguesa",
+  "name": "Línguas crioulas de base portuguesa",
+  "title": "Línguas crioulas de base portuguesa",
+  "description": "Línguas crioulas formadas a partir do português, faladas ou anteriormente faladas em diferentes regiões.",
+  "category": "language",
+  "source": "https://pt.wikipedia.org/wiki/Categoria%3AL%C3%ADnguas_crioulas_de_base_portuguesa",
+  "source_url": "https://pt.wikipedia.org/wiki/Categoria%3AL%C3%ADnguas_crioulas_de_base_portuguesa",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Crioulo de Ano-Bom",
+      "description": "O crioulo de Ano-Bom, também conhecido como anobonense ou língua anobonesa e, pelos seus falantes, como Fa d'Ambô, Fa d'Ambu, Fá d'Ambô, Fá d'Êmbô e Fla d'Ambu (literalmente \"Fala de Ano-Bom\", em português) é uma língua crioula de base portuguesa falada na ilha de Ano-Bom, província da Guiné Equatorial."
+    },
+    {
+      "name": "Crioulo de Casamansa",
+      "description": "O crioulo de Casamansa é uma língua crioula baseada no português que é considerado um dialeto do crioulo da Guiné-Bissau falado principalmente na região de Casamansa no Senegal e também na Gâmbia."
+    },
+    {
+      "name": "Crioulo português de Belu",
+      "description": "Crioulo português de Belu é uma língua crioula de base portuguesa falada por pessoas nas regências de Belu e Malaka, Indonésia, perto da fronteira com Timor-Leste."
+    },
+    {
+      "name": "Crioulo português de Bidau",
+      "description": "Crioulo de base portuguesa extinto, falado em Timor-Leste"
+    },
+    {
+      "name": "Crioulo português de Flores",
+      "description": "O crioulo português de Flores foi uma língua crioula de base portuguesa falada na ilha de Flores, Indonésia."
+    },
+    {
+      "name": "Crioulo português de Java",
+      "description": "O crioulo português de Java foi uma língua crioula baseada no português atualmente extinta que era falada em Jacarta."
+    },
+    {
+      "name": "Crioulo português do Seri Lanca",
+      "description": "Língua crioula de base portuguesa, falado no Sri Lanka, nascido do contacto entre o português, o singalês e o tamil"
+    },
+    {
+      "name": "Crioulos com forte influência lexical portuguesa",
+      "description": "Os crioulos americanos com forte influência lexical portuguesa são um conjunto de línguas crioulas faladas no continente americano, que tiveram uma forte influência lexical portuguesa."
+    },
+    {
+      "name": "Crioulos indo-portugueses",
+      "description": "As línguas crioulas indo-portuguesas são as várias línguas crioulas surgidas nos territórios dos atuais países da Índia, do Seri Lanca e de Bangladexe que tiveram uma substancial influência da língua portuguesa na gramática ou léxico."
+    },
+    {
+      "name": "Crioulos malaio-portugueses",
+      "description": "Os crioulos malaio-portugueses são as várias línguas crioulas oriundas nos atuais territórios da Malásia, Indonésia e Timor-Leste que tiveram uma substancial influência da língua portuguesa na gramática ou no léxico."
+    },
+    {
+      "name": "Língua angolar",
+      "description": "O angolar (também conhecido como ngolá) é uma das línguas nacionais de São Tomé e Príncipe. É falado na ponta sul da ilha de São Tomé, principalmente em torno da vila de São João dos Angolares, no distrito de Caué."
+    },
+    {
+      "name": "Língua crioula indo-portuguesa da Costa de Coromandel",
+      "description": "O crioulo indo-português da Costa de Coromandel era uma língua crioula de base portuguesa, que se formou durante o contato entre a língua portuguesa e línguas locais, atualmente esta linguagem encontra-se extinta, mas foi muito falado na Costa de Coromandel, Índia: (Meliapor, Madrasta, Tuticorim, Cuddalore, Karikal, Pondicheri, Tranquebar, Manapar, Negapatão…)."
+    },
+    {
+      "name": "Língua crioula indo-portuguesa de Bengala",
+      "description": "A língua crioulo indo-português de Bengala era uma língua crioulo indo-português falado em várias cidades de Bengala, na Índia e Bangladexe: (Calcutá, Balasore, Pipli, Chandernagar, Chatigão, Midnapur, Ugulim, Daca, entre outras)."
+    },
+    {
+      "name": "Língua crioula indo-portuguesa de Bombaim",
+      "description": "O crioulo indo-português de Bombaim era uma língua crioula baseada na língua portuguesa, que se formou a partir do longo contato entre o português e línguas locais, atualmente esta linguagem encontra-se extinta, foi falada na região de Bombaim, Índia, tanto no que é atualmente a cidade, como em áreas vizinhas (Baçaim, Salsete, Tana, Curla, Chevai, Maim, Tecelaria, Dadar, Parela, Cavel, Bandorá-Badra, Govai, Morol, Anderi, Versova, Malvan, Manori, Mazagão)."
+    },
+    {
+      "name": "Língua crioula indo-portuguesa de Cananor",
+      "description": "língua em vias de extinção, nascida do contacto entre o português e o malayalam"
+    },
+    {
+      "name": "Língua crioula indo-portuguesa de Cochim",
+      "description": "O crioulo indo-português de Cochim, também conhecido como crioulo indo-português de Vaipim, devido ao seu centro geográfico, era uma língua crioula indo-portuguesa falada na costa do Malabar, na Índia, particularmente em Cochim de Baixo (Fort Cochin), no estado de Querala."
+    },
+    {
+      "name": "Língua crioula indo-portuguesa de Damão e Diu",
+      "description": "língua crioula falada em Diu e Damão, nascida do contacto entre o português e o gujarati"
+    },
+    {
+      "name": "Língua crioula indo-portuguesa de Korlai",
+      "description": "língua crioula baseada em português"
+    },
+    {
+      "name": "Língua crioula indo-portuguesa de Mangalor",
+      "description": "O crioulo indo-português de Mangalor era uma língua crioula de base portuguesa, que se formou a partir do contato entre a língua portuguesa e línguas locais, que foi falado na região de Mangalor, Índia."
+    },
+    {
+      "name": "Língua cristã",
+      "description": "língua crioula de base portuguesa falado em Malásia e em Singapura"
+    },
+    {
+      "name": "Língua paramacana",
+      "description": "Paramacano é uma língua crioula baseada no inglês, com forte influência do português e de línguas africanas. É falada pelos povos paramacanos do Suriname e da Guiana Francesa."
+    },
+    {
+      "name": "Língua principense",
+      "description": "O principense ou lunguyè (também conhecido por lunguyê, lun'gwiye e moncó) é uma língua nacional de São Tomé e Príncipe, falada na ilha do Príncipe. Lunguyè significa \"língua da ilha\"."
+    },
+    {
+      "name": "Língua saramacana",
+      "description": "O saramacano (autodenominado Saamákatongo, \"língua saramaka\") é uma língua crioula de base lexical anglo-portuguesa falada ao longo dos rios Saramaca e Suriname por cerca de 50.000 indivíduos das tribos saramacano e matawai, dois dos seis povos quilombolas do Suriname, intimamente relacionado ao sranan e ao nengueetongo."
+    },
+    {
+      "name": "Língua são-tomense",
+      "description": "O são-tomense, santomense ou forro (também conhecido como santomé) é uma língua nacional de São Tomé e Príncipe, falada em toda a Ilha de São Tomé, excepto na ponta sul."
+    },
+    {
+      "name": "Línguas crioulas afro-portuguesas",
+      "description": "Os crioulos afro-portugueses são as línguas crioulas faladas no continente africano, que tiveram uma substancial influência da língua portuguesa na gramática ou léxico."
+    },
+    {
+      "name": "Línguas crioulas da Alta Guiné",
+      "description": "Os crioulos da Alta Guiné são as línguas crioulas faladas em países localizados na região da Alta Guiné como na Guiné-Bissau, Cabo Verde, Casamansa, no Senegal, e Gâmbia, que tiveram uma substancial influência da língua portuguesa na gramática ou léxico."
+    },
+    {
+      "name": "Línguas crioulas do Golfo da Guiné",
+      "description": "Os crioulos do Golfo da Guiné são as línguas crioulas faladas em países localizados na região do Golfo da Guiné, África, como São Tomé e Príncipe e ma ilha de Ano-Bom, na Guiné Equatorial, que tiveram uma substancial influência da língua portuguesa na gramática ou léxico."
+    },
+    {
+      "name": "Papiamento",
+      "description": "língua crioula falada nas Índias Ocidentais Neerlandesas"
+    },
+    {
+      "name": "Patuá macaense",
+      "description": "língua crioula de base portuguesa formada em Macau"
+    },
+    {
+      "name": "Pequeno português",
+      "description": "O pequeno português foi uma variante reestruturada da língua portuguesa falada durante os séculos XVII e XVIII por pessoas da periferia dos grandes assentamentos urbanos situados ao longo da costa de Angola."
+    },
+    {
+      "name": "Portugis",
+      "description": "O portugis ou ternateño, foi uma língua crioula de base portuguesa falada por cristãos de ascendência mista portuguesa e malaia nas ilhas de Ambão, Ternate e no oeste de Halmaera nas Molucas, nas ilhas de Banda e Macáçar (Indonésia), durante o século XVI a meados do século XX."
+    }
+  ],
+  "meta": {
+    "title": "Línguas crioulas de base portuguesa - Free Download",
+    "description": "Línguas crioulas formadas a partir do português, faladas ou anteriormente faladas em diferentes regiões. Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Línguas crioulas de base portuguesa | ListBase",
+    "seo_description": "Download Línguas crioulas de base portuguesa — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Categoria%3AL%C3%ADnguas_crioulas_de_base_portuguesa"
+    ]
+  }
+}
