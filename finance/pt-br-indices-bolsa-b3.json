@@ -1,0 +1,128 @@
+{
+  "id": "pt-br-indices-bolsa-b3",
+  "name": "Índices da bolsa de valores B3",
+  "title": "Índices da bolsa de valores B3",
+  "description": "Índices da B3, a bolsa de valores brasileira, classificados por tipo.",
+  "category": "finance",
+  "source": "https://pt.wikipedia.org/wiki/B3_(bolsa_de_valores)",
+  "source_url": "https://pt.wikipedia.org/wiki/B3_(bolsa_de_valores)",
+  "updated": "2027-01",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "index",
+      "label": "Index",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "index": "IBOV (Ibovespa)",
+      "type": "índice amplo"
+    },
+    {
+      "index": "IBXX (IBrX 100)",
+      "type": "índice amplo"
+    },
+    {
+      "index": "IBXL",
+      "type": "índice amplo"
+    },
+    {
+      "index": "IBRA",
+      "type": "índice amplo"
+    },
+    {
+      "index": "ICO2 (carbono eficiente)",
+      "type": "índice de sustentabilidade"
+    },
+    {
+      "index": "ISE (sustentabilidade empresarial)",
+      "type": "índice de sustentabilidade"
+    },
+    {
+      "index": "IGCX",
+      "type": "índice de governança"
+    },
+    {
+      "index": "ITAG",
+      "type": "índice de governança"
+    },
+    {
+      "index": "IGNM",
+      "type": "índice de governança"
+    },
+    {
+      "index": "ICGT",
+      "type": "índice de governança"
+    },
+    {
+      "index": "ICON (consumo)",
+      "type": "índice setorial"
+    },
+    {
+      "index": "IEEX (energia elétrica)",
+      "type": "índice setorial"
+    },
+    {
+      "index": "IFNC (financeiro)",
+      "type": "índice setorial"
+    },
+    {
+      "index": "IMOB (imobiliário)",
+      "type": "índice setorial"
+    },
+    {
+      "index": "INDX (industrial)",
+      "type": "índice setorial"
+    },
+    {
+      "index": "IMAT (materiais básicos)",
+      "type": "índice setorial"
+    },
+    {
+      "index": "UTIL (utilidade pública)",
+      "type": "índice setorial"
+    },
+    {
+      "index": "IDIV (dividendos)",
+      "type": "índice de segmentos"
+    },
+    {
+      "index": "MLCX",
+      "type": "índice de segmentos"
+    },
+    {
+      "index": "SMLL ( small caps )",
+      "type": "índice de segmentos"
+    },
+    {
+      "index": "IVBX2",
+      "type": "índice de segmentos"
+    },
+    {
+      "index": "IFIX (fundos imobiliários)",
+      "type": "outro índice"
+    },
+    {
+      "index": "BDRX (BDRs não patrocinados)",
+      "type": "outro índice"
+    }
+  ],
+  "meta": {
+    "title": "Índices da bolsa de valores B3 - Free Download",
+    "description": "Índices da B3, a bolsa de valores brasileira, classificados por tipo. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Índices da bolsa de valores B3 | ListBase",
+    "seo_description": "Download Índices da bolsa de valores B3 — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/B3_(bolsa_de_valores)"
+    ]
+  }
+}

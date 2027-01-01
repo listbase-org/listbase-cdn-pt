@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2026-12-31T02:24:21.054Z",
-  "total_datasets": 678,
-  "total_records": 768923,
+  "generated": "2027-01-01T02:25:33.645Z",
+  "total_datasets": 679,
+  "total_records": 768946,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "food",
@@ -2922,6 +2922,29 @@
         "xlsx": {
           "name": "pt-br-historico-meta-selic-copom_PT.xlsx",
           "size": 18843
+        }
+      }
+    },
+    {
+      "id": "pt-br-indices-bolsa-b3",
+      "name": "Índices da bolsa de valores B3",
+      "category": "finance",
+      "record_count": 23,
+      "columns": [
+        "index",
+        "type"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/B3_(bolsa_de_valores)",
+      "updated": "2027-01",
+      "size": 3149,
+      "files": {
+        "csv": {
+          "name": "pt-br-indices-bolsa-b3_PT.csv",
+          "size": 921
+        },
+        "xlsx": {
+          "name": "pt-br-indices-bolsa-b3_PT.xlsx",
+          "size": 7271
         }
       }
     },
