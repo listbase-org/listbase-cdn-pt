@@ -1,0 +1,441 @@
+{
+  "id": "pt-br-premio-machado-de-assis",
+  "name": "Laureados do Prêmio Machado de Assis",
+  "title": "Laureados do Prêmio Machado de Assis",
+  "description": "Escritores laureados com o Prêmio Machado de Assis, concedido pela Academia Brasileira de Letras, de 1941 a 2026.",
+  "category": "culture",
+  "source": "https://pt.wikipedia.org/wiki/Prêmio_Machado_de_Assis",
+  "source_url": "https://pt.wikipedia.org/wiki/Prêmio_Machado_de_Assis",
+  "updated": "2027-01",
+  "record_count": 80,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "laureate",
+      "label": "Laureate",
+      "type": "string"
+    },
+    {
+      "key": "life",
+      "label": "Life",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1941",
+      "laureate": "Tetrá de Teffé",
+      "life": "1897-1995"
+    },
+    {
+      "year": "1942",
+      "laureate": "Afonso Schmidt",
+      "life": "1890-1964"
+    },
+    {
+      "year": "1943",
+      "laureate": "Sousa da Silveira",
+      "life": "1883-1967"
+    },
+    {
+      "year": "1945",
+      "laureate": "Osório Dutra",
+      "life": "1889-1968"
+    },
+    {
+      "year": "1946",
+      "laureate": "Tobias do Rego Monteiro",
+      "life": "1866-1952"
+    },
+    {
+      "year": "1947",
+      "laureate": "Padre Leonel Franca",
+      "life": "1893-1948"
+    },
+    {
+      "year": "1948",
+      "laureate": "Augusto Meyer",
+      "life": "1902-1970"
+    },
+    {
+      "year": "1950",
+      "laureate": "Eugênio Gomes",
+      "life": "1897-1972"
+    },
+    {
+      "year": "1951",
+      "laureate": "Padre Augusto Magne",
+      "life": "1887-1966"
+    },
+    {
+      "year": "1952",
+      "laureate": "Antônio da Silva Melo",
+      "life": "1886-1973"
+    },
+    {
+      "year": "1953",
+      "laureate": "Érico Veríssimo",
+      "life": "1905-1975"
+    },
+    {
+      "year": "1954",
+      "laureate": "Dinah Silveira de Queiroz",
+      "life": "1911-1982"
+    },
+    {
+      "year": "1955",
+      "laureate": "Onestaldo de Pennafort",
+      "life": "1902-1987"
+    },
+    {
+      "year": "1956",
+      "laureate": "Luís da Câmara Cascudo",
+      "life": "1898-1986"
+    },
+    {
+      "year": "1957",
+      "laureate": "Tasso da Silveira",
+      "life": "1895-1968"
+    },
+    {
+      "year": "1958",
+      "laureate": "Rachel de Queiroz",
+      "life": "1910-2003"
+    },
+    {
+      "year": "1959",
+      "laureate": "José Maria de Albuquerque Belo",
+      "life": "1885-1959"
+    },
+    {
+      "year": "1961",
+      "laureate": "João Guimarães Rosa",
+      "life": "1908-1967"
+    },
+    {
+      "year": "1962",
+      "laureate": "Antenor Nascentes",
+      "life": "1886-1972"
+    },
+    {
+      "year": "1963",
+      "laureate": "Gilberto Freyre",
+      "life": "1900-1987"
+    },
+    {
+      "year": "1964",
+      "laureate": "Joracy Camargo",
+      "life": "1898-1973"
+    },
+    {
+      "year": "1965",
+      "laureate": "Cecília Meireles",
+      "life": "1901-1964"
+    },
+    {
+      "year": "1966",
+      "laureate": "Lúcio Cardoso",
+      "life": "1912-1968"
+    },
+    {
+      "year": "1967",
+      "laureate": "Adelino Magalhães",
+      "life": "1887-1969"
+    },
+    {
+      "year": "1968",
+      "laureate": "Oscar Mendes",
+      "life": "1902-1983"
+    },
+    {
+      "year": "1969",
+      "laureate": "Edison Carneiro",
+      "life": "1912-1972"
+    },
+    {
+      "year": "1970",
+      "laureate": "Octávio de Faria",
+      "life": "1908-1980"
+    },
+    {
+      "year": "1971",
+      "laureate": "Murillo Araújo",
+      "life": "1894-1980"
+    },
+    {
+      "year": "1972",
+      "laureate": "Dalcídio Jurandir",
+      "life": "1909-1979"
+    },
+    {
+      "year": "1973",
+      "laureate": "Andrade Muricy",
+      "life": "1895-1984"
+    },
+    {
+      "year": "1974",
+      "laureate": "Waldemar Cavalcanti",
+      "life": "1912-1982"
+    },
+    {
+      "year": "1975",
+      "laureate": "Hermes Lima",
+      "life": "1902-1978"
+    },
+    {
+      "year": "1976",
+      "laureate": "Mário da Silva Brito",
+      "life": "1916-2008"
+    },
+    {
+      "year": "1977",
+      "laureate": "Raul Bopp",
+      "life": "1898-1984"
+    },
+    {
+      "year": "1978",
+      "laureate": "Carolina Nabuco",
+      "life": "1890-1981"
+    },
+    {
+      "year": "1979",
+      "laureate": "Gilka Machado",
+      "life": "1893-1980"
+    },
+    {
+      "year": "1980",
+      "laureate": "Mário Quintana",
+      "life": "1906-1994"
+    },
+    {
+      "year": "1981",
+      "laureate": "Aires da Mata Machado Filho",
+      "life": "1909-1975"
+    },
+    {
+      "year": "1982",
+      "laureate": "Franklin de Oliveira",
+      "life": "1916-2000"
+    },
+    {
+      "year": "1983",
+      "laureate": "Paulo Rónai",
+      "life": "1907-1992"
+    },
+    {
+      "year": "1984",
+      "laureate": "Henriqueta Lisboa",
+      "life": "1901-1985"
+    },
+    {
+      "year": "1985",
+      "laureate": "Thales de Azevedo",
+      "life": "1904-1995"
+    },
+    {
+      "year": "1986",
+      "laureate": "Péricles Eugênio da Silva Ramos",
+      "life": "1919-1992"
+    },
+    {
+      "year": "1987",
+      "laureate": "Nilo Pereira",
+      "life": "1909-1992"
+    },
+    {
+      "year": "1988",
+      "laureate": "Dante Milano",
+      "life": "1899-1991"
+    },
+    {
+      "year": "1989",
+      "laureate": "Gilberto Mendonça Teles",
+      "life": "1931-2024"
+    },
+    {
+      "year": "1990",
+      "laureate": "Sábato Magaldi",
+      "life": "1927-2016"
+    },
+    {
+      "year": "1991",
+      "laureate": "Maria Clara Machado",
+      "life": "1921-2001"
+    },
+    {
+      "year": "1992",
+      "laureate": "Fausto Cunha",
+      "life": "1924-2004"
+    },
+    {
+      "year": "1993",
+      "laureate": "Antonio Candido",
+      "life": "1918-2017"
+    },
+    {
+      "year": "1994",
+      "laureate": "Antônio Olinto",
+      "life": "1919-2009"
+    },
+    {
+      "year": "1995",
+      "laureate": "Leodegário A. de Azevedo Filho",
+      "life": "1927-2011"
+    },
+    {
+      "year": "1996",
+      "laureate": "Carlos Heitor Cony",
+      "life": "1926-2018"
+    },
+    {
+      "year": "1997",
+      "laureate": "José J. Veiga",
+      "life": "1915-1999"
+    },
+    {
+      "year": "1998",
+      "laureate": "Joel Silveira",
+      "life": "1918-2007"
+    },
+    {
+      "year": "1999",
+      "laureate": "Fernando Sabino",
+      "life": "1923-2004"
+    },
+    {
+      "year": "2000",
+      "laureate": "Antônio Torres",
+      "life": "1940"
+    },
+    {
+      "year": "2001",
+      "laureate": "Ana Maria Machado",
+      "life": "1941"
+    },
+    {
+      "year": "2002",
+      "laureate": "Wilson Martins",
+      "life": "1921-2010"
+    },
+    {
+      "year": "2003",
+      "laureate": "Antonio Carlos Villaça",
+      "life": "1928-2005"
+    },
+    {
+      "year": "2004",
+      "laureate": "Francisco de Assis Brasil",
+      "life": "1929-2021"
+    },
+    {
+      "year": "2005",
+      "laureate": "Ferreira Gullar",
+      "life": "1930–2016"
+    },
+    {
+      "year": "2006",
+      "laureate": "César Leal",
+      "life": "1924-2013"
+    },
+    {
+      "year": "2007",
+      "laureate": "Roberto Cavalcanti de Albuquerque",
+      "life": "1939-2020"
+    },
+    {
+      "year": "2008",
+      "laureate": "Autran Dourado",
+      "life": "1926-2012"
+    },
+    {
+      "year": "2009",
+      "laureate": "Salim Miguel",
+      "life": "1924-2016"
+    },
+    {
+      "year": "2010",
+      "laureate": "Benedito Nunes",
+      "life": "1929-2011"
+    },
+    {
+      "year": "2011",
+      "laureate": "Carlos Guilherme Mota",
+      "life": "1941-2026"
+    },
+    {
+      "year": "2012",
+      "laureate": "Dalton Trevisan",
+      "life": "1925-2024"
+    },
+    {
+      "year": "2013",
+      "laureate": "Silviano Santiago",
+      "life": "1936"
+    },
+    {
+      "year": "2014",
+      "laureate": "Vamireh Chacon",
+      "life": "1934-2023"
+    },
+    {
+      "year": "2015",
+      "laureate": "Rubem Fonseca",
+      "life": "1925-2020"
+    },
+    {
+      "year": "2016",
+      "laureate": "Ignácio de Loyola Brandão",
+      "life": "1936"
+    },
+    {
+      "year": "2017",
+      "laureate": "João José Reis",
+      "life": "1952"
+    },
+    {
+      "year": "2021",
+      "laureate": "Ruy Castro",
+      "life": "1948"
+    },
+    {
+      "year": "2022",
+      "laureate": "Roberto DaMatta",
+      "life": "1936"
+    },
+    {
+      "year": "2023",
+      "laureate": "Marina Colasanti",
+      "life": "1937-2025"
+    },
+    {
+      "year": "2024",
+      "laureate": "Adélia Prado",
+      "life": "1935"
+    },
+    {
+      "year": "2025",
+      "laureate": "Rubens Ricupero",
+      "life": "1937"
+    },
+    {
+      "year": "2026",
+      "laureate": "Cristóvão Tezza",
+      "life": "1952"
+    }
+  ],
+  "meta": {
+    "title": "Laureados do Prêmio Machado de Assis - Free Download",
+    "description": "Escritores laureados com o Prêmio Machado de Assis, concedido pela Academia Brasileira de Letras, de 1941 a 2026. Contains 80 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Laureados do Prêmio Machado de Assis | ListBase",
+    "seo_description": "Download Laureados do Prêmio Machado de Assis — 80 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 80 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Prêmio_Machado_de_Assis"
+    ]
+  }
+}

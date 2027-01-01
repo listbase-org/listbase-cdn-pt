@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2027-01-01T02:25:33.645Z",
-  "total_datasets": 679,
-  "total_records": 768946,
+  "generated": "2027-01-01T02:25:46.128Z",
+  "total_datasets": 680,
+  "total_records": 769026,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "economy",
@@ -605,6 +605,30 @@
         "xlsx": {
           "name": "pt-br-premio-jabuti-melhor-romance_PT.xlsx",
           "size": 12480
+        }
+      }
+    },
+    {
+      "id": "pt-br-premio-machado-de-assis",
+      "name": "Laureados do Prêmio Machado de Assis",
+      "category": "culture",
+      "record_count": 80,
+      "columns": [
+        "year",
+        "laureate",
+        "life"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Prêmio_Machado_de_Assis",
+      "updated": "2027-01",
+      "size": 9444,
+      "files": {
+        "csv": {
+          "name": "pt-br-premio-machado-de-assis_PT.csv",
+          "size": 3115
+        },
+        "xlsx": {
+          "name": "pt-br-premio-machado-de-assis_PT.xlsx",
+          "size": 9494
         }
       }
     },
