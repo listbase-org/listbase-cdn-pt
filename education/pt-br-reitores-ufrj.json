@@ -1,0 +1,196 @@
+{
+  "id": "pt-br-reitores-ufrj",
+  "name": "Reitores da Universidade Federal do Rio de Janeiro",
+  "title": "Reitores da Universidade Federal do Rio de Janeiro",
+  "description": "Lista dos reitores da Universidade Federal do Rio de Janeiro (UFRJ) e seus respectivos períodos de mandato, desde 1920.",
+  "category": "education",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_reitores_da_Universidade_Federal_do_Rio_de_Janeiro",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_reitores_da_Universidade_Federal_do_Rio_de_Janeiro",
+  "updated": "2027-01",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "rector",
+      "label": "Rector",
+      "type": "string"
+    },
+    {
+      "key": "term",
+      "label": "Term",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "rector": "Benjamim Franklin de Ramiz Galvão",
+      "term": "1920 – 1925"
+    },
+    {
+      "number": "2",
+      "rector": "Afonso Celso de Assis Figueiredo Júnior",
+      "term": "1925 – 1926"
+    },
+    {
+      "number": "3",
+      "rector": "Juvenil da Rocha Vaz",
+      "term": "1926 – 1926"
+    },
+    {
+      "number": "4",
+      "rector": "Manuel Cícero Peregrino da Silva",
+      "term": "1926 – 1930"
+    },
+    {
+      "number": "5",
+      "rector": "João Martins de Carvalho Mourão",
+      "term": "1930 – 1931"
+    },
+    {
+      "number": "6",
+      "rector": "Fernando Augusto Ribeiro de Magalhães",
+      "term": "1931 – 1934"
+    },
+    {
+      "number": "7",
+      "rector": "Cândido Luiz Maria de Oliveira Filho",
+      "term": "1934 – 1934"
+    },
+    {
+      "number": "8",
+      "rector": "Raul Leitão da Cunha",
+      "term": "1934 – 1945"
+    },
+    {
+      "number": "9",
+      "rector": "Inácio Manuel Azevedo do Amaral",
+      "term": "1945 – 1948"
+    },
+    {
+      "number": "10",
+      "rector": "Pedro Calmon Moniz de Bittencourt",
+      "term": "1948 – 1950"
+    },
+    {
+      "number": "11",
+      "rector": "Deolindo Augusto de Nunes Couto",
+      "term": "1950 – 1951"
+    },
+    {
+      "number": "12",
+      "rector": "Pedro Calmon Moniz de Bittencourt",
+      "term": "1951 – 1966"
+    },
+    {
+      "number": "13",
+      "rector": "Clementino Fraga Filho",
+      "term": "1966 – 1967"
+    },
+    {
+      "number": "14",
+      "rector": "Raymundo Augusto de Castro Moniz de Aragão",
+      "term": "1966 – 1969"
+    },
+    {
+      "number": "15",
+      "rector": "Djacir Lima Menezes",
+      "term": "1969 – 1973"
+    },
+    {
+      "number": "16",
+      "rector": "Hélio Fraga",
+      "term": "1973 – 1977"
+    },
+    {
+      "number": "17",
+      "rector": "Luiz Renato Carneiro da Silva Caldas",
+      "term": "1977 – 1981"
+    },
+    {
+      "number": "18",
+      "rector": "Adolfo Polilo",
+      "term": "1981 – 1985"
+    },
+    {
+      "number": "19",
+      "rector": "Horácio Cintra de Magalhães Macedo",
+      "term": "1985 – 1989"
+    },
+    {
+      "number": "20",
+      "rector": "Alexandre Pinto Cardoso",
+      "term": "1989 – 1990"
+    },
+    {
+      "number": "21",
+      "rector": "Nelson Maculan Filho",
+      "term": "1990 – 1994"
+    },
+    {
+      "number": "22",
+      "rector": "Paulo Alcântara Gomes",
+      "term": "1994 – 1998"
+    },
+    {
+      "number": "23",
+      "rector": "José Henrique Vilhena de Paiva",
+      "term": "1998 – 2002"
+    },
+    {
+      "number": "24",
+      "rector": "Carlos Francisco Theodoro Machado Ribeiro de Lessa",
+      "term": "2002 – 2003"
+    },
+    {
+      "number": "25",
+      "rector": "Sergio Eduardo Longo Fracalanzza",
+      "term": "2003 – 2003"
+    },
+    {
+      "number": "26",
+      "rector": "Aloísio Teixeira",
+      "term": "2003 – 2011"
+    },
+    {
+      "number": "27",
+      "rector": "Carlos Antônio Levi da Conceição",
+      "term": "2011 – 2015"
+    },
+    {
+      "number": "28",
+      "rector": "Roberto Leher",
+      "term": "2015 – 2019"
+    },
+    {
+      "number": "29",
+      "rector": "Denise Pires de Carvalho",
+      "term": "2019 – 2023"
+    },
+    {
+      "number": "30",
+      "rector": "Carlos Frederico Leão Rocha",
+      "term": "2023 – 2023"
+    },
+    {
+      "number": "31",
+      "rector": "Roberto de Andrade Medronho",
+      "term": "2023 – atual"
+    }
+  ],
+  "meta": {
+    "title": "Reitores da Universidade Federal do Rio de Janeiro - Free Download",
+    "description": "Lista dos reitores da Universidade Federal do Rio de Janeiro (UFRJ) e seus respectivos períodos de mandato, desde 1920. Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Reitores da Universidade Federal do Rio de Janeiro | ListBase",
+    "seo_description": "Download Reitores da Universidade Federal do Rio de Janeiro — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_reitores_da_Universidade_Federal_do_Rio_de_Janeiro"
+    ]
+  }
+}

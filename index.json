@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2027-01-01T02:25:46.128Z",
-  "total_datasets": 680,
-  "total_records": 769026,
+  "generated": "2027-01-01T02:25:57.609Z",
+  "total_datasets": 681,
+  "total_records": 769057,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "entertainment",
@@ -1330,6 +1330,30 @@
         "xlsx": {
           "name": "pt-br-ministros-educacao_PT.xlsx",
           "size": 10464
+        }
+      }
+    },
+    {
+      "id": "pt-br-reitores-ufrj",
+      "name": "Reitores da Universidade Federal do Rio de Janeiro",
+      "category": "education",
+      "record_count": 31,
+      "columns": [
+        "number",
+        "rector",
+        "term"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_reitores_da_Universidade_Federal_do_Rio_de_Janeiro",
+      "updated": "2027-01",
+      "size": 5165,
+      "files": {
+        "csv": {
+          "name": "pt-br-reitores-ufrj_PT.csv",
+          "size": 1651
+        },
+        "xlsx": {
+          "name": "pt-br-reitores-ufrj_PT.xlsx",
+          "size": 8044
         }
       }
     },
