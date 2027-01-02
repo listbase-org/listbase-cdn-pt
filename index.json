@@ -1,12 +1,12 @@
 {
   "lang": "pt",
-  "generated": "2027-01-02T02:20:02.135Z",
-  "total_datasets": 682,
-  "total_records": 769065,
+  "generated": "2027-01-02T02:20:12.559Z",
+  "total_datasets": 683,
+  "total_records": 769072,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -102,6 +102,29 @@
     }
   ],
   "datasets": [
+    {
+      "id": "pt-br-cana-de-acucar-por-estado-2025-26",
+      "name": "Produção de cana-de-açúcar em estados selecionados do Brasil (safra 2025/26)",
+      "category": "agriculture",
+      "record_count": 7,
+      "columns": [
+        "state",
+        "production_million_tonnes"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Cana-de-a%C3%A7%C3%BAcar_no_Brasil",
+      "updated": "2027-01",
+      "size": 2302,
+      "files": {
+        "csv": {
+          "name": "pt-br-cana-de-acucar-por-estado-2025-26_PT.csv",
+          "size": 179
+        },
+        "xlsx": {
+          "name": "pt-br-cana-de-acucar-por-estado-2025-26_PT.xlsx",
+          "size": 6866
+        }
+      }
+    },
     {
       "id": "pt-br-efetivo-dos-rebanhos-por-estado-2025",
       "name": "Efetivo dos rebanhos por estado do Brasil (2025)",

@@ -1,0 +1,64 @@
+{
+  "id": "pt-br-cana-de-acucar-por-estado-2025-26",
+  "name": "Produção de cana-de-açúcar em estados selecionados do Brasil (safra 2025/26)",
+  "title": "Produção de cana-de-açúcar em estados selecionados do Brasil (safra 2025/26)",
+  "description": "Produção de cana-de-açúcar, em milhões de toneladas, nos estados brasileiros apresentados pela fonte para a safra 2025/26.",
+  "category": "agriculture",
+  "source": "https://pt.wikipedia.org/wiki/Cana-de-a%C3%A7%C3%BAcar_no_Brasil",
+  "source_url": "https://pt.wikipedia.org/wiki/Cana-de-a%C3%A7%C3%BAcar_no_Brasil",
+  "updated": "2027-01",
+  "record_count": 7,
+  "columns": [
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "production_million_tonnes",
+      "label": "Production Million Tonnes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "state": "São Paulo",
+      "production_million_tonnes": "347,9"
+    },
+    {
+      "state": "Goiás",
+      "production_million_tonnes": "80,1"
+    },
+    {
+      "state": "Minas Gerais",
+      "production_million_tonnes": "77,1"
+    },
+    {
+      "state": "Mato Grosso do Sul",
+      "production_million_tonnes": "51,6"
+    },
+    {
+      "state": "Paraná",
+      "production_million_tonnes": "36,0"
+    },
+    {
+      "state": "Alagoas",
+      "production_million_tonnes": "18,2"
+    },
+    {
+      "state": "Pernambuco",
+      "production_million_tonnes": "13,4"
+    }
+  ],
+  "meta": {
+    "title": "Produção de cana-de-açúcar em estados selecionados do Brasil (safra 2025/26) - Free Download",
+    "description": "Produção de cana-de-açúcar, em milhões de toneladas, nos estados brasileiros apresentados pela fonte para a safra 2025/26. Contains 7 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Produção de cana-de-açúcar em estados selecionados do Brasil (safra 2025/26) | ListBase",
+    "seo_description": "Download Produção de cana-de-açúcar em estados selecionados do Brasil (safra 2025/26) — 7 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 7 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Cana-de-a%C3%A7%C3%BAcar_no_Brasil"
+    ]
+  }
+}
