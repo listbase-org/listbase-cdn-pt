@@ -1,0 +1,94 @@
+{
+  "id": "pt-br-supervia-linhas",
+  "name": "Linhas ferroviárias da SuperVia no Rio de Janeiro",
+  "title": "Linhas ferroviárias da SuperVia no Rio de Janeiro",
+  "description": "Linhas da SuperVia, no Rio de Janeiro, com percursos entre terminais, extensão e número de estações.",
+  "category": "transport",
+  "source": "https://pt.wikipedia.org/wiki/SuperVia",
+  "source_url": "https://pt.wikipedia.org/wiki/SuperVia",
+  "updated": "2027-01",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "line",
+      "label": "Line",
+      "type": "string"
+    },
+    {
+      "key": "route",
+      "label": "Route",
+      "type": "string"
+    },
+    {
+      "key": "length",
+      "label": "Length",
+      "type": "string"
+    },
+    {
+      "key": "stations",
+      "label": "Stations",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "line": "Deodoro",
+      "route": "Central do Brasil ↔ Deodoro",
+      "length": "23 km (14 mi)",
+      "stations": "19"
+    },
+    {
+      "line": "Santa Cruz",
+      "route": "Central do Brasil ↔ Santa Cruz",
+      "length": "54,75 km (34,02 mi)",
+      "stations": "21"
+    },
+    {
+      "line": "Japeri",
+      "route": "Central do Brasil ↔ Japeri",
+      "length": "61,75 km (38,37 mi)",
+      "stations": "17"
+    },
+    {
+      "line": "Paracambi",
+      "route": "Japeri ↔ Paracambi",
+      "length": "8,26 km (5,13 mi)",
+      "stations": "3"
+    },
+    {
+      "line": "Belford Roxo",
+      "route": "Central do Brasil ↔ Belford Roxo",
+      "length": "27,7 km (17,2 mi)",
+      "stations": "19"
+    },
+    {
+      "line": "Saracuruna",
+      "route": "Central do Brasil ↔ Gramacho ↔ Saracuruna",
+      "length": "34,02 km (21,14 mi)",
+      "stations": "20"
+    },
+    {
+      "line": "Vila Inhomirim",
+      "route": "Saracuruna ↔ Vila Inhomirim",
+      "length": "15,35 km (9,54 mi)",
+      "stations": "8"
+    },
+    {
+      "line": "Guapimirim",
+      "route": "Saracuruna ↔ Guapimirim",
+      "length": "17,3 km (10,7 mi)",
+      "stations": "19"
+    }
+  ],
+  "meta": {
+    "title": "Linhas ferroviárias da SuperVia no Rio de Janeiro - Free Download",
+    "description": "Linhas da SuperVia, no Rio de Janeiro, com percursos entre terminais, extensão e número de estações. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Linhas ferroviárias da SuperVia no Rio de Janeiro | ListBase",
+    "seo_description": "Download Linhas ferroviárias da SuperVia no Rio de Janeiro — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/SuperVia"
+    ]
+  }
+}

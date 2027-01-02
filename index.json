@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2027-01-01T02:25:57.609Z",
-  "total_datasets": 681,
-  "total_records": 769057,
+  "generated": "2027-01-02T02:20:02.135Z",
+  "total_datasets": 682,
+  "total_records": 769065,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "units",
@@ -22351,6 +22351,31 @@
         "xlsx": {
           "name": "pt-br-sistemas-ferroviarios-urbanos_PT.xlsx",
           "size": 8030
+        }
+      }
+    },
+    {
+      "id": "pt-br-supervia-linhas",
+      "name": "Linhas ferroviárias da SuperVia no Rio de Janeiro",
+      "category": "transport",
+      "record_count": 8,
+      "columns": [
+        "line",
+        "route",
+        "length",
+        "stations"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/SuperVia",
+      "updated": "2027-01",
+      "size": 2750,
+      "files": {
+        "csv": {
+          "name": "pt-br-supervia-linhas_PT.csv",
+          "size": 606
+        },
+        "xlsx": {
+          "name": "pt-br-supervia-linhas_PT.xlsx",
+          "size": 7082
         }
       }
     },
