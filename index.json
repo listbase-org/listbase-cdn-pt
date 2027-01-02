@@ -1,8 +1,8 @@
 {
   "lang": "pt",
-  "generated": "2027-01-02T02:20:12.559Z",
-  "total_datasets": 683,
-  "total_records": 769072,
+  "generated": "2027-01-02T02:20:21.435Z",
+  "total_datasets": 684,
+  "total_records": 769106,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "finance",
@@ -2652,6 +2652,32 @@
         "xlsx": {
           "name": "pt-br-ministros-meio-ambiente_PT.xlsx",
           "size": 8451
+        }
+      }
+    },
+    {
+      "id": "pt-br-parques-estaduais-sao-paulo",
+      "name": "Parques estaduais de São Paulo",
+      "category": "environment",
+      "record_count": 34,
+      "columns": [
+        "name",
+        "municipalities",
+        "created",
+        "area",
+        "description"
+      ],
+      "source": "https://pt.wikipedia.org/wiki/Lista_de_parques_estaduais_de_S%C3%A3o_Paulo",
+      "updated": "2027-01",
+      "size": 17549,
+      "files": {
+        "csv": {
+          "name": "pt-br-parques-estaduais-sao-paulo_PT.csv",
+          "size": 12292
+        },
+        "xlsx": {
+          "name": "pt-br-parques-estaduais-sao-paulo_PT.xlsx",
+          "size": 12119
         }
       }
     },

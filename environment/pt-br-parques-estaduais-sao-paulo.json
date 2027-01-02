@@ -1,0 +1,289 @@
+{
+  "id": "pt-br-parques-estaduais-sao-paulo",
+  "name": "Parques estaduais de São Paulo",
+  "title": "Parques estaduais de São Paulo",
+  "description": "Lista dos parques estaduais de São Paulo, com municípios, data de criação, área e descrição.",
+  "category": "environment",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_parques_estaduais_de_S%C3%A3o_Paulo",
+  "source_url": "https://pt.wikipedia.org/wiki/Lista_de_parques_estaduais_de_S%C3%A3o_Paulo",
+  "updated": "2027-01",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "municipalities",
+      "label": "Municipalities",
+      "type": "string"
+    },
+    {
+      "key": "created",
+      "label": "Created",
+      "type": "string"
+    },
+    {
+      "key": "area",
+      "label": "Area",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Aguapeí",
+      "municipalities": "Castilho, Nova Independência, Guaraçaí, São João do Pau d'Alho, Monte Castelo, Junqueirópolis",
+      "created": "2 de julho de 1998",
+      "area": "9 043,97 hectares (90,4 km²)",
+      "description": "Criado pela CESP como forma de compensação pela construção da UHE Engenheiro Sérgio Motta, protege ecossistemas de várzeas do rio Aguapeí, um afluente do rio Paraná. A região constitui o \"Pantaninho paulista\" e é um dos últimos locais onde ainda existe o cervo-do-pantanal no estado de São Paulo."
+    },
+    {
+      "name": "Alberto Löfgren",
+      "municipalities": "São Paulo",
+      "created": "24 de setembro de 1968",
+      "area": "174 hectares (1,7 km²)",
+      "description": "É a primeira unidade de conservação do estado de São Paulo, em homenagem ao botânico sueco Albert Löfgren, criada em 10 de fevereiro de 1896, tornando-se parque estadual em 1968. É um pequeno fragmento de Mata Atlântica, importante por ser um dos últimos em uma das maiores cidades do mundo. Integra a Reserva da Biosfera do Cinturão Verde da Cidade de São Paulo."
+    },
+    {
+      "name": "Assessoria de Referência Agrária",
+      "municipalities": "Valinhos",
+      "created": "4 de junho de 1969",
+      "area": "64,30 hectares (0,6 km²)",
+      "description": "Menor parque estadual de São Paulo, conserva um fragmento de floresta estacional semidecidual. Foi criado a partir de uma iniciativa de reforma agrária na década de 1960, na antiga Fazenda Capivari."
+    },
+    {
+      "name": "Campina do Encantado",
+      "municipalities": "Pariquera-Açu",
+      "created": "16 de agosto de 1994",
+      "area": "2 360,00 hectares (23,6 km²)",
+      "description": "Antigo Parque Estadual Pariquera Abaixo, preserva importantes porções de florestas de várzeas da bacia do rio Ribeira do Iguape. O parque chama atenção pela presença das \" turfeiras \", que produzem gás metano e podem se incendiar espontaneamente, com chamas de até 80 cm de altura."
+    },
+    {
+      "name": "Campos do Jordão",
+      "municipalities": "Campos do Jordão",
+      "created": "27 de março de 1941",
+      "area": "8 385,89 hectares (83,9 km²)",
+      "description": "Conhecido regionalmente como Horto Florestal, possui as mais extensas porções de araucárias do Sudeste brasileiro. É habitat de mais de 180 espécies de aves, entre elas, o ameaçado papagaio-do-peito-roxo."
+    },
+    {
+      "name": "Cantareira",
+      "municipalities": "São Paulo, Mairiporã, Caieiras, Guarulhos",
+      "created": "29 de agosto de 1962",
+      "area": "7 916,52 hectares (79,2 km²)",
+      "description": "Uma das maiores florestas urbanas do mundo, o parque passou a ser preservado no século XIX, para garantir o abastacimento de água da cidade de São Paulo (o chamado \"Sistema Cantareira Velho\"). Apesar da proximidade com a área urbana, apresenta espécies ameaçadas de extinção no estado, como a onça-parda. Integra a Reserva da Biosfera do Cinturão Verde da Cidade de São Paulo."
+    },
+    {
+      "name": "Carlos Botelho",
+      "municipalities": "Capão Bonito, São Miguel Arcanjo, Sete Barras",
+      "created": "10 de setembro de 1982",
+      "area": "37 644,36 hectares (376,4 km²)",
+      "description": "Localizado na Serra de Paranapiacaba, constitui-se em um dos maiores fragmentos de Mata Atlântica do Brasil. Junto com outras unidades de conservação, é Patrimônio Mundial pela UNESCO. Apresenta uma das maiores populações do muriqui-do-sul."
+    },
+    {
+      "name": "Caverna do Diabo",
+      "municipalities": "Barra do Turvo, Cajati, Eldorado, Iporanga",
+      "created": "21 de fevereiro de 2008",
+      "area": "40 219,66 hectares (402,2 km²)",
+      "description": "Parte do Mosaico de Unidades de Conservação do Jacupiranga (antigo Parque Estadual do Jacupiranga), preserva importantes trechos de Mata Atlântica do litoral sul de São Paulo. O principal atrativo turístico é o sistema de cavernas, sendo a Caverna do Diabo, a principal. Esta caverna possui 6 mil metros de extensão, mas apenas 600 m estão abertos à visitação."
+    },
+    {
+      "name": "Fontes do Ipiranga",
+      "municipalities": "São Paulo",
+      "created": "12 de agosto de 1991",
+      "area": "526 hectares (5,3 km²)",
+      "description": "Localizado na Zona Sul de São Paulo, possui importância histórica por proteger as nascentes do rio Ipiranga, em que foi proclamado a Independência do Brasil. Nele também se localiza o Zoológico de São Paulo e o Jardim Botânico."
+    },
+    {
+      "name": "Furnas do Bom Jesus",
+      "municipalities": "Pedregulho",
+      "created": "12 de outubro de 1989",
+      "area": "2 069,06 hectares (20,7 km²)",
+      "description": "Preserva remanescentes do extremamente ameaçado cerrado paulista, tendo como atrativos turísticos inúmeras cachoeiras, sendo a Cascata Grande a maior delas, com até 132 m de queda livre."
+    },
+    {
+      "name": "Ilha Anchieta",
+      "municipalities": "Ubatuba",
+      "created": "29 de março de 1977",
+      "area": "828 hectares (8,3 km²)",
+      "description": "Localizada no litoral norte de São Paulo, a Ilha Anchieta é um dos mais importantes pontos turísticos da região. Já foi habitada pelos índios tupinambás e existe as ruínas de um presídio que funcionou até o ano de 1955, fechado após uma grande rebelião."
+    },
+    {
+      "name": "Ilha do Cardoso",
+      "municipalities": "Cananéia",
+      "created": "3 de julho de 1962",
+      "area": "13 155,9 hectares (131,6 km²)",
+      "description": "Localizado no extremo sul do litoral de São Paulo, preserva grande diversidade de fitofisionomias da Mata Atlântica, desde manguezais e restingas, até a floresta ombrófila densa. É habitat de espécies raras na região, como o papagaio-de-cara-roxa e o jacaré-do-papo-amarelo."
+    },
+    {
+      "name": "Ilhabela",
+      "municipalities": "Ilhabela",
+      "created": "20 de janeiro de 1977",
+      "area": "29 317,99 hectares (293,2 km²)",
+      "description": "É um parque arquipélago, protegendo um total de 12 ilhas, sendo a maior delas, a Ilha de São Sebastião. A ilha apresenta um grande número de espécies endêmicas."
+    },
+    {
+      "name": "Intervales",
+      "municipalities": "Eldorado, Guapiara, Iporanga, Ribeirão Grande, Sete Barras",
+      "created": "8 de junho de 1995",
+      "area": "40 649,05 hectares (406,5 km²)",
+      "description": "Uma das mais importantes unidades de conservação da Serra de Paranapiacaba, compondo o Mosaico de Unidades de Conservação da Serra de Paranapiacaba e é considerado Patrimônio Mundial pela UNESCO. É um dos maiores remanescentes de Mata Atlântica, apresentando excelente estado de conservação."
+    },
+    {
+      "name": "Itaberaba",
+      "municipalities": "Arujá, Guarulhos, Mairiporã, Nazaré Paulista, Santa Isabel",
+      "created": "30 de março de 2010",
+      "area": "15 113,11 hectares (151,1 km²)",
+      "description": "É um importante corredor ecológico entre a Serra da Cantareira e a Serra da Mantiqueira, preservando importantes remanescentes da Mata Atlântica. Dado isso, é habitat de inúmeras espécies ameaçadas de extinção no estado de São Paulo."
+    },
+    {
+      "name": "Itapetinga",
+      "municipalities": "Atibaia, Bom Jesus dos Perdões, Mairiporã, Nazaré Paulista",
+      "created": "30 de março de 2010",
+      "area": "10 193,85 hectares (101,9 km²)",
+      "description": "Juntamente com os parques estaduas da Cantareira e Itaberaba e o Monumento Natural Estadual da Pedra Grande, forma um mosaico de unidades de conservação denominado \"Contínuo Cantareira\". Oficializa a proteção dos remanescentes de floresta da Serra do Itapetinga."
+    },
+    {
+      "name": "Itinguçu",
+      "municipalities": "Iguape, Peruíbe",
+      "created": "3 de abril de 2013",
+      "area": "5 038,06 hectares (50,4 km²)",
+      "description": "Foi criado junto ao Mosaico de Unidades de conservação Juréia-Itatins, no litoral sul de São Paulo, conservando importantes fitofisionomias da Mata Atlântica do litoral."
+    },
+    {
+      "name": "Jaraguá",
+      "municipalities": "Osasco, São Paulo",
+      "created": "3 de maio de 1961",
+      "area": "492,68 hectares (4,9 km²)",
+      "description": "Mais uma unidade de conservação do Contínuo Cantareira. Seu maior atrativo é o Pico do Jaraguá, que pode ser visto por quem chega à cidade de São Paulo pelo Sistema Anhanguera-Bandeirantes."
+    },
+    {
+      "name": "Juquery",
+      "municipalities": "Caieiras, Franco da Rocha",
+      "created": "5 de junho de 1993",
+      "area": "1 927,70 hectares (19,3 km²)",
+      "description": "Preserva o último fragmento de cerrado da região Metropolitana de São Paulo. Tem como seu símbolo, a seriema, ave típica do cerrado. O seu maior atrativo é uma elevação denominada Ovo da Pata."
+    },
+    {
+      "name": "Jurupará",
+      "municipalities": "Ibiúna, Piedade",
+      "created": "22 de setembro de 1992",
+      "area": "26 235,27 hectares (262,4 km²)",
+      "description": "Antiga Reserva Extrativista, o parque é um importante corredor entre a Serra de Paranapiacaba e a Serra do Mar. Nos limites do parque existem usinas hidrelétricas que foram construídas entre as décadas de 40 e 60."
+    },
+    {
+      "name": "Lagamar de Cananéia",
+      "municipalities": "Jacupiranga, Cananéia",
+      "created": "21 de fevereiro de 2008",
+      "area": "40 758,64 hectares (407,6 km²)",
+      "description": "Integra o Mosaico de Unidades de Conservação do Jacupiranga, sendo uma das maiores porções de Mata Atlântica do Brasil. Importante para manutenção de ecossistemas marinhos e habitat do criticamente em perigo mico-leão-de-cara-preta."
+    },
+    {
+      "name": "Mananciais de Campos do Jordão",
+      "municipalities": "Campos do Jordão",
+      "created": "27 de setembro de 1993",
+      "area": "517,04 hectares (5,2 km²)",
+      "description": "Parque criado com o intuito de preservar o entorno da Represa do Salto, que abastece até 30% da cidade de Campos do Jordão. Ainda não é possível fazer visitação e a área apresenta uma extensa plantação de Pinus."
+    },
+    {
+      "name": "Marinho da Laje de Santos",
+      "municipalities": "Santos",
+      "created": "27 de setembro de 1993",
+      "area": "5 139,38 hectares (51,4 km²)",
+      "description": "Único parque estadual marinho do estado de São Paulo, preserva recifes de coral. Importante ponto turístico para mergulho, principalmente por conta da visibilidade das águas do parque."
+    },
+    {
+      "name": "Morro do Diabo",
+      "municipalities": "Teodoro Sampaio",
+      "created": "4 de junho de 1986",
+      "area": "33 845,33 hectares (338,5 km²)",
+      "description": "Localizado no Pontal do Paranapanema, preserva o maior remanescente de Mata Atlântica de todo o oeste paulista e também é a maior reserva de peroba-rosa do estado. É habitat do ameaçado mico-leão-preto, o único primata endêmico do estado de São Paulo, onde existe a maior população em liberdade atualmente."
+    },
+    {
+      "name": "Nascentes do Paranapanema",
+      "municipalities": "Capão Bonito",
+      "created": "21 de junho de 2012",
+      "area": "22 211,43 hectares (222,1 km²)",
+      "description": "O parque foi criado com objetivo de proteger nascentes que abastecem o rio Paranapanema. Faz parte do Mosaico de Unidades de Conservação da Serra de Paranapiacaba."
+    },
+    {
+      "name": "Porto Ferreira",
+      "municipalities": "Porto Ferreira",
+      "created": "6 de novembro de 1962",
+      "area": "680,91 hectares (6,8 km²)",
+      "description": "Às margens do rio Mojiguaçu, preserva pequenas porções de Cerrado e floresta estacional semidecidual. Apesar da pequena área, apresenta grande diversidade de espécies de árvores, como o jequitibá-rosa e a peroba-rosa."
+    },
+    {
+      "name": "Prelado",
+      "municipalities": "Iguape",
+      "created": "8 de abril de 2013",
+      "area": "1 827,22 hectares (18,3 km²)",
+      "description": "Uma das unidades de conservação que constitui o Mosaico Jureia-Itatins, mosaico de unidades de conservação que visam preservar os últimos trechos de floresta do litoral paulista."
+    },
+    {
+      "name": "Restinga de Bertioga",
+      "municipalities": "Bertioga",
+      "created": "9 de dezembro de 2010",
+      "area": "9 317,69 hectares (93,2 km²)",
+      "description": "Parque estadual criado com intuito de proteger o ecossistema da restinga na cidade de Bertioga. Área importante por ser um corredor entre ecossistemas costeiros e a Serra do Mar."
+    },
+    {
+      "name": "Rio do Peixe",
+      "municipalities": "Ouro Verde, Dracena, Presidente Venceslau, Piquerobi",
+      "created": "18 de setembro de 2002",
+      "area": "7 712,68 hectares (77,1 km²)",
+      "description": "Criado pela CESP como forma de compensação pela construção da UHE Engenheiro Sérgio Motta, protege ecossistemas de várzeas do rio do Peixe, um afluente do rio Paraná. A região constitui o \"Pantaninho paulista\" e é um dos últimos locais onde ainda existe o cervo-do-pantanal no estado de São Paulo."
+    },
+    {
+      "name": "Rio Turvo",
+      "municipalities": "Barra do Turvo, Cajati, Jacupiranga",
+      "created": "21 de fevereiro de 2008",
+      "area": "73 820,75 hectares (738,2 km²)",
+      "description": "Parte do Mosaico de Unidades de Conservação do Jacupiranga (antigo Parque Estadual do Jacupiranga), preserva importantes trechos de Mata Atlântica do litoral sul de São Paulo. Apresenta flora diversa, preservando a bacia do rio Turvo, um afluente do rio Ribeira do Iguape."
+    },
+    {
+      "name": "Serra do Mar",
+      "municipalities": "Caraguatatuba, Cunha, São Paulo, Juquitiba, Mongaguá, Itanhaém, Cubatão, Pedro de Toledo, Ubatuba, São Luiz do Paraitinga, São Sebastião",
+      "created": "30 de agosto de 1977",
+      "area": "332 295,69 hectares (3 323,0 km²)",
+      "description": "Maior unidade de conservação integral do estado de São Paulo, é o maior trecho contínuo de Mata Atlântica do Brasil. Importante desde o ponto de vista turístico, até de conservação da biodiversidade e de mananciais."
+    },
+    {
+      "name": "Turístico do Alto Ribeira",
+      "municipalities": "Apiaí, Iporanga",
+      "created": "19 de maio de 1958",
+      "area": "35 776,42 hectares (357,8 km²)",
+      "description": "Um dos mais antigos parques estaduais de São Paulo, apresenta um complexo sistema de cavernas, sendo seu principal atrativo. Além disso, apresenta um dos trechos mais bem preservados de Mata Atlântica, e por isso, é possível encontrar espécies típicas de matas primárias, além de animais que exigem territórios amplos, como a onça-pintada e o muriqui-do-sul. É considerado Patrimônio Mundial pela UNESCO."
+    },
+    {
+      "name": "Vassununga",
+      "municipalities": "Santa Rita do Passa Quatro",
+      "created": "26 de outubro de 1970",
+      "area": "2 048,89 hectares (20,5 km²)",
+      "description": "Importante por preservar porções significativas de floresta estacional semidecidual e Cerrado, apresentando a maior população de jequitibá-rosa do estado. Nele também se encontra o que provavelmente é o maior e mais velho exemplar dessa espécie, denominado Patriarca."
+    },
+    {
+      "name": "Xixová-Japuí",
+      "municipalities": "Praia Grande, São Vicente",
+      "created": "27 de setembro de 1993",
+      "area": "887,57 hectares (8,9 km²)",
+      "description": "Localizado na Região Metropolitana da Baixada Santista é um fragmento de Mata Atlântica altamente visitado, devido à facilidade de acesso. Entretanto, o turismo se dá de forma desordenada e nociva, muitas vezes."
+    }
+  ],
+  "meta": {
+    "title": "Parques estaduais de São Paulo - Free Download",
+    "description": "Lista dos parques estaduais de São Paulo, com municípios, data de criação, área e descrição. Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Parques estaduais de São Paulo | ListBase",
+    "seo_description": "Download Parques estaduais de São Paulo — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pt.wikipedia.org/wiki/Lista_de_parques_estaduais_de_S%C3%A3o_Paulo"
+    ]
+  }
+}
